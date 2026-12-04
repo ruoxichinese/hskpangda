@@ -8,7 +8,7 @@ import { ActivityPanel, CulturePanel, HanziIntroPanel, PinyinIntroPanel, TongueT
 import { PandaMascot } from '../components/panda/PandaMascot';
 import { Confetti, PangdaTip } from '../components/ui';
 import { VocabTable } from '../components/VocabTable';
-import { getLesson, getLessons, getLevel, isReady, isReviewPoint } from '../lib/data';
+import { getHomework, getLesson, getLessons, getLevel, isReady, isReviewPoint } from '../lib/data';
 import { cls } from '../lib/util';
 import { hwStatus, useLevelPrefs, useProgress } from '../store/ProgressStore';
 import type { Lesson } from '../types';
@@ -86,6 +86,7 @@ export default function LessonPage() {
   const allVocab = lesson.texts.flatMap((t) => t.vocab);
   const nextLesson = getLessons(levelId).find((l) => l.id === lessonId + 1);
   const hs = hwStatus(level(levelId), lessonId);
+  const hwReady = isReady(getHomework(levelId, lessonId));
 
   const completeLesson = () => {
     if (lp.completed) return;
@@ -163,6 +164,13 @@ export default function LessonPage() {
         <section className="card" aria-label="Hội thoại">
           <DialoguePlayer text={text} levelId={levelId} lessonId={lessonId} />
         </section>
+        {text.practice && text.practice.length > 0 && (
+          <details className="card group" open>
+            <summary className="cursor-pointer list-none font-bold">📖 Bài tập đọc hiểu – nghe hiểu ({text.practice.length} câu) <span className="text-sm font-normal text-muted">· bấm để thu gọn / mở</span></summary>
+            <p className="mt-1 text-sm text-muted">Nghe lại hoặc đọc lại bài khoá ở trên rồi trả lời.</p>
+            <div className="mt-3"><ExerciseEngine key={`${lessonId}-${text.id}`} items={text.practice} levelId={levelId} upTo={lessonId} compact /></div>
+          </details>
+        )}
         <section className="card"><VocabTable vocab={text.vocab} levelId={levelId} lessonId={lessonId} audio={text.vocabAudio} /></section>
         {text.grammar?.map((g) => <GrammarCard key={g.id} g={g} levelId={levelId} lessonId={lessonId} />)}
         {text.pangdaTip && <PangdaTip>{text.pangdaTip}</PangdaTip>}
@@ -208,12 +216,16 @@ export default function LessonPage() {
         {lp.completed ? (
           <div className="card flex flex-col items-center gap-4 text-center">
             <PandaMascot mood="bag" size={130} stage={lv.pandaStage} />
-            <h2 className="text-2xl font-extrabold">Học xong bài {lesson.id}! Bài tập về nhà đã mở 🎒</h2>
+            <h2 className="text-2xl font-extrabold">Học xong bài {lesson.id}!{hwReady ? ' Bài tập về nhà đã mở 🎒' : ' 🎉'}</h2>
             {newScene && <p className="pop sticker rounded-full bg-primary/20 px-4 py-1.5 font-bold">🗺️ Mở khoá vùng đất mới: {newScene}</p>}
+            {hwReady ? (<>
             <p className="text-muted">15–20 câu đọc hiểu và viết. Đạt từ {lv.difficulty.homeworkPassScore}% để nhận ✅ và huy hiệu.</p>
             <Link to={`/hsk/${levelId}/bai/${lessonId}/bai-tap-ve-nha`} className="btn-primary !px-8 !py-4 !text-xl">
               📝 {hs === 'passed' ? 'Xem lại bài tập về nhà' : hs === 'draft' ? 'Làm tiếp bài tập về nhà' : 'Làm bài tập về nhà'}
             </Link>
+            </>) : (
+              <p className="text-muted">Bài tập về nhà của bài này đang được soạn, sẽ có sớm.</p>
+            )}
             <div className="flex flex-wrap justify-center gap-2">
               {isReviewPoint(lv, lessonId) && (
                 <Link to={`/hsk/${levelId}/on-tap/${lessonId}`} className="btn-ghost">📚 学习小结 – Ôn tập bài {lessonId - lv.reviewEvery + 1}–{lessonId}</Link>
