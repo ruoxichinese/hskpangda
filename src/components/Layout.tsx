@@ -15,12 +15,14 @@ import { Backdrop } from './Backdrop';
 import { stopAll } from '../lib/audio';
 import { useCloud } from '../store/CloudSync';
 import { SyncBadge } from '../pages/AccountPage';
+import { RedDot, useBamboo, WalletChip } from '../room/wallet';
 
 const NAV = [
   { to: '/', label: 'Trang chủ', icon: '🏠', end: true },
   { to: '/hsk/hsk1', label: 'Lộ trình', icon: '🗺️' },
   { to: '/tu-vung', label: 'Từ vựng', icon: '📒' },
   { to: '/ngu-phap', label: 'Ngữ pháp', icon: '🧩' },
+  { to: '/phong', label: 'Phòng', icon: '🏡' },
   { to: '/nhan-vat', label: 'Nhân vật', icon: '👥' },
   { to: '/cai-dat', label: 'Cài đặt', icon: '⚙️' },
 ];
@@ -42,6 +44,7 @@ export function Layout() {
   const { pathname } = useLocation();
   const lastLevel = global.lastLevel || 'hsk1';
   const cloud = useCloud();
+  const { hasNew } = useBamboo();
   useEffect(() => { window.scrollTo(0, 0); stopAll(); }, [pathname]);
   const pathLevel = /^\/hsk\/([^/]+)/.exec(pathname)?.[1];
   const voice = levelHasVoice(pathLevel);
@@ -66,14 +69,15 @@ export function Layout() {
           </NavLink>
           <nav aria-label="Điều hướng chính" className="ml-4 hidden gap-1 lg:flex">
             {nav.map((n) => (
-              <NavLink key={n.label} to={n.to} end={n.end} className={({ isActive }) => cls('whitespace-nowrap rounded-full px-3 py-2 text-sm font-semibold hover:bg-primary/10', isActive && 'bg-primary/15 text-accent')}>
-                {n.label}
+              <NavLink key={n.label} to={n.to} end={n.end} className={({ isActive }) => cls('relative whitespace-nowrap rounded-full px-3 py-2 text-sm font-semibold hover:bg-primary/10', isActive && 'bg-primary/15 text-accent')}>
+                {n.label}{n.to === '/phong' && hasNew && <RedDot />}
               </NavLink>
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-2">
             <span className="chip whitespace-nowrap !cursor-default" title="Chuỗi ngày học" aria-label={`Chuỗi ${global.streak.count} ngày học`}>🔥 {global.streak.count}</span>
             <span className="chip hidden whitespace-nowrap !cursor-default sm:inline-flex" aria-label={`${global.xp} điểm kinh nghiệm`}>⚡ {global.xp} XP</span>
+            <WalletChip />
             {cloud.configured && (
               <NavLink to="/tai-khoan" className="chip whitespace-nowrap" aria-label="Tài khoản và đồng bộ">
                 <SyncBadge withText={false} />
@@ -90,11 +94,11 @@ export function Layout() {
       </main>
 
       <nav aria-label="Điều hướng nhanh" className="no-print fixed inset-x-0 bottom-0 z-40 border-t-[2.5px] border-outline bg-card/95 backdrop-blur lg:hidden" style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}>
-        <ul className="grid grid-cols-5">
+        <ul className="grid grid-cols-6">
           {nav.filter((n) => n.label !== 'Nhân vật' && n.label !== 'Giáo viên').map((n) => (
             <li key={n.label}>
               <NavLink to={n.to} end={n.end} className={({ isActive }) => cls('flex flex-col items-center py-2 text-[11px] font-semibold', isActive ? 'text-accent' : 'text-muted')}>
-                <span className="text-xl" aria-hidden>{n.icon}</span>
+                <span className="relative text-xl" aria-hidden>{n.icon}{n.to === '/phong' && hasNew && <RedDot />}</span>
                 {n.label}
               </NavLink>
             </li>
