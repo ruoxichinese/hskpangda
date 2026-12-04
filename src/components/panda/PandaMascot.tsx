@@ -1,4 +1,5 @@
-import type { ReactNode } from 'react';
+import { lazy, Suspense, type ReactNode } from 'react';
+import { useProgressOptional } from '../../store/ProgressStore';
 import { cls } from '../../lib/util';
 
 /**
@@ -23,6 +24,8 @@ interface BaseProps {
   back?: ReactNode; // vẽ sau cùng (bảng, biển…)
   bodyClass?: string;
   stage?: number;
+  /** lớp phụ kiện (Phòng Của Pàngdá) – vẽ trên mặt, dưới tay */
+  wear?: ReactNode;
 }
 
 /** Tay nhỏ; pad = lòng bàn tay lộ đệm thịt */
@@ -71,7 +74,7 @@ function Accessory({ stage }: { stage: number }) {
   return null;
 }
 
-function PandaBase({ eyes = 'open', mouth = 'smile', arms = restArms, front, back, bodyClass, stage = 0 }: BaseProps) {
+export function PandaBase({ eyes = 'open', mouth = 'smile', arms = restArms, front, back, bodyClass, stage = 0, wear }: BaseProps) {
   return (
     <g className={bodyClass}>
       {back}
@@ -129,6 +132,7 @@ function PandaBase({ eyes = 'open', mouth = 'smile', arms = restArms, front, bac
         <circle cx="0" cy="0" r="5" fill={PRIMARY} stroke={INK} strokeWidth="2.6" />
       </g>
       <Accessory stage={stage} />
+      {wear}
       {arms}
       {front}
     </g>
@@ -136,11 +140,12 @@ function PandaBase({ eyes = 'open', mouth = 'smile', arms = restArms, front, bac
 }
 
 // ===== Các trạng thái =====
-type MoodProps = { stage?: number };
+type MoodProps = { stage?: number; wear?: ReactNode };
 
-export const PandaWave = ({ stage }: MoodProps) => (
+export const PandaWave = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     bodyClass="p-bob"
     arms={
       <>
@@ -151,9 +156,10 @@ export const PandaWave = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaExplain = ({ stage }: MoodProps) => (
+export const PandaExplain = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     back={
       <g>
         <rect x="236" y="96" width="76" height="58" rx="8" fill="#2F4F3E" stroke="#8B5E34" strokeWidth="5" />
@@ -174,9 +180,10 @@ export const PandaExplain = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaThink = ({ stage }: MoodProps) => (
+export const PandaThink = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     mouth="o"
     arms={
       <>
@@ -188,9 +195,10 @@ export const PandaThink = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaCelebrate = ({ stage }: MoodProps) => (
+export const PandaCelebrate = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     eyes="happy"
     mouth="open"
     bodyClass="p-jump"
@@ -209,9 +217,10 @@ export const PandaCelebrate = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaCheer = ({ stage }: MoodProps) => (
+export const PandaCheer = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     eyes="happy"
     bodyClass="p-nod"
     arms={
@@ -224,9 +233,10 @@ export const PandaCheer = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaSleepy = ({ stage }: MoodProps) => (
+export const PandaSleepy = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     eyes="closed"
     mouth="o"
     bodyClass="p-breathe"
@@ -239,9 +249,10 @@ export const PandaSleepy = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaEat = ({ stage }: MoodProps) => (
+export const PandaEat = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     eyes="happy"
     mouth="chew"
     arms={
@@ -259,9 +270,10 @@ export const PandaEat = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaBag = ({ stage }: MoodProps) => (
+export const PandaBag = ({ stage, wear }: MoodProps) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     eyes="happy"
     bodyClass="p-bob"
     arms={
@@ -276,9 +288,10 @@ export const PandaBag = ({ stage }: MoodProps) => (
   />
 );
 
-export const PandaSign = ({ stage, text = 'Sắp ra mắt' }: MoodProps & { text?: string }) => (
+export const PandaSign = ({ stage, wear, text = 'Sắp ra mắt' }: MoodProps & { text?: string }) => (
   <PandaBase
     stage={stage}
+    wear={wear}
     bodyClass="p-bob"
     arms={
       <g>
@@ -302,17 +315,31 @@ const LABELS: Record<Mood, string> = {
   eat: 'Pàngdá đang ăn tre', bag: 'Pàngdá cầm cặp sách', sign: 'Pàngdá ôm biển báo',
 };
 
+const OutfitLayer = lazy(() => import('../../room/art/accessories').then((m) => ({ default: m.OutfitLayer })));
+
+/** Đồ Pàngdá đang mặc (nếu học viên bật "mặc đồ của tôi trên toàn website") */
+function useWear(stage: number, outfitProp?: Record<string, string> | null) {
+  const store = useProgressOptional();
+  const outfit = outfitProp !== undefined ? outfitProp : store?.settings.wearOutfit ? store.global.room?.outfit : undefined;
+  if (!outfit || !Object.keys(outfit).length) return { stage, wear: null };
+  // đội đồ ở đầu/mặt → tạm ẩn phụ kiện cấp độ để không chồng nhau
+  return { stage: outfit.head || outfit.face ? 0 : stage, wear: <Suspense fallback={null}><OutfitLayer outfit={outfit} /></Suspense> };
+}
+
 /** size = chiều cao hình (px) */
-export function PandaMascot({ mood = 'wave', size = 120, stage = 0, message, className, signText }: {
+export function PandaMascot({ mood = 'wave', size = 120, stage: stage0 = 0, message, className, signText, outfit }: {
   mood?: Mood; size?: number; stage?: number; message?: ReactNode; className?: string; signText?: string;
+  /** null = không mặc đồ; bỏ trống = theo cài đặt */
+  outfit?: Record<string, string> | null;
 }) {
   const Comp = MOODS[mood];
+  const { stage, wear } = useWear(stage0, outfit);
   const viewBox = mood === 'explain' ? '-14 24 334 214' : '-14 24 268 214';
   const [, , vw, vh] = viewBox.split(' ').map(Number);
   return (
     <div className={cls('inline-flex items-end gap-2', className)}>
       <svg className="panda shrink-0" width={(size * vw) / vh} height={size} viewBox={viewBox} role="img" aria-label={LABELS[mood]} style={{ overflow: 'visible' }}>
-        {mood === 'sign' ? <PandaSign stage={stage} text={signText} /> : <Comp stage={stage} />}
+        {mood === 'sign' ? <PandaSign stage={stage} wear={wear} text={signText} /> : <Comp stage={stage} wear={wear} />}
       </svg>
       {message && (
         <div className="pop sticker relative mb-6 max-w-xs rounded-2xl rounded-bl-sm bg-bg px-3 py-2 text-sm font-semibold">
