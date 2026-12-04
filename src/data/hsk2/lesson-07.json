@@ -1,969 +1,1662 @@
 {
-  "id": 7,
-  "level": "hsk2",
-  "status": "ready",
-  "title": {
-    "zh": "他篮球打得很好",
-    "pinyin": "Tā lánqiú dǎ de hěn hǎo",
-    "vi": "Anh ấy chơi bóng rổ rất giỏi"
+ "id": 7,
+ "level": "hsk2",
+ "status": "ready",
+ "title": {
+  "zh": "他篮球打得很好",
+  "pinyin": "Tā lánqiú dǎ de hěn hǎo",
+  "vi": "Anh ấy chơi bóng rổ rất giỏi"
+ },
+ "grammarTopics_vi": [
+  "Câu ghép rút gọn “一……就……”",
+  "Bổ ngữ trạng thái (1): động từ + 得 + tính từ",
+  "Bổ ngữ trạng thái (2): khi có tân ngữ"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Miêu tả hành động được làm như thế nào: 跑得快, 踢得不错…",
+   "doneWhen": [
+    "text-2",
+    "text-3"
+   ]
   },
-  "grammarTopics_vi": [
-    "Câu ghép rút gọn “一……就……”",
-    "Bổ ngữ trạng thái (1): động từ + 得 + tính từ",
-    "Bổ ngữ trạng thái (2): khi có tân ngữ"
-  ],
-  "objectives": [
+  {
+   "id": "o2",
+   "vi": "Dùng “一……就……” để nói hai việc xảy ra liền nhau",
+   "doneWhen": [
+    "text-1",
+    "text-4"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Nói về môn thể thao mình thường chơi",
+   "doneWhen": [
+    "text-2",
+    "text-4"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "🏃",
+   "word": "跑步",
+   "pinyin": "pǎobù",
+   "vi": "chạy bộ"
+  },
+  {
+   "emoji": "🏀",
+   "word": "篮球",
+   "pinyin": "lánqiú",
+   "vi": "bóng rổ"
+  },
+  {
+   "emoji": "🏊",
+   "word": "游泳",
+   "pinyin": "yóuyǒng",
+   "vi": "bơi"
+  },
+  {
+   "emoji": "⚽",
+   "word": "足球",
+   "pinyin": "zúqiú",
+   "vi": "bóng đá"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Trong lớp học, Annie và Trần Thiên Trung đang trò chuyện.",
+   "scene": "🏫",
+   "audio": "audio/hsk2/7-1.mp3",
+   "vocabAudio": "audio/hsk2/7-2.mp3",
+   "listenQuiz": [
     {
-      "id": "o1",
-      "vi": "Miêu tả hành động được làm như thế nào: 跑得快, 踢得不错…",
-      "doneWhen": [
-        "text-2",
-        "text-3"
-      ]
+     "prompt_vi": "Annie về lúc nào?",
+     "options": [
+      "昨天早上",
+      "昨天上午",
+      "昨天下午"
+     ],
+     "answer": 2
     },
     {
-      "id": "o2",
-      "vi": "Dùng “一……就……” để nói hai việc xảy ra liền nhau",
-      "doneWhen": [
-        "text-1",
-        "text-4"
-      ]
-    },
-    {
-      "id": "o3",
-      "vi": "Nói về môn thể thao mình thường chơi",
-      "doneWhen": [
-        "text-2",
-        "text-4"
-      ]
+     "prompt_vi": "Annie muốn cùng Thiên Trung đi làm gì?",
+     "options": [
+      "去教室",
+      "打篮球",
+      "去北京"
+     ],
+     "answer": 1
     }
-  ],
-  "warmup": [
+   ],
+   "lines": [
     {
-      "emoji": "🏃",
-      "word": "跑步",
-      "pinyin": "pǎobù",
-      "vi": "chạy bộ"
+     "speaker": "chentianzhong",
+     "zh": "安妮，你是什么时候从北京回来的？",
+     "vi": "Annie, cậu từ Bắc Kinh về lúc nào thế?",
+     "t": 0.46
     },
     {
-      "emoji": "🏀",
-      "word": "篮球",
-      "pinyin": "lánqiú",
-      "vi": "bóng rổ"
+     "speaker": "anni",
+     "zh": "昨天下午。天中，你怎么一下课就往外跑？",
+     "vi": "Chiều hôm qua. Thiên Trung, sao cậu vừa tan học là chạy ra ngoài thế?",
+     "t": 5.81
     },
     {
-      "emoji": "🏊",
-      "word": "游泳",
-      "pinyin": "yóuyǒng",
-      "vi": "bơi"
+     "speaker": "chentianzhong",
+     "zh": "我跟同学说好了，一起去打篮球。",
+     "vi": "Mình hẹn với bạn rồi, cùng đi chơi bóng rổ.",
+     "t": 12.62
     },
     {
-      "emoji": "⚽",
-      "word": "足球",
-      "pinyin": "zúqiú",
-      "vi": "bóng đá"
+     "speaker": "anni",
+     "zh": "我也想跟你们一起玩。",
+     "vi": "Mình cũng muốn chơi cùng các cậu.",
+     "t": 17.93
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "没问题，走吧。",
+     "vi": "Được thôi, đi nào.",
+     "t": 20.98
     }
-  ],
-  "texts": [
+   ],
+   "vocab": [
     {
-      "id": "text-1",
-      "context_vi": "Trong lớp học, Annie và Trần Thiên Trung đang trò chuyện.",
-      "scene": "🏫",
-      "audio": "audio/hsk2/7-1.mp3",
-      "vocabAudio": "audio/hsk2/7-2.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Annie về lúc nào?",
-          "options": [
-            "昨天早上",
-            "昨天上午",
-            "昨天下午"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt_vi": "Annie muốn cùng Thiên Trung đi làm gì?",
-          "options": [
-            "去教室",
-            "打篮球",
-            "去北京"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "chentianzhong",
-          "zh": "安妮，你是什么时候从北京回来的？",
-          "vi": "Annie, cậu từ Bắc Kinh về lúc nào thế?",
-          "t": 0.46
-        },
-        {
-          "speaker": "anni",
-          "zh": "昨天下午。天中，你怎么一下课就往外跑？",
-          "vi": "Chiều hôm qua. Thiên Trung, sao cậu vừa tan học là chạy ra ngoài thế?",
-          "t": 5.81
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我跟同学说好了，一起去打篮球。",
-          "vi": "Mình hẹn với bạn rồi, cùng đi chơi bóng rổ.",
-          "t": 12.62
-        },
-        {
-          "speaker": "anni",
-          "zh": "我也想跟你们一起玩。",
-          "vi": "Mình cũng muốn chơi cùng các cậu.",
-          "t": 17.93
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "没问题，走吧。",
-          "vi": "Được thôi, đi nào.",
-          "t": 20.98
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "从",
-          "pinyin": "cóng",
-          "pos": "prep.",
-          "vi": "từ",
-          "example": {
-            "zh": "我从学校回来了。",
-            "vi": "Tôi từ trường về rồi."
-          }
-        },
-        {
-          "zh": "往",
-          "pinyin": "wǎng",
-          "pos": "prep./v.",
-          "vi": "về phía, hướng về",
-          "example": {
-            "zh": "往前走。",
-            "vi": "Đi về phía trước."
-          }
-        },
-        {
-          "zh": "跑",
-          "pinyin": "pǎo",
-          "pos": "v.",
-          "vi": "chạy",
-          "example": {
-            "zh": "他跑得很快。",
-            "vi": "Anh ấy chạy rất nhanh."
-          }
-        },
-        {
-          "zh": "打",
-          "pinyin": "dǎ",
-          "pos": "v.",
-          "vi": "chơi (bóng), đánh",
-          "example": {
-            "zh": "我们去打篮球吧。",
-            "vi": "Mình đi chơi bóng rổ đi."
-          }
-        },
-        {
-          "zh": "篮球",
-          "pinyin": "lánqiú",
-          "pos": "n.",
-          "vi": "bóng rổ",
-          "example": {
-            "zh": "他喜欢打篮球。",
-            "vi": "Anh ấy thích chơi bóng rổ."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g7-1",
-          "title_zh": "紧缩复句“一……就……”",
-          "title_vi": "“一……就……”: vừa… là…",
-          "formula": [
-            [
-              {
-                "zh": "你",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "一",
-                "label": "vừa",
-                "role": "ADV"
-              },
-              {
-                "zh": "下课",
-                "label": "Việc 1",
-                "role": "V"
-              },
-              {
-                "zh": "就",
-                "label": "là",
-                "role": "ADV"
-              },
-              {
-                "zh": "往外跑",
-                "label": "Việc 2",
-                "role": "V"
-              }
-            ],
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ 1",
-                "role": "S"
-              },
-              {
-                "zh": "一到家，",
-                "label": "一 + việc 1",
-                "role": "V"
-              },
-              {
-                "zh": "妈妈",
-                "label": "Chủ ngữ 2",
-                "role": "S"
-              },
-              {
-                "zh": "就打来电话了",
-                "label": "就 + việc 2",
-                "role": "V"
-              }
-            ]
-          ],
-          "explain_vi": "Việc thứ hai xảy ra ngay sau việc thứ nhất, hoặc việc thứ nhất là điều kiện của việc thứ hai – giống “vừa… là…”, “hễ… là…” trong tiếng Việt. Cùng một chủ ngữ thì chủ ngữ đứng trước 一; hai chủ ngữ khác nhau thì mỗi chủ ngữ đứng trước 一 và 就.",
-          "examples": [
-            {
-              "zh": "你怎么一下课就往外跑？",
-              "vi": "Sao cậu vừa tan học là chạy ra ngoài?"
-            },
-            {
-              "zh": "我一到家，妈妈就打来电话了。",
-              "vi": "Tôi vừa về đến nhà thì mẹ gọi điện tới."
-            },
-            {
-              "zh": "一到星期六，陈天中就跟同学去打篮球。",
-              "vi": "Cứ đến thứ bảy là Thiên Trung đi chơi bóng rổ với bạn."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "我一到家就妈妈打来电话了。",
-              "right": "我一到家，妈妈就打来电话了。",
-              "why_vi": "Chủ ngữ thứ hai (妈妈) phải đứng trước 就."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Cứ có thời gian là tôi đi bơi.”",
-              "options": [
-                "我一有时间就去游泳。",
-                "我就有时间一去游泳。",
-                "一我有时间就去游泳。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "往外跑 = chạy ra ngoài. 往 + phương hướng: 往前 (về phía trước), 往左 (sang trái)."
+     "zh": "从",
+     "pinyin": "cóng",
+     "pos": "prep.",
+     "vi": "từ",
+     "example": {
+      "zh": "我从学校回来了。",
+      "vi": "Tôi từ trường về rồi."
+     }
     },
     {
-      "id": "text-2",
-      "context_vi": "Trong sân trường, Annie và Thiên Trung vừa đi vừa trò chuyện.",
-      "scene": "⚽",
-      "audio": "audio/hsk2/7-3.mp3",
-      "vocabAudio": "audio/hsk2/7-4.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Chủ nhật Thiên Trung làm gì?",
-          "options": [
-            "学中文",
-            "踢足球",
-            "打篮球"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Chủ nhật Thiên Trung đi chơi với ai?",
-          "options": [
-            "李文",
-            "同学们",
-            "朋友们"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "anni",
-          "zh": "天中，你是不是很喜欢打篮球？",
-          "vi": "Thiên Trung, có phải cậu rất thích chơi bóng rổ không?",
-          "t": 0.36
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "没错。",
-          "vi": "Đúng vậy.",
-          "t": 4.61
-        },
-        {
-          "speaker": "anni",
-          "zh": "你还喜欢什么运动？",
-          "vi": "Cậu còn thích môn thể thao nào nữa?",
-          "t": 6.27
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我还喜欢踢足球，一到星期天就跟朋友们去踢球。",
-          "vi": "Mình còn thích đá bóng, cứ đến chủ nhật là đi đá bóng với các bạn.",
-          "t": 9.11
-        },
-        {
-          "speaker": "anni",
-          "zh": "你踢得怎么样？",
-          "vi": "Cậu đá có giỏi không?",
-          "t": 15.89
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我踢得还可以。",
-          "vi": "Mình đá cũng tạm được.",
-          "t": 17.94
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "运动",
-          "pinyin": "yùndòng",
-          "pos": "n./v.",
-          "vi": "thể thao; vận động",
-          "example": {
-            "zh": "你喜欢什么运动？",
-            "vi": "Bạn thích môn thể thao nào?"
-          }
-        },
-        {
-          "zh": "踢",
-          "pinyin": "tī",
-          "pos": "v.",
-          "vi": "đá",
-          "example": {
-            "zh": "我们去踢球吧。",
-            "vi": "Mình đi đá bóng đi."
-          }
-        },
-        {
-          "zh": "足球",
-          "pinyin": "zúqiú",
-          "pos": "n.",
-          "vi": "bóng đá",
-          "example": {
-            "zh": "他每天都踢足球。",
-            "vi": "Ngày nào anh ấy cũng đá bóng."
-          }
-        },
-        {
-          "zh": "球",
-          "pinyin": "qiú",
-          "pos": "n.",
-          "vi": "quả bóng",
-          "example": {
-            "zh": "这个球是新的。",
-            "vi": "Quả bóng này mới."
-          }
-        },
-        {
-          "zh": "得",
-          "pinyin": "de",
-          "pos": "part.",
-          "vi": "(trợ từ, nối động từ với bổ ngữ)",
-          "example": {
-            "zh": "她唱得很好。",
-            "vi": "Cô ấy hát rất hay."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g7-2",
-          "title_zh": "状态补语（1）",
-          "title_vi": "Bổ ngữ trạng thái (1): động từ + 得 + tính từ",
-          "formula": [
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "踢",
-                "label": "Động từ",
-                "role": "V"
-              },
-              {
-                "zh": "得",
-                "label": "",
-                "role": "PART"
-              },
-              {
-                "zh": "还可以",
-                "label": "Cụm tính từ",
-                "role": "ATTR"
-              }
-            ],
-            [
-              {
-                "zh": "白家月",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "跑得",
-                "label": "Động từ + 得",
-                "role": "V"
-              },
-              {
-                "zh": "不",
-                "label": "phủ định",
-                "role": "ADV"
-              },
-              {
-                "zh": "快",
-                "label": "Tính từ",
-                "role": "ATTR"
-              }
-            ]
-          ],
-          "explain_vi": "得 đứng sau động từ, phía sau là lời nhận xét hành động đó được làm như thế nào: 跑得快 = chạy nhanh, 玩得很高兴 = chơi rất vui. Phủ định: đặt 不 trước tính từ (跑得不快), KHÔNG đặt trước động từ. Câu hỏi: thêm 吗, hoặc 动词 + 得 + A不A, hoặc 动词 + 得 + 怎么样.",
-          "examples": [
-            {
-              "zh": "我踢得还可以。",
-              "vi": "Tôi đá cũng tạm được."
-            },
-            {
-              "zh": "他们玩得很高兴。",
-              "vi": "Họ chơi rất vui."
-            },
-            {
-              "zh": "白家月跑得不快。",
-              "vi": "Gia Nguyệt chạy không nhanh."
-            },
-            {
-              "zh": "你跑得快不快？",
-              "vi": "Bạn chạy có nhanh không?"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "她不跑得快。",
-              "right": "她跑得不快。",
-              "why_vi": "不 đứng trước tính từ, sau 得."
-            },
-            {
-              "wrong": "他跑很快。",
-              "right": "他跑得很快。",
-              "why_vi": "Muốn nhận xét cách làm phải có 得 nối động từ với tính từ."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Cô ấy hát không hay lắm.”",
-              "options": [
-                "她唱得不太好。",
-                "她不唱得太好。",
-                "她唱不太好得。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "Ba chữ de: 的 trước danh từ (我的球), 地 trước động từ (高兴地玩), 得 sau động từ (玩得高兴). Đọc giống nhau nhưng viết khác!"
+     "zh": "往",
+     "pinyin": "wǎng",
+     "pos": "prep./v.",
+     "vi": "về phía, hướng về",
+     "example": {
+      "zh": "往前走。",
+      "vi": "Đi về phía trước."
+     }
     },
     {
-      "id": "text-3",
-      "context_vi": "Trong sân trường, Annie và Thiên Trung tiếp tục vừa đi vừa trò chuyện.",
-      "scene": "🏊",
-      "audio": "audio/hsk2/7-5.mp3",
-      "vocabAudio": "audio/hsk2/7-6.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Annie chơi bóng rổ thế nào?",
-          "options": [
-            "很好",
-            "不好",
-            "还可以"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt_vi": "Annie thích làm gì?",
-          "options": [
-            "游泳",
-            "跑步",
-            "踢球"
-          ],
-          "answer": 0
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "chentianzhong",
-          "zh": "你篮球打得怎么样？",
-          "vi": "Cậu chơi bóng rổ thế nào?",
-          "t": 0.65
-        },
-        {
-          "speaker": "anni",
-          "zh": "打得还可以。",
-          "vi": "Cũng tạm được.",
-          "t": 3.16
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "跑步呢？你跑得快不快？",
-          "vi": "Còn chạy bộ? Cậu chạy có nhanh không?",
-          "t": 5.26
-        },
-        {
-          "speaker": "anni",
-          "zh": "我跑得不快，也不太喜欢跑步。",
-          "vi": "Mình chạy không nhanh, cũng không thích chạy bộ lắm.",
-          "t": 8.57
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "那你喜欢游泳吗？",
-          "vi": "Thế cậu có thích bơi không?",
-          "t": 12.8
-        },
-        {
-          "speaker": "anni",
-          "zh": "喜欢，但我游泳游得不快。",
-          "vi": "Thích, nhưng mình bơi không nhanh.",
-          "t": 15.38
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "跑步",
-          "pinyin": "pǎobù",
-          "pos": "v.",
-          "vi": "chạy bộ",
-          "example": {
-            "zh": "我每天早上都跑步。",
-            "vi": "Sáng nào tôi cũng chạy bộ."
-          }
-        },
-        {
-          "zh": "游泳",
-          "pinyin": "yóuyǒng",
-          "pos": "v.",
-          "vi": "bơi",
-          "example": {
-            "zh": "你会游泳吗？",
-            "vi": "Bạn biết bơi không?"
-          }
-        },
-        {
-          "zh": "游",
-          "pinyin": "yóu",
-          "pos": "v.",
-          "vi": "bơi",
-          "example": {
-            "zh": "她游得很快。",
-            "vi": "Cô ấy bơi rất nhanh."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g7-3",
-          "title_zh": "状态补语（2）",
-          "title_vi": "Bổ ngữ trạng thái (2): khi có tân ngữ",
-          "formula": [
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "游泳",
-                "label": "Động từ + tân ngữ",
-                "role": "V"
-              },
-              {
-                "zh": "游得",
-                "label": "lặp động từ + 得",
-                "role": "V"
-              },
-              {
-                "zh": "不快",
-                "label": "Bổ ngữ",
-                "role": "ATTR"
-              }
-            ],
-            [
-              {
-                "zh": "你",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "篮球",
-                "label": "Tân ngữ đưa lên trước",
-                "role": "O"
-              },
-              {
-                "zh": "打得",
-                "label": "Động từ + 得",
-                "role": "V"
-              },
-              {
-                "zh": "怎么样",
-                "label": "Bổ ngữ",
-                "role": "ATTR"
-              }
-            ]
-          ],
-          "explain_vi": "Sau 得 không được đặt tân ngữ. Nếu động từ có tân ngữ (打篮球, 写汉字) hoặc là từ ly hợp (游泳, 跑步), ta có hai cách: lặp lại động từ (游泳游得不快, 写汉字写得很好看), hoặc đưa tân ngữ lên trước động từ (篮球打得怎么样).",
-          "examples": [
-            {
-              "zh": "我游泳游得不快。",
-              "vi": "Tôi bơi không nhanh."
-            },
-            {
-              "zh": "你篮球打得怎么样？",
-              "vi": "Bạn chơi bóng rổ thế nào?"
-            },
-            {
-              "zh": "白家月写汉字写得很好看。",
-              "vi": "Gia Nguyệt viết chữ Hán rất đẹp."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "他打得篮球很好。",
-              "right": "他打篮球打得很好。 / 他篮球打得很好。",
-              "why_vi": "Tân ngữ không đứng sau 得: lặp động từ hoặc đưa tân ngữ lên trước."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Anh ấy đá bóng rất giỏi.”",
-              "options": [
-                "他踢足球踢得很好。",
-                "他踢得足球很好。",
-                "他踢足球得很好。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "游泳 là từ ly hợp (游 + 泳), nên nói 游泳游得快 hoặc gọn hơn 游得快."
+     "zh": "跑",
+     "pinyin": "pǎo",
+     "pos": "v.",
+     "vi": "chạy",
+     "example": {
+      "zh": "他跑得很快。",
+      "vi": "Anh ấy chạy rất nhanh."
+     }
     },
     {
-      "id": "text-4",
-      "passage": true,
-      "context_vi": "Trong phòng, Trần Thiên Trung viết nhật ký.",
-      "scene": "📓",
-      "audio": "audio/hsk2/7-7.mp3",
-      "vocabAudio": "audio/hsk2/7-8.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Thiên Trung chơi bóng rổ thế nào?",
-          "options": [
-            "很好",
-            "不好",
-            "还可以"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Cứ có thời gian là Thiên Trung làm gì?",
-          "options": [
-            "运动",
-            "休息",
-            "跟爸爸出去"
-          ],
-          "answer": 0
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "chentianzhong",
-          "zh": "我的爱好是运动。",
-          "vi": "Sở thích của mình là thể thao.",
-          "t": 0.48
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "从上小学开始，我每天都跟爸爸去运动。",
-          "vi": "Từ hồi học tiểu học, ngày nào mình cũng đi tập thể thao với bố.",
-          "t": 3.04
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "现在我篮球打得很好，足球踢得不错，游泳游得也很快。",
-          "vi": "Bây giờ mình chơi bóng rổ rất giỏi, đá bóng khá tốt, bơi cũng rất nhanh.",
-          "t": 8.37
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我一有时间就去运动。",
-          "vi": "Cứ có thời gian là mình đi tập thể thao.",
-          "t": 16.34
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "爱好",
-          "pinyin": "àihào",
-          "pos": "n./v.",
-          "vi": "sở thích; yêu thích",
-          "example": {
-            "zh": "你有什么爱好？",
-            "vi": "Bạn có sở thích gì?"
-          }
-        },
-        {
-          "zh": "开始",
-          "pinyin": "kāishǐ",
-          "pos": "v./n.",
-          "vi": "bắt đầu",
-          "example": {
-            "zh": "我们开始上课吧。",
-            "vi": "Chúng ta bắt đầu vào học nhé."
-          }
-        }
-      ],
-      "pangdaTip": "从……开始 = bắt đầu từ…: 从上小学开始 (từ khi học tiểu học), 从明天开始 (từ mai)."
+     "zh": "打",
+     "pinyin": "dǎ",
+     "pos": "v.",
+     "vi": "chơi (bóng), đánh",
+     "example": {
+      "zh": "我们去打篮球吧。",
+      "vi": "Mình đi chơi bóng rổ đi."
+     }
+    },
+    {
+     "zh": "篮球",
+     "pinyin": "lánqiú",
+     "pos": "n.",
+     "vi": "bóng rổ",
+     "example": {
+      "zh": "他喜欢打篮球。",
+      "vi": "Anh ấy thích chơi bóng rổ."
+     }
     }
-  ],
-  "exercises": [
+   ],
+   "grammar": [
     {
-      "id": "e1",
-      "kind": "fill",
-      "sentence": "你看过她___吗？游得怎么样？",
-      "bank": [
-        "游泳",
-        "跑步",
-        "运动"
+     "id": "h2-g7-1",
+     "title_zh": "紧缩复句“一……就……”",
+     "title_vi": "“一……就……”: vừa… là…",
+     "formula": [
+      [
+       {
+        "zh": "你",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "一",
+        "label": "vừa",
+        "role": "ADV"
+       },
+       {
+        "zh": "下课",
+        "label": "Việc 1",
+        "role": "V"
+       },
+       {
+        "zh": "就",
+        "label": "là",
+        "role": "ADV"
+       },
+       {
+        "zh": "往外跑",
+        "label": "Việc 2",
+        "role": "V"
+       }
       ],
-      "answer": "游泳"
-    },
-    {
-      "id": "e2",
-      "kind": "fill",
-      "sentence": "我们9点___上课，你别来晚了。",
-      "bank": [
-        "开始",
-        "从",
-        "运动"
-      ],
-      "answer": "开始"
-    },
-    {
-      "id": "e3",
-      "kind": "fill",
-      "sentence": "你___跑得快不快？我想跟你一起去运动。",
-      "bank": [
-        "跑步",
-        "游泳",
-        "开始"
-      ],
-      "answer": "跑步"
-    },
-    {
-      "id": "e4",
-      "kind": "fill",
-      "sentence": "你喜欢什么___？——足球、篮球什么的都喜欢。",
-      "bank": [
-        "运动",
-        "开始",
-        "从"
-      ],
-      "answer": "运动"
-    },
-    {
-      "id": "e5",
-      "kind": "fill",
-      "sentence": "我___8岁就开始学中文了。",
-      "bank": [
-        "从",
-        "往",
-        "得"
-      ],
-      "answer": "从"
-    },
-    {
-      "id": "e6",
-      "kind": "reorder",
-      "tiles": [
-        "得",
-        "他",
-        "很快",
-        "跑"
-      ],
-      "answers": [
-        "他跑得很快"
-      ],
-      "vi": "Anh ấy chạy rất nhanh.",
-      "explain_vi": "Động từ + 得 + bổ ngữ."
-    },
-    {
-      "id": "e7",
-      "kind": "reorder",
-      "tiles": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ 1",
+        "role": "S"
+       },
+       {
+        "zh": "一到家，",
+        "label": "一 + việc 1",
+        "role": "V"
+       },
+       {
+        "zh": "妈妈",
+        "label": "Chủ ngữ 2",
+        "role": "S"
+       },
+       {
+        "zh": "就打来电话了",
+        "label": "就 + việc 2",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Việc thứ hai xảy ra ngay sau việc thứ nhất, hoặc việc thứ nhất là điều kiện của việc thứ hai – giống “vừa… là…”, “hễ… là…” trong tiếng Việt. Cùng một chủ ngữ thì chủ ngữ đứng trước 一; hai chủ ngữ khác nhau thì mỗi chủ ngữ đứng trước 一 và 就.",
+     "examples": [
+      {
+       "zh": "你怎么一下课就往外跑？",
+       "vi": "Sao cậu vừa tan học là chạy ra ngoài?"
+      },
+      {
+       "zh": "我一到家，妈妈就打来电话了。",
+       "vi": "Tôi vừa về đến nhà thì mẹ gọi điện tới."
+      },
+      {
+       "zh": "一到星期六，陈天中就跟同学去打篮球。",
+       "vi": "Cứ đến thứ bảy là Thiên Trung đi chơi bóng rổ với bạn."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我一到家就妈妈打来电话了。",
+       "right": "我一到家，妈妈就打来电话了。",
+       "why_vi": "Chủ ngữ thứ hai (妈妈) phải đứng trước 就."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Cứ có thời gian là tôi đi bơi.”",
+       "options": [
+        "我一有时间就去游泳。",
+        "我就有时间一去游泳。",
+        "一我有时间就去游泳。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p7-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "都",
+        "也",
+        "还",
+        "就"
+       ],
+       "answer": 3,
+       "prompt_zh": "你怎么一下课___往外跑？",
+       "explain_vi": "一……就…… = vừa… là…."
+      },
+      {
+       "id": "hsk2p7-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我一到家就妈妈打来电话了。",
+        "我一到家，妈妈就打来电话了。",
+        "我一到家，就妈妈打来电话了。"
+       ],
+       "answer": 1,
+       "explain_vi": "Hai chủ ngữ khác nhau: 就 đứng sau chủ ngữ thứ hai."
+      },
+      {
+       "id": "hsk2p7-1-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "每个星期六他都去打篮球",
+        "他只打了一次篮球",
+        "他星期天打篮球",
+        "他星期六不打篮球"
+       ],
+       "answer": 0,
+       "prompt_zh": "“一到星期六，天中就跟同学去打篮球。”意思是：",
+       "explain_vi": "一……就 = cứ hễ… là."
+      },
+      {
+       "id": "hsk2p7-1-4",
+       "kind": "judge",
+       "statement_zh": "我一有时间就去运动。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk2p7-1-5",
+       "kind": "judge",
+       "statement_zh": "我一到家就妈妈打来电话了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我一到家，妈妈就打来电话了。"
+      },
+      {
+       "id": "hsk2p7-1-6",
+       "kind": "fill",
+       "sentence": "他一下课___去打篮球。",
+       "bank": [
         "就",
+        "也",
+        "还",
+        "都"
+       ],
+       "answer": "就",
+       "explain_vi": "一……就……."
+      },
+      {
+       "id": "hsk2p7-1-7",
+       "kind": "fill",
+       "sentence": "我___到星期天就去踢足球。",
+       "bank": [
         "一",
-        "他",
-        "下课",
-        "往外跑"
-      ],
-      "answers": [
-        "他一下课就往外跑"
-      ],
-      "vi": "Cậu ấy vừa tan học là chạy ra ngoài.",
-      "explain_vi": "一 + việc 1 + 就 + việc 2."
-    },
-    {
-      "id": "e8",
-      "kind": "listenPick",
-      "audioText": "游泳",
-      "options": [
+        "就",
+        "都",
+        "也"
+       ],
+       "answer": "一",
+       "explain_vi": "一……就……."
+      },
+      {
+       "id": "hsk2p7-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "一有时间",
+        "就",
+        "去运动"
+       ],
+       "answers": [
+        "我一有时间就去运动"
+       ],
+       "vi": "Hễ có thời gian là tôi đi tập thể thao.",
+       "explain_vi": "一……就……."
+      },
+      {
+       "id": "hsk2p7-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "怎么",
+        "一下课",
+        "就往外跑"
+       ],
+       "answers": [
+        "你怎么一下课就往外跑"
+       ],
+       "vi": "Sao vừa tan học cậu đã chạy ra ngoài thế?",
+       "explain_vi": "一……就……."
+      },
+      {
+       "id": "hsk2p7-1-10",
+       "kind": "matchQA",
+       "pairs": [
         {
-          "emoji": "🏊",
-          "label": "Bơi"
+         "q": "他一下课",
+         "a": "就去打篮球"
         },
         {
-          "emoji": "🏀",
-          "label": "Bóng rổ"
+         "q": "我一到家",
+         "a": "妈妈就打来电话了"
         },
         {
-          "emoji": "🏃",
-          "label": "Chạy bộ"
+         "q": "一到星期天",
+         "a": "他就去踢球"
         }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "往外跑 = chạy ra ngoài. 往 + phương hướng: 往前 (về phía trước), 往左 (sang trái).",
+   "practice": [
+    {
+     "id": "hsk2r7-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "昨天上午",
+      "今天早上",
+      "昨天下午",
+      "前天下午"
+     ],
+     "answer": 2,
+     "prompt_zh": "安妮是什么时候从北京回来的？",
+     "explain_vi": "昨天下午。"
+    },
+    {
+     "id": "hsk2r7-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "踢足球",
+      "打篮球",
+      "跑步",
+      "游泳"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中一下课就去做什么？",
+     "explain_vi": "我跟同学说好了，一起去打篮球。"
+    },
+    {
+     "id": "hsk2r7-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮的朋友",
+      "爸爸",
+      "同学",
+      "老师"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中跟谁一起去打篮球？",
+     "explain_vi": "我跟同学说好了。"
+    },
+    {
+     "id": "hsk2r7-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "跟他们一起玩",
+      "去上课",
+      "回家",
+      "去北京"
+     ],
+     "answer": 0,
+     "prompt_zh": "安妮想做什么？",
+     "explain_vi": "我也想跟你们一起玩。"
+    },
+    {
+     "id": "hsk2r7-1-5",
+     "kind": "judge",
+     "statement_zh": "天中说安妮可以一起去打篮球。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "没问题，走吧。"
+    },
+    {
+     "id": "hsk2r7-1-6",
+     "kind": "judge",
+     "statement_zh": "安妮是今天从北京回来的。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她是昨天下午回来的。"
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Trong sân trường, Annie và Thiên Trung vừa đi vừa trò chuyện.",
+   "scene": "⚽",
+   "audio": "audio/hsk2/7-3.mp3",
+   "vocabAudio": "audio/hsk2/7-4.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Chủ nhật Thiên Trung làm gì?",
+     "options": [
+      "学中文",
+      "踢足球",
+      "打篮球"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Chủ nhật Thiên Trung đi chơi với ai?",
+     "options": [
+      "李文",
+      "同学们",
+      "朋友们"
+     ],
+     "answer": 2
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "anni",
+     "zh": "天中，你是不是很喜欢打篮球？",
+     "vi": "Thiên Trung, có phải cậu rất thích chơi bóng rổ không?",
+     "t": 0.36
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "没错。",
+     "vi": "Đúng vậy.",
+     "t": 4.61
+    },
+    {
+     "speaker": "anni",
+     "zh": "你还喜欢什么运动？",
+     "vi": "Cậu còn thích môn thể thao nào nữa?",
+     "t": 6.27
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我还喜欢踢足球，一到星期天就跟朋友们去踢球。",
+     "vi": "Mình còn thích đá bóng, cứ đến chủ nhật là đi đá bóng với các bạn.",
+     "t": 9.11
+    },
+    {
+     "speaker": "anni",
+     "zh": "你踢得怎么样？",
+     "vi": "Cậu đá có giỏi không?",
+     "t": 15.89
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我踢得还可以。",
+     "vi": "Mình đá cũng tạm được.",
+     "t": 17.94
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "运动",
+     "pinyin": "yùndòng",
+     "pos": "n./v.",
+     "vi": "thể thao; vận động",
+     "example": {
+      "zh": "你喜欢什么运动？",
+      "vi": "Bạn thích môn thể thao nào?"
+     }
+    },
+    {
+     "zh": "踢",
+     "pinyin": "tī",
+     "pos": "v.",
+     "vi": "đá",
+     "example": {
+      "zh": "我们去踢球吧。",
+      "vi": "Mình đi đá bóng đi."
+     }
+    },
+    {
+     "zh": "足球",
+     "pinyin": "zúqiú",
+     "pos": "n.",
+     "vi": "bóng đá",
+     "example": {
+      "zh": "他每天都踢足球。",
+      "vi": "Ngày nào anh ấy cũng đá bóng."
+     }
+    },
+    {
+     "zh": "球",
+     "pinyin": "qiú",
+     "pos": "n.",
+     "vi": "quả bóng",
+     "example": {
+      "zh": "这个球是新的。",
+      "vi": "Quả bóng này mới."
+     }
+    },
+    {
+     "zh": "得",
+     "pinyin": "de",
+     "pos": "part.",
+     "vi": "(trợ từ, nối động từ với bổ ngữ)",
+     "example": {
+      "zh": "她唱得很好。",
+      "vi": "Cô ấy hát rất hay."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g7-2",
+     "title_zh": "状态补语（1）",
+     "title_vi": "Bổ ngữ trạng thái (1): động từ + 得 + tính từ",
+     "formula": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "踢",
+        "label": "Động từ",
+        "role": "V"
+       },
+       {
+        "zh": "得",
+        "label": "",
+        "role": "PART"
+       },
+       {
+        "zh": "还可以",
+        "label": "Cụm tính từ",
+        "role": "ATTR"
+       }
       ],
-      "answer": 0
-    },
-    {
-      "id": "e9",
-      "kind": "listenTF",
-      "audioText": "我跑得不快，也不太喜欢跑步。",
-      "emoji": "🏃",
-      "statement_vi": "Người nói rất thích chạy bộ.",
-      "answer": false,
-      "explain_vi": "不太喜欢跑步 = không thích chạy bộ lắm."
-    },
-    {
-      "id": "e10",
-      "kind": "pictureComplete",
-      "emoji": "⚽👍",
-      "sentence": "他踢足球踢___很好。",
-      "options": [
+      [
+       {
+        "zh": "白家月",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "跑得",
+        "label": "Động từ + 得",
+        "role": "V"
+       },
+       {
+        "zh": "不",
+        "label": "phủ định",
+        "role": "ADV"
+       },
+       {
+        "zh": "快",
+        "label": "Tính từ",
+        "role": "ATTR"
+       }
+      ]
+     ],
+     "explain_vi": "得 đứng sau động từ, phía sau là lời nhận xét hành động đó được làm như thế nào: 跑得快 = chạy nhanh, 玩得很高兴 = chơi rất vui. Phủ định: đặt 不 trước tính từ (跑得不快), KHÔNG đặt trước động từ. Câu hỏi: thêm 吗, hoặc 动词 + 得 + A不A, hoặc 动词 + 得 + 怎么样.",
+     "examples": [
+      {
+       "zh": "我踢得还可以。",
+       "vi": "Tôi đá cũng tạm được."
+      },
+      {
+       "zh": "他们玩得很高兴。",
+       "vi": "Họ chơi rất vui."
+      },
+      {
+       "zh": "白家月跑得不快。",
+       "vi": "Gia Nguyệt chạy không nhanh."
+      },
+      {
+       "zh": "你跑得快不快？",
+       "vi": "Bạn chạy có nhanh không?"
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "她不跑得快。",
+       "right": "她跑得不快。",
+       "why_vi": "不 đứng trước tính từ, sau 得."
+      },
+      {
+       "wrong": "他跑很快。",
+       "right": "他跑得很快。",
+       "why_vi": "Muốn nhận xét cách làm phải có 得 nối động từ với tính từ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Cô ấy hát không hay lắm.”",
+       "options": [
+        "她唱得不太好。",
+        "她不唱得太好。",
+        "她唱不太好得。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p7-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "地",
+        "的",
+        "得",
+        "了"
+       ],
+       "answer": 2,
+       "prompt_zh": "他们玩___很高兴。",
+       "explain_vi": "Động từ + 得 + tính từ."
+      },
+      {
+       "id": "hsk2p7-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "她不跑得快。",
+        "她跑得不快。",
+        "她跑不得快。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định: 得 + 不 + tính từ."
+      },
+      {
+       "id": "hsk2p7-2-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "我不喜欢踢",
+        "我踢得不错",
+        "我不会踢",
+        "我踢得非常好"
+       ],
+       "answer": 1,
+       "prompt_zh": "“我踢得还可以。”意思是：",
+       "explain_vi": "还可以 = tạm được, khá."
+      },
+      {
+       "id": "hsk2p7-2-4",
+       "kind": "judge",
+       "statement_zh": "你跑得快不快？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Câu hỏi: tính từ + 不 + tính từ."
+      },
+      {
+       "id": "hsk2p7-2-5",
+       "kind": "judge",
+       "statement_zh": "他跑很快。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Thiếu 得: 他跑得很快。"
+      },
+      {
+       "id": "hsk2p7-2-6",
+       "kind": "fill",
+       "sentence": "家月跑___不快。",
+       "bank": [
         "得",
         "的",
-        "地"
-      ],
-      "answer": 0,
-      "explain_vi": "Sau động từ, trước bổ ngữ dùng 得."
+        "地",
+        "很"
+       ],
+       "answer": "得",
+       "explain_vi": "Động từ + 得."
+      },
+      {
+       "id": "hsk2p7-2-7",
+       "kind": "fill",
+       "sentence": "他今天来得很___。",
+       "bank": [
+        "早",
+        "高兴",
+        "好看",
+        "大"
+       ],
+       "answer": "早",
+       "explain_vi": "来得很早."
+      },
+      {
+       "id": "hsk2p7-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "白家月",
+        "跑得",
+        "不快"
+       ],
+       "answers": [
+        "白家月跑得不快"
+       ],
+       "vi": "Gia Nguyệt chạy không nhanh.",
+       "explain_vi": "Động từ + 得 + 不 + tính từ."
+      },
+      {
+       "id": "hsk2p7-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "他们",
+        "玩得",
+        "很高兴"
+       ],
+       "answers": [
+        "他们玩得很高兴"
+       ],
+       "vi": "Họ chơi rất vui.",
+       "explain_vi": "Động từ + 得 + tính từ."
+      },
+      {
+       "id": "hsk2p7-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "他们玩得",
+         "a": "很高兴"
+        },
+        {
+         "q": "她跑得",
+         "a": "不快"
+        },
+        {
+         "q": "我踢得",
+         "a": "还可以"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "Ba chữ de: 的 trước danh từ (我的球), 地 trước động từ (高兴地玩), 得 sau động từ (玩得高兴). Đọc giống nhau nhưng viết khác!",
+   "practice": [
+    {
+     "id": "hsk2r7-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "跑步",
+      "游泳",
+      "打篮球",
+      "唱歌"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中很喜欢什么运动？",
+     "explain_vi": "你是不是很喜欢打篮球？——没错。"
     },
     {
-      "id": "e11",
-      "kind": "matchQA",
-      "pairs": [
-        {
-          "q": "你还喜欢什么运动？",
-          "a": "我还喜欢踢足球。"
-        },
-        {
-          "q": "你踢得怎么样？",
-          "a": "踢得还可以。"
-        },
-        {
-          "q": "你什么时候从北京回来的？",
-          "a": "昨天下午。"
-        }
-      ]
+     "id": "hsk2r7-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "踢足球",
+      "跑步",
+      "游泳",
+      "唱歌"
+     ],
+     "answer": 0,
+     "prompt_zh": "天中还喜欢什么运动？",
+     "explain_vi": "我还喜欢踢足球。"
+    },
+    {
+     "id": "hsk2r7-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "下课以后",
+      "星期一",
+      "每天下午",
+      "星期天"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中什么时候跟朋友去踢球？",
+     "explain_vi": "一到星期天就跟朋友们去踢球。"
+    },
+    {
+     "id": "hsk2r7-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很好",
+      "还可以",
+      "不好",
+      "很不好"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中觉得自己足球踢得怎么样？",
+     "explain_vi": "我踢得还可以。"
+    },
+    {
+     "id": "hsk2r7-2-5",
+     "kind": "judge",
+     "statement_zh": "天中星期天常常去踢足球。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "一到星期天就跟朋友们去踢球。"
+    },
+    {
+     "id": "hsk2r7-2-6",
+     "kind": "judge",
+     "statement_zh": "天中觉得自己足球踢得非常好。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他说：我踢得还可以。"
     }
-  ],
-  "activity": {
-    "title_vi": "Khảo sát nhóm: Bạn thích môn thể thao nào?",
-    "steps_vi": [
-      "Nhóm 3 người, mỗi người lần lượt hỏi hai bạn còn lại.",
-      "Hỏi: thích môn thể thao nào, chủ nhật thường làm gì, chơi có giỏi không.",
-      "Ghi vào bảng: 姓名 – 喜欢的运动 – 星期天做什么 – 做得怎么样.",
-      "Mỗi nhóm cử một người báo cáo trước lớp, dùng “……得……” và “一……就……”."
-    ],
-    "patterns": [
-      {
-        "zh": "天中，你有什么爱好？",
-        "vi": "Thiên Trung, bạn có sở thích gì?"
-      },
-      {
-        "zh": "我喜欢打篮球。",
-        "vi": "Tôi thích chơi bóng rổ."
-      },
-      {
-        "zh": "你打得怎么样？——打得还可以。",
-        "vi": "Bạn chơi thế nào? — Cũng tạm được."
-      },
-      {
-        "zh": "他一到星期天就去游泳。",
-        "vi": "Cứ đến chủ nhật là bạn ấy đi bơi."
-      }
-    ]
+   ]
   },
-  "culture": {
-    "title_vi": "Thể thao trong đời sống người Trung Quốc",
-    "body_vi": [
-      "Bóng bàn (乒乓球) được gọi là “quốc cầu” (国球) của Trung Quốc: trường học, công viên, khu chung cư đều có bàn bóng bàn ngoài trời.",
-      "Buổi sáng sớm ở công viên, rất nhiều người lớn tuổi tập thái cực quyền (太极拳); buổi tối, các cô các bác nhảy “quảng trường vũ” (广场舞) theo nhạc.",
-      "Giới trẻ thích bóng rổ, cầu lông (羽毛球) và chạy bộ. Nhiều trường đại học tổ chức các giải thể thao giữa các khoa.",
-      "Ở Việt Nam bóng đá là môn được yêu thích nhất; ở Trung Quốc bóng đá cũng rất được xem, nhưng bóng rổ và bóng bàn còn phổ biến hơn trong đời sống hằng ngày."
-    ],
-    "table": {
-      "head": [
-        "Tiếng Việt",
-        "Chữ Hán",
-        "Pinyin"
-      ],
-      "rows": [
-        [
-          "Bóng bàn",
-          "乒乓球",
-          "pīngpāngqiú"
-        ],
-        [
-          "Cầu lông",
-          "羽毛球",
-          "yǔmáoqiú"
-        ],
-        [
-          "Thái cực quyền",
-          "太极拳",
-          "tàijíquán"
-        ],
-        [
-          "Nhảy quảng trường",
-          "广场舞",
-          "guǎngchǎngwǔ"
-        ],
-        [
-          "Chơi bóng rổ",
-          "打篮球",
-          "dǎ lánqiú"
-        ],
-        [
-          "Đá bóng",
-          "踢足球",
-          "tī zúqiú"
-        ]
-      ]
+  {
+   "id": "text-3",
+   "context_vi": "Trong sân trường, Annie và Thiên Trung tiếp tục vừa đi vừa trò chuyện.",
+   "scene": "🏊",
+   "audio": "audio/hsk2/7-5.mp3",
+   "vocabAudio": "audio/hsk2/7-6.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Annie chơi bóng rổ thế nào?",
+     "options": [
+      "很好",
+      "不好",
+      "还可以"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Annie thích làm gì?",
+     "options": [
+      "游泳",
+      "跑步",
+      "踢球"
+     ],
+     "answer": 0
     }
+   ],
+   "lines": [
+    {
+     "speaker": "chentianzhong",
+     "zh": "你篮球打得怎么样？",
+     "vi": "Cậu chơi bóng rổ thế nào?",
+     "t": 0.65
+    },
+    {
+     "speaker": "anni",
+     "zh": "打得还可以。",
+     "vi": "Cũng tạm được.",
+     "t": 3.16
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "跑步呢？你跑得快不快？",
+     "vi": "Còn chạy bộ? Cậu chạy có nhanh không?",
+     "t": 5.26
+    },
+    {
+     "speaker": "anni",
+     "zh": "我跑得不快，也不太喜欢跑步。",
+     "vi": "Mình chạy không nhanh, cũng không thích chạy bộ lắm.",
+     "t": 8.57
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "那你喜欢游泳吗？",
+     "vi": "Thế cậu có thích bơi không?",
+     "t": 12.8
+    },
+    {
+     "speaker": "anni",
+     "zh": "喜欢，但我游泳游得不快。",
+     "vi": "Thích, nhưng mình bơi không nhanh.",
+     "t": 15.38
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "跑步",
+     "pinyin": "pǎobù",
+     "pos": "v.",
+     "vi": "chạy bộ",
+     "example": {
+      "zh": "我每天早上都跑步。",
+      "vi": "Sáng nào tôi cũng chạy bộ."
+     }
+    },
+    {
+     "zh": "游泳",
+     "pinyin": "yóuyǒng",
+     "pos": "v.",
+     "vi": "bơi",
+     "example": {
+      "zh": "你会游泳吗？",
+      "vi": "Bạn biết bơi không?"
+     }
+    },
+    {
+     "zh": "游",
+     "pinyin": "yóu",
+     "pos": "v.",
+     "vi": "bơi",
+     "example": {
+      "zh": "她游得很快。",
+      "vi": "Cô ấy bơi rất nhanh."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g7-3",
+     "title_zh": "状态补语（2）",
+     "title_vi": "Bổ ngữ trạng thái (2): khi có tân ngữ",
+     "formula": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "游泳",
+        "label": "Động từ + tân ngữ",
+        "role": "V"
+       },
+       {
+        "zh": "游得",
+        "label": "lặp động từ + 得",
+        "role": "V"
+       },
+       {
+        "zh": "不快",
+        "label": "Bổ ngữ",
+        "role": "ATTR"
+       }
+      ],
+      [
+       {
+        "zh": "你",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "篮球",
+        "label": "Tân ngữ đưa lên trước",
+        "role": "O"
+       },
+       {
+        "zh": "打得",
+        "label": "Động từ + 得",
+        "role": "V"
+       },
+       {
+        "zh": "怎么样",
+        "label": "Bổ ngữ",
+        "role": "ATTR"
+       }
+      ]
+     ],
+     "explain_vi": "Sau 得 không được đặt tân ngữ. Nếu động từ có tân ngữ (打篮球, 写汉字) hoặc là từ ly hợp (游泳, 跑步), ta có hai cách: lặp lại động từ (游泳游得不快, 写汉字写得很好看), hoặc đưa tân ngữ lên trước động từ (篮球打得怎么样).",
+     "examples": [
+      {
+       "zh": "我游泳游得不快。",
+       "vi": "Tôi bơi không nhanh."
+      },
+      {
+       "zh": "你篮球打得怎么样？",
+       "vi": "Bạn chơi bóng rổ thế nào?"
+      },
+      {
+       "zh": "白家月写汉字写得很好看。",
+       "vi": "Gia Nguyệt viết chữ Hán rất đẹp."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "他打得篮球很好。",
+       "right": "他打篮球打得很好。 / 他篮球打得很好。",
+       "why_vi": "Tân ngữ không đứng sau 得: lặp động từ hoặc đưa tân ngữ lên trước."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Anh ấy đá bóng rất giỏi.”",
+       "options": [
+        "他踢足球踢得很好。",
+        "他踢得足球很好。",
+        "他踢足球得很好。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p7-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "的",
+        "得",
+        "地",
+        "了"
+       ],
+       "answer": 1,
+       "prompt_zh": "你篮球打___怎么样？",
+       "explain_vi": "Tân ngữ + động từ + 得."
+      },
+      {
+       "id": "hsk2p7-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "他打得篮球很好。",
+        "他篮球打得很好。",
+        "他打篮球得很好。"
+       ],
+       "answer": 1,
+       "explain_vi": "Có tân ngữ: lặp động từ hoặc đưa tân ngữ lên trước."
+      },
+      {
+       "id": "hsk2p7-3-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "我不会游泳",
+        "我游得很慢",
+        "我不喜欢游泳",
+        "我游得很快"
+       ],
+       "answer": 1,
+       "prompt_zh": "“我游泳游得不快。”意思是：",
+       "explain_vi": "游得不快 = bơi không nhanh."
+      },
+      {
+       "id": "hsk2p7-3-4",
+       "kind": "judge",
+       "statement_zh": "白家月写汉字写得很好看。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Động từ + tân ngữ + động từ + 得."
+      },
+      {
+       "id": "hsk2p7-3-5",
+       "kind": "judge",
+       "statement_zh": "他打得篮球很好。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 他篮球打得很好 / 他打篮球打得很好。"
+      },
+      {
+       "id": "hsk2p7-3-6",
+       "kind": "fill",
+       "sentence": "他足球踢___不错。",
+       "bank": [
+        "得",
+        "的",
+        "地",
+        "了"
+       ],
+       "answer": "得",
+       "explain_vi": "Tân ngữ + động từ + 得."
+      },
+      {
+       "id": "hsk2p7-3-7",
+       "kind": "fill",
+       "sentence": "我游泳___得不快。",
+       "bank": [
+        "游",
+        "打",
+        "踢",
+        "跑"
+       ],
+       "answer": "游",
+       "explain_vi": "Lặp động từ: 游泳游得."
+      },
+      {
+       "id": "hsk2p7-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "他",
+        "篮球",
+        "打得",
+        "很好"
+       ],
+       "answers": [
+        "他篮球打得很好"
+       ],
+       "vi": "Anh ấy chơi bóng rổ rất giỏi.",
+       "explain_vi": "Tân ngữ + động từ + 得."
+      },
+      {
+       "id": "hsk2p7-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "游泳",
+        "游得",
+        "不快"
+       ],
+       "answers": [
+        "我游泳游得不快"
+       ],
+       "vi": "Tôi bơi không nhanh.",
+       "explain_vi": "Động từ + tân ngữ + động từ + 得."
+      },
+      {
+       "id": "hsk2p7-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "他篮球",
+         "a": "打得很好"
+        },
+        {
+         "q": "他足球",
+         "a": "踢得不错"
+        },
+        {
+         "q": "她汉字",
+         "a": "写得很好看"
+        }
+       ],
+       "explain_vi": "Ghép tân ngữ với động từ phù hợp."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "游泳 là từ ly hợp (游 + 泳), nên nói 游泳游得快 hoặc gọn hơn 游得快.",
+   "practice": [
+    {
+     "id": "hsk2r7-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "还可以",
+      "很好",
+      "不好",
+      "不会打"
+     ],
+     "answer": 0,
+     "prompt_zh": "安妮篮球打得怎么样？",
+     "explain_vi": "打得还可以。"
+    },
+    {
+     "id": "hsk2r7-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "还可以",
+      "很快",
+      "最快",
+      "不快"
+     ],
+     "answer": 3,
+     "prompt_zh": "安妮跑得怎么样？",
+     "explain_vi": "我跑得不快。"
+    },
+    {
+     "id": "hsk2r7-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不喜欢",
+      "喜欢，但游得不快",
+      "喜欢，游得很快",
+      "不会游泳"
+     ],
+     "answer": 1,
+     "prompt_zh": "安妮喜欢游泳吗？",
+     "explain_vi": "喜欢，但我游泳游得不快。"
+    },
+    {
+     "id": "hsk2r7-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "游泳",
+      "跑步",
+      "踢足球",
+      "打篮球"
+     ],
+     "answer": 1,
+     "prompt_zh": "安妮不太喜欢什么运动？",
+     "explain_vi": "也不太喜欢跑步。"
+    },
+    {
+     "id": "hsk2r7-3-5",
+     "kind": "judge",
+     "statement_zh": "安妮喜欢游泳。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "喜欢。"
+    },
+    {
+     "id": "hsk2r7-3-6",
+     "kind": "judge",
+     "statement_zh": "安妮跑得很快。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "我跑得不快。"
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "passage": true,
+   "context_vi": "Trong phòng, Trần Thiên Trung viết nhật ký.",
+   "scene": "📓",
+   "audio": "audio/hsk2/7-7.mp3",
+   "vocabAudio": "audio/hsk2/7-8.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Thiên Trung chơi bóng rổ thế nào?",
+     "options": [
+      "很好",
+      "不好",
+      "还可以"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Cứ có thời gian là Thiên Trung làm gì?",
+     "options": [
+      "运动",
+      "休息",
+      "跟爸爸出去"
+     ],
+     "answer": 0
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "chentianzhong",
+     "zh": "我的爱好是运动。",
+     "vi": "Sở thích của mình là thể thao.",
+     "t": 0.48
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "从上小学开始，我每天都跟爸爸去运动。",
+     "vi": "Từ hồi học tiểu học, ngày nào mình cũng đi tập thể thao với bố.",
+     "t": 3.04
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "现在我篮球打得很好，足球踢得不错，游泳游得也很快。",
+     "vi": "Bây giờ mình chơi bóng rổ rất giỏi, đá bóng khá tốt, bơi cũng rất nhanh.",
+     "t": 8.37
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我一有时间就去运动。",
+     "vi": "Cứ có thời gian là mình đi tập thể thao.",
+     "t": 16.34
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "爱好",
+     "pinyin": "àihào",
+     "pos": "n./v.",
+     "vi": "sở thích; yêu thích",
+     "example": {
+      "zh": "你有什么爱好？",
+      "vi": "Bạn có sở thích gì?"
+     }
+    },
+    {
+     "zh": "开始",
+     "pinyin": "kāishǐ",
+     "pos": "v./n.",
+     "vi": "bắt đầu",
+     "example": {
+      "zh": "我们开始上课吧。",
+      "vi": "Chúng ta bắt đầu vào học nhé."
+     }
+    }
+   ],
+   "pangdaTip": "从……开始 = bắt đầu từ…: 从上小学开始 (từ khi học tiểu học), 从明天开始 (từ mai).",
+   "practice": [
+    {
+     "id": "hsk2r7-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "画画",
+      "看书",
+      "唱歌",
+      "运动"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中的爱好是什么？",
+     "explain_vi": "我的爱好是运动。"
+    },
+    {
+     "id": "hsk2r7-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去年",
+      "上小学的时候",
+      "上个月",
+      "上大学的时候"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中从什么时候开始每天跟爸爸去运动？",
+     "explain_vi": "从上小学开始，我每天都跟爸爸去运动。"
+    },
+    {
+     "id": "hsk2r7-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "还可以",
+      "不快",
+      "很快",
+      "不会游"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中游泳游得怎么样？",
+     "explain_vi": "游泳游得也很快。"
+    },
+    {
+     "id": "hsk2r7-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去看电影",
+      "在家休息",
+      "去买东西",
+      "去运动"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中有时间就做什么？",
+     "explain_vi": "我一有时间就去运动。"
+    },
+    {
+     "id": "hsk2r7-4-5",
+     "kind": "judge",
+     "statement_zh": "天中篮球打得很好。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "现在我篮球打得很好。"
+    },
+    {
+     "id": "hsk2r7-4-6",
+     "kind": "judge",
+     "statement_zh": "天中是跟妈妈一起去运动的。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他每天都跟爸爸去运动。"
+    }
+   ]
   }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "kind": "fill",
+   "sentence": "你看过她___吗？游得怎么样？",
+   "bank": [
+    "游泳",
+    "跑步",
+    "运动"
+   ],
+   "answer": "游泳"
+  },
+  {
+   "id": "e2",
+   "kind": "fill",
+   "sentence": "我们9点___上课，你别来晚了。",
+   "bank": [
+    "开始",
+    "从",
+    "运动"
+   ],
+   "answer": "开始"
+  },
+  {
+   "id": "e3",
+   "kind": "fill",
+   "sentence": "你___跑得快不快？我想跟你一起去运动。",
+   "bank": [
+    "跑步",
+    "游泳",
+    "开始"
+   ],
+   "answer": "跑步"
+  },
+  {
+   "id": "e4",
+   "kind": "fill",
+   "sentence": "你喜欢什么___？——足球、篮球什么的都喜欢。",
+   "bank": [
+    "运动",
+    "开始",
+    "从"
+   ],
+   "answer": "运动"
+  },
+  {
+   "id": "e5",
+   "kind": "fill",
+   "sentence": "我___8岁就开始学中文了。",
+   "bank": [
+    "从",
+    "往",
+    "得"
+   ],
+   "answer": "从"
+  },
+  {
+   "id": "e6",
+   "kind": "reorder",
+   "tiles": [
+    "得",
+    "他",
+    "很快",
+    "跑"
+   ],
+   "answers": [
+    "他跑得很快"
+   ],
+   "vi": "Anh ấy chạy rất nhanh.",
+   "explain_vi": "Động từ + 得 + bổ ngữ."
+  },
+  {
+   "id": "e7",
+   "kind": "reorder",
+   "tiles": [
+    "就",
+    "一",
+    "他",
+    "下课",
+    "往外跑"
+   ],
+   "answers": [
+    "他一下课就往外跑"
+   ],
+   "vi": "Cậu ấy vừa tan học là chạy ra ngoài.",
+   "explain_vi": "一 + việc 1 + 就 + việc 2."
+  },
+  {
+   "id": "e8",
+   "kind": "listenPick",
+   "audioText": "游泳",
+   "options": [
+    {
+     "emoji": "🏊",
+     "label": "Bơi"
+    },
+    {
+     "emoji": "🏀",
+     "label": "Bóng rổ"
+    },
+    {
+     "emoji": "🏃",
+     "label": "Chạy bộ"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e9",
+   "kind": "listenTF",
+   "audioText": "我跑得不快，也不太喜欢跑步。",
+   "emoji": "🏃",
+   "statement_vi": "Người nói rất thích chạy bộ.",
+   "answer": false,
+   "explain_vi": "不太喜欢跑步 = không thích chạy bộ lắm."
+  },
+  {
+   "id": "e10",
+   "kind": "pictureComplete",
+   "emoji": "⚽👍",
+   "sentence": "他踢足球踢___很好。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "explain_vi": "Sau động từ, trước bổ ngữ dùng 得."
+  },
+  {
+   "id": "e11",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你还喜欢什么运动？",
+     "a": "我还喜欢踢足球。"
+    },
+    {
+     "q": "你踢得怎么样？",
+     "a": "踢得还可以。"
+    },
+    {
+     "q": "你什么时候从北京回来的？",
+     "a": "昨天下午。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Khảo sát nhóm: Bạn thích môn thể thao nào?",
+  "steps_vi": [
+   "Nhóm 3 người, mỗi người lần lượt hỏi hai bạn còn lại.",
+   "Hỏi: thích môn thể thao nào, chủ nhật thường làm gì, chơi có giỏi không.",
+   "Ghi vào bảng: 姓名 – 喜欢的运动 – 星期天做什么 – 做得怎么样.",
+   "Mỗi nhóm cử một người báo cáo trước lớp, dùng “……得……” và “一……就……”."
+  ],
+  "patterns": [
+   {
+    "zh": "天中，你有什么爱好？",
+    "vi": "Thiên Trung, bạn có sở thích gì?"
+   },
+   {
+    "zh": "我喜欢打篮球。",
+    "vi": "Tôi thích chơi bóng rổ."
+   },
+   {
+    "zh": "你打得怎么样？——打得还可以。",
+    "vi": "Bạn chơi thế nào? — Cũng tạm được."
+   },
+   {
+    "zh": "他一到星期天就去游泳。",
+    "vi": "Cứ đến chủ nhật là bạn ấy đi bơi."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Thể thao trong đời sống người Trung Quốc",
+  "body_vi": [
+   "Bóng bàn (乒乓球) được gọi là “quốc cầu” (国球) của Trung Quốc: trường học, công viên, khu chung cư đều có bàn bóng bàn ngoài trời.",
+   "Buổi sáng sớm ở công viên, rất nhiều người lớn tuổi tập thái cực quyền (太极拳); buổi tối, các cô các bác nhảy “quảng trường vũ” (广场舞) theo nhạc.",
+   "Giới trẻ thích bóng rổ, cầu lông (羽毛球) và chạy bộ. Nhiều trường đại học tổ chức các giải thể thao giữa các khoa.",
+   "Ở Việt Nam bóng đá là môn được yêu thích nhất; ở Trung Quốc bóng đá cũng rất được xem, nhưng bóng rổ và bóng bàn còn phổ biến hơn trong đời sống hằng ngày."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Bóng bàn",
+     "乒乓球",
+     "pīngpāngqiú"
+    ],
+    [
+     "Cầu lông",
+     "羽毛球",
+     "yǔmáoqiú"
+    ],
+    [
+     "Thái cực quyền",
+     "太极拳",
+     "tàijíquán"
+    ],
+    [
+     "Nhảy quảng trường",
+     "广场舞",
+     "guǎngchǎngwǔ"
+    ],
+    [
+     "Chơi bóng rổ",
+     "打篮球",
+     "dǎ lánqiú"
+    ],
+    [
+     "Đá bóng",
+     "踢足球",
+     "tī zúqiú"
+    ]
+   ]
+  }
+ }
 }

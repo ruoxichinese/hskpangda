@@ -1,941 +1,1634 @@
 {
-  "id": 9,
-  "level": "hsk2",
-  "status": "ready",
-  "title": {
-    "zh": "我去买杯奶茶",
-    "pinyin": "Wǒ qù mǎi bēi nǎichá",
-    "vi": "Em đi mua cốc trà sữa"
+ "id": 9,
+ "level": "hsk2",
+ "status": "ready",
+ "title": {
+  "zh": "我去买杯奶茶",
+  "pinyin": "Wǒ qù mǎi bēi nǎichá",
+  "vi": "Em đi mua cốc trà sữa"
+ },
+ "grammarTopics_vi": [
+  "Câu so sánh (3): A 没有 B (那么) + tính từ",
+  "Động từ 离: cách (xa/gần)",
+  "Bổ ngữ thời lượng (1)"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Dùng “没有” để nói A không bằng B",
+   "doneWhen": [
+    "text-1",
+    "text-4"
+   ]
   },
-  "grammarTopics_vi": [
-    "Câu so sánh (3): A 没有 B (那么) + tính từ",
-    "Động từ 离: cách (xa/gần)",
-    "Bổ ngữ thời lượng (1)"
-  ],
-  "objectives": [
+  {
+   "id": "o2",
+   "vi": "Dùng “离” để nói khoảng cách về nơi chốn hoặc thời gian",
+   "doneWhen": [
+    "text-2",
+    "text-3"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Nói một việc kéo dài bao lâu: 走半个多小时, 学了两年…",
+   "doneWhen": [
+    "text-3"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "📏",
+   "word": "个子",
+   "pinyin": "gèzi",
+   "vi": "vóc dáng, chiều cao"
+  },
+  {
+   "emoji": "🚶",
+   "word": "走路",
+   "pinyin": "zǒulù",
+   "vi": "đi bộ"
+  },
+  {
+   "emoji": "☕",
+   "word": "咖啡",
+   "pinyin": "kāfēi",
+   "vi": "cà phê"
+  },
+  {
+   "emoji": "🚪",
+   "word": "门口",
+   "pinyin": "ménkǒu",
+   "vi": "cửa, lối vào"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Trong cửa hàng, chị Vương Nhất Tuyết và anh Lưu Minh đang xem quần.",
+   "scene": "👖",
+   "audio": "audio/hsk2/9-1.mp3",
+   "vocabAudio": "audio/hsk2/9-2.mp3",
+   "listenQuiz": [
     {
-      "id": "o1",
-      "vi": "Dùng “没有” để nói A không bằng B",
-      "doneWhen": [
-        "text-1",
-        "text-4"
-      ]
+     "prompt_vi": "Vì sao chị Nhất Tuyết muốn mua quần cho con trai?",
+     "options": [
+      "儿子的裤子坏了",
+      "儿子喜欢新裤子",
+      "儿子明天过生日"
+     ],
+     "answer": 0
     },
     {
-      "id": "o2",
-      "vi": "Dùng “离” để nói khoảng cách về nơi chốn hoặc thời gian",
-      "doneWhen": [
-        "text-2",
-        "text-3"
-      ]
-    },
-    {
-      "id": "o3",
-      "vi": "Nói một việc kéo dài bao lâu: 走半个多小时, 学了两年…",
-      "doneWhen": [
-        "text-3"
-      ]
+     "prompt_vi": "Anh Lưu Minh thấy cái quần nào đẹp?",
+     "options": [
+      "黑色的裤子",
+      "白色的裤子",
+      "上次买的裤子"
+     ],
+     "answer": 2
     }
-  ],
-  "warmup": [
+   ],
+   "lines": [
     {
-      "emoji": "📏",
-      "word": "个子",
-      "pinyin": "gèzi",
-      "vi": "vóc dáng, chiều cao"
+     "speaker": "wangyixue",
+     "zh": "儿子的裤子坏了，我们给他买条新的吧。",
+     "vi": "Quần của con trai rách rồi, mình mua cho con cái mới đi.",
+     "t": 0.87
     },
     {
-      "emoji": "🚶",
-      "word": "走路",
-      "pinyin": "zǒulù",
-      "vi": "đi bộ"
+     "speaker": "liuming",
+     "zh": "好啊。",
+     "vi": "Được thôi.",
+     "t": 6.1
     },
     {
-      "emoji": "☕",
-      "word": "咖啡",
-      "pinyin": "kāfēi",
-      "vi": "cà phê"
+     "speaker": "wangyixue",
+     "zh": "你看这条黑色的怎么样？",
+     "vi": "Anh xem cái màu đen này thế nào?",
+     "t": 8.15
     },
     {
-      "emoji": "🚪",
-      "word": "门口",
-      "pinyin": "ménkǒu",
-      "vi": "cửa, lối vào"
+     "speaker": "liuming",
+     "zh": "没有你上次买的那条好看。",
+     "vi": "Không đẹp bằng cái em mua lần trước.",
+     "t": 11.7
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "旁边那个男孩儿就穿了这样的裤子，我觉得很好看啊！",
+     "vi": "Cậu bé bên cạnh kia mặc đúng kiểu quần này, em thấy đẹp mà!",
+     "t": 15.58
+    },
+    {
+     "speaker": "liuming",
+     "zh": "儿子的个子没有他那么高，穿上就不会太好看。",
+     "vi": "Con mình không cao bằng cậu bé đó, mặc vào chắc không đẹp lắm đâu.",
+     "t": 22.44
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "好吧，我们再去那边看看。",
+     "vi": "Thôi được, mình sang bên kia xem tiếp.",
+     "t": 29.7
     }
-  ],
-  "texts": [
+   ],
+   "vocab": [
     {
-      "id": "text-1",
-      "context_vi": "Trong cửa hàng, chị Vương Nhất Tuyết và anh Lưu Minh đang xem quần.",
-      "scene": "👖",
-      "audio": "audio/hsk2/9-1.mp3",
-      "vocabAudio": "audio/hsk2/9-2.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Vì sao chị Nhất Tuyết muốn mua quần cho con trai?",
-          "options": [
-            "儿子的裤子坏了",
-            "儿子喜欢新裤子",
-            "儿子明天过生日"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Anh Lưu Minh thấy cái quần nào đẹp?",
-          "options": [
-            "黑色的裤子",
-            "白色的裤子",
-            "上次买的裤子"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "wangyixue",
-          "zh": "儿子的裤子坏了，我们给他买条新的吧。",
-          "vi": "Quần của con trai rách rồi, mình mua cho con cái mới đi.",
-          "t": 0.87
-        },
-        {
-          "speaker": "liuming",
-          "zh": "好啊。",
-          "vi": "Được thôi.",
-          "t": 6.1
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "你看这条黑色的怎么样？",
-          "vi": "Anh xem cái màu đen này thế nào?",
-          "t": 8.15
-        },
-        {
-          "speaker": "liuming",
-          "zh": "没有你上次买的那条好看。",
-          "vi": "Không đẹp bằng cái em mua lần trước.",
-          "t": 11.7
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "旁边那个男孩儿就穿了这样的裤子，我觉得很好看啊！",
-          "vi": "Cậu bé bên cạnh kia mặc đúng kiểu quần này, em thấy đẹp mà!",
-          "t": 15.58
-        },
-        {
-          "speaker": "liuming",
-          "zh": "儿子的个子没有他那么高，穿上就不会太好看。",
-          "vi": "Con mình không cao bằng cậu bé đó, mặc vào chắc không đẹp lắm đâu.",
-          "t": 22.44
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "好吧，我们再去那边看看。",
-          "vi": "Thôi được, mình sang bên kia xem tiếp.",
-          "t": 29.7
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "坏",
-          "pinyin": "huài",
-          "pos": "adj.",
-          "vi": "hỏng, hư, rách",
-          "example": {
-            "zh": "我的手机坏了。",
-            "vi": "Điện thoại của tôi hỏng rồi."
-          }
-        },
-        {
-          "zh": "旁边",
-          "pinyin": "pángbiān",
-          "pos": "n.",
-          "vi": "bên cạnh",
-          "example": {
-            "zh": "学校旁边有个商店。",
-            "vi": "Cạnh trường có một cửa hàng."
-          }
-        },
-        {
-          "zh": "男孩儿",
-          "pinyin": "nánháir",
-          "pos": "n.",
-          "vi": "cậu bé, con trai",
-          "example": {
-            "zh": "那个男孩儿是我弟弟。",
-            "vi": "Cậu bé kia là em trai tôi."
-          }
-        },
-        {
-          "zh": "这样",
-          "pinyin": "zhèyàng",
-          "pos": "pron.",
-          "vi": "như thế này",
-          "example": {
-            "zh": "我也想买这样的书包。",
-            "vi": "Tôi cũng muốn mua cặp như thế này."
-          }
-        },
-        {
-          "zh": "个子",
-          "pinyin": "gèzi",
-          "pos": "n.",
-          "vi": "vóc dáng, chiều cao",
-          "example": {
-            "zh": "他的个子很高。",
-            "vi": "Anh ấy cao."
-          }
-        },
-        {
-          "zh": "那么",
-          "pinyin": "nàme",
-          "pos": "pron.",
-          "vi": "như vậy, đến thế",
-          "example": {
-            "zh": "我没有他那么高。",
-            "vi": "Tôi không cao bằng anh ấy."
-          }
-        },
-        {
-          "zh": "高",
-          "pinyin": "gāo",
-          "pos": "adj.",
-          "vi": "cao",
-          "example": {
-            "zh": "哥哥比我高。",
-            "vi": "Anh trai cao hơn tôi."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g9-1",
-          "title_zh": "比较句（3）",
-          "title_vi": "Câu so sánh (3): A 没有 B (那么/这么) + tính từ",
-          "formula": [
-            [
-              {
-                "zh": "儿子的个子",
-                "label": "A",
-                "role": "S"
-              },
-              {
-                "zh": "没有",
-                "label": "không bằng",
-                "role": "ADV"
-              },
-              {
-                "zh": "他",
-                "label": "B",
-                "role": "O"
-              },
-              {
-                "zh": "那么",
-                "label": "(như thế)",
-                "role": "ADV"
-              },
-              {
-                "zh": "高",
-                "label": "Tính từ",
-                "role": "ATTR"
-              }
-            ]
-          ],
-          "explain_vi": "A 没有 B + tính từ nghĩa là A không bằng B – giống “A không … bằng B” trong tiếng Việt. Thêm 那么 / 这么 trước tính từ để nhấn mạnh B đạt mức đó. Câu hỏi dùng 有: 妹妹有姐姐高吗？ (Em gái có cao bằng chị không?)",
-          "examples": [
-            {
-              "zh": "儿子的个子没有他那么高。",
-              "vi": "Con trai không cao bằng cậu bé đó."
-            },
-            {
-              "zh": "昨天没有今天这么冷。",
-              "vi": "Hôm qua không lạnh bằng hôm nay."
-            },
-            {
-              "zh": "这块手表没有那块好看。",
-              "vi": "Chiếc đồng hồ này không đẹp bằng chiếc kia."
-            },
-            {
-              "zh": "那件衣服有这件好看吗？",
-              "vi": "Cái áo kia có đẹp bằng cái này không?"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "我没有他很高。",
-              "right": "我没有他高。 / 我没有他那么高。",
-              "why_vi": "Câu so sánh với 没有 không dùng 很 trước tính từ."
-            },
-            {
-              "wrong": "我不比他高。（muốn nói “không cao bằng”）",
-              "right": "我没有他高。",
-              "why_vi": "“A không … bằng B” dùng 没有; 不比 mang nghĩa khác."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Hôm nay không nóng bằng hôm qua.”",
-              "options": [
-                "今天没有昨天热。",
-                "今天不有昨天热。",
-                "今天没有昨天很热。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "会 ở đây nghĩa là “có khả năng, chắc sẽ”: 穿上就不会太好看 = mặc vào chắc không đẹp lắm."
+     "zh": "坏",
+     "pinyin": "huài",
+     "pos": "adj.",
+     "vi": "hỏng, hư, rách",
+     "example": {
+      "zh": "我的手机坏了。",
+      "vi": "Điện thoại của tôi hỏng rồi."
+     }
     },
     {
-      "id": "text-2",
-      "context_vi": "Ở cửa hàng đi ra, hai vợ chồng đang bước ra ngoài.",
-      "scene": "☕",
-      "audio": "audio/hsk2/9-3.mp3",
-      "vocabAudio": "audio/hsk2/9-4.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Chị Nhất Tuyết muốn uống gì?",
-          "options": [
-            "牛奶",
-            "奶茶",
-            "咖啡"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Anh Lưu Minh muốn đi đâu?",
-          "options": [
-            "家里",
-            "奶茶店",
-            "咖啡店"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "wangyixue",
-          "zh": "门口有家奶茶店。你想喝杯奶茶吗？",
-          "vi": "Ở cửa có một quán trà sữa. Anh muốn uống cốc trà sữa không?",
-          "t": 0.76
-        },
-        {
-          "speaker": "liuming",
-          "zh": "我想喝咖啡，还是去咖啡店吧。",
-          "vi": "Anh muốn uống cà phê, mình đến quán cà phê thì hơn.",
-          "t": 6.04
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "咖啡店离这儿有点儿远。",
-          "vi": "Quán cà phê cách đây hơi xa.",
-          "t": 10.4
-        },
-        {
-          "speaker": "liuming",
-          "zh": "没关系，那家店的咖啡很好喝。",
-          "vi": "Không sao, cà phê quán đó ngon lắm.",
-          "t": 13.49
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "那你等一下，我去买杯奶茶。",
-          "vi": "Vậy anh đợi một chút, em đi mua cốc trà sữa.",
-          "t": 17.89
-        },
-        {
-          "speaker": "liuming",
-          "zh": "你不想喝咖啡吗？",
-          "vi": "Em không muốn uống cà phê à?",
-          "t": 22.54
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "喝了咖啡，晚上就别想睡觉了。",
-          "vi": "Uống cà phê vào thì tối đừng mong ngủ được.",
-          "t": 25.31
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "门口",
-          "pinyin": "ménkǒu",
-          "pos": "n.",
-          "vi": "cửa, lối vào",
-          "example": {
-            "zh": "我在门口等你。",
-            "vi": "Tôi đợi bạn ở cửa."
-          }
-        },
-        {
-          "zh": "咖啡",
-          "pinyin": "kāfēi",
-          "pos": "n.",
-          "vi": "cà phê",
-          "example": {
-            "zh": "我每天早上喝一杯咖啡。",
-            "vi": "Sáng nào tôi cũng uống một cốc cà phê."
-          }
-        },
-        {
-          "zh": "离",
-          "pinyin": "lí",
-          "pos": "v.",
-          "vi": "cách (xa/gần)",
-          "example": {
-            "zh": "学校离我家很近。",
-            "vi": "Trường cách nhà tôi rất gần."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g9-2",
-          "title_zh": "动词“离”",
-          "title_vi": "Động từ 离: A cách B…",
-          "formula": [
-            [
-              {
-                "zh": "咖啡店",
-                "label": "A",
-                "role": "S"
-              },
-              {
-                "zh": "离",
-                "label": "cách",
-                "role": "V"
-              },
-              {
-                "zh": "这儿",
-                "label": "B",
-                "role": "O"
-              },
-              {
-                "zh": "有点儿远",
-                "label": "xa / gần / còn bao lâu",
-                "role": "ATTR"
-              }
-            ]
-          ],
-          "explain_vi": "离 dùng để nói khoảng cách giữa hai nơi (远, 近) hoặc khoảng thời gian từ bây giờ đến một mốc (还有三天). Trật tự: A + 离 + B + xa/gần – khác tiếng Việt “A cách B xa”, tiếng Trung đặt 远/近 ở cuối.",
-          "examples": [
-            {
-              "zh": "咖啡店离这儿有点儿远。",
-              "vi": "Quán cà phê cách đây hơi xa."
-            },
-            {
-              "zh": "学校离医院不远。",
-              "vi": "Trường cách bệnh viện không xa."
-            },
-            {
-              "zh": "现在离我的生日还有三天。",
-              "vi": "Bây giờ còn ba ngày nữa là sinh nhật tôi."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "我家离学校是很近。",
-              "right": "我家离学校很近。",
-              "why_vi": "Sau 离 + B dùng thẳng tính từ, không thêm 是."
-            },
-            {
-              "wrong": "我家从学校很近。",
-              "right": "我家离学校很近。",
-              "why_vi": "Nói khoảng cách dùng 离, không dùng 从."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Nhà tôi cách công ty rất xa.”",
-              "options": [
-                "我家离公司很远。",
-                "我家从公司很远。",
-                "我家很远离公司。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "喝了咖啡，晚上就别想睡觉了 = uống cà phê vào thì đừng mong ngủ – kiểu nói vui rất hay gặp trong khẩu ngữ."
+     "zh": "旁边",
+     "pinyin": "pángbiān",
+     "pos": "n.",
+     "vi": "bên cạnh",
+     "example": {
+      "zh": "学校旁边有个商店。",
+      "vi": "Cạnh trường có một cửa hàng."
+     }
     },
     {
-      "id": "text-3",
-      "context_vi": "Trước cửa quán cà phê, hai vợ chồng đang trò chuyện.",
-      "scene": "🚶",
-      "audio": "audio/hsk2/9-5.mp3",
-      "vocabAudio": "audio/hsk2/9-6.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Anh Lưu Minh muốn về nhà bằng cách nào?",
-          "options": [
-            "打车",
-            "走路",
-            "跑步"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Đi bộ về nhà mất bao lâu?",
-          "options": [
-            "半个多小时",
-            "一个多小时",
-            "一个半小时"
-          ],
-          "answer": 0
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "liuming",
-          "zh": "我们打车回去吧。",
-          "vi": "Mình bắt taxi về đi.",
-          "t": 0.24
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "这里离家很近，还是走路吧。",
-          "vi": "Ở đây cách nhà gần lắm, đi bộ thì hơn.",
-          "t": 2.69
-        },
-        {
-          "speaker": "liuming",
-          "zh": "要走多长时间？",
-          "vi": "Phải đi bao lâu?",
-          "t": 6.53
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "走半个多小时就到了。",
-          "vi": "Đi hơn nửa tiếng là tới.",
-          "t": 9.35
-        },
-        {
-          "speaker": "liuming",
-          "zh": "好的。每天上下班都坐车，今天运动运动吧。",
-          "vi": "Được. Ngày nào đi làm cũng đi xe, hôm nay vận động một chút vậy.",
-          "t": 13.63
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "近",
-          "pinyin": "jìn",
-          "pos": "adj.",
-          "vi": "gần",
-          "example": {
-            "zh": "我家离学校很近。",
-            "vi": "Nhà tôi gần trường."
-          }
-        },
-        {
-          "zh": "走路",
-          "pinyin": "zǒulù",
-          "pos": "v.",
-          "vi": "đi bộ",
-          "example": {
-            "zh": "我们走路去吧。",
-            "vi": "Mình đi bộ đi."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g9-3",
-          "title_zh": "时量补语（1）",
-          "title_vi": "Bổ ngữ thời lượng (1): làm bao lâu",
-          "formula": [
-            [
-              {
-                "zh": "他们",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "学了",
-                "label": "Động từ (+了)",
-                "role": "V"
-              },
-              {
-                "zh": "两年",
-                "label": "Khoảng thời gian",
-                "role": "ATTR"
-              }
-            ],
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "看了",
-                "label": "Động từ",
-                "role": "V"
-              },
-              {
-                "zh": "一个晚上",
-                "label": "Thời lượng",
-                "role": "ATTR"
-              },
-              {
-                "zh": "电视",
-                "label": "Tân ngữ chỉ vật",
-                "role": "O"
-              }
-            ],
-            [
-              {
-                "zh": "李文",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "等了",
-                "label": "Động từ",
-                "role": "V"
-              },
-              {
-                "zh": "她",
-                "label": "Tân ngữ chỉ người",
-                "role": "O"
-              },
-              {
-                "zh": "一个小时",
-                "label": "Thời lượng",
-                "role": "ATTR"
-              }
-            ]
-          ],
-          "explain_vi": "Khoảng thời gian đặt SAU động từ để nói việc kéo dài bao lâu: 走半个多小时, 休息十分钟. Tân ngữ chỉ vật đứng sau thời lượng (看了一个晚上电视); tân ngữ là người hoặc đại từ đứng trước thời lượng (等了她一个小时). Cũng có thể lặp động từ: 学中文学了两年. Từ ly hợp phải lặp: 游泳游了一个下午. Có 了 ở cuối câu nữa nghĩa là việc vẫn đang tiếp tục: 他写了半个小时汉字了 (vẫn đang viết).",
-          "examples": [
-            {
-              "zh": "走半个多小时就到了。",
-              "vi": "Đi hơn nửa tiếng là tới."
-            },
-            {
-              "zh": "他们学中文学了两年。",
-              "vi": "Họ học tiếng Trung hai năm."
-            },
-            {
-              "zh": "李文等了她一个小时。",
-              "vi": "Lý Văn đợi cô ấy một tiếng."
-            },
-            {
-              "zh": "陈天中跑步跑了两个小时了。",
-              "vi": "Thiên Trung chạy bộ được hai tiếng rồi (vẫn đang chạy)."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "我一个小时等了他。",
-              "right": "我等了他一个小时。",
-              "why_vi": "Thời lượng đứng sau động từ, không đứng trước như trạng ngữ thời gian."
-            },
-            {
-              "wrong": "她游泳了一个下午。",
-              "right": "她游泳游了一个下午。",
-              "why_vi": "游泳 là từ ly hợp: phải lặp động từ 游."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Chúng ta nghỉ mười phút nhé.”",
-              "options": [
-                "我们休息十分钟吧。",
-                "我们十分钟休息吧。",
-                "我们休息吧十分钟。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "半个多小时 = hơn nửa tiếng; 一个半小时 = một tiếng rưỡi; 一个多小时 = hơn một tiếng. Vị trí của 多 và 半 thay đổi nghĩa đấy!"
+     "zh": "男孩儿",
+     "pinyin": "nánháir",
+     "pos": "n.",
+     "vi": "cậu bé, con trai",
+     "example": {
+      "zh": "那个男孩儿是我弟弟。",
+      "vi": "Cậu bé kia là em trai tôi."
+     }
     },
     {
-      "id": "text-4",
-      "passage": true,
-      "context_vi": "Trong phòng, chị Vương Nhất Tuyết viết nhật ký.",
-      "scene": "📓",
-      "audio": "audio/hsk2/9-7.mp3",
-      "vocabAudio": "audio/hsk2/9-8.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Hai vợ chồng không mua được gì?",
-          "options": [
-            "衣服",
-            "水果",
-            "咖啡"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Hai vợ chồng đã ngồi nghỉ ở đâu?",
-          "options": [
-            "商店",
-            "商场",
-            "咖啡店"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "wangyixue",
-          "zh": "这周刘明休息，我下班后跟他去了一家商店。",
-          "vi": "Tuần này anh Lưu Minh nghỉ, tan làm mình cùng anh ấy đi một cửa hàng.",
-          "t": 0
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "商店里边的衣服没有大商场里的好看。",
-          "vi": "Quần áo trong cửa hàng không đẹp bằng ở trung tâm thương mại lớn.",
-          "t": 6.01
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。",
-          "vi": "Bọn mình không mua được quần áo ưng ý, ra khỏi cửa hàng liền ghé quán cà phê ngồi một lúc.",
-          "t": 10.68
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "因为想运动运动，所以喝完东西，我们就走回家了。",
-          "vi": "Vì muốn vận động một chút nên uống xong, bọn mình đi bộ về nhà.",
-          "t": 17.34
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "周",
-          "pinyin": "zhōu",
-          "pos": "n.",
-          "vi": "tuần",
-          "example": {
-            "zh": "这周我很忙。",
-            "vi": "Tuần này tôi rất bận."
-          }
-        }
-      ],
-      "pangdaTip": "买到 = mua được: động từ + 到 cho biết hành động đạt được mục đích. 没有买到 = không mua được."
+     "zh": "这样",
+     "pinyin": "zhèyàng",
+     "pos": "pron.",
+     "vi": "như thế này",
+     "example": {
+      "zh": "我也想买这样的书包。",
+      "vi": "Tôi cũng muốn mua cặp như thế này."
+     }
+    },
+    {
+     "zh": "个子",
+     "pinyin": "gèzi",
+     "pos": "n.",
+     "vi": "vóc dáng, chiều cao",
+     "example": {
+      "zh": "他的个子很高。",
+      "vi": "Anh ấy cao."
+     }
+    },
+    {
+     "zh": "那么",
+     "pinyin": "nàme",
+     "pos": "pron.",
+     "vi": "như vậy, đến thế",
+     "example": {
+      "zh": "我没有他那么高。",
+      "vi": "Tôi không cao bằng anh ấy."
+     }
+    },
+    {
+     "zh": "高",
+     "pinyin": "gāo",
+     "pos": "adj.",
+     "vi": "cao",
+     "example": {
+      "zh": "哥哥比我高。",
+      "vi": "Anh trai cao hơn tôi."
+     }
     }
-  ],
-  "exercises": [
+   ],
+   "grammar": [
     {
-      "id": "e1",
-      "kind": "fill",
-      "sentence": "你女儿十多岁，___这么高啊！",
-      "bank": [
-        "个子",
-        "旁边",
-        "那么"
-      ],
-      "answer": "个子"
-    },
-    {
-      "id": "e2",
-      "kind": "fill",
-      "sentence": "咖啡店不远，我们是___过去的。",
-      "bank": [
-        "走路",
-        "个子",
-        "这样"
-      ],
-      "answer": "走路"
-    },
-    {
-      "id": "e3",
-      "kind": "fill",
-      "sentence": "我们住的酒店___有个公交站，那儿有到火车站的公交车。",
-      "bank": [
-        "旁边",
-        "那么",
-        "走路"
-      ],
-      "answer": "旁边"
-    },
-    {
-      "id": "e4",
-      "kind": "fill",
-      "sentence": "我也喜欢___的茶杯，你是在哪儿买的？",
-      "bank": [
-        "这样",
-        "那么",
-        "旁边"
-      ],
-      "answer": "这样"
-    },
-    {
-      "id": "e5",
-      "kind": "fill",
-      "sentence": "虽然今天的工作也不少，但是我觉得没有昨天___累。",
-      "bank": [
-        "那么",
-        "这样",
-        "个子"
-      ],
-      "answer": "那么"
-    },
-    {
-      "id": "e6",
-      "kind": "reorder",
-      "tiles": [
+     "id": "h2-g9-1",
+     "title_zh": "比较句（3）",
+     "title_vi": "Câu so sánh (3): A 没有 B (那么/这么) + tính từ",
+     "formula": [
+      [
+       {
+        "zh": "儿子的个子",
+        "label": "A",
+        "role": "S"
+       },
+       {
+        "zh": "没有",
+        "label": "không bằng",
+        "role": "ADV"
+       },
+       {
+        "zh": "他",
+        "label": "B",
+        "role": "O"
+       },
+       {
+        "zh": "那么",
+        "label": "(như thế)",
+        "role": "ADV"
+       },
+       {
+        "zh": "高",
+        "label": "Tính từ",
+        "role": "ATTR"
+       }
+      ]
+     ],
+     "explain_vi": "A 没有 B + tính từ nghĩa là A không bằng B – giống “A không … bằng B” trong tiếng Việt. Thêm 那么 / 这么 trước tính từ để nhấn mạnh B đạt mức đó. Câu hỏi dùng 有: 妹妹有姐姐高吗？ (Em gái có cao bằng chị không?)",
+     "examples": [
+      {
+       "zh": "儿子的个子没有他那么高。",
+       "vi": "Con trai không cao bằng cậu bé đó."
+      },
+      {
+       "zh": "昨天没有今天这么冷。",
+       "vi": "Hôm qua không lạnh bằng hôm nay."
+      },
+      {
+       "zh": "这块手表没有那块好看。",
+       "vi": "Chiếc đồng hồ này không đẹp bằng chiếc kia."
+      },
+      {
+       "zh": "那件衣服有这件好看吗？",
+       "vi": "Cái áo kia có đẹp bằng cái này không?"
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我没有他很高。",
+       "right": "我没有他高。 / 我没有他那么高。",
+       "why_vi": "Câu so sánh với 没有 không dùng 很 trước tính từ."
+      },
+      {
+       "wrong": "我不比他高。（muốn nói “không cao bằng”）",
+       "right": "我没有他高。",
+       "why_vi": "“A không … bằng B” dùng 没有; 不比 mang nghĩa khác."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Hôm nay không nóng bằng hôm qua.”",
+       "options": [
+        "今天没有昨天热。",
+        "今天不有昨天热。",
+        "今天没有昨天很热。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p9-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不是",
+        "没",
+        "不比",
+        "没有"
+       ],
+       "answer": 3,
+       "prompt_zh": "儿子的个子___他那么高。",
+       "explain_vi": "A 没有 B (那么) + tính từ = A không… bằng B."
+      },
+      {
+       "id": "hsk2p9-1-2",
+       "kind": "choice",
+       "prompt_vi": "Muốn nói “Tôi không cao bằng anh ấy”, chọn câu đúng:",
+       "options": [
+        "我没有他高。",
+        "我没有他很高。",
+        "我不比他高。"
+       ],
+       "answer": 0,
+       "explain_vi": "没有 + B + tính từ, không thêm 很."
+      },
+      {
+       "id": "hsk2p9-1-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "今天更冷",
+        "昨天更冷",
+        "两天一样冷",
+        "两天都不冷"
+       ],
+       "answer": 0,
+       "prompt_zh": "“昨天没有今天这么冷。”意思是：",
+       "explain_vi": "A 没有 B 冷 → B lạnh hơn."
+      },
+      {
+       "id": "hsk2p9-1-4",
+       "kind": "judge",
+       "statement_zh": "这块手表没有那块好看。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk2p9-1-5",
+       "kind": "judge",
+       "statement_zh": "我没有他很高。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 很: 我没有他高。"
+      },
+      {
+       "id": "hsk2p9-1-6",
+       "kind": "fill",
+       "sentence": "商店里的衣服___大商场里的好看。",
+       "bank": [
         "没有",
-        "我",
-        "高",
-        "他"
-      ],
-      "answers": [
-        "我没有他高"
-      ],
-      "vi": "Tôi không cao bằng anh ấy.",
-      "explain_vi": "A + 没有 + B + tính từ."
-    },
-    {
-      "id": "e7",
-      "kind": "reorder",
-      "tiles": [
-        "离",
-        "学校",
-        "很近",
-        "我家"
-      ],
-      "answers": [
-        "我家离学校很近",
-        "学校离我家很近"
-      ],
-      "vi": "Nhà tôi cách trường rất gần.",
-      "explain_vi": "A + 离 + B + 近/远."
-    },
-    {
-      "id": "e8",
-      "kind": "listenPick",
-      "audioText": "咖啡",
-      "options": [
+        "不比",
+        "不是",
+        "比"
+       ],
+       "answer": "没有",
+       "explain_vi": "A 没有 B + tính từ."
+      },
+      {
+       "id": "hsk2p9-1-7",
+       "kind": "fill",
+       "sentence": "那件衣服___这件好看吗？",
+       "bank": [
+        "有",
+        "比",
+        "是",
+        "在"
+       ],
+       "answer": "有",
+       "explain_vi": "Hỏi: A 有 B + tính từ 吗?"
+      },
+      {
+       "id": "hsk2p9-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "儿子的个子",
+        "没有",
+        "他",
+        "那么高"
+       ],
+       "answers": [
+        "儿子的个子没有他那么高"
+       ],
+       "vi": "Con trai không cao bằng cậu bé kia.",
+       "explain_vi": "A 没有 B 那么 + tính từ."
+      },
+      {
+       "id": "hsk2p9-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "昨天",
+        "没有",
+        "今天",
+        "这么冷"
+       ],
+       "answers": [
+        "昨天没有今天这么冷"
+       ],
+       "vi": "Hôm qua không lạnh bằng hôm nay.",
+       "explain_vi": "A 没有 B 这么 + tính từ."
+      },
+      {
+       "id": "hsk2p9-1-10",
+       "kind": "matchQA",
+       "pairs": [
         {
-          "emoji": "☕",
-          "label": "Cà phê"
+         "q": "这块手表没有那块",
+         "a": "好看"
         },
         {
-          "emoji": "🧋",
-          "label": "Trà sữa"
+         "q": "昨天没有今天",
+         "a": "这么冷"
         },
         {
-          "emoji": "🥛",
-          "label": "Sữa"
+         "q": "儿子的个子没有他",
+         "a": "那么高"
         }
-      ],
-      "answer": 0
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "会 ở đây nghĩa là “có khả năng, chắc sẽ”: 穿上就不会太好看 = mặc vào chắc không đẹp lắm.",
+   "practice": [
+    {
+     "id": "hsk2r9-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一雪",
+      "女儿",
+      "儿子",
+      "刘明"
+     ],
+     "answer": 2,
+     "prompt_zh": "他们要给谁买裤子？",
+     "explain_vi": "儿子的裤子坏了。"
     },
     {
-      "id": "e9",
-      "kind": "listenTF",
-      "audioText": "走半个多小时就到了。",
-      "emoji": "🚶",
-      "statement_vi": "Đi bộ mất hơn một tiếng.",
-      "answer": false,
-      "explain_vi": "半个多小时 = hơn nửa tiếng."
+     "id": "hsk2r9-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "今天是儿子的生日",
+      "儿子的裤子坏了",
+      "儿子长高了",
+      "裤子太旧了"
+     ],
+     "answer": 1,
+     "prompt_zh": "为什么要买新裤子？",
+     "explain_vi": "儿子的裤子坏了，我们给他买条新的吧。"
     },
     {
-      "id": "e10",
-      "kind": "pictureComplete",
-      "emoji": "🏠↔️🏫",
-      "sentence": "我家___学校很远。",
-      "options": [
+     "id": "hsk2r9-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没有上次买的那条好看",
+      "太贵了",
+      "很好看",
+      "太小了"
+     ],
+     "answer": 0,
+     "prompt_zh": "刘明觉得这条黑色的裤子怎么样？",
+     "explain_vi": "没有你上次买的那条好看。"
+    },
+    {
+     "id": "hsk2r9-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "裤子太大",
+      "儿子的个子没有那个男孩儿高",
+      "儿子不喜欢黑色",
+      "裤子太贵"
+     ],
+     "answer": 1,
+     "prompt_zh": "为什么儿子穿上不会太好看？",
+     "explain_vi": "儿子的个子没有他那么高。"
+    },
+    {
+     "id": "hsk2r9-1-5",
+     "kind": "judge",
+     "statement_zh": "旁边那个男孩儿穿了这样的裤子。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "旁边那个男孩儿就穿了这样的裤子。"
+    },
+    {
+     "id": "hsk2r9-1-6",
+     "kind": "judge",
+     "statement_zh": "他们买了这条黑色的裤子。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "一雪说：我们再去那边看看。"
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Ở cửa hàng đi ra, hai vợ chồng đang bước ra ngoài.",
+   "scene": "☕",
+   "audio": "audio/hsk2/9-3.mp3",
+   "vocabAudio": "audio/hsk2/9-4.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Chị Nhất Tuyết muốn uống gì?",
+     "options": [
+      "牛奶",
+      "奶茶",
+      "咖啡"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Anh Lưu Minh muốn đi đâu?",
+     "options": [
+      "家里",
+      "奶茶店",
+      "咖啡店"
+     ],
+     "answer": 2
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "wangyixue",
+     "zh": "门口有家奶茶店。你想喝杯奶茶吗？",
+     "vi": "Ở cửa có một quán trà sữa. Anh muốn uống cốc trà sữa không?",
+     "t": 0.76
+    },
+    {
+     "speaker": "liuming",
+     "zh": "我想喝咖啡，还是去咖啡店吧。",
+     "vi": "Anh muốn uống cà phê, mình đến quán cà phê thì hơn.",
+     "t": 6.04
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "咖啡店离这儿有点儿远。",
+     "vi": "Quán cà phê cách đây hơi xa.",
+     "t": 10.4
+    },
+    {
+     "speaker": "liuming",
+     "zh": "没关系，那家店的咖啡很好喝。",
+     "vi": "Không sao, cà phê quán đó ngon lắm.",
+     "t": 13.49
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "那你等一下，我去买杯奶茶。",
+     "vi": "Vậy anh đợi một chút, em đi mua cốc trà sữa.",
+     "t": 17.89
+    },
+    {
+     "speaker": "liuming",
+     "zh": "你不想喝咖啡吗？",
+     "vi": "Em không muốn uống cà phê à?",
+     "t": 22.54
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "喝了咖啡，晚上就别想睡觉了。",
+     "vi": "Uống cà phê vào thì tối đừng mong ngủ được.",
+     "t": 25.31
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "门口",
+     "pinyin": "ménkǒu",
+     "pos": "n.",
+     "vi": "cửa, lối vào",
+     "example": {
+      "zh": "我在门口等你。",
+      "vi": "Tôi đợi bạn ở cửa."
+     }
+    },
+    {
+     "zh": "咖啡",
+     "pinyin": "kāfēi",
+     "pos": "n.",
+     "vi": "cà phê",
+     "example": {
+      "zh": "我每天早上喝一杯咖啡。",
+      "vi": "Sáng nào tôi cũng uống một cốc cà phê."
+     }
+    },
+    {
+     "zh": "离",
+     "pinyin": "lí",
+     "pos": "v.",
+     "vi": "cách (xa/gần)",
+     "example": {
+      "zh": "学校离我家很近。",
+      "vi": "Trường cách nhà tôi rất gần."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g9-2",
+     "title_zh": "动词“离”",
+     "title_vi": "Động từ 离: A cách B…",
+     "formula": [
+      [
+       {
+        "zh": "咖啡店",
+        "label": "A",
+        "role": "S"
+       },
+       {
+        "zh": "离",
+        "label": "cách",
+        "role": "V"
+       },
+       {
+        "zh": "这儿",
+        "label": "B",
+        "role": "O"
+       },
+       {
+        "zh": "有点儿远",
+        "label": "xa / gần / còn bao lâu",
+        "role": "ATTR"
+       }
+      ]
+     ],
+     "explain_vi": "离 dùng để nói khoảng cách giữa hai nơi (远, 近) hoặc khoảng thời gian từ bây giờ đến một mốc (还有三天). Trật tự: A + 离 + B + xa/gần – khác tiếng Việt “A cách B xa”, tiếng Trung đặt 远/近 ở cuối.",
+     "examples": [
+      {
+       "zh": "咖啡店离这儿有点儿远。",
+       "vi": "Quán cà phê cách đây hơi xa."
+      },
+      {
+       "zh": "学校离医院不远。",
+       "vi": "Trường cách bệnh viện không xa."
+      },
+      {
+       "zh": "现在离我的生日还有三天。",
+       "vi": "Bây giờ còn ba ngày nữa là sinh nhật tôi."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我家离学校是很近。",
+       "right": "我家离学校很近。",
+       "why_vi": "Sau 离 + B dùng thẳng tính từ, không thêm 是."
+      },
+      {
+       "wrong": "我家从学校很近。",
+       "right": "我家离学校很近。",
+       "why_vi": "Nói khoảng cách dùng 离, không dùng 从."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Nhà tôi cách công ty rất xa.”",
+       "options": [
+        "我家离公司很远。",
+        "我家从公司很远。",
+        "我家很远离公司。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p9-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "从",
+        "离",
+        "到",
+        "在"
+       ],
+       "answer": 1,
+       "prompt_zh": "咖啡店___这儿有点儿远。",
+       "explain_vi": "A 离 B + xa/gần."
+      },
+      {
+       "id": "hsk2p9-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我家从学校很近。",
+        "我家离学校很近。",
+        "我家离学校是很近。"
+       ],
+       "answer": 1,
+       "explain_vi": "A 离 B + tính từ, không dùng 从, không thêm 是."
+      },
+      {
+       "id": "hsk2p9-2-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "我的生日是三天前",
+        "三天以后是我的生日",
+        "我没有生日",
+        "今天是我的生日"
+       ],
+       "answer": 1,
+       "prompt_zh": "“现在离我的生日还有三天。”意思是：",
+       "explain_vi": "离 cũng dùng cho thời gian."
+      },
+      {
+       "id": "hsk2p9-2-4",
+       "kind": "judge",
+       "statement_zh": "学校离医院不远。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk2p9-2-5",
+       "kind": "judge",
+       "statement_zh": "我家从学校很近。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我家离学校很近。"
+      },
+      {
+       "id": "hsk2p9-2-6",
+       "kind": "fill",
+       "sentence": "这里___家很近，还是走路吧。",
+       "bank": [
         "离",
         "从",
-        "比"
-      ],
-      "answer": 0,
-      "explain_vi": "Nói khoảng cách dùng 离."
+        "在",
+        "往"
+       ],
+       "answer": "离",
+       "explain_vi": "A 离 B 很近."
+      },
+      {
+       "id": "hsk2p9-2-7",
+       "kind": "fill",
+       "sentence": "现在离考试还___一个星期。",
+       "bank": [
+        "有",
+        "是",
+        "在",
+        "要"
+       ],
+       "answer": "有",
+       "explain_vi": "离 + thời điểm + 还有."
+      },
+      {
+       "id": "hsk2p9-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "咖啡店",
+        "离这儿",
+        "有点儿",
+        "远"
+       ],
+       "answers": [
+        "咖啡店离这儿有点儿远"
+       ],
+       "vi": "Quán cà phê cách đây hơi xa.",
+       "explain_vi": "A 离 B + tính từ."
+      },
+      {
+       "id": "hsk2p9-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "现在",
+        "离我的生日",
+        "还有",
+        "三天"
+       ],
+       "answers": [
+        "现在离我的生日还有三天"
+       ],
+       "vi": "Bây giờ còn ba ngày nữa là sinh nhật tôi.",
+       "explain_vi": "离 + thời điểm."
+      },
+      {
+       "id": "hsk2p9-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "咖啡店离这儿",
+         "a": "有点儿远"
+        },
+        {
+         "q": "学校离医院",
+         "a": "不远"
+        },
+        {
+         "q": "现在离我的生日",
+         "a": "还有三天"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "喝了咖啡，晚上就别想睡觉了 = uống cà phê vào thì đừng mong ngủ – kiểu nói vui rất hay gặp trong khẩu ngữ.",
+   "practice": [
+    {
+     "id": "hsk2r9-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "饭馆",
+      "商店",
+      "奶茶店",
+      "咖啡店"
+     ],
+     "answer": 2,
+     "prompt_zh": "门口有什么店？",
+     "explain_vi": "门口有家奶茶店。"
     },
     {
-      "id": "e11",
-      "kind": "matchQA",
-      "pairs": [
-        {
-          "q": "咖啡店离这儿远吗？",
-          "a": "有点儿远。"
-        },
-        {
-          "q": "要走多长时间？",
-          "a": "走半个多小时就到了。"
-        },
-        {
-          "q": "这条黑色的怎么样？",
-          "a": "没有上次买的那条好看。"
-        }
-      ]
+     "id": "hsk2r9-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "咖啡",
+      "茶",
+      "水",
+      "奶茶"
+     ],
+     "answer": 0,
+     "prompt_zh": "刘明想喝什么？",
+     "explain_vi": "我想喝咖啡。"
+    },
+    {
+     "id": "hsk2r9-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "就在门口",
+      "很近",
+      "不知道",
+      "有点儿远"
+     ],
+     "answer": 3,
+     "prompt_zh": "咖啡店离这儿怎么样？",
+     "explain_vi": "咖啡店离这儿有点儿远。"
+    },
+    {
+     "id": "hsk2r9-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "喝了晚上睡不好觉",
+      "她不喜欢",
+      "咖啡不好喝",
+      "太贵了"
+     ],
+     "answer": 0,
+     "prompt_zh": "一雪为什么不喝咖啡？",
+     "explain_vi": "喝了咖啡，晚上就别想睡觉了。"
+    },
+    {
+     "id": "hsk2r9-2-5",
+     "kind": "judge",
+     "statement_zh": "那家店的咖啡很好喝。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "那家店的咖啡很好喝。"
+    },
+    {
+     "id": "hsk2r9-2-6",
+     "kind": "judge",
+     "statement_zh": "一雪也去喝咖啡。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "一雪去买奶茶。"
     }
-  ],
-  "activity": {
-    "title_vi": "So sánh và hỏi đường",
-    "steps_vi": [
-      "Làm theo cặp. Mỗi người vẽ nhanh một sơ đồ: nhà mình, trường học, quán trà sữa, siêu thị gần đó.",
-      "Hỏi bạn: các nơi cách nhà bạn xa hay gần, đi bộ mất bao lâu (dùng 离 và bổ ngữ thời lượng).",
-      "So sánh hai nơi bằng 比 hoặc 没有: 超市没有学校那么远.",
-      "Rủ bạn đi uống gì đó, chọn quán gần hơn hoặc ngon hơn."
-    ],
-    "patterns": [
-      {
-        "zh": "你家离学校远吗？",
-        "vi": "Nhà bạn cách trường có xa không?"
-      },
-      {
-        "zh": "不远，走路十分钟就到了。",
-        "vi": "Không xa, đi bộ mười phút là tới."
-      },
-      {
-        "zh": "超市没有学校那么远。",
-        "vi": "Siêu thị không xa bằng trường."
-      },
-      {
-        "zh": "门口有家奶茶店，我们去喝杯奶茶吧！",
-        "vi": "Ở cửa có quán trà sữa, mình đi uống cốc trà sữa đi!"
-      }
-    ]
+   ]
   },
-  "culture": {
-    "title_vi": "Trà sữa và văn hoá đồ uống của giới trẻ Trung Quốc",
-    "body_vi": [
-      "Trà sữa (奶茶) là đồ uống “quốc dân” của giới trẻ Trung Quốc: phố nào cũng có vài quán, người ta hay rủ nhau 喝杯奶茶 sau giờ học, giờ làm. Ở Việt Nam trà sữa cũng cực kỳ phổ biến, nên đây là chủ đề trò chuyện rất dễ bắt đầu.",
-      "Khi gọi trà sữa, người ta thường chọn độ ngọt (甜度) và lượng đá (冰): 少糖 (ít đường), 去冰 (không đá), 加珍珠 (thêm trân châu).",
-      "Cà phê (咖啡) ngày càng phổ biến ở các thành phố lớn như Thượng Hải, Bắc Kinh, nhưng trà vẫn là thức uống truyền thống quen thuộc nhất của người Trung Quốc."
-    ],
-    "table": {
-      "head": [
-        "Tiếng Việt",
-        "Chữ Hán",
-        "Pinyin"
-      ],
-      "rows": [
-        [
-          "Trà sữa",
-          "奶茶",
-          "nǎichá"
-        ],
-        [
-          "Trân châu",
-          "珍珠",
-          "zhēnzhū"
-        ],
-        [
-          "Ít đường",
-          "少糖",
-          "shǎo táng"
-        ],
-        [
-          "Không đá",
-          "去冰",
-          "qù bīng"
-        ],
-        [
-          "Một cốc cà phê",
-          "一杯咖啡",
-          "yì bēi kāfēi"
-        ]
-      ]
+  {
+   "id": "text-3",
+   "context_vi": "Trước cửa quán cà phê, hai vợ chồng đang trò chuyện.",
+   "scene": "🚶",
+   "audio": "audio/hsk2/9-5.mp3",
+   "vocabAudio": "audio/hsk2/9-6.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Anh Lưu Minh muốn về nhà bằng cách nào?",
+     "options": [
+      "打车",
+      "走路",
+      "跑步"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Đi bộ về nhà mất bao lâu?",
+     "options": [
+      "半个多小时",
+      "一个多小时",
+      "一个半小时"
+     ],
+     "answer": 0
     }
+   ],
+   "lines": [
+    {
+     "speaker": "liuming",
+     "zh": "我们打车回去吧。",
+     "vi": "Mình bắt taxi về đi.",
+     "t": 0.24
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "这里离家很近，还是走路吧。",
+     "vi": "Ở đây cách nhà gần lắm, đi bộ thì hơn.",
+     "t": 2.69
+    },
+    {
+     "speaker": "liuming",
+     "zh": "要走多长时间？",
+     "vi": "Phải đi bao lâu?",
+     "t": 6.53
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "走半个多小时就到了。",
+     "vi": "Đi hơn nửa tiếng là tới.",
+     "t": 9.35
+    },
+    {
+     "speaker": "liuming",
+     "zh": "好的。每天上下班都坐车，今天运动运动吧。",
+     "vi": "Được. Ngày nào đi làm cũng đi xe, hôm nay vận động một chút vậy.",
+     "t": 13.63
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "近",
+     "pinyin": "jìn",
+     "pos": "adj.",
+     "vi": "gần",
+     "example": {
+      "zh": "我家离学校很近。",
+      "vi": "Nhà tôi gần trường."
+     }
+    },
+    {
+     "zh": "走路",
+     "pinyin": "zǒulù",
+     "pos": "v.",
+     "vi": "đi bộ",
+     "example": {
+      "zh": "我们走路去吧。",
+      "vi": "Mình đi bộ đi."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g9-3",
+     "title_zh": "时量补语（1）",
+     "title_vi": "Bổ ngữ thời lượng (1): làm bao lâu",
+     "formula": [
+      [
+       {
+        "zh": "他们",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "学了",
+        "label": "Động từ (+了)",
+        "role": "V"
+       },
+       {
+        "zh": "两年",
+        "label": "Khoảng thời gian",
+        "role": "ATTR"
+       }
+      ],
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "看了",
+        "label": "Động từ",
+        "role": "V"
+       },
+       {
+        "zh": "一个晚上",
+        "label": "Thời lượng",
+        "role": "ATTR"
+       },
+       {
+        "zh": "电视",
+        "label": "Tân ngữ chỉ vật",
+        "role": "O"
+       }
+      ],
+      [
+       {
+        "zh": "李文",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "等了",
+        "label": "Động từ",
+        "role": "V"
+       },
+       {
+        "zh": "她",
+        "label": "Tân ngữ chỉ người",
+        "role": "O"
+       },
+       {
+        "zh": "一个小时",
+        "label": "Thời lượng",
+        "role": "ATTR"
+       }
+      ]
+     ],
+     "explain_vi": "Khoảng thời gian đặt SAU động từ để nói việc kéo dài bao lâu: 走半个多小时, 休息十分钟. Tân ngữ chỉ vật đứng sau thời lượng (看了一个晚上电视); tân ngữ là người hoặc đại từ đứng trước thời lượng (等了她一个小时). Cũng có thể lặp động từ: 学中文学了两年. Từ ly hợp phải lặp: 游泳游了一个下午. Có 了 ở cuối câu nữa nghĩa là việc vẫn đang tiếp tục: 他写了半个小时汉字了 (vẫn đang viết).",
+     "examples": [
+      {
+       "zh": "走半个多小时就到了。",
+       "vi": "Đi hơn nửa tiếng là tới."
+      },
+      {
+       "zh": "他们学中文学了两年。",
+       "vi": "Họ học tiếng Trung hai năm."
+      },
+      {
+       "zh": "李文等了她一个小时。",
+       "vi": "Lý Văn đợi cô ấy một tiếng."
+      },
+      {
+       "zh": "陈天中跑步跑了两个小时了。",
+       "vi": "Thiên Trung chạy bộ được hai tiếng rồi (vẫn đang chạy)."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我一个小时等了他。",
+       "right": "我等了他一个小时。",
+       "why_vi": "Thời lượng đứng sau động từ, không đứng trước như trạng ngữ thời gian."
+      },
+      {
+       "wrong": "她游泳了一个下午。",
+       "right": "她游泳游了一个下午。",
+       "why_vi": "游泳 là từ ly hợp: phải lặp động từ 游."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Chúng ta nghỉ mười phút nhé.”",
+       "options": [
+        "我们休息十分钟吧。",
+        "我们十分钟休息吧。",
+        "我们休息吧十分钟。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p9-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "一个点",
+        "一个小时",
+        "一点",
+        "一次小时"
+       ],
+       "answer": 1,
+       "prompt_zh": "李文等了她___。",
+       "explain_vi": "Động từ + 了 + thời lượng."
+      },
+      {
+       "id": "hsk2p9-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我一个小时等了他。",
+        "我等了他一个小时。",
+        "我等了一个小时他。"
+       ],
+       "answer": 1,
+       "explain_vi": "Tân ngữ là người: động từ + người + thời lượng."
+      },
+      {
+       "id": "hsk2p9-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "她游泳了一个下午。",
+        "她游泳游了一个下午。",
+        "她一个下午游泳了。"
+       ],
+       "answer": 1,
+       "explain_vi": "Từ ly hợp: lặp động từ hoặc 游了一个下午泳."
+      },
+      {
+       "id": "hsk2p9-3-4",
+       "kind": "judge",
+       "statement_zh": "他们学中文学了两年。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk2p9-3-5",
+       "kind": "judge",
+       "statement_zh": "我一个小时等了他。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我等了他一个小时。"
+      },
+      {
+       "id": "hsk2p9-3-6",
+       "kind": "fill",
+       "sentence": "走半个多小时___到了。",
+       "bank": [
+        "就",
+        "也",
+        "都",
+        "还"
+       ],
+       "answer": "就",
+       "explain_vi": "Đi hơn nửa tiếng là tới."
+      },
+      {
+       "id": "hsk2p9-3-7",
+       "kind": "fill",
+       "sentence": "天中跑步跑___两个小时了。",
+       "bank": [
+        "了",
+        "过",
+        "着",
+        "的"
+       ],
+       "answer": "了",
+       "explain_vi": "Động từ + 了 + thời lượng + 了."
+      },
+      {
+       "id": "hsk2p9-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "李文",
+        "等了她",
+        "一个",
+        "小时"
+       ],
+       "answers": [
+        "李文等了她一个小时"
+       ],
+       "vi": "Lý Văn đã đợi cô ấy một tiếng.",
+       "explain_vi": "Động từ + người + thời lượng."
+      },
+      {
+       "id": "hsk2p9-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "他们",
+        "学中文",
+        "学了",
+        "两年"
+       ],
+       "answers": [
+        "他们学中文学了两年"
+       ],
+       "vi": "Họ học tiếng Trung được hai năm.",
+       "explain_vi": "Lặp động từ + thời lượng."
+      },
+      {
+       "id": "hsk2p9-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "李文等了她",
+         "a": "一个小时"
+        },
+        {
+         "q": "他们学中文学了",
+         "a": "两年"
+        },
+        {
+         "q": "走",
+         "a": "半个多小时就到了"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "半个多小时 = hơn nửa tiếng; 一个半小时 = một tiếng rưỡi; 一个多小时 = hơn một tiếng. Vị trí của 多 và 半 thay đổi nghĩa đấy!",
+   "practice": [
+    {
+     "id": "hsk2r9-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "坐公交车",
+      "打车",
+      "开车",
+      "走路"
+     ],
+     "answer": 1,
+     "prompt_zh": "刘明想怎么回家？",
+     "explain_vi": "我们打车回去吧。"
+    },
+    {
+     "id": "hsk2r9-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "开车",
+      "走路",
+      "打车",
+      "坐公交车"
+     ],
+     "answer": 1,
+     "prompt_zh": "一雪想怎么回家？",
+     "explain_vi": "还是走路吧。"
+    },
+    {
+     "id": "hsk2r9-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "半个多小时",
+      "一个小时",
+      "两个小时",
+      "十分钟"
+     ],
+     "answer": 0,
+     "prompt_zh": "走回家要多长时间？",
+     "explain_vi": "走半个多小时就到了。"
+    },
+    {
+     "id": "hsk2r9-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "打不到车",
+      "家很远",
+      "每天都坐车，今天想运动运动",
+      "他想喝咖啡"
+     ],
+     "answer": 2,
+     "prompt_zh": "刘明为什么也想走路？",
+     "explain_vi": "每天上下班都坐车，今天运动运动吧。"
+    },
+    {
+     "id": "hsk2r9-3-5",
+     "kind": "judge",
+     "statement_zh": "这里离家很近。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "这里离家很近。"
+    },
+    {
+     "id": "hsk2r9-3-6",
+     "kind": "judge",
+     "statement_zh": "他们最后打车回家了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他们走路回家。"
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "passage": true,
+   "context_vi": "Trong phòng, chị Vương Nhất Tuyết viết nhật ký.",
+   "scene": "📓",
+   "audio": "audio/hsk2/9-7.mp3",
+   "vocabAudio": "audio/hsk2/9-8.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Hai vợ chồng không mua được gì?",
+     "options": [
+      "衣服",
+      "水果",
+      "咖啡"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Hai vợ chồng đã ngồi nghỉ ở đâu?",
+     "options": [
+      "商店",
+      "商场",
+      "咖啡店"
+     ],
+     "answer": 2
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "wangyixue",
+     "zh": "这周刘明休息，我下班后跟他去了一家商店。",
+     "vi": "Tuần này anh Lưu Minh nghỉ, tan làm mình cùng anh ấy đi một cửa hàng.",
+     "t": 0
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "商店里边的衣服没有大商场里的好看。",
+     "vi": "Quần áo trong cửa hàng không đẹp bằng ở trung tâm thương mại lớn.",
+     "t": 6.01
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。",
+     "vi": "Bọn mình không mua được quần áo ưng ý, ra khỏi cửa hàng liền ghé quán cà phê ngồi một lúc.",
+     "t": 10.68
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "因为想运动运动，所以喝完东西，我们就走回家了。",
+     "vi": "Vì muốn vận động một chút nên uống xong, bọn mình đi bộ về nhà.",
+     "t": 17.34
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "周",
+     "pinyin": "zhōu",
+     "pos": "n.",
+     "vi": "tuần",
+     "example": {
+      "zh": "这周我很忙。",
+      "vi": "Tuần này tôi rất bận."
+     }
+    }
+   ],
+   "pangdaTip": "买到 = mua được: động từ + 到 cho biết hành động đạt được mục đích. 没有买到 = không mua được.",
+   "practice": [
+    {
+     "id": "hsk2r9-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "生病了",
+      "休息",
+      "去旅游了",
+      "很忙"
+     ],
+     "answer": 1,
+     "prompt_zh": "这周刘明怎么样？",
+     "explain_vi": "这周刘明休息。"
+    },
+    {
+     "id": "hsk2r9-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没有大商场里的好看",
+      "很便宜",
+      "很贵",
+      "比大商场里的好看"
+     ],
+     "answer": 0,
+     "prompt_zh": "商店里的衣服怎么样？",
+     "explain_vi": "商店里边的衣服没有大商场里的好看。"
+    },
+    {
+     "id": "hsk2r9-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "医院",
+      "饭馆",
+      "咖啡店",
+      "大商场"
+     ],
+     "answer": 2,
+     "prompt_zh": "从商店出来，他们去哪儿了？",
+     "explain_vi": "从商店出来就到咖啡店坐了坐。"
+    },
+    {
+     "id": "hsk2r9-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没有钱打车",
+      "想运动运动",
+      "家很近",
+      "没有车"
+     ],
+     "answer": 1,
+     "prompt_zh": "他们为什么走回家？",
+     "explain_vi": "因为想运动运动，所以……走回家了。"
+    },
+    {
+     "id": "hsk2r9-4-5",
+     "kind": "judge",
+     "statement_zh": "他们没有买到喜欢的衣服。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我们没有买到喜欢的衣服。"
+    },
+    {
+     "id": "hsk2r9-4-6",
+     "kind": "judge",
+     "statement_zh": "他们在商店买了很多衣服。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "没有买到喜欢的衣服。"
+    }
+   ]
   }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "kind": "fill",
+   "sentence": "你女儿十多岁，___这么高啊！",
+   "bank": [
+    "个子",
+    "旁边",
+    "那么"
+   ],
+   "answer": "个子"
+  },
+  {
+   "id": "e2",
+   "kind": "fill",
+   "sentence": "咖啡店不远，我们是___过去的。",
+   "bank": [
+    "走路",
+    "个子",
+    "这样"
+   ],
+   "answer": "走路"
+  },
+  {
+   "id": "e3",
+   "kind": "fill",
+   "sentence": "我们住的酒店___有个公交站，那儿有到火车站的公交车。",
+   "bank": [
+    "旁边",
+    "那么",
+    "走路"
+   ],
+   "answer": "旁边"
+  },
+  {
+   "id": "e4",
+   "kind": "fill",
+   "sentence": "我也喜欢___的茶杯，你是在哪儿买的？",
+   "bank": [
+    "这样",
+    "那么",
+    "旁边"
+   ],
+   "answer": "这样"
+  },
+  {
+   "id": "e5",
+   "kind": "fill",
+   "sentence": "虽然今天的工作也不少，但是我觉得没有昨天___累。",
+   "bank": [
+    "那么",
+    "这样",
+    "个子"
+   ],
+   "answer": "那么"
+  },
+  {
+   "id": "e6",
+   "kind": "reorder",
+   "tiles": [
+    "没有",
+    "我",
+    "高",
+    "他"
+   ],
+   "answers": [
+    "我没有他高"
+   ],
+   "vi": "Tôi không cao bằng anh ấy.",
+   "explain_vi": "A + 没有 + B + tính từ."
+  },
+  {
+   "id": "e7",
+   "kind": "reorder",
+   "tiles": [
+    "离",
+    "学校",
+    "很近",
+    "我家"
+   ],
+   "answers": [
+    "我家离学校很近",
+    "学校离我家很近"
+   ],
+   "vi": "Nhà tôi cách trường rất gần.",
+   "explain_vi": "A + 离 + B + 近/远."
+  },
+  {
+   "id": "e8",
+   "kind": "listenPick",
+   "audioText": "咖啡",
+   "options": [
+    {
+     "emoji": "☕",
+     "label": "Cà phê"
+    },
+    {
+     "emoji": "🧋",
+     "label": "Trà sữa"
+    },
+    {
+     "emoji": "🥛",
+     "label": "Sữa"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e9",
+   "kind": "listenTF",
+   "audioText": "走半个多小时就到了。",
+   "emoji": "🚶",
+   "statement_vi": "Đi bộ mất hơn một tiếng.",
+   "answer": false,
+   "explain_vi": "半个多小时 = hơn nửa tiếng."
+  },
+  {
+   "id": "e10",
+   "kind": "pictureComplete",
+   "emoji": "🏠↔️🏫",
+   "sentence": "我家___学校很远。",
+   "options": [
+    "离",
+    "从",
+    "比"
+   ],
+   "answer": 0,
+   "explain_vi": "Nói khoảng cách dùng 离."
+  },
+  {
+   "id": "e11",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "咖啡店离这儿远吗？",
+     "a": "有点儿远。"
+    },
+    {
+     "q": "要走多长时间？",
+     "a": "走半个多小时就到了。"
+    },
+    {
+     "q": "这条黑色的怎么样？",
+     "a": "没有上次买的那条好看。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "So sánh và hỏi đường",
+  "steps_vi": [
+   "Làm theo cặp. Mỗi người vẽ nhanh một sơ đồ: nhà mình, trường học, quán trà sữa, siêu thị gần đó.",
+   "Hỏi bạn: các nơi cách nhà bạn xa hay gần, đi bộ mất bao lâu (dùng 离 và bổ ngữ thời lượng).",
+   "So sánh hai nơi bằng 比 hoặc 没有: 超市没有学校那么远.",
+   "Rủ bạn đi uống gì đó, chọn quán gần hơn hoặc ngon hơn."
+  ],
+  "patterns": [
+   {
+    "zh": "你家离学校远吗？",
+    "vi": "Nhà bạn cách trường có xa không?"
+   },
+   {
+    "zh": "不远，走路十分钟就到了。",
+    "vi": "Không xa, đi bộ mười phút là tới."
+   },
+   {
+    "zh": "超市没有学校那么远。",
+    "vi": "Siêu thị không xa bằng trường."
+   },
+   {
+    "zh": "门口有家奶茶店，我们去喝杯奶茶吧！",
+    "vi": "Ở cửa có quán trà sữa, mình đi uống cốc trà sữa đi!"
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Trà sữa và văn hoá đồ uống của giới trẻ Trung Quốc",
+  "body_vi": [
+   "Trà sữa (奶茶) là đồ uống “quốc dân” của giới trẻ Trung Quốc: phố nào cũng có vài quán, người ta hay rủ nhau 喝杯奶茶 sau giờ học, giờ làm. Ở Việt Nam trà sữa cũng cực kỳ phổ biến, nên đây là chủ đề trò chuyện rất dễ bắt đầu.",
+   "Khi gọi trà sữa, người ta thường chọn độ ngọt (甜度) và lượng đá (冰): 少糖 (ít đường), 去冰 (không đá), 加珍珠 (thêm trân châu).",
+   "Cà phê (咖啡) ngày càng phổ biến ở các thành phố lớn như Thượng Hải, Bắc Kinh, nhưng trà vẫn là thức uống truyền thống quen thuộc nhất của người Trung Quốc."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Trà sữa",
+     "奶茶",
+     "nǎichá"
+    ],
+    [
+     "Trân châu",
+     "珍珠",
+     "zhēnzhū"
+    ],
+    [
+     "Ít đường",
+     "少糖",
+     "shǎo táng"
+    ],
+    [
+     "Không đá",
+     "去冰",
+     "qù bīng"
+    ],
+    [
+     "Một cốc cà phê",
+     "一杯咖啡",
+     "yì bēi kāfēi"
+    ]
+   ]
+  }
+ }
 }

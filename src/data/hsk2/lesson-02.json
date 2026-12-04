@@ -1,974 +1,1668 @@
 {
-  "id": 2,
-  "level": "hsk2",
-  "status": "ready",
-  "title": {
-    "zh": "还是打车去北大吧",
-    "pinyin": "Háishi dǎchē qù Běidà ba",
-    "vi": "Hay là mình đi taxi đến Đại học Bắc Kinh đi"
+ "id": 2,
+ "level": "hsk2",
+ "status": "ready",
+ "title": {
+  "zh": "还是打车去北大吧",
+  "pinyin": "Háishi dǎchē qù Běidà ba",
+  "vi": "Hay là mình đi taxi đến Đại học Bắc Kinh đi"
+ },
+ "grammarTopics_vi": [
+  "Cấu trúc “还是……吧”: chọn phương án tốt hơn",
+  "Dùng 多 để nói số ước lượng (hơn…)",
+  "Động từ, cụm động từ, cụm chủ-vị làm định ngữ"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và giới thiệu thông tin cơ bản về một trường học",
+   "doneWhen": [
+    "text-2",
+    "text-4"
+   ]
   },
-  "grammarTopics_vi": [
-    "Cấu trúc “还是……吧”: chọn phương án tốt hơn",
-    "Dùng 多 để nói số ước lượng (hơn…)",
-    "Động từ, cụm động từ, cụm chủ-vị làm định ngữ"
-  ],
-  "objectives": [
-    {
-      "id": "o1",
-      "vi": "Nghe hiểu và giới thiệu thông tin cơ bản về một trường học",
-      "doneWhen": [
-        "text-2",
-        "text-4"
-      ]
-    },
-    {
-      "id": "o2",
-      "vi": "Dùng 多 để nói con số ước lượng",
-      "doneWhen": [
-        "text-2"
-      ]
-    },
-    {
-      "id": "o3",
-      "vi": "Dùng “还是……吧” để đưa ra lựa chọn",
-      "doneWhen": [
-        "text-1"
-      ]
-    },
-    {
-      "id": "o4",
-      "vi": "Biết về Đại học Bắc Kinh – ngôi trường danh tiếng của Trung Quốc",
-      "doneWhen": [
-        "culture"
-      ]
-    }
-  ],
-  "warmup": [
-    {
-      "emoji": "🎫",
-      "word": "票",
-      "pinyin": "piào",
-      "vi": "vé"
-    },
-    {
-      "emoji": "🏫",
-      "word": "教室",
-      "pinyin": "jiàoshì",
-      "vi": "phòng học"
-    },
-    {
-      "emoji": "🚕",
-      "word": "打车",
-      "pinyin": "dǎchē",
-      "vi": "bắt taxi"
-    },
-    {
-      "emoji": "🚌",
-      "word": "公交车",
-      "pinyin": "gōngjiāochē",
-      "vi": "xe buýt"
-    }
-  ],
-  "texts": [
-    {
-      "id": "text-1",
-      "context_vi": "Ở quầy lễ tân khách sạn, Gia Nguyệt và Annie hỏi đường đến Đại học Bắc Kinh.",
-      "scene": "🏨",
-      "audio": "audio/hsk2/2-1.mp3",
-      "vocabAudio": "audio/hsk2/2-2.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Gia Nguyệt và Annie muốn đi đâu?",
-          "options": [
-            "饭店",
-            "车站",
-            "北京大学"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt_vi": "Họ đi đến đó bằng cách nào?",
-          "options": [
-            "开车",
-            "坐出租车",
-            "坐公交车"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "baijiayue",
-          "zh": "请问，这儿有到北京大学的公交车吗？",
-          "vi": "Xin hỏi, ở đây có xe buýt đi Đại học Bắc Kinh không ạ?",
-          "t": 0.41
-        },
-        {
-          "speaker": "fuwuyuan",
-          "zh": "有，但车站有点儿远。",
-          "vi": "Có, nhưng bến xe hơi xa.",
-          "t": 4.97
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "这儿好打车吗？",
-          "vi": "Ở đây có dễ bắt taxi không ạ?",
-          "t": 8.68
-        },
-        {
-          "speaker": "fuwuyuan",
-          "zh": "好打车。",
-          "vi": "Dễ bắt lắm.",
-          "t": 11.01
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "谢谢。安妮，我们还是打车去吧。",
-          "vi": "Cảm ơn ạ. Annie, mình đi taxi thì hơn.",
-          "t": 12.66
-        },
-        {
-          "speaker": "anni",
-          "zh": "好，没问题。",
-          "vi": "Ừ, được thôi.",
-          "t": 17.45
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "公交车",
-          "pinyin": "gōngjiāochē",
-          "pos": "n.",
-          "vi": "xe buýt",
-          "example": {
-            "zh": "我每天坐公交车上班。",
-            "vi": "Ngày nào tôi cũng đi xe buýt đi làm."
-          }
-        },
-        {
-          "zh": "但",
-          "pinyin": "dàn",
-          "pos": "conj.",
-          "vi": "nhưng",
-          "example": {
-            "zh": "我想去，但没有时间。",
-            "vi": "Tôi muốn đi nhưng không có thời gian."
-          }
-        },
-        {
-          "zh": "车站",
-          "pinyin": "chēzhàn",
-          "pos": "n.",
-          "vi": "bến xe, nhà ga",
-          "example": {
-            "zh": "车站在前边。",
-            "vi": "Bến xe ở phía trước."
-          }
-        },
-        {
-          "zh": "远",
-          "pinyin": "yuǎn",
-          "pos": "adj.",
-          "vi": "xa",
-          "example": {
-            "zh": "我家有点儿远。",
-            "vi": "Nhà tôi hơi xa."
-          }
-        },
-        {
-          "zh": "打车",
-          "pinyin": "dǎchē",
-          "pos": "v.",
-          "vi": "bắt taxi, đi taxi",
-          "example": {
-            "zh": "我们打车去吧。",
-            "vi": "Mình đi taxi nhé."
-          }
-        },
-        {
-          "zh": "还是",
-          "pinyin": "háishi",
-          "pos": "adv.",
-          "vi": "tốt hơn là, hay là",
-          "example": {
-            "zh": "我们还是走路去吧。",
-            "vi": "Hay là mình đi bộ thì hơn."
-          }
-        },
-        {
-          "zh": "北京大学",
-          "pinyin": "Běijīng Dàxué",
-          "pos": "proper",
-          "vi": "Đại học Bắc Kinh (gọi tắt 北大)",
-          "proper": true,
-          "example": {
-            "zh": "北京大学很漂亮。",
-            "vi": "Đại học Bắc Kinh rất đẹp."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g2-1",
-          "title_zh": "固定格式“还是……吧”",
-          "title_vi": "Cấu trúc “还是……吧”",
-          "formula": [
-            [
-              {
-                "zh": "我们",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "还是",
-                "label": "tốt hơn là",
-                "role": "ADV"
-              },
-              {
-                "zh": "打车去",
-                "label": "Phương án chọn",
-                "role": "V"
-              },
-              {
-                "zh": "吧",
-                "label": "đề nghị",
-                "role": "Q"
-              }
-            ]
-          ],
-          "explain_vi": "Sau khi cân nhắc, người nói thấy một cách làm là tốt hơn và đề nghị chọn cách đó – giống “hay là… đi”, “thôi thì… vậy”. Thường đi sau một lý do: 车站太远了，我们还是打车去吧。",
-          "examples": [
-            {
-              "zh": "我们还是打车去吧。",
-              "vi": "Hay là mình đi taxi đi."
-            },
-            {
-              "zh": "那件衣服很好看，还是买那件吧。",
-              "vi": "Cái áo kia đẹp lắm, thôi mua cái kia đi."
-            },
-            {
-              "zh": "你第一次去北京，还是找个人接你吧。",
-              "vi": "Bạn đến Bắc Kinh lần đầu, tốt nhất nên nhờ người đón."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "还是我们打车去吗？",
-              "right": "我们还是打车去吧。",
-              "why_vi": "Đây là câu đề nghị, kết thúc bằng 吧. 还是 + 吗 lại là câu hỏi lựa chọn (sẽ học ở bài 10)."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "Trời mưa to. Bạn đề nghị ở nhà xem phim. Câu nào đúng?",
-              "options": [
-                "我们还是在家看电影吧。",
-                "我们还是在家看电影吗？",
-                "还是我们在家看电影了。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "北京大学 thường gọi tắt là 北大 Běidà – giống như người Việt gọi “Bách khoa”, “Sư phạm”."
-    },
-    {
-      "id": "text-2",
-      "context_vi": "Ở Đại học Bắc Kinh, Gia Nguyệt và Annie đi tham quan khuôn viên.",
-      "scene": "🏛️",
-      "audio": "audio/hsk2/2-3.mp3",
-      "vocabAudio": "audio/hsk2/2-4.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Đại học Bắc Kinh có bao nhiêu sinh viên?",
-          "options": [
-            "三千多",
-            "四万多",
-            "十万多"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Gia Nguyệt muốn làm gì ở Đại học Bắc Kinh?",
-          "options": [
-            "玩",
-            "学习",
-            "找教室"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "baijiayue",
-          "zh": "学校里人真多啊！",
-          "vi": "Trong trường đông người thật đấy!",
-          "t": 0.78
-        },
-        {
-          "speaker": "anni",
-          "zh": "是啊，北京大学有四万多名学生呢！",
-          "vi": "Ừ, Đại học Bắc Kinh có hơn bốn vạn sinh viên cơ mà!",
-          "t": 3.7
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "你是怎么知道的？",
-          "vi": "Sao cậu biết?",
-          "t": 9.05
-        },
-        {
-          "speaker": "anni",
-          "zh": "是网上说的，网上还说北京大学有三千多名外国学生。",
-          "vi": "Trên mạng nói đấy, trên mạng còn nói Đại học Bắc Kinh có hơn ba nghìn sinh viên nước ngoài.",
-          "t": 11.3
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "我也想来这儿学习。",
-          "vi": "Mình cũng muốn đến đây học.",
-          "t": 19.39
-        },
-        {
-          "speaker": "anni",
-          "zh": "那边就有一间教室，我们去看一下吧。",
-          "vi": "Đằng kia có một phòng học, mình qua xem thử đi.",
-          "t": 22.69
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "啊",
-          "pinyin": "a",
-          "pos": "part.",
-          "vi": "à, nhỉ, thật (trợ từ cảm thán cuối câu)",
-          "example": {
-            "zh": "这儿真漂亮啊！",
-            "vi": "Ở đây đẹp thật đấy!"
-          }
-        },
-        {
-          "zh": "万",
-          "pinyin": "wàn",
-          "pos": "num.",
-          "vi": "vạn, mười nghìn",
-          "example": {
-            "zh": "四万",
-            "vi": "bốn vạn = 40.000"
-          }
-        },
-        {
-          "zh": "名",
-          "pinyin": "míng",
-          "pos": "m.",
-          "vi": "người (lượng từ, trang trọng); hạng",
-          "example": {
-            "zh": "三千多名学生",
-            "vi": "hơn ba nghìn sinh viên"
-          }
-        },
-        {
-          "zh": "网上",
-          "pinyin": "wǎngshang",
-          "pos": "n.",
-          "vi": "trên mạng",
-          "example": {
-            "zh": "网上说明天下雨。",
-            "vi": "Trên mạng nói mai trời mưa."
-          }
-        },
-        {
-          "zh": "外国",
-          "pinyin": "wàiguó",
-          "pos": "n.",
-          "vi": "nước ngoài",
-          "example": {
-            "zh": "他是外国学生。",
-            "vi": "Anh ấy là sinh viên nước ngoài."
-          }
-        },
-        {
-          "zh": "间",
-          "pinyin": "jiān",
-          "pos": "m.",
-          "vi": "gian, căn (lượng từ cho phòng)",
-          "example": {
-            "zh": "一间教室",
-            "vi": "một phòng học"
-          }
-        },
-        {
-          "zh": "教室",
-          "pinyin": "jiàoshì",
-          "pos": "n.",
-          "vi": "phòng học",
-          "example": {
-            "zh": "教室里有二十多个学生。",
-            "vi": "Trong lớp có hơn hai mươi học sinh."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g2-2",
-          "title_zh": "用“多”表达概数",
-          "title_vi": "Dùng 多 để nói số ước lượng",
-          "formula": [
-            [
-              {
-                "zh": "四万 / 二十",
-                "label": "Số tròn chục",
-                "role": "N"
-              },
-              {
-                "zh": "多",
-                "label": "hơn",
-                "role": "PART"
-              },
-              {
-                "zh": "名 / 个",
-                "label": "Lượng từ",
-                "role": "X"
-              },
-              {
-                "zh": "学生",
-                "label": "Danh từ",
-                "role": "O"
-              }
-            ],
-            [
-              {
-                "zh": "五",
-                "label": "Số lẻ (1–9)",
-                "role": "N"
-              },
-              {
-                "zh": "块",
-                "label": "Lượng từ",
-                "role": "X"
-              },
-              {
-                "zh": "多",
-                "label": "hơn",
-                "role": "PART"
-              },
-              {
-                "zh": "钱",
-                "label": "Danh từ",
-                "role": "O"
-              }
-            ]
-          ],
-          "formulaNote": [
-            "Số tròn chục",
-            "Số lẻ"
-          ],
-          "explain_vi": "多 đặt sau số để chỉ “hơn một chút”. Mẹo nhớ: số tròn chục (10, 20, 100, 4万…) thì 多 đứng NGAY SAU SỐ, trước lượng từ: 二十多个. Số lẻ từ 1 đến 9 thì 多 đứng SAU LƯỢNG TỪ: 五块多 (hơn 5 đồng, phần lẻ nhỏ hơn 1).",
-          "examples": [
-            {
-              "zh": "北京大学有四万多名学生呢！",
-              "vi": "Đại học Bắc Kinh có hơn bốn vạn sinh viên đấy!"
-            },
-            {
-              "zh": "教室里有二十多个学生。",
-              "vi": "Trong lớp có hơn hai mươi học sinh."
-            },
-            {
-              "zh": "这两个苹果五块多钱。",
-              "vi": "Hai quả táo này hơn năm đồng."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "二十个多学生",
-              "right": "二十多个学生",
-              "why_vi": "Số tròn chục: 多 đứng trước lượng từ."
-            },
-            {
-              "wrong": "五多块钱",
-              "right": "五块多钱",
-              "why_vi": "Số lẻ 1–9: 多 đứng sau lượng từ."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“hơn ba mươi người”",
-              "options": [
-                "三十多个人",
-                "三十个多人",
-                "三多十个人"
-              ],
-              "answer": 0
-            },
-            {
-              "prompt_vi": "“hơn 8 đồng”",
-              "options": [
-                "八多块钱",
-                "八块多钱",
-                "多八块钱"
-              ],
-              "answer": 1
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "Người Trung Quốc đếm theo 万 (vạn = 10.000). 四万 = 40.000. Người Việt cũng từng dùng “vạn” nên rất dễ nhớ!"
-    },
-    {
-      "id": "text-3",
-      "context_vi": "Vẫn ở Đại học Bắc Kinh, hai bạn phát hiện trong trường có rạp chiếu phim.",
-      "scene": "🎬",
-      "audio": "audio/hsk2/2-5.mp3",
-      "vocabAudio": "audio/hsk2/2-6.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Annie nói trong Đại học Bắc Kinh có gì?",
-          "options": [
-            "银行",
-            "电影院",
-            "公交车站"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Có vé xem phim còn chưa đến bao nhiêu tiền?",
-          "options": [
-            "十块钱",
-            "二十块钱",
-            "三十块钱"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "anni",
-          "zh": "家月，你看，学校里有家电影院！",
-          "vi": "Gia Nguyệt, cậu nhìn kìa, trong trường có một rạp chiếu phim!",
-          "t": 0.4
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "是啊，电影院还不小。",
-          "vi": "Ừ, rạp cũng không nhỏ đâu.",
-          "t": 5.46
-        },
-        {
-          "speaker": "anni",
-          "zh": "他们卖的电影票也很便宜。",
-          "vi": "Vé xem phim họ bán cũng rẻ lắm.",
-          "t": 9.31
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "天啊！有的还不到二十块钱。",
-          "vi": "Trời ơi! Có vé còn chưa đến hai mươi tệ.",
-          "t": 13.26
-        },
-        {
-          "speaker": "anni",
-          "zh": "那你想不想去看个电影？",
-          "vi": "Vậy cậu có muốn đi xem phim không?",
-          "t": 17.47
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "还是别看电影了，北京大学就很好看！",
-          "vi": "Thôi đừng xem phim nữa, Đại học Bắc Kinh đã đủ đẹp rồi!",
-          "t": 21.82
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "票",
-          "pinyin": "piào",
-          "pos": "n.",
-          "vi": "vé",
-          "example": {
-            "zh": "我买了两张电影票。",
-            "vi": "Tôi mua hai vé xem phim."
-          }
-        },
-        {
-          "zh": "别",
-          "pinyin": "bié",
-          "pos": "adv.",
-          "vi": "đừng",
-          "example": {
-            "zh": "别看电影了。",
-            "vi": "Đừng xem phim nữa."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g2-3",
-          "title_zh": "动词或动词性短语、主谓短语作定语",
-          "title_vi": "Động từ, cụm động từ, cụm chủ-vị làm định ngữ",
-          "formula": [
-            [
-              {
-                "zh": "学生看",
-                "label": "Cụm chủ-vị",
-                "role": "ATTR"
-              },
-              {
-                "zh": "的",
-                "label": "",
-                "role": "PART"
-              },
-              {
-                "zh": "电影票",
-                "label": "Danh từ",
-                "role": "N"
-              }
-            ],
-            [
-              {
-                "zh": "学中文",
-                "label": "Cụm động từ",
-                "role": "ATTR"
-              },
-              {
-                "zh": "的",
-                "label": "",
-                "role": "PART"
-              },
-              {
-                "zh": "学生",
-                "label": "Danh từ",
-                "role": "N"
-              }
-            ]
-          ],
-          "explain_vi": "Muốn miêu tả một danh từ bằng cả một hành động (“vé MÀ sinh viên xem”, “sinh viên HỌC TIẾNG TRUNG”), đặt hành động + 的 TRƯỚC danh từ. Thứ tự ngược với tiếng Việt: tiếng Việt nói “cái cốc bạn tặng tôi”, tiếng Trung nói 朋友给我的杯子.",
-          "examples": [
-            {
-              "zh": "他们卖的电影票也很便宜。",
-              "vi": "Vé xem phim họ bán cũng rất rẻ."
-            },
-            {
-              "zh": "现在学中文的学生很多。",
-              "vi": "Bây giờ sinh viên học tiếng Trung rất đông."
-            },
-            {
-              "zh": "这是朋友给我的杯子。",
-              "vi": "Đây là cái cốc bạn tặng tôi."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "电影票学生看的",
-              "right": "学生看的电影票",
-              "why_vi": "Người Việt hay giữ thứ tự “vé mà sinh viên xem”. Trong tiếng Trung, phần miêu tả + 的 đứng trước."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“món ăn mẹ nấu”",
-              "options": [
-                "妈妈做的菜",
-                "菜妈妈做的",
-                "做的妈妈菜"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "别……了 = đừng … nữa. 今天别看了 nghĩa là “hôm nay thôi không xem nữa”."
-    },
-    {
-      "id": "text-4",
-      "passage": true,
-      "context_vi": "Ở cổng Đại học Bắc Kinh, Gia Nguyệt nhắn tin cho Thiên Trung.",
-      "scene": "💬",
-      "audio": "audio/hsk2/2-7.mp3",
-      "vocabAudio": "audio/hsk2/2-8.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Đại học Bắc Kinh có bao nhiêu sinh viên?",
-          "options": [
-            "三千多",
-            "四万多",
-            "十万多"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Gia Nguyệt thấy vé xem phim ở đó thế nào?",
-          "options": [
-            "很贵",
-            "不贵",
-            "卖完了"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "baijiayue",
-          "zh": "北京大学很大，有四万多名学生。",
-          "vi": "Đại học Bắc Kinh rất rộng, có hơn bốn vạn sinh viên.",
-          "t": 0.74
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "学校很漂亮，里边还有家电影院，电影票也不贵，",
-          "vi": "Trường rất đẹp, bên trong còn có một rạp chiếu phim, vé xem phim cũng không đắt,",
-          "t": 4.81
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "我们有时间还想再过来看个电影。",
-          "vi": "khi nào có thời gian bọn mình còn muốn quay lại xem một bộ phim.",
-          "t": 11.37
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "过来",
-          "pinyin": "guòlái",
-          "pos": "v.",
-          "vi": "đến đây, qua đây",
-          "example": {
-            "zh": "你过来看一下。",
-            "vi": "Bạn qua đây xem một chút."
-          }
-        }
-      ],
-      "pangdaTip": "过来 là đi về phía người nói, ngược lại là 过去 (đi về phía kia). Bạn sẽ học kỹ ở bài 5."
-    }
-  ],
-  "exercises": [
-    {
-      "id": "e1",
-      "kind": "fill",
-      "sentence": "我家很___，要坐一个小时的车。",
-      "bank": [
-        "远",
-        "间",
-        "别"
-      ],
-      "answer": "远"
-    },
-    {
-      "id": "e2",
-      "kind": "fill",
-      "sentence": "公交车太慢了，我们___打车去吧。",
-      "bank": [
-        "还是",
-        "但",
-        "就"
-      ],
-      "answer": "还是",
-      "explain_vi": "还是……吧 = hay là … đi."
-    },
-    {
-      "id": "e3",
-      "kind": "fill",
-      "sentence": "我很想去，___今天没有时间。",
-      "bank": [
-        "但",
-        "还是",
-        "别"
-      ],
-      "answer": "但"
-    },
-    {
-      "id": "e4",
-      "kind": "fill",
-      "sentence": "那___教室很大。",
-      "bank": [
-        "间",
-        "名",
-        "万"
-      ],
-      "answer": "间",
-      "explain_vi": "Lượng từ cho phòng: 间."
-    },
-    {
-      "id": "e5",
-      "kind": "fill",
-      "sentence": "___去了，外边在下雨。",
-      "bank": [
-        "别",
-        "但",
-        "多"
-      ],
-      "answer": "别"
-    },
-    {
-      "id": "e6",
-      "kind": "reorder",
-      "tiles": [
-        "吧",
-        "我们",
-        "打车",
-        "还是",
-        "去"
-      ],
-      "answers": [
-        "我们还是打车去吧"
-      ],
-      "vi": "Hay là mình đi taxi đi.",
-      "explain_vi": "Chủ ngữ + 还是 + phương án + 吧."
-    },
-    {
-      "id": "e7",
-      "kind": "reorder",
-      "tiles": [
-        "的",
-        "这",
-        "是",
-        "买",
-        "我",
-        "票"
-      ],
-      "answers": [
-        "这是我买的票"
-      ],
-      "vi": "Đây là vé tôi mua.",
-      "explain_vi": "Cụm chủ-vị 我买 + 的 + danh từ."
-    },
-    {
-      "id": "e8",
-      "kind": "listenPick",
-      "audioText": "公交车",
-      "options": [
-        {
-          "emoji": "🚌",
-          "label": "Xe buýt"
-        },
-        {
-          "emoji": "🚕",
-          "label": "Taxi"
-        },
-        {
-          "emoji": "✈️",
-          "label": "Máy bay"
-        }
-      ],
-      "answer": 0
-    },
-    {
-      "id": "e9",
-      "kind": "listenTF",
-      "audioText": "车站有点儿远。",
-      "emoji": "🚏",
-      "statement_vi": "Bến xe ở rất gần.",
-      "answer": false,
-      "explain_vi": "有点儿远 = hơi xa."
-    },
-    {
-      "id": "e10",
-      "kind": "listenTF",
-      "audioText": "北京大学有四万多名学生。",
-      "emoji": "🏛️",
-      "statement_vi": "Đại học Bắc Kinh có hơn 40.000 sinh viên.",
-      "answer": true
-    },
-    {
-      "id": "e11",
-      "kind": "pictureComplete",
-      "emoji": "🧑‍🎓🧑‍🎓🧑‍🎓 ×20+",
-      "sentence": "教室里有二十___个学生。",
-      "options": [
-        "多",
-        "万",
-        "名"
-      ],
-      "answer": 0,
-      "explain_vi": "Số tròn chục + 多 + lượng từ."
-    },
-    {
-      "id": "e12",
-      "kind": "matchQA",
-      "pairs": [
-        {
-          "q": "这儿好打车吗？",
-          "a": "很好打，门口就有。"
-        },
-        {
-          "q": "北京大学有多少学生？",
-          "a": "有四万多名。"
-        },
-        {
-          "q": "我们去看电影吧？",
-          "a": "今天别看了，下次吧。"
-        }
-      ]
-    }
-  ],
-  "activity": {
-    "title_vi": "Đóng vai: Hỏi đường",
-    "steps_vi": [
-      "Làm việc theo cặp: một người hỏi đường, một người chỉ đường.",
-      "Người hỏi muốn đến một rạp chiếu phim gần đó: có xe buýt không, bến có xa không, đi mất bao lâu.",
-      "Người chỉ đường trả lời, dùng 多 để nói số phút ước lượng.",
-      "Người hỏi kết thúc bằng một lựa chọn với “还是……吧”."
-    ],
-    "patterns": [
-      {
-        "zh": "请问，这儿有到电影院的公交车吗？",
-        "vi": "Xin hỏi, ở đây có xe buýt đến rạp chiếu phim không?"
-      },
-      {
-        "zh": "有，但车站有点儿远。",
-        "vi": "Có, nhưng bến hơi xa."
-      },
-      {
-        "zh": "要走二十多分钟。",
-        "vi": "Phải đi bộ hơn hai mươi phút."
-      },
-      {
-        "zh": "那我们还是打车去吧。",
-        "vi": "Vậy mình đi taxi thì hơn."
-      }
-    ]
+  {
+   "id": "o2",
+   "vi": "Dùng 多 để nói con số ước lượng",
+   "doneWhen": [
+    "text-2"
+   ]
   },
-  "culture": {
-    "title_vi": "Đại học Bắc Kinh – ngôi trường danh tiếng",
-    "body_vi": [
-      "Đại học Bắc Kinh (北京大学, gọi tắt 北大) được thành lập năm 1898, tiền thân là Kinh sư Đại học đường – trường đại học hiện đại đầu tiên của Trung Quốc.",
-      "Khuôn viên chính nằm ở quận Hải Điến, phía tây bắc Bắc Kinh, gần Di Hoà Viên. Biểu tượng của trường là hồ Vị Danh (未名湖, nghĩa là “hồ chưa có tên”) và tháp Bác Nhã (博雅塔) soi bóng bên hồ.",
-      "Bắc Đại và Đại học Thanh Hoa (清华大学) là hai trường hàng đầu Trung Quốc, nằm ngay cạnh nhau. Sinh viên Việt Nam đến đây học thường gọi vui là “Bắc Đại – Thanh Hoa”.",
-      "Khách tham quan muốn vào trường thường phải đặt lịch trước trên mạng."
-    ],
-    "table": {
-      "head": [
-        "Tiếng Việt",
-        "Chữ Hán",
-        "Pinyin",
-        "Âm Hán Việt"
-      ],
-      "rows": [
-        [
-          "Đại học Bắc Kinh",
-          "北京大学",
-          "Běijīng Dàxué",
-          "Bắc Kinh Đại học"
-        ],
-        [
-          "Hồ Vị Danh",
-          "未名湖",
-          "Wèimíng Hú",
-          "Vị Danh hồ"
-        ],
-        [
-          "Tháp Bác Nhã",
-          "博雅塔",
-          "Bóyǎ Tǎ",
-          "Bác Nhã tháp"
-        ],
-        [
-          "Đại học Thanh Hoa",
-          "清华大学",
-          "Qīnghuá Dàxué",
-          "Thanh Hoa Đại học"
-        ]
-      ]
-    }
+  {
+   "id": "o3",
+   "vi": "Dùng “还是……吧” để đưa ra lựa chọn",
+   "doneWhen": [
+    "text-1"
+   ]
+  },
+  {
+   "id": "o4",
+   "vi": "Biết về Đại học Bắc Kinh – ngôi trường danh tiếng của Trung Quốc",
+   "doneWhen": [
+    "culture"
+   ]
   }
+ ],
+ "warmup": [
+  {
+   "emoji": "🎫",
+   "word": "票",
+   "pinyin": "piào",
+   "vi": "vé"
+  },
+  {
+   "emoji": "🏫",
+   "word": "教室",
+   "pinyin": "jiàoshì",
+   "vi": "phòng học"
+  },
+  {
+   "emoji": "🚕",
+   "word": "打车",
+   "pinyin": "dǎchē",
+   "vi": "bắt taxi"
+  },
+  {
+   "emoji": "🚌",
+   "word": "公交车",
+   "pinyin": "gōngjiāochē",
+   "vi": "xe buýt"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở quầy lễ tân khách sạn, Gia Nguyệt và Annie hỏi đường đến Đại học Bắc Kinh.",
+   "scene": "🏨",
+   "audio": "audio/hsk2/2-1.mp3",
+   "vocabAudio": "audio/hsk2/2-2.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Gia Nguyệt và Annie muốn đi đâu?",
+     "options": [
+      "饭店",
+      "车站",
+      "北京大学"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Họ đi đến đó bằng cách nào?",
+     "options": [
+      "开车",
+      "坐出租车",
+      "坐公交车"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "请问，这儿有到北京大学的公交车吗？",
+     "vi": "Xin hỏi, ở đây có xe buýt đi Đại học Bắc Kinh không ạ?",
+     "t": 0.41
+    },
+    {
+     "speaker": "fuwuyuan",
+     "zh": "有，但车站有点儿远。",
+     "vi": "Có, nhưng bến xe hơi xa.",
+     "t": 4.97
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "这儿好打车吗？",
+     "vi": "Ở đây có dễ bắt taxi không ạ?",
+     "t": 8.68
+    },
+    {
+     "speaker": "fuwuyuan",
+     "zh": "好打车。",
+     "vi": "Dễ bắt lắm.",
+     "t": 11.01
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "谢谢。安妮，我们还是打车去吧。",
+     "vi": "Cảm ơn ạ. Annie, mình đi taxi thì hơn.",
+     "t": 12.66
+    },
+    {
+     "speaker": "anni",
+     "zh": "好，没问题。",
+     "vi": "Ừ, được thôi.",
+     "t": 17.45
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "公交车",
+     "pinyin": "gōngjiāochē",
+     "pos": "n.",
+     "vi": "xe buýt",
+     "example": {
+      "zh": "我每天坐公交车上班。",
+      "vi": "Ngày nào tôi cũng đi xe buýt đi làm."
+     }
+    },
+    {
+     "zh": "但",
+     "pinyin": "dàn",
+     "pos": "conj.",
+     "vi": "nhưng",
+     "example": {
+      "zh": "我想去，但没有时间。",
+      "vi": "Tôi muốn đi nhưng không có thời gian."
+     }
+    },
+    {
+     "zh": "车站",
+     "pinyin": "chēzhàn",
+     "pos": "n.",
+     "vi": "bến xe, nhà ga",
+     "example": {
+      "zh": "车站在前边。",
+      "vi": "Bến xe ở phía trước."
+     }
+    },
+    {
+     "zh": "远",
+     "pinyin": "yuǎn",
+     "pos": "adj.",
+     "vi": "xa",
+     "example": {
+      "zh": "我家有点儿远。",
+      "vi": "Nhà tôi hơi xa."
+     }
+    },
+    {
+     "zh": "打车",
+     "pinyin": "dǎchē",
+     "pos": "v.",
+     "vi": "bắt taxi, đi taxi",
+     "example": {
+      "zh": "我们打车去吧。",
+      "vi": "Mình đi taxi nhé."
+     }
+    },
+    {
+     "zh": "还是",
+     "pinyin": "háishi",
+     "pos": "adv.",
+     "vi": "tốt hơn là, hay là",
+     "example": {
+      "zh": "我们还是走路去吧。",
+      "vi": "Hay là mình đi bộ thì hơn."
+     }
+    },
+    {
+     "zh": "北京大学",
+     "pinyin": "Běijīng Dàxué",
+     "pos": "proper",
+     "vi": "Đại học Bắc Kinh (gọi tắt 北大)",
+     "proper": true,
+     "example": {
+      "zh": "北京大学很漂亮。",
+      "vi": "Đại học Bắc Kinh rất đẹp."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g2-1",
+     "title_zh": "固定格式“还是……吧”",
+     "title_vi": "Cấu trúc “还是……吧”",
+     "formula": [
+      [
+       {
+        "zh": "我们",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "还是",
+        "label": "tốt hơn là",
+        "role": "ADV"
+       },
+       {
+        "zh": "打车去",
+        "label": "Phương án chọn",
+        "role": "V"
+       },
+       {
+        "zh": "吧",
+        "label": "đề nghị",
+        "role": "Q"
+       }
+      ]
+     ],
+     "explain_vi": "Sau khi cân nhắc, người nói thấy một cách làm là tốt hơn và đề nghị chọn cách đó – giống “hay là… đi”, “thôi thì… vậy”. Thường đi sau một lý do: 车站太远了，我们还是打车去吧。",
+     "examples": [
+      {
+       "zh": "我们还是打车去吧。",
+       "vi": "Hay là mình đi taxi đi."
+      },
+      {
+       "zh": "那件衣服很好看，还是买那件吧。",
+       "vi": "Cái áo kia đẹp lắm, thôi mua cái kia đi."
+      },
+      {
+       "zh": "你第一次去北京，还是找个人接你吧。",
+       "vi": "Bạn đến Bắc Kinh lần đầu, tốt nhất nên nhờ người đón."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "还是我们打车去吗？",
+       "right": "我们还是打车去吧。",
+       "why_vi": "Đây là câu đề nghị, kết thúc bằng 吧. 还是 + 吗 lại là câu hỏi lựa chọn (sẽ học ở bài 10)."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Trời mưa to. Bạn đề nghị ở nhà xem phim. Câu nào đúng?",
+       "options": [
+        "我们还是在家看电影吧。",
+        "我们还是在家看电影吗？",
+        "还是我们在家看电影了。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p2-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "可是",
+        "还有",
+        "还是",
+        "但是"
+       ],
+       "answer": 2,
+       "prompt_zh": "车站有点儿远，我们___打车去吧。",
+       "explain_vi": "还是……吧 = tốt hơn là…."
+      },
+      {
+       "id": "hsk2p2-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "还是我们打车去吗？",
+        "我们还是打车去吧。",
+        "我们打车还是去吧。"
+       ],
+       "answer": 1,
+       "explain_vi": "Đề nghị dùng 吧, không dùng 吗."
+      },
+      {
+       "id": "hsk2p2-1-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "说话人想让你找个人接你",
+        "你不能去北京",
+        "说话人要去接你",
+        "你要自己去"
+       ],
+       "answer": 0,
+       "prompt_zh": "“你第一次去北京，还是找个人接你吧。”意思是：",
+       "explain_vi": "还是……吧 = khuyên chọn cách tốt hơn."
+      },
+      {
+       "id": "hsk2p2-1-4",
+       "kind": "judge",
+       "statement_zh": "那件衣服很好看，还是买那件吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk2p2-1-5",
+       "kind": "judge",
+       "statement_zh": "还是我们打车去吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我们还是打车去吧。"
+      },
+      {
+       "id": "hsk2p2-1-6",
+       "kind": "fill",
+       "sentence": "太晚了，你还是明天再去___。",
+       "bank": [
+        "吧",
+        "吗",
+        "呢",
+        "的"
+       ],
+       "answer": "吧",
+       "explain_vi": "还是……吧."
+      },
+      {
+       "id": "hsk2p2-1-7",
+       "kind": "fill",
+       "sentence": "外面很冷，你___别出去了。",
+       "bank": [
+        "还是",
+        "还有",
+        "可是",
+        "但是"
+       ],
+       "answer": "还是",
+       "explain_vi": "还是 + lời khuyên."
+      },
+      {
+       "id": "hsk2p2-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "还是",
+        "打车去",
+        "吧"
+       ],
+       "answers": [
+        "我们还是打车去吧",
+        "还是我们打车去吧"
+       ],
+       "vi": "Chúng ta đi taxi thì hơn.",
+       "explain_vi": "还是……吧."
+      },
+      {
+       "id": "hsk2p2-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "还是",
+        "买那件",
+        "吧"
+       ],
+       "answers": [
+        "你还是买那件吧",
+        "还是你买那件吧"
+       ],
+       "vi": "Bạn mua cái kia thì hơn.",
+       "explain_vi": "还是……吧."
+      },
+      {
+       "id": "hsk2p2-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "车站有点儿远",
+         "a": "我们还是打车去吧"
+        },
+        {
+         "q": "这件衣服不好看",
+         "a": "还是买那件吧"
+        },
+        {
+         "q": "你第一次去北京",
+         "a": "还是找个人接你吧"
+        }
+       ],
+       "explain_vi": "Ghép tình huống với lời khuyên."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "北京大学 thường gọi tắt là 北大 Běidà – giống như người Việt gọi “Bách khoa”, “Sư phạm”.",
+   "practice": [
+    {
+     "id": "hsk2r2-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "电影院",
+      "医院",
+      "北京大学",
+      "机场"
+     ],
+     "answer": 2,
+     "prompt_zh": "家月想去哪儿？",
+     "explain_vi": "这儿有到北京大学的公交车吗？"
+    },
+    {
+     "id": "hsk2r2-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不知道",
+      "没有",
+      "有，车站很近",
+      "有，但车站有点儿远"
+     ],
+     "answer": 3,
+     "prompt_zh": "这儿有没有到北京大学的公交车？",
+     "explain_vi": "有，但车站有点儿远。"
+    },
+    {
+     "id": "hsk2r2-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很贵",
+      "不好打车",
+      "好打车",
+      "没有出租车"
+     ],
+     "answer": 2,
+     "prompt_zh": "这儿好打车吗？",
+     "explain_vi": "好打车。"
+    },
+    {
+     "id": "hsk2r2-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "走路去",
+      "坐地铁去",
+      "打车去",
+      "坐公交车去"
+     ],
+     "answer": 2,
+     "prompt_zh": "她们最后怎么去北京大学？",
+     "explain_vi": "我们还是打车去吧。"
+    },
+    {
+     "id": "hsk2r2-1-5",
+     "kind": "judge",
+     "statement_zh": "安妮也想打车去。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "好，没问题。"
+    },
+    {
+     "id": "hsk2r2-1-6",
+     "kind": "judge",
+     "statement_zh": "车站离这儿很近。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "车站有点儿远。"
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Ở Đại học Bắc Kinh, Gia Nguyệt và Annie đi tham quan khuôn viên.",
+   "scene": "🏛️",
+   "audio": "audio/hsk2/2-3.mp3",
+   "vocabAudio": "audio/hsk2/2-4.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Đại học Bắc Kinh có bao nhiêu sinh viên?",
+     "options": [
+      "三千多",
+      "四万多",
+      "十万多"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Gia Nguyệt muốn làm gì ở Đại học Bắc Kinh?",
+     "options": [
+      "玩",
+      "学习",
+      "找教室"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "学校里人真多啊！",
+     "vi": "Trong trường đông người thật đấy!",
+     "t": 0.78
+    },
+    {
+     "speaker": "anni",
+     "zh": "是啊，北京大学有四万多名学生呢！",
+     "vi": "Ừ, Đại học Bắc Kinh có hơn bốn vạn sinh viên cơ mà!",
+     "t": 3.7
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "你是怎么知道的？",
+     "vi": "Sao cậu biết?",
+     "t": 9.05
+    },
+    {
+     "speaker": "anni",
+     "zh": "是网上说的，网上还说北京大学有三千多名外国学生。",
+     "vi": "Trên mạng nói đấy, trên mạng còn nói Đại học Bắc Kinh có hơn ba nghìn sinh viên nước ngoài.",
+     "t": 11.3
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我也想来这儿学习。",
+     "vi": "Mình cũng muốn đến đây học.",
+     "t": 19.39
+    },
+    {
+     "speaker": "anni",
+     "zh": "那边就有一间教室，我们去看一下吧。",
+     "vi": "Đằng kia có một phòng học, mình qua xem thử đi.",
+     "t": 22.69
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "啊",
+     "pinyin": "a",
+     "pos": "part.",
+     "vi": "à, nhỉ, thật (trợ từ cảm thán cuối câu)",
+     "example": {
+      "zh": "这儿真漂亮啊！",
+      "vi": "Ở đây đẹp thật đấy!"
+     }
+    },
+    {
+     "zh": "万",
+     "pinyin": "wàn",
+     "pos": "num.",
+     "vi": "vạn, mười nghìn",
+     "example": {
+      "zh": "四万",
+      "vi": "bốn vạn = 40.000"
+     }
+    },
+    {
+     "zh": "名",
+     "pinyin": "míng",
+     "pos": "m.",
+     "vi": "người (lượng từ, trang trọng); hạng",
+     "example": {
+      "zh": "三千多名学生",
+      "vi": "hơn ba nghìn sinh viên"
+     }
+    },
+    {
+     "zh": "网上",
+     "pinyin": "wǎngshang",
+     "pos": "n.",
+     "vi": "trên mạng",
+     "example": {
+      "zh": "网上说明天下雨。",
+      "vi": "Trên mạng nói mai trời mưa."
+     }
+    },
+    {
+     "zh": "外国",
+     "pinyin": "wàiguó",
+     "pos": "n.",
+     "vi": "nước ngoài",
+     "example": {
+      "zh": "他是外国学生。",
+      "vi": "Anh ấy là sinh viên nước ngoài."
+     }
+    },
+    {
+     "zh": "间",
+     "pinyin": "jiān",
+     "pos": "m.",
+     "vi": "gian, căn (lượng từ cho phòng)",
+     "example": {
+      "zh": "一间教室",
+      "vi": "một phòng học"
+     }
+    },
+    {
+     "zh": "教室",
+     "pinyin": "jiàoshì",
+     "pos": "n.",
+     "vi": "phòng học",
+     "example": {
+      "zh": "教室里有二十多个学生。",
+      "vi": "Trong lớp có hơn hai mươi học sinh."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g2-2",
+     "title_zh": "用“多”表达概数",
+     "title_vi": "Dùng 多 để nói số ước lượng",
+     "formula": [
+      [
+       {
+        "zh": "四万 / 二十",
+        "label": "Số tròn chục",
+        "role": "N"
+       },
+       {
+        "zh": "多",
+        "label": "hơn",
+        "role": "PART"
+       },
+       {
+        "zh": "名 / 个",
+        "label": "Lượng từ",
+        "role": "X"
+       },
+       {
+        "zh": "学生",
+        "label": "Danh từ",
+        "role": "O"
+       }
+      ],
+      [
+       {
+        "zh": "五",
+        "label": "Số lẻ (1–9)",
+        "role": "N"
+       },
+       {
+        "zh": "块",
+        "label": "Lượng từ",
+        "role": "X"
+       },
+       {
+        "zh": "多",
+        "label": "hơn",
+        "role": "PART"
+       },
+       {
+        "zh": "钱",
+        "label": "Danh từ",
+        "role": "O"
+       }
+      ]
+     ],
+     "formulaNote": [
+      "Số tròn chục",
+      "Số lẻ"
+     ],
+     "explain_vi": "多 đặt sau số để chỉ “hơn một chút”. Mẹo nhớ: số tròn chục (10, 20, 100, 4万…) thì 多 đứng NGAY SAU SỐ, trước lượng từ: 二十多个. Số lẻ từ 1 đến 9 thì 多 đứng SAU LƯỢNG TỪ: 五块多 (hơn 5 đồng, phần lẻ nhỏ hơn 1).",
+     "examples": [
+      {
+       "zh": "北京大学有四万多名学生呢！",
+       "vi": "Đại học Bắc Kinh có hơn bốn vạn sinh viên đấy!"
+      },
+      {
+       "zh": "教室里有二十多个学生。",
+       "vi": "Trong lớp có hơn hai mươi học sinh."
+      },
+      {
+       "zh": "这两个苹果五块多钱。",
+       "vi": "Hai quả táo này hơn năm đồng."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "二十个多学生",
+       "right": "二十多个学生",
+       "why_vi": "Số tròn chục: 多 đứng trước lượng từ."
+      },
+      {
+       "wrong": "五多块钱",
+       "right": "五块多钱",
+       "why_vi": "Số lẻ 1–9: 多 đứng sau lượng từ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“hơn ba mươi người”",
+       "options": [
+        "三十多个人",
+        "三十个多人",
+        "三多十个人"
+       ],
+       "answer": 0
+      },
+      {
+       "prompt_vi": "“hơn 8 đồng”",
+       "options": [
+        "八多块钱",
+        "八块多钱",
+        "多八块钱"
+       ],
+       "answer": 1
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p2-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "个",
+        "少",
+        "多",
+        "几"
+       ],
+       "answer": 2,
+       "prompt_zh": "北京大学有四万___名学生。",
+       "explain_vi": "Số + 多 + lượng từ = hơn…."
+      },
+      {
+       "id": "hsk2p2-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "教室里有二十个多学生。",
+        "教室里有二十多个学生。",
+        "教室里有多二十个学生。"
+       ],
+       "answer": 1,
+       "explain_vi": "Số chẵn chục: 多 đứng trước lượng từ."
+      },
+      {
+       "id": "hsk2p2-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "这两个苹果五多块钱。",
+        "这两个苹果五块多钱。",
+        "这两个苹果多五块钱。"
+       ],
+       "answer": 1,
+       "explain_vi": "Số lẻ (1–9): 多 đứng sau lượng từ."
+      },
+      {
+       "id": "hsk2p2-2-4",
+       "kind": "judge",
+       "statement_zh": "北京大学有三千多名外国学生。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk2p2-2-5",
+       "kind": "judge",
+       "statement_zh": "教室里有二十个多学生。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 二十多个学生."
+      },
+      {
+       "id": "hsk2p2-2-6",
+       "kind": "fill",
+       "sentence": "这本书三十___块钱。",
+       "bank": [
+        "多",
+        "几",
+        "少",
+        "个"
+       ],
+       "answer": "多",
+       "explain_vi": "三十多块."
+      },
+      {
+       "id": "hsk2p2-2-7",
+       "kind": "fill",
+       "sentence": "我等了他十___分钟。",
+       "bank": [
+        "多",
+        "少",
+        "个",
+        "些"
+       ],
+       "answer": "多",
+       "explain_vi": "十多分钟."
+      },
+      {
+       "id": "hsk2p2-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "教室里",
+        "有",
+        "二十多个",
+        "学生"
+       ],
+       "answers": [
+        "教室里有二十多个学生"
+       ],
+       "vi": "Trong lớp có hơn hai mươi học sinh.",
+       "explain_vi": "Số + 多 + lượng từ."
+      },
+      {
+       "id": "hsk2p2-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "这两个苹果",
+        "五块多",
+        "钱"
+       ],
+       "answers": [
+        "这两个苹果五块多钱"
+       ],
+       "vi": "Hai quả táo này hơn năm tệ.",
+       "explain_vi": "五块多钱."
+      },
+      {
+       "id": "hsk2p2-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "北京大学有",
+         "a": "四万多名学生"
+        },
+        {
+         "q": "这两个苹果",
+         "a": "五块多钱"
+        },
+        {
+         "q": "我等了",
+         "a": "十多分钟"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "Người Trung Quốc đếm theo 万 (vạn = 10.000). 四万 = 40.000. Người Việt cũng từng dùng “vạn” nên rất dễ nhớ!",
+   "practice": [
+    {
+     "id": "hsk2r2-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "三万多名",
+      "四千多名",
+      "四万多名",
+      "三千多名"
+     ],
+     "answer": 2,
+     "prompt_zh": "北京大学有多少名学生？",
+     "explain_vi": "北京大学有四万多名学生呢！"
+    },
+    {
+     "id": "hsk2r2-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "三百多名",
+      "四万多名",
+      "三千多名",
+      "四千多名"
+     ],
+     "answer": 2,
+     "prompt_zh": "北京大学有多少名外国学生？",
+     "explain_vi": "有三千多名外国学生。"
+    },
+    {
+     "id": "hsk2r2-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "朋友说的",
+      "网上说的",
+      "书上写的",
+      "老师说的"
+     ],
+     "answer": 1,
+     "prompt_zh": "安妮是怎么知道的？",
+     "explain_vi": "是网上说的。"
+    },
+    {
+     "id": "hsk2r2-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一间教室",
+      "医院",
+      "学生",
+      "电影院"
+     ],
+     "answer": 0,
+     "prompt_zh": "她们最后要去看什么？",
+     "explain_vi": "那边就有一间教室，我们去看一下吧。"
+    },
+    {
+     "id": "hsk2r2-2-5",
+     "kind": "judge",
+     "statement_zh": "家月也想来北京大学学习。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我也想来这儿学习。"
+    },
+    {
+     "id": "hsk2r2-2-6",
+     "kind": "judge",
+     "statement_zh": "北京大学里人很少。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "学校里人真多啊！"
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "context_vi": "Vẫn ở Đại học Bắc Kinh, hai bạn phát hiện trong trường có rạp chiếu phim.",
+   "scene": "🎬",
+   "audio": "audio/hsk2/2-5.mp3",
+   "vocabAudio": "audio/hsk2/2-6.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Annie nói trong Đại học Bắc Kinh có gì?",
+     "options": [
+      "银行",
+      "电影院",
+      "公交车站"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Có vé xem phim còn chưa đến bao nhiêu tiền?",
+     "options": [
+      "十块钱",
+      "二十块钱",
+      "三十块钱"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "anni",
+     "zh": "家月，你看，学校里有家电影院！",
+     "vi": "Gia Nguyệt, cậu nhìn kìa, trong trường có một rạp chiếu phim!",
+     "t": 0.4
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "是啊，电影院还不小。",
+     "vi": "Ừ, rạp cũng không nhỏ đâu.",
+     "t": 5.46
+    },
+    {
+     "speaker": "anni",
+     "zh": "他们卖的电影票也很便宜。",
+     "vi": "Vé xem phim họ bán cũng rẻ lắm.",
+     "t": 9.31
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "天啊！有的还不到二十块钱。",
+     "vi": "Trời ơi! Có vé còn chưa đến hai mươi tệ.",
+     "t": 13.26
+    },
+    {
+     "speaker": "anni",
+     "zh": "那你想不想去看个电影？",
+     "vi": "Vậy cậu có muốn đi xem phim không?",
+     "t": 17.47
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "还是别看电影了，北京大学就很好看！",
+     "vi": "Thôi đừng xem phim nữa, Đại học Bắc Kinh đã đủ đẹp rồi!",
+     "t": 21.82
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "票",
+     "pinyin": "piào",
+     "pos": "n.",
+     "vi": "vé",
+     "example": {
+      "zh": "我买了两张电影票。",
+      "vi": "Tôi mua hai vé xem phim."
+     }
+    },
+    {
+     "zh": "别",
+     "pinyin": "bié",
+     "pos": "adv.",
+     "vi": "đừng",
+     "example": {
+      "zh": "别看电影了。",
+      "vi": "Đừng xem phim nữa."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g2-3",
+     "title_zh": "动词或动词性短语、主谓短语作定语",
+     "title_vi": "Động từ, cụm động từ, cụm chủ-vị làm định ngữ",
+     "formula": [
+      [
+       {
+        "zh": "学生看",
+        "label": "Cụm chủ-vị",
+        "role": "ATTR"
+       },
+       {
+        "zh": "的",
+        "label": "",
+        "role": "PART"
+       },
+       {
+        "zh": "电影票",
+        "label": "Danh từ",
+        "role": "N"
+       }
+      ],
+      [
+       {
+        "zh": "学中文",
+        "label": "Cụm động từ",
+        "role": "ATTR"
+       },
+       {
+        "zh": "的",
+        "label": "",
+        "role": "PART"
+       },
+       {
+        "zh": "学生",
+        "label": "Danh từ",
+        "role": "N"
+       }
+      ]
+     ],
+     "explain_vi": "Muốn miêu tả một danh từ bằng cả một hành động (“vé MÀ sinh viên xem”, “sinh viên HỌC TIẾNG TRUNG”), đặt hành động + 的 TRƯỚC danh từ. Thứ tự ngược với tiếng Việt: tiếng Việt nói “cái cốc bạn tặng tôi”, tiếng Trung nói 朋友给我的杯子.",
+     "examples": [
+      {
+       "zh": "他们卖的电影票也很便宜。",
+       "vi": "Vé xem phim họ bán cũng rất rẻ."
+      },
+      {
+       "zh": "现在学中文的学生很多。",
+       "vi": "Bây giờ sinh viên học tiếng Trung rất đông."
+      },
+      {
+       "zh": "这是朋友给我的杯子。",
+       "vi": "Đây là cái cốc bạn tặng tôi."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "电影票学生看的",
+       "right": "学生看的电影票",
+       "why_vi": "Người Việt hay giữ thứ tự “vé mà sinh viên xem”. Trong tiếng Trung, phần miêu tả + 的 đứng trước."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“món ăn mẹ nấu”",
+       "options": [
+        "妈妈做的菜",
+        "菜妈妈做的",
+        "做的妈妈菜"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p2-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "卖了",
+        "的卖",
+        "卖的",
+        "卖"
+       ],
+       "answer": 2,
+       "prompt_zh": "他们___电影票也很便宜。",
+       "explain_vi": "Động từ + 的 + danh từ."
+      },
+      {
+       "id": "hsk2p2-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "这是杯子朋友给我的。",
+        "这是朋友给我的杯子。",
+        "这是朋友给我杯子的。"
+       ],
+       "answer": 1,
+       "explain_vi": "Định ngữ + 的 đứng trước danh từ."
+      },
+      {
+       "id": "hsk2p2-3-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "学生的书",
+        "中文书",
+        "学中文的学生",
+        "中文老师"
+       ],
+       "answer": 2,
+       "prompt_zh": "“现在学中文的学生很多。”什么很多？",
+       "explain_vi": "学中文的 bổ nghĩa cho 学生."
+      },
+      {
+       "id": "hsk2p2-3-4",
+       "kind": "judge",
+       "statement_zh": "他们卖的电影票也很便宜。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk2p2-3-5",
+       "kind": "judge",
+       "statement_zh": "这是电影票学生看的。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 这是学生看的电影票。"
+      },
+      {
+       "id": "hsk2p2-3-6",
+       "kind": "fill",
+       "sentence": "这是妈妈做___菜。",
+       "bank": [
+        "的",
+        "了",
+        "得",
+        "吧"
+       ],
+       "answer": "的",
+       "explain_vi": "Định ngữ + 的."
+      },
+      {
+       "id": "hsk2p2-3-7",
+       "kind": "fill",
+       "sentence": "我买___苹果很好吃。",
+       "bank": [
+        "的",
+        "了",
+        "得",
+        "吗"
+       ],
+       "answer": "的",
+       "explain_vi": "Định ngữ + 的."
+      },
+      {
+       "id": "hsk2p2-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "这是",
+        "朋友",
+        "给我的",
+        "杯子"
+       ],
+       "answers": [
+        "这是朋友给我的杯子"
+       ],
+       "vi": "Đây là cái cốc bạn tặng tôi.",
+       "explain_vi": "Định ngữ + 的 + danh từ."
+      },
+      {
+       "id": "hsk2p2-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "现在",
+        "学中文的",
+        "学生",
+        "很多"
+       ],
+       "answers": [
+        "现在学中文的学生很多"
+       ],
+       "vi": "Bây giờ người học tiếng Trung rất nhiều.",
+       "explain_vi": "Định ngữ + 的 + danh từ."
+      },
+      {
+       "id": "hsk2p2-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "他们卖的",
+         "a": "电影票很便宜"
+        },
+        {
+         "q": "朋友给我的",
+         "a": "杯子很好看"
+        },
+        {
+         "q": "妈妈做的",
+         "a": "菜很好吃"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "别……了 = đừng … nữa. 今天别看了 nghĩa là “hôm nay thôi không xem nữa”.",
+   "practice": [
+    {
+     "id": "hsk2r2-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "饭馆",
+      "电影院",
+      "医院",
+      "商店"
+     ],
+     "answer": 1,
+     "prompt_zh": "学校里有什么？",
+     "explain_vi": "学校里有家电影院！"
+    },
+    {
+     "id": "hsk2r2-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很旧",
+      "还不小",
+      "很小",
+      "人很少"
+     ],
+     "answer": 1,
+     "prompt_zh": "电影院怎么样？",
+     "explain_vi": "电影院还不小。"
+    },
+    {
+     "id": "hsk2r2-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "二十多块钱",
+      "两块钱",
+      "一百块钱",
+      "不到二十块钱"
+     ],
+     "answer": 3,
+     "prompt_zh": "有的电影票多少钱？",
+     "explain_vi": "有的还不到二十块钱。"
+    },
+    {
+     "id": "hsk2r2-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "票太贵了",
+      "她不喜欢电影",
+      "她太累了",
+      "她觉得北京大学就很好看"
+     ],
+     "answer": 3,
+     "prompt_zh": "家月为什么不想看电影？",
+     "explain_vi": "还是别看电影了，北京大学就很好看！"
+    },
+    {
+     "id": "hsk2r2-3-5",
+     "kind": "judge",
+     "statement_zh": "这里的电影票很便宜。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "他们卖的电影票也很便宜。"
+    },
+    {
+     "id": "hsk2r2-3-6",
+     "kind": "judge",
+     "statement_zh": "她们去看电影了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "家月说：还是别看电影了。"
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "passage": true,
+   "context_vi": "Ở cổng Đại học Bắc Kinh, Gia Nguyệt nhắn tin cho Thiên Trung.",
+   "scene": "💬",
+   "audio": "audio/hsk2/2-7.mp3",
+   "vocabAudio": "audio/hsk2/2-8.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Đại học Bắc Kinh có bao nhiêu sinh viên?",
+     "options": [
+      "三千多",
+      "四万多",
+      "十万多"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Gia Nguyệt thấy vé xem phim ở đó thế nào?",
+     "options": [
+      "很贵",
+      "不贵",
+      "卖完了"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "北京大学很大，有四万多名学生。",
+     "vi": "Đại học Bắc Kinh rất rộng, có hơn bốn vạn sinh viên.",
+     "t": 0.74
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "学校很漂亮，里边还有家电影院，电影票也不贵，",
+     "vi": "Trường rất đẹp, bên trong còn có một rạp chiếu phim, vé xem phim cũng không đắt,",
+     "t": 4.81
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我们有时间还想再过来看个电影。",
+     "vi": "khi nào có thời gian bọn mình còn muốn quay lại xem một bộ phim.",
+     "t": 11.37
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "过来",
+     "pinyin": "guòlái",
+     "pos": "v.",
+     "vi": "đến đây, qua đây",
+     "example": {
+      "zh": "你过来看一下。",
+      "vi": "Bạn qua đây xem một chút."
+     }
+    }
+   ],
+   "pangdaTip": "过来 là đi về phía người nói, ngược lại là 过去 (đi về phía kia). Bạn sẽ học kỹ ở bài 5.",
+   "practice": [
+    {
+     "id": "hsk2r2-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师",
+      "安妮",
+      "一雪",
+      "天中"
+     ],
+     "answer": 3,
+     "prompt_zh": "这些话是家月写给谁的？",
+     "explain_vi": "家月给天中发的。"
+    },
+    {
+     "id": "hsk2r2-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很大，也很漂亮",
+      "很旧",
+      "不漂亮",
+      "很小"
+     ],
+     "answer": 0,
+     "prompt_zh": "家月觉得北京大学怎么样？",
+     "explain_vi": "北京大学很大……学校很漂亮。"
+    },
+    {
+     "id": "hsk2r2-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没有",
+      "很贵",
+      "不贵",
+      "卖完了"
+     ],
+     "answer": 2,
+     "prompt_zh": "家月说电影票怎么样？",
+     "explain_vi": "电影票也不贵。"
+    },
+    {
+     "id": "hsk2r2-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去旅游",
+      "再过来看个电影",
+      "去机场",
+      "回家"
+     ],
+     "answer": 1,
+     "prompt_zh": "家月有时间还想做什么？",
+     "explain_vi": "我们有时间还想再过来看个电影。"
+    },
+    {
+     "id": "hsk2r2-4-5",
+     "kind": "judge",
+     "statement_zh": "北京大学里边有家电影院。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "里边还有家电影院。"
+    },
+    {
+     "id": "hsk2r2-4-6",
+     "kind": "judge",
+     "statement_zh": "北京大学有四千多名学生。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "有四万多名学生。"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "kind": "fill",
+   "sentence": "我家很___，要坐一个小时的车。",
+   "bank": [
+    "远",
+    "间",
+    "别"
+   ],
+   "answer": "远"
+  },
+  {
+   "id": "e2",
+   "kind": "fill",
+   "sentence": "公交车太慢了，我们___打车去吧。",
+   "bank": [
+    "还是",
+    "但",
+    "就"
+   ],
+   "answer": "还是",
+   "explain_vi": "还是……吧 = hay là … đi."
+  },
+  {
+   "id": "e3",
+   "kind": "fill",
+   "sentence": "我很想去，___今天没有时间。",
+   "bank": [
+    "但",
+    "还是",
+    "别"
+   ],
+   "answer": "但"
+  },
+  {
+   "id": "e4",
+   "kind": "fill",
+   "sentence": "那___教室很大。",
+   "bank": [
+    "间",
+    "名",
+    "万"
+   ],
+   "answer": "间",
+   "explain_vi": "Lượng từ cho phòng: 间."
+  },
+  {
+   "id": "e5",
+   "kind": "fill",
+   "sentence": "___去了，外边在下雨。",
+   "bank": [
+    "别",
+    "但",
+    "多"
+   ],
+   "answer": "别"
+  },
+  {
+   "id": "e6",
+   "kind": "reorder",
+   "tiles": [
+    "吧",
+    "我们",
+    "打车",
+    "还是",
+    "去"
+   ],
+   "answers": [
+    "我们还是打车去吧"
+   ],
+   "vi": "Hay là mình đi taxi đi.",
+   "explain_vi": "Chủ ngữ + 还是 + phương án + 吧."
+  },
+  {
+   "id": "e7",
+   "kind": "reorder",
+   "tiles": [
+    "的",
+    "这",
+    "是",
+    "买",
+    "我",
+    "票"
+   ],
+   "answers": [
+    "这是我买的票"
+   ],
+   "vi": "Đây là vé tôi mua.",
+   "explain_vi": "Cụm chủ-vị 我买 + 的 + danh từ."
+  },
+  {
+   "id": "e8",
+   "kind": "listenPick",
+   "audioText": "公交车",
+   "options": [
+    {
+     "emoji": "🚌",
+     "label": "Xe buýt"
+    },
+    {
+     "emoji": "🚕",
+     "label": "Taxi"
+    },
+    {
+     "emoji": "✈️",
+     "label": "Máy bay"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e9",
+   "kind": "listenTF",
+   "audioText": "车站有点儿远。",
+   "emoji": "🚏",
+   "statement_vi": "Bến xe ở rất gần.",
+   "answer": false,
+   "explain_vi": "有点儿远 = hơi xa."
+  },
+  {
+   "id": "e10",
+   "kind": "listenTF",
+   "audioText": "北京大学有四万多名学生。",
+   "emoji": "🏛️",
+   "statement_vi": "Đại học Bắc Kinh có hơn 40.000 sinh viên.",
+   "answer": true
+  },
+  {
+   "id": "e11",
+   "kind": "pictureComplete",
+   "emoji": "🧑‍🎓🧑‍🎓🧑‍🎓 ×20+",
+   "sentence": "教室里有二十___个学生。",
+   "options": [
+    "多",
+    "万",
+    "名"
+   ],
+   "answer": 0,
+   "explain_vi": "Số tròn chục + 多 + lượng từ."
+  },
+  {
+   "id": "e12",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "这儿好打车吗？",
+     "a": "很好打，门口就有。"
+    },
+    {
+     "q": "北京大学有多少学生？",
+     "a": "有四万多名。"
+    },
+    {
+     "q": "我们去看电影吧？",
+     "a": "今天别看了，下次吧。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Đóng vai: Hỏi đường",
+  "steps_vi": [
+   "Làm việc theo cặp: một người hỏi đường, một người chỉ đường.",
+   "Người hỏi muốn đến một rạp chiếu phim gần đó: có xe buýt không, bến có xa không, đi mất bao lâu.",
+   "Người chỉ đường trả lời, dùng 多 để nói số phút ước lượng.",
+   "Người hỏi kết thúc bằng một lựa chọn với “还是……吧”."
+  ],
+  "patterns": [
+   {
+    "zh": "请问，这儿有到电影院的公交车吗？",
+    "vi": "Xin hỏi, ở đây có xe buýt đến rạp chiếu phim không?"
+   },
+   {
+    "zh": "有，但车站有点儿远。",
+    "vi": "Có, nhưng bến hơi xa."
+   },
+   {
+    "zh": "要走二十多分钟。",
+    "vi": "Phải đi bộ hơn hai mươi phút."
+   },
+   {
+    "zh": "那我们还是打车去吧。",
+    "vi": "Vậy mình đi taxi thì hơn."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Đại học Bắc Kinh – ngôi trường danh tiếng",
+  "body_vi": [
+   "Đại học Bắc Kinh (北京大学, gọi tắt 北大) được thành lập năm 1898, tiền thân là Kinh sư Đại học đường – trường đại học hiện đại đầu tiên của Trung Quốc.",
+   "Khuôn viên chính nằm ở quận Hải Điến, phía tây bắc Bắc Kinh, gần Di Hoà Viên. Biểu tượng của trường là hồ Vị Danh (未名湖, nghĩa là “hồ chưa có tên”) và tháp Bác Nhã (博雅塔) soi bóng bên hồ.",
+   "Bắc Đại và Đại học Thanh Hoa (清华大学) là hai trường hàng đầu Trung Quốc, nằm ngay cạnh nhau. Sinh viên Việt Nam đến đây học thường gọi vui là “Bắc Đại – Thanh Hoa”.",
+   "Khách tham quan muốn vào trường thường phải đặt lịch trước trên mạng."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin",
+    "Âm Hán Việt"
+   ],
+   "rows": [
+    [
+     "Đại học Bắc Kinh",
+     "北京大学",
+     "Běijīng Dàxué",
+     "Bắc Kinh Đại học"
+    ],
+    [
+     "Hồ Vị Danh",
+     "未名湖",
+     "Wèimíng Hú",
+     "Vị Danh hồ"
+    ],
+    [
+     "Tháp Bác Nhã",
+     "博雅塔",
+     "Bóyǎ Tǎ",
+     "Bác Nhã tháp"
+    ],
+    [
+     "Đại học Thanh Hoa",
+     "清华大学",
+     "Qīnghuá Dàxué",
+     "Thanh Hoa Đại học"
+    ]
+   ]
+  }
+ }
 }

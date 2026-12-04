@@ -1,934 +1,1627 @@
 {
-  "id": 1,
-  "level": "hsk2",
-  "status": "ready",
-  "title": {
-    "zh": "她请我们吃了北京烤鸭",
-    "pinyin": "Tā qǐng wǒmen chīle Běijīng Kǎoyā",
-    "vi": "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh"
+ "id": 1,
+ "level": "hsk2",
+ "status": "ready",
+ "title": {
+  "zh": "她请我们吃了北京烤鸭",
+  "pinyin": "Tā qǐng wǒmen chīle Běijīng Kǎoyā",
+  "vi": "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh"
+ },
+ "grammarTopics_vi": [
+  "Trợ từ ngữ khí 吧 (2): đoán, ước chừng",
+  "Câu “是……的”: nhấn mạnh thời gian, nơi chốn, cách thức",
+  "Câu kiêm ngữ với 请 / 让 / 叫"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và dùng 请, 让, 叫 để nhờ, bảo người khác làm việc",
+   "doneWhen": [
+    "text-1",
+    "text-3"
+   ]
   },
-  "grammarTopics_vi": [
-    "Trợ từ ngữ khí 吧 (2): đoán, ước chừng",
-    "Câu “是……的”: nhấn mạnh thời gian, nơi chốn, cách thức",
-    "Câu kiêm ngữ với 请 / 让 / 叫"
-  ],
-  "objectives": [
+  {
+   "id": "o2",
+   "vi": "Dùng 吧 cuối câu hỏi để phỏng đoán",
+   "doneWhen": [
+    "text-1"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Dùng “是……的” để nhấn mạnh thời gian, nơi chốn, cách thức của việc đã xảy ra",
+   "doneWhen": [
+    "text-2",
+    "text-3"
+   ]
+  },
+  {
+   "id": "o4",
+   "vi": "Biết món vịt quay Bắc Kinh và cách ăn đúng điệu",
+   "doneWhen": [
+    "culture"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "😅",
+   "word": "不好意思",
+   "pinyin": "bù hǎoyìsi",
+   "vi": "ngại quá"
+  },
+  {
+   "emoji": "🧳",
+   "word": "旅游",
+   "pinyin": "lǚyóu",
+   "vi": "du lịch"
+  },
+  {
+   "emoji": "🤝",
+   "word": "介绍",
+   "pinyin": "jièshào",
+   "vi": "giới thiệu"
+  },
+  {
+   "emoji": "🙌",
+   "word": "帮忙",
+   "pinyin": "bāngmáng",
+   "vi": "giúp đỡ"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở sân bay, chị Vương Nhất Tuyết ra đón Gia Nguyệt và Annie – hai học trò của em họ chị.",
+   "scene": "✈️",
+   "audio": "audio/hsk2/1-1.mp3",
+   "vocabAudio": "audio/hsk2/1-2.mp3",
+   "listenQuiz": [
     {
-      "id": "o1",
-      "vi": "Nghe hiểu và dùng 请, 让, 叫 để nhờ, bảo người khác làm việc",
-      "doneWhen": [
-        "text-1",
-        "text-3"
-      ]
+     "prompt_vi": "Ai đến đón Bạch Gia Nguyệt?",
+     "options": [
+      "王一飞",
+      "王一雪",
+      "安妮"
+     ],
+     "answer": 1
     },
     {
-      "id": "o2",
-      "vi": "Dùng 吧 cuối câu hỏi để phỏng đoán",
-      "doneWhen": [
-        "text-1"
-      ]
-    },
-    {
-      "id": "o3",
-      "vi": "Dùng “是……的” để nhấn mạnh thời gian, nơi chốn, cách thức của việc đã xảy ra",
-      "doneWhen": [
-        "text-2",
-        "text-3"
-      ]
-    },
-    {
-      "id": "o4",
-      "vi": "Biết món vịt quay Bắc Kinh và cách ăn đúng điệu",
-      "doneWhen": [
-        "culture"
-      ]
+     "prompt_vi": "Vương Nhất Phi đã gọi điện cho ai?",
+     "options": [
+      "安妮",
+      "白家月",
+      "王一雪"
+     ],
+     "answer": 2
     }
-  ],
-  "warmup": [
+   ],
+   "lines": [
     {
-      "emoji": "😅",
-      "word": "不好意思",
-      "pinyin": "bù hǎoyìsi",
-      "vi": "ngại quá"
+     "speaker": "baijiayue",
+     "zh": "请问，您是王一飞老师的姐姐吗？",
+     "vi": "Xin hỏi, chị có phải là chị gái của cô Vương Nhất Phi không ạ?",
+     "t": 0.58
     },
     {
-      "emoji": "🧳",
-      "word": "旅游",
-      "pinyin": "lǚyóu",
-      "vi": "du lịch"
+     "speaker": "wangyixue",
+     "zh": "是的，你们就是她的学生吧？",
+     "vi": "Đúng rồi, các em là học trò của em ấy phải không?",
+     "t": 5.59
     },
     {
-      "emoji": "🤝",
-      "word": "介绍",
-      "pinyin": "jièshào",
-      "vi": "giới thiệu"
+     "speaker": "baijiayue",
+     "zh": "对。我是白家月，她是安妮。",
+     "vi": "Vâng. Em là Bạch Gia Nguyệt, bạn này là Annie.",
+     "t": 9.87
     },
     {
-      "emoji": "🙌",
-      "word": "帮忙",
-      "pinyin": "bāngmáng",
-      "vi": "giúp đỡ"
+     "speaker": "wangyixue",
+     "zh": "你们好，我叫王一雪。一飞给我打电话了，让我来接你们。",
+     "vi": "Chào các em, chị tên là Vương Nhất Tuyết. Nhất Phi gọi điện cho chị, bảo chị đến đón các em.",
+     "t": 15.63
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "谢谢您。",
+     "vi": "(Gia Nguyệt và Annie) Cảm ơn chị ạ.",
+     "t": 23.74
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "不客气。",
+     "vi": "Không có gì.",
+     "t": 25.83
     }
-  ],
-  "texts": [
+   ],
+   "vocab": [
     {
-      "id": "text-1",
-      "context_vi": "Ở sân bay, chị Vương Nhất Tuyết ra đón Gia Nguyệt và Annie – hai học trò của em họ chị.",
-      "scene": "✈️",
-      "audio": "audio/hsk2/1-1.mp3",
-      "vocabAudio": "audio/hsk2/1-2.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Ai đến đón Bạch Gia Nguyệt?",
-          "options": [
-            "王一飞",
-            "王一雪",
-            "安妮"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Vương Nhất Phi đã gọi điện cho ai?",
-          "options": [
-            "安妮",
-            "白家月",
-            "王一雪"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "baijiayue",
-          "zh": "请问，您是王一飞老师的姐姐吗？",
-          "vi": "Xin hỏi, chị có phải là chị gái của cô Vương Nhất Phi không ạ?",
-          "t": 0.58
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "是的，你们就是她的学生吧？",
-          "vi": "Đúng rồi, các em là học trò của em ấy phải không?",
-          "t": 5.59
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "对。我是白家月，她是安妮。",
-          "vi": "Vâng. Em là Bạch Gia Nguyệt, bạn này là Annie.",
-          "t": 9.87
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "你们好，我叫王一雪。一飞给我打电话了，让我来接你们。",
-          "vi": "Chào các em, chị tên là Vương Nhất Tuyết. Nhất Phi gọi điện cho chị, bảo chị đến đón các em.",
-          "t": 15.63
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "谢谢您。",
-          "vi": "(Gia Nguyệt và Annie) Cảm ơn chị ạ.",
-          "t": 23.74
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "不客气。",
-          "vi": "Không có gì.",
-          "t": 25.83
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "就",
-          "pinyin": "jiù",
-          "pos": "adv.",
-          "vi": "chính là, ngay (nhấn mạnh)",
-          "example": {
-            "zh": "车就在外边。",
-            "vi": "Xe ở ngay bên ngoài."
-          }
-        },
-        {
-          "zh": "给",
-          "pinyin": "gěi",
-          "pos": "prep.",
-          "vi": "cho, với (giới thiệu người nhận)",
-          "example": {
-            "zh": "我给妈妈打电话。",
-            "vi": "Tôi gọi điện cho mẹ."
-          }
-        },
-        {
-          "zh": "让",
-          "pinyin": "ràng",
-          "pos": "v.",
-          "vi": "để, bảo, cho phép",
-          "example": {
-            "zh": "老师让我们说中文。",
-            "vi": "Cô giáo bảo chúng tôi nói tiếng Trung."
-          }
-        },
-        {
-          "zh": "接",
-          "pinyin": "jiē",
-          "pos": "v.",
-          "vi": "đón",
-          "example": {
-            "zh": "我去机场接朋友。",
-            "vi": "Tôi ra sân bay đón bạn."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g1-1",
-          "title_zh": "语气助词“吧”（2）",
-          "title_vi": "Trợ từ 吧 (2): hỏi để xác nhận điều mình đoán",
-          "formula": [
-            [
-              {
-                "zh": "你们就是她的学生",
-                "label": "Điều mình đoán",
-                "role": "S"
-              },
-              {
-                "zh": "吧",
-                "label": "…phải không?",
-                "role": "Q"
-              },
-              {
-                "zh": "？",
-                "label": "",
-                "role": "X"
-              }
-            ]
-          ],
-          "explain_vi": "Đặt 吧 cuối câu hỏi khi bạn đã đoán được câu trả lời, chỉ muốn người kia xác nhận – giống “… phải không?”, “… chứ nhỉ?”. Khác với 吗 (hỏi thật sự, chưa biết đáp án). Ở HSK 1 bạn đã gặp 吧 (1) dùng để đề nghị: 我们走吧！",
-          "examples": [
-            {
-              "zh": "你们就是她的学生吧？",
-              "vi": "Các em chính là học trò của cô ấy phải không?"
-            },
-            {
-              "zh": "她唱歌很好听吧？",
-              "vi": "Cô ấy hát hay lắm nhỉ?"
-            },
-            {
-              "zh": "陈天中是泰国人吧？",
-              "vi": "Thiên Trung là người Thái phải không?"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "你是哪国人吧？",
-              "right": "你是哪国人？",
-              "why_vi": "Đã có từ để hỏi (哪) thì không thêm 吧 hay 吗."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "Bạn đoán người kia là người Pháp và muốn xác nhận. Câu nào tự nhiên nhất?",
-              "options": [
-                "你是法国人吧？",
-                "你是法国人吗？",
-                "你是哪国人吧？"
-              ],
-              "answer": 0,
-              "explain_vi": "Đã đoán trước → dùng 吧."
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "Ở Trung Quốc, gọi chị gái của cô giáo là 姐姐 hay 阿姨 tuỳ tuổi. Nhất Tuyết còn trẻ nên gọi “chị” là chuẩn rồi!"
+     "zh": "就",
+     "pinyin": "jiù",
+     "pos": "adv.",
+     "vi": "chính là, ngay (nhấn mạnh)",
+     "example": {
+      "zh": "车就在外边。",
+      "vi": "Xe ở ngay bên ngoài."
+     }
     },
     {
-      "id": "text-2",
-      "context_vi": "Trên xe của chị Nhất Tuyết, ba người trò chuyện.",
-      "scene": "🚗",
-      "audio": "audio/hsk2/1-3.mp3",
-      "vocabAudio": "audio/hsk2/1-4.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Đây là lần thứ mấy Bạch Gia Nguyệt đến Bắc Kinh?",
-          "options": [
-            "第一次",
-            "第四次",
-            "第七次"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Gia Nguyệt và Annie đến Bắc Kinh để làm gì?",
-          "options": [
-            "旅游",
-            "学中文",
-            "找王一雪"
-          ],
-          "answer": 0
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "wangyixue",
-          "zh": "你们是第一次来北京吗？",
-          "vi": "Đây là lần đầu các em đến Bắc Kinh à?",
-          "t": 0.38
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "是的，我们都是第一次来。",
-          "vi": "Vâng, cả hai bọn em đều đến lần đầu.",
-          "t": 3.47
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "你们是来学中文的吗？",
-          "vi": "Các em đến để học tiếng Trung à?",
-          "t": 7.67
-        },
-        {
-          "speaker": "anni",
-          "zh": "不是，我们是来旅游的。",
-          "vi": "Không ạ, bọn em đến để du lịch.",
-          "t": 10.82
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "我这几天都不忙，你们有事就找我。",
-          "vi": "Mấy hôm nay chị đều không bận, các em có việc gì thì cứ tìm chị.",
-          "t": 14.84
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "好的，谢谢您。",
-          "vi": "Vâng, cảm ơn chị.",
-          "t": 20.21
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "次",
-          "pinyin": "cì",
-          "pos": "m.",
-          "vi": "lần (lượng từ chỉ số lần)",
-          "example": {
-            "zh": "我是第一次来北京。",
-            "vi": "Đây là lần đầu tôi đến Bắc Kinh."
-          }
-        },
-        {
-          "zh": "旅游",
-          "pinyin": "lǚyóu",
-          "pos": "v.",
-          "vi": "du lịch",
-          "example": {
-            "zh": "我们是来旅游的。",
-            "vi": "Chúng tôi đến để du lịch."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g1-2",
-          "title_zh": "“是……的”句",
-          "title_vi": "Câu “是……的”",
-          "formula": [
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "是",
-                "label": "",
-                "role": "PART"
-              },
-              {
-                "zh": "昨天 / 坐飞机 / 来旅游",
-                "label": "Điều muốn nhấn mạnh",
-                "role": "ADV"
-              },
-              {
-                "zh": "来",
-                "label": "Động từ",
-                "role": "V"
-              },
-              {
-                "zh": "的",
-                "label": "",
-                "role": "PART"
-              }
-            ],
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "不是",
-                "label": "phủ định",
-                "role": "ADV"
-              },
-              {
-                "zh": "坐出租车",
-                "label": "Điều muốn nhấn mạnh",
-                "role": "ADV"
-              },
-              {
-                "zh": "来",
-                "label": "Động từ",
-                "role": "V"
-              },
-              {
-                "zh": "的",
-                "label": "",
-                "role": "PART"
-              }
-            ]
-          ],
-          "formulaNote": [
-            "Khẳng định",
-            "Phủ định"
-          ],
-          "explain_vi": "Khi một việc ĐÃ xảy ra và cả hai người đều biết, ta dùng “是……的” để nhấn mạnh thông tin phụ: khi nào, ở đâu, bằng cách gì, ai làm, để làm gì. Thông tin cần nhấn mạnh đặt ngay sau 是. Câu khẳng định và câu hỏi có thể bỏ 是, nhưng câu phủ định thì phải giữ 不是.",
-          "examples": [
-            {
-              "zh": "我们是来旅游的。",
-              "vi": "Chúng tôi đến (là) để du lịch."
-            },
-            {
-              "zh": "你是什么时候到的？",
-              "vi": "Bạn đến lúc nào thế?"
-            },
-            {
-              "zh": "我不是坐出租车来的。",
-              "vi": "Tôi không đi taxi đến."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "我是昨天到了。",
-              "right": "我是昨天到的。",
-              "why_vi": "Câu “是……的” kết thúc bằng 的, không dùng 了."
-            },
-            {
-              "wrong": "我不坐出租车来的。",
-              "right": "我不是坐出租车来的。",
-              "why_vi": "Câu phủ định không được bỏ 是: phải là 不是……的."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "Hỏi “Bạn đến bằng gì?” (việc đã xảy ra)",
-              "options": [
-                "你是怎么来的？",
-                "你怎么来了？",
-                "你是怎么来了？"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "这几天 = mấy hôm nay. 有事就给我打电话 = có việc thì cứ gọi chị. Ở đây 就 nối hai vế: điều kiện → kết quả."
+     "zh": "给",
+     "pinyin": "gěi",
+     "pos": "prep.",
+     "vi": "cho, với (giới thiệu người nhận)",
+     "example": {
+      "zh": "我给妈妈打电话。",
+      "vi": "Tôi gọi điện cho mẹ."
+     }
     },
     {
-      "id": "text-3",
-      "context_vi": "Vẫn trên xe, Gia Nguyệt nhận được cuộc gọi của Thiên Trung.",
-      "scene": "📱",
-      "audio": "audio/hsk2/1-5.mp3",
-      "vocabAudio": "audio/hsk2/1-6.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Vì sao Trần Thiên Trung gọi điện cho Gia Nguyệt?",
-          "options": [
-            "找她帮忙",
-            "请她吃饭",
-            "让她接个朋友"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Gia Nguyệt đến Bắc Kinh lúc nào?",
-          "options": [
-            "昨天中午",
-            "昨天晚上",
-            "今天早上"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "chentianzhong",
-          "zh": "喂，家月，你明天有时间吗？我想请你帮个忙。",
-          "vi": "Alô, Gia Nguyệt, mai cậu có rảnh không? Mình muốn nhờ cậu một việc.",
-          "t": 0.29
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "不好意思，天中，我已经到北京了。",
-          "vi": "Ngại quá, Thiên Trung, mình đến Bắc Kinh rồi.",
-          "t": 7.47
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "你是什么时候到的？",
-          "vi": "Cậu đến lúc nào thế?",
-          "t": 12.83
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。",
-          "vi": "Mình đến sáng nay. Cậu có việc thì nhờ Lý Văn nhé, cậu ấy vẫn ở trường đấy.",
-          "t": 15.98
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "好的，那我给他打个电话。",
-          "vi": "Được, vậy mình gọi điện cho cậu ấy.",
-          "t": 24.14
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "好，再见！",
-          "vi": "Ừ, tạm biệt!",
-          "t": 28.25
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "帮忙",
-          "pinyin": "bāngmáng",
-          "pos": "v.",
-          "vi": "giúp đỡ",
-          "example": {
-            "zh": "我想请你帮个忙。",
-            "vi": "Tôi muốn nhờ bạn giúp một chút."
-          },
-          "note_vi": "Từ ly hợp: có thể tách ra 帮个忙, 帮我一个忙."
-        },
-        {
-          "zh": "不好意思",
-          "pinyin": "bù hǎoyìsi",
-          "pos": "phrase",
-          "vi": "ngại quá, xin lỗi (nhẹ nhàng)",
-          "example": {
-            "zh": "不好意思，我明天没有时间。",
-            "vi": "Ngại quá, mai tôi không rảnh."
-          }
-        },
-        {
-          "zh": "已经",
-          "pinyin": "yǐjīng",
-          "pos": "adv.",
-          "vi": "đã",
-          "example": {
-            "zh": "我已经到北京了。",
-            "vi": "Tôi đã đến Bắc Kinh rồi."
-          }
-        },
-        {
-          "zh": "那",
-          "pinyin": "nà",
-          "pos": "conj.",
-          "vi": "vậy thì, thế thì",
-          "example": {
-            "zh": "那我给他打电话。",
-            "vi": "Vậy tôi gọi cho anh ấy."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h2-g1-3",
-          "title_zh": "兼语句",
-          "title_vi": "Câu kiêm ngữ với 请 / 让 / 叫",
-          "formula": [
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "请 / 让 / 叫",
-                "label": "Động từ 1",
-                "role": "V"
-              },
-              {
-                "zh": "你",
-                "label": "Tân ngữ = chủ ngữ của Đ2",
-                "role": "O"
-              },
-              {
-                "zh": "帮个忙",
-                "label": "Động từ 2",
-                "role": "V"
-              }
-            ]
-          ],
-          "explain_vi": "Tân ngữ của động từ thứ nhất đồng thời là người làm hành động thứ hai, nên gọi là “kiêm ngữ”. 请 = mời, nhờ (lịch sự); 让 = để, bảo (trung tính); 叫 = bảo, gọi (khẩu ngữ, hơi ra lệnh). Cấu trúc giống tiếng Việt: “Tôi nhờ bạn giúp”, “Mẹ bảo con về nhà”.",
-          "examples": [
-            {
-              "zh": "我想请你帮个忙。",
-              "vi": "Tôi muốn nhờ bạn giúp một chút."
-            },
-            {
-              "zh": "王老师让我们说中文。",
-              "vi": "Cô Vương bảo chúng tôi nói tiếng Trung."
-            },
-            {
-              "zh": "妈妈叫孩子们回家。",
-              "vi": "Mẹ gọi bọn trẻ về nhà."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "老师让说我们中文。",
-              "right": "老师让我们说中文。",
-              "why_vi": "Người được bảo (我们) phải đứng ngay sau 让, rồi mới đến hành động."
-            },
-            {
-              "wrong": "她请吃饭我们。",
-              "right": "她请我们吃饭。",
-              "why_vi": "Đúng thứ tự: 请 + người + việc."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Chị ấy mời chúng tôi ăn vịt quay.”",
-              "options": [
-                "她请我们吃北京烤鸭。",
-                "她请吃我们北京烤鸭。",
-                "我们请她吃北京烤鸭。"
-              ],
-              "answer": 0
-            },
-            {
-              "prompt_vi": "Từ nào hợp với việc ra lệnh thân mật trong gia đình?",
-              "options": [
-                "请",
-                "叫",
-                "接"
-              ],
-              "answer": 1
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "不好意思 nhẹ nhàng hơn 对不起. Dùng khi từ chối, làm phiền hay hơi ngại, còn 对不起 dùng khi thực sự có lỗi."
+     "zh": "让",
+     "pinyin": "ràng",
+     "pos": "v.",
+     "vi": "để, bảo, cho phép",
+     "example": {
+      "zh": "老师让我们说中文。",
+      "vi": "Cô giáo bảo chúng tôi nói tiếng Trung."
+     }
     },
     {
-      "id": "text-4",
-      "passage": true,
-      "context_vi": "Ở khách sạn, Gia Nguyệt nhắn tin cho cô Vương Nhất Phi.",
-      "scene": "💬",
-      "audio": "audio/hsk2/1-7.mp3",
-      "vocabAudio": "audio/hsk2/1-8.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Chị gái cô Vương mời Gia Nguyệt ăn gì?",
-          "options": [
-            "面包",
-            "饺子",
-            "北京烤鸭"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt_vi": "Vì sao Gia Nguyệt có lúc không hiểu ý chị gái cô Vương?",
-          "options": [
-            "她不会中文",
-            "她的中文不太好",
-            "没有王老师帮忙"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "baijiayue",
-          "zh": "王老师，我们已经到北京了，是您姐姐来接的我们。",
-          "vi": "Cô Vương ơi, bọn em đã đến Bắc Kinh rồi, chị gái cô ra đón bọn em.",
-          "t": 0.38
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "她请我们吃了北京烤鸭，还给我们介绍了很多东西。",
-          "vi": "Chị ấy mời bọn em ăn vịt quay Bắc Kinh, còn giới thiệu cho bọn em rất nhiều thứ.",
-          "t": 6.6
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "我们的中文不太好，有时不太懂她的意思。",
-          "vi": "Tiếng Trung của bọn em chưa tốt lắm, có lúc không hiểu lắm ý chị ấy.",
-          "t": 12.41
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "介绍",
-          "pinyin": "jièshào",
-          "pos": "v.",
-          "vi": "giới thiệu",
-          "example": {
-            "zh": "我给你介绍一下，这是李文。",
-            "vi": "Để tôi giới thiệu, đây là Lý Văn."
-          }
-        },
-        {
-          "zh": "有时",
-          "pinyin": "yǒushí",
-          "pos": "adv.",
-          "vi": "đôi khi, có lúc",
-          "example": {
-            "zh": "我有时在家吃饭。",
-            "vi": "Thỉnh thoảng tôi ăn cơm ở nhà."
-          }
-        },
-        {
-          "zh": "懂",
-          "pinyin": "dǒng",
-          "pos": "v.",
-          "vi": "hiểu",
-          "example": {
-            "zh": "你懂我的意思吗？",
-            "vi": "Bạn hiểu ý tôi không?"
-          }
-        },
-        {
-          "zh": "意思",
-          "pinyin": "yìsi",
-          "pos": "n.",
-          "vi": "ý nghĩa, ý",
-          "example": {
-            "zh": "这是什么意思？",
-            "vi": "Cái này nghĩa là gì?"
-          }
-        },
-        {
-          "zh": "北京烤鸭",
-          "pinyin": "Běijīng Kǎoyā",
-          "pos": "proper",
-          "vi": "vịt quay Bắc Kinh",
-          "proper": true,
-          "example": {
-            "zh": "她请我们吃了北京烤鸭。",
-            "vi": "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh."
-          }
-        }
-      ],
-      "pangdaTip": "Câu 是您姐姐来接的我们 dùng “是……的” để nhấn mạnh AI ra đón. Tân ngữ 我们 có thể đứng sau 的 trong khẩu ngữ."
+     "zh": "接",
+     "pinyin": "jiē",
+     "pos": "v.",
+     "vi": "đón",
+     "example": {
+      "zh": "我去机场接朋友。",
+      "vi": "Tôi ra sân bay đón bạn."
+     }
     }
-  ],
-  "exercises": [
+   ],
+   "grammar": [
     {
-      "id": "e1",
-      "kind": "fill",
-      "sentence": "我___到学校了，你在哪儿？",
-      "bank": [
-        "已经",
-        "有时",
-        "介绍"
-      ],
-      "answer": "已经",
-      "explain_vi": "已经……了 = đã … rồi."
+     "id": "h2-g1-1",
+     "title_zh": "语气助词“吧”（2）",
+     "title_vi": "Trợ từ 吧 (2): hỏi để xác nhận điều mình đoán",
+     "formula": [
+      [
+       {
+        "zh": "你们就是她的学生",
+        "label": "Điều mình đoán",
+        "role": "S"
+       },
+       {
+        "zh": "吧",
+        "label": "…phải không?",
+        "role": "Q"
+       },
+       {
+        "zh": "？",
+        "label": "",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "Đặt 吧 cuối câu hỏi khi bạn đã đoán được câu trả lời, chỉ muốn người kia xác nhận – giống “… phải không?”, “… chứ nhỉ?”. Khác với 吗 (hỏi thật sự, chưa biết đáp án). Ở HSK 1 bạn đã gặp 吧 (1) dùng để đề nghị: 我们走吧！",
+     "examples": [
+      {
+       "zh": "你们就是她的学生吧？",
+       "vi": "Các em chính là học trò của cô ấy phải không?"
+      },
+      {
+       "zh": "她唱歌很好听吧？",
+       "vi": "Cô ấy hát hay lắm nhỉ?"
+      },
+      {
+       "zh": "陈天中是泰国人吧？",
+       "vi": "Thiên Trung là người Thái phải không?"
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "你是哪国人吧？",
+       "right": "你是哪国人？",
+       "why_vi": "Đã có từ để hỏi (哪) thì không thêm 吧 hay 吗."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Bạn đoán người kia là người Pháp và muốn xác nhận. Câu nào tự nhiên nhất?",
+       "options": [
+        "你是法国人吧？",
+        "你是法国人吗？",
+        "你是哪国人吧？"
+       ],
+       "answer": 0,
+       "explain_vi": "Đã đoán trước → dùng 吧."
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p1-1-1",
+       "kind": "choice",
+       "prompt_vi": "Bạn đoán họ là học sinh của cô ấy và hỏi lại để xác nhận. Chọn câu:",
+       "options": [
+        "你们是谁的学生吧？",
+        "你们就是她的学生吧？",
+        "你们是哪国人吧？"
+       ],
+       "answer": 1,
+       "explain_vi": "Câu đoán + 吧? để xác nhận."
+      },
+      {
+       "id": "hsk2p1-1-2",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "说话人不知道天中是哪国人",
+        "说话人觉得天中是泰国人，想问一下",
+        "说话人想去泰国",
+        "说话人知道天中不是泰国人"
+       ],
+       "answer": 1,
+       "prompt_zh": "“陈天中是泰国人吧？”意思是：",
+       "explain_vi": "吧 = hỏi lại điều mình đoán."
+      },
+      {
+       "id": "hsk2p1-1-3",
+       "kind": "choice",
+       "prompt_vi": "Câu nào SAI?",
+       "options": [
+        "你是王老师吧？",
+        "她唱歌很好听吧？",
+        "你是哪国人吧？"
+       ],
+       "answer": 2,
+       "explain_vi": "Câu có đại từ nghi vấn (哪, 谁…) không dùng 吧."
+      },
+      {
+       "id": "hsk2p1-1-4",
+       "kind": "judge",
+       "statement_zh": "她唱歌很好听吧？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đoán và hỏi lại."
+      },
+      {
+       "id": "hsk2p1-1-5",
+       "kind": "judge",
+       "statement_zh": "你是哪国人吧？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Có 哪 thì không dùng 吧: 你是哪国人？"
+      },
+      {
+       "id": "hsk2p1-1-6",
+       "kind": "fill",
+       "sentence": "你是王老师的姐姐___？",
+       "bank": [
+        "吧",
+        "呢",
+        "了",
+        "的"
+       ],
+       "answer": "吧",
+       "explain_vi": "Đoán + 吧."
+      },
+      {
+       "id": "hsk2p1-1-7",
+       "kind": "fill",
+       "sentence": "你们是第一次来北京___？",
+       "bank": [
+        "吧",
+        "了",
+        "的",
+        "呢"
+       ],
+       "answer": "吧",
+       "explain_vi": "Đoán + 吧."
+      },
+      {
+       "id": "hsk2p1-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "你们",
+        "就是",
+        "她的学生",
+        "吧"
+       ],
+       "answers": [
+        "你们就是她的学生吧"
+       ],
+       "vi": "Các em là học sinh của cô ấy phải không?",
+       "explain_vi": "Câu đoán + 吧."
+      },
+      {
+       "id": "hsk2p1-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "唱歌",
+        "很好听",
+        "吧"
+       ],
+       "answers": [
+        "她唱歌很好听吧"
+       ],
+       "vi": "Cô ấy hát hay lắm nhỉ?",
+       "explain_vi": "Câu đoán + 吧."
+      },
+      {
+       "id": "hsk2p1-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你是白家月吧",
+         "a": "对，我是白家月"
+        },
+        {
+         "q": "你们是第一次来北京吧",
+         "a": "是的，我们是第一次来"
+        },
+        {
+         "q": "今天很冷吧",
+         "a": "是啊，太冷了"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "Ở Trung Quốc, gọi chị gái của cô giáo là 姐姐 hay 阿姨 tuỳ tuổi. Nhất Tuyết còn trẻ nên gọi “chị” là chuẩn rồi!",
+   "practice": [
+    {
+     "id": "hsk2r1-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮的朋友",
+      "家月的老师",
+      "王老师的妹妹",
+      "王老师的姐姐"
+     ],
+     "answer": 3,
+     "prompt_zh": "王一雪是谁？",
+     "explain_vi": "您是王一飞老师的姐姐吗？——是的。"
     },
     {
-      "id": "e2",
-      "kind": "fill",
-      "sentence": "这个字是什么___？",
-      "bank": [
-        "意思",
-        "帮忙",
-        "旅游"
-      ],
-      "answer": "意思"
+     "id": "hsk2r1-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一飞",
+      "家月",
+      "天中",
+      "安妮"
+     ],
+     "answer": 0,
+     "prompt_zh": "谁让一雪来接家月和安妮？",
+     "explain_vi": "一飞给我打电话了，让我来接你们。"
     },
     {
-      "id": "e3",
-      "kind": "fill",
-      "sentence": "我来___一下，这是我朋友李文。",
-      "bank": [
-        "介绍",
-        "接",
-        "懂"
-      ],
-      "answer": "介绍"
+     "id": "hsk2r1-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "学生",
+      "姐姐",
+      "老师",
+      "妹妹"
+     ],
+     "answer": 0,
+     "prompt_zh": "家月和安妮是王老师的什么人？",
+     "explain_vi": "你们就是她的学生吧？——对。"
     },
     {
-      "id": "e4",
-      "kind": "fill",
-      "sentence": "我___在家吃饭，有时去饭店吃。",
-      "bank": [
-        "有时",
-        "已经",
-        "就"
-      ],
-      "answer": "有时",
-      "explain_vi": "有时……有时…… = lúc thì…, lúc thì…."
+     "id": "hsk2r1-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一雪",
+      "一飞",
+      "安妮",
+      "李文"
+     ],
+     "answer": 2,
+     "prompt_zh": "和家月一起来的人叫什么？",
+     "explain_vi": "我是白家月，她是安妮。"
     },
     {
-      "id": "e5",
-      "kind": "reorder",
-      "tiles": [
+     "id": "hsk2r1-1-5",
+     "kind": "judge",
+     "statement_zh": "一飞给一雪打电话了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "一飞给我打电话了。"
+    },
+    {
+     "id": "hsk2r1-1-6",
+     "kind": "judge",
+     "statement_zh": "一雪是王老师的学生。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "一雪是王老师的姐姐。"
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Trên xe của chị Nhất Tuyết, ba người trò chuyện.",
+   "scene": "🚗",
+   "audio": "audio/hsk2/1-3.mp3",
+   "vocabAudio": "audio/hsk2/1-4.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Đây là lần thứ mấy Bạch Gia Nguyệt đến Bắc Kinh?",
+     "options": [
+      "第一次",
+      "第四次",
+      "第七次"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Gia Nguyệt và Annie đến Bắc Kinh để làm gì?",
+     "options": [
+      "旅游",
+      "学中文",
+      "找王一雪"
+     ],
+     "answer": 0
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "wangyixue",
+     "zh": "你们是第一次来北京吗？",
+     "vi": "Đây là lần đầu các em đến Bắc Kinh à?",
+     "t": 0.38
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "是的，我们都是第一次来。",
+     "vi": "Vâng, cả hai bọn em đều đến lần đầu.",
+     "t": 3.47
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "你们是来学中文的吗？",
+     "vi": "Các em đến để học tiếng Trung à?",
+     "t": 7.67
+    },
+    {
+     "speaker": "anni",
+     "zh": "不是，我们是来旅游的。",
+     "vi": "Không ạ, bọn em đến để du lịch.",
+     "t": 10.82
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "我这几天都不忙，你们有事就找我。",
+     "vi": "Mấy hôm nay chị đều không bận, các em có việc gì thì cứ tìm chị.",
+     "t": 14.84
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "好的，谢谢您。",
+     "vi": "Vâng, cảm ơn chị.",
+     "t": 20.21
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "次",
+     "pinyin": "cì",
+     "pos": "m.",
+     "vi": "lần (lượng từ chỉ số lần)",
+     "example": {
+      "zh": "我是第一次来北京。",
+      "vi": "Đây là lần đầu tôi đến Bắc Kinh."
+     }
+    },
+    {
+     "zh": "旅游",
+     "pinyin": "lǚyóu",
+     "pos": "v.",
+     "vi": "du lịch",
+     "example": {
+      "zh": "我们是来旅游的。",
+      "vi": "Chúng tôi đến để du lịch."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g1-2",
+     "title_zh": "“是……的”句",
+     "title_vi": "Câu “是……的”",
+     "formula": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "是",
+        "label": "",
+        "role": "PART"
+       },
+       {
+        "zh": "昨天 / 坐飞机 / 来旅游",
+        "label": "Điều muốn nhấn mạnh",
+        "role": "ADV"
+       },
+       {
+        "zh": "来",
+        "label": "Động từ",
+        "role": "V"
+       },
+       {
+        "zh": "的",
+        "label": "",
+        "role": "PART"
+       }
+      ],
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "不是",
+        "label": "phủ định",
+        "role": "ADV"
+       },
+       {
+        "zh": "坐出租车",
+        "label": "Điều muốn nhấn mạnh",
+        "role": "ADV"
+       },
+       {
+        "zh": "来",
+        "label": "Động từ",
+        "role": "V"
+       },
+       {
+        "zh": "的",
+        "label": "",
+        "role": "PART"
+       }
+      ]
+     ],
+     "formulaNote": [
+      "Khẳng định",
+      "Phủ định"
+     ],
+     "explain_vi": "Khi một việc ĐÃ xảy ra và cả hai người đều biết, ta dùng “是……的” để nhấn mạnh thông tin phụ: khi nào, ở đâu, bằng cách gì, ai làm, để làm gì. Thông tin cần nhấn mạnh đặt ngay sau 是. Câu khẳng định và câu hỏi có thể bỏ 是, nhưng câu phủ định thì phải giữ 不是.",
+     "examples": [
+      {
+       "zh": "我们是来旅游的。",
+       "vi": "Chúng tôi đến (là) để du lịch."
+      },
+      {
+       "zh": "你是什么时候到的？",
+       "vi": "Bạn đến lúc nào thế?"
+      },
+      {
+       "zh": "我不是坐出租车来的。",
+       "vi": "Tôi không đi taxi đến."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我是昨天到了。",
+       "right": "我是昨天到的。",
+       "why_vi": "Câu “是……的” kết thúc bằng 的, không dùng 了."
+      },
+      {
+       "wrong": "我不坐出租车来的。",
+       "right": "我不是坐出租车来的。",
+       "why_vi": "Câu phủ định không được bỏ 是: phải là 不是……的."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Hỏi “Bạn đến bằng gì?” (việc đã xảy ra)",
+       "options": [
+        "你是怎么来的？",
+        "你怎么来了？",
+        "你是怎么来了？"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p1-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "呢",
+        "的",
+        "吧",
+        "了"
+       ],
+       "answer": 1,
+       "prompt_zh": "你是什么时候到___？",
+       "explain_vi": "是……的 nhấn mạnh thời gian."
+      },
+      {
+       "id": "hsk2p1-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我是昨天到了。",
+        "我是昨天到的。",
+        "我昨天是到的。"
+       ],
+       "answer": 1,
+       "explain_vi": "是 + thời gian + động từ + 的."
+      },
+      {
+       "id": "hsk2p1-2-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "什么时候来",
+        "怎么来",
+        "和谁来",
+        "来北京做什么"
+       ],
+       "answer": 3,
+       "prompt_zh": "“我们是来旅游的。”安妮说的是什么？",
+       "explain_vi": "是……的 nhấn mạnh mục đích."
+      },
+      {
+       "id": "hsk2p1-2-4",
+       "kind": "judge",
+       "statement_zh": "我不是坐出租车来的。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Phủ định: 不是……的."
+      },
+      {
+       "id": "hsk2p1-2-5",
+       "kind": "judge",
+       "statement_zh": "我不坐出租车来的。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我不是坐出租车来的。"
+      },
+      {
+       "id": "hsk2p1-2-6",
+       "kind": "fill",
+       "sentence": "你是怎么来___？",
+       "bank": [
+        "的",
+        "了",
+        "吗",
+        "吧"
+       ],
+       "answer": "的",
+       "explain_vi": "是……的."
+      },
+      {
+       "id": "hsk2p1-2-7",
+       "kind": "fill",
+       "sentence": "我___坐飞机来的。",
+       "bank": [
+        "是",
+        "在",
+        "有",
+        "会"
+       ],
+       "answer": "是",
+       "explain_vi": "是……的."
+      },
+      {
+       "id": "hsk2p1-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "是",
+        "今天早上",
+        "到的"
+       ],
+       "answers": [
+        "我是今天早上到的"
+       ],
+       "vi": "Tôi đến vào sáng nay.",
+       "explain_vi": "是 + thời gian + động từ + 的."
+      },
+      {
+       "id": "hsk2p1-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "你们",
+        "是",
+        "来旅游",
+        "的吗"
+       ],
+       "answers": [
+        "你们是来旅游的吗"
+       ],
+       "vi": "Các bạn đến du lịch à?",
+       "explain_vi": "是……的."
+      },
+      {
+       "id": "hsk2p1-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你是什么时候到的",
+         "a": "我是今天早上到的"
+        },
+        {
+         "q": "你是怎么来的",
+         "a": "我是坐出租车来的"
+        },
+        {
+         "q": "你们是来做什么的",
+         "a": "我们是来旅游的"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "这几天 = mấy hôm nay. 有事就给我打电话 = có việc thì cứ gọi chị. Ở đây 就 nối hai vế: điều kiện → kết quả.",
+   "practice": [
+    {
+     "id": "hsk2r1-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "第二次",
+      "第三次",
+      "很多次",
+      "第一次"
+     ],
+     "answer": 3,
+     "prompt_zh": "家月和安妮是第几次来北京？",
+     "explain_vi": "我们都是第一次来。"
+    },
+    {
+     "id": "hsk2r1-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "学中文",
+      "旅游",
+      "看朋友",
+      "工作"
+     ],
+     "answer": 1,
+     "prompt_zh": "她们来北京做什么？",
+     "explain_vi": "不是，我们是来旅游的。"
+    },
+    {
+     "id": "hsk2r1-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不在北京",
+      "很忙",
+      "生病了",
+      "不忙"
+     ],
+     "answer": 3,
+     "prompt_zh": "一雪这几天怎么样？",
+     "explain_vi": "我这几天都不忙。"
+    },
+    {
+     "id": "hsk2r1-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "找王老师",
+      "给学校打电话",
+      "回家",
+      "找她"
+     ],
+     "answer": 3,
+     "prompt_zh": "一雪说，有事就怎么样？",
+     "explain_vi": "你们有事就找我。"
+    },
+    {
+     "id": "hsk2r1-2-5",
+     "kind": "judge",
+     "statement_zh": "家月和安妮都是第一次来北京。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我们都是第一次来。"
+    },
+    {
+     "id": "hsk2r1-2-6",
+     "kind": "judge",
+     "statement_zh": "她们是来学中文的。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "安妮说：不是，我们是来旅游的。"
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "context_vi": "Vẫn trên xe, Gia Nguyệt nhận được cuộc gọi của Thiên Trung.",
+   "scene": "📱",
+   "audio": "audio/hsk2/1-5.mp3",
+   "vocabAudio": "audio/hsk2/1-6.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Vì sao Trần Thiên Trung gọi điện cho Gia Nguyệt?",
+     "options": [
+      "找她帮忙",
+      "请她吃饭",
+      "让她接个朋友"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Gia Nguyệt đến Bắc Kinh lúc nào?",
+     "options": [
+      "昨天中午",
+      "昨天晚上",
+      "今天早上"
+     ],
+     "answer": 2
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "chentianzhong",
+     "zh": "喂，家月，你明天有时间吗？我想请你帮个忙。",
+     "vi": "Alô, Gia Nguyệt, mai cậu có rảnh không? Mình muốn nhờ cậu một việc.",
+     "t": 0.29
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "不好意思，天中，我已经到北京了。",
+     "vi": "Ngại quá, Thiên Trung, mình đến Bắc Kinh rồi.",
+     "t": 7.47
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "你是什么时候到的？",
+     "vi": "Cậu đến lúc nào thế?",
+     "t": 12.83
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。",
+     "vi": "Mình đến sáng nay. Cậu có việc thì nhờ Lý Văn nhé, cậu ấy vẫn ở trường đấy.",
+     "t": 15.98
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "好的，那我给他打个电话。",
+     "vi": "Được, vậy mình gọi điện cho cậu ấy.",
+     "t": 24.14
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "好，再见！",
+     "vi": "Ừ, tạm biệt!",
+     "t": 28.25
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "帮忙",
+     "pinyin": "bāngmáng",
+     "pos": "v.",
+     "vi": "giúp đỡ",
+     "example": {
+      "zh": "我想请你帮个忙。",
+      "vi": "Tôi muốn nhờ bạn giúp một chút."
+     },
+     "note_vi": "Từ ly hợp: có thể tách ra 帮个忙, 帮我一个忙."
+    },
+    {
+     "zh": "不好意思",
+     "pinyin": "bù hǎoyìsi",
+     "pos": "phrase",
+     "vi": "ngại quá, xin lỗi (nhẹ nhàng)",
+     "example": {
+      "zh": "不好意思，我明天没有时间。",
+      "vi": "Ngại quá, mai tôi không rảnh."
+     }
+    },
+    {
+     "zh": "已经",
+     "pinyin": "yǐjīng",
+     "pos": "adv.",
+     "vi": "đã",
+     "example": {
+      "zh": "我已经到北京了。",
+      "vi": "Tôi đã đến Bắc Kinh rồi."
+     }
+    },
+    {
+     "zh": "那",
+     "pinyin": "nà",
+     "pos": "conj.",
+     "vi": "vậy thì, thế thì",
+     "example": {
+      "zh": "那我给他打电话。",
+      "vi": "Vậy tôi gọi cho anh ấy."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h2-g1-3",
+     "title_zh": "兼语句",
+     "title_vi": "Câu kiêm ngữ với 请 / 让 / 叫",
+     "formula": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "请 / 让 / 叫",
+        "label": "Động từ 1",
+        "role": "V"
+       },
+       {
+        "zh": "你",
+        "label": "Tân ngữ = chủ ngữ của Đ2",
+        "role": "O"
+       },
+       {
+        "zh": "帮个忙",
+        "label": "Động từ 2",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Tân ngữ của động từ thứ nhất đồng thời là người làm hành động thứ hai, nên gọi là “kiêm ngữ”. 请 = mời, nhờ (lịch sự); 让 = để, bảo (trung tính); 叫 = bảo, gọi (khẩu ngữ, hơi ra lệnh). Cấu trúc giống tiếng Việt: “Tôi nhờ bạn giúp”, “Mẹ bảo con về nhà”.",
+     "examples": [
+      {
+       "zh": "我想请你帮个忙。",
+       "vi": "Tôi muốn nhờ bạn giúp một chút."
+      },
+      {
+       "zh": "王老师让我们说中文。",
+       "vi": "Cô Vương bảo chúng tôi nói tiếng Trung."
+      },
+      {
+       "zh": "妈妈叫孩子们回家。",
+       "vi": "Mẹ gọi bọn trẻ về nhà."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "老师让说我们中文。",
+       "right": "老师让我们说中文。",
+       "why_vi": "Người được bảo (我们) phải đứng ngay sau 让, rồi mới đến hành động."
+      },
+      {
+       "wrong": "她请吃饭我们。",
+       "right": "她请我们吃饭。",
+       "why_vi": "Đúng thứ tự: 请 + người + việc."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Chị ấy mời chúng tôi ăn vịt quay.”",
+       "options": [
+        "她请我们吃北京烤鸭。",
+        "她请吃我们北京烤鸭。",
+        "我们请她吃北京烤鸭。"
+       ],
+       "answer": 0
+      },
+      {
+       "prompt_vi": "Từ nào hợp với việc ra lệnh thân mật trong gia đình?",
+       "options": [
+        "请",
+        "叫",
+        "接"
+       ],
+       "answer": 1
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk2p1-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "对",
+        "给",
+        "在",
+        "让"
+       ],
+       "answer": 3,
+       "prompt_zh": "一飞___一雪来接她们。",
+       "explain_vi": "A 让 B làm gì."
+      },
+      {
+       "id": "hsk2p1-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "老师让说我们中文。",
+        "老师让我们说中文。",
+        "老师我们让说中文。"
+       ],
+       "answer": 1,
+       "explain_vi": "让 + người + động từ."
+      },
+      {
+       "id": "hsk2p1-3-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "孩子们",
+        "没有人",
+        "妈妈",
+        "妈妈和孩子们"
+       ],
+       "answer": 0,
+       "prompt_zh": "“妈妈叫孩子们回家。”谁回家？",
+       "explain_vi": "Người đứng sau 叫 là người làm việc."
+      },
+      {
+       "id": "hsk2p1-3-4",
+       "kind": "judge",
+       "statement_zh": "我想请你帮个忙。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "请 + người + động từ."
+      },
+      {
+       "id": "hsk2p1-3-5",
+       "kind": "judge",
+       "statement_zh": "她请吃饭我们。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 她请我们吃饭。"
+      },
+      {
+       "id": "hsk2p1-3-6",
+       "kind": "fill",
+       "sentence": "我想___你吃饭。",
+       "bank": [
+        "请",
+        "在",
+        "给",
+        "对"
+       ],
+       "answer": "请",
+       "explain_vi": "请 + người + động từ."
+      },
+      {
+       "id": "hsk2p1-3-7",
+       "kind": "fill",
+       "sentence": "妈妈___我早点儿回家。",
+       "bank": [
+        "让",
+        "给",
+        "在",
+        "对"
+       ],
+       "answer": "让",
+       "explain_vi": "让 + người + động từ."
+      },
+      {
+       "id": "hsk2p1-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "她",
         "请",
         "我们",
-        "她",
-        "吃饭",
-        "了"
-      ],
-      "answers": [
-        "她请我们吃饭了"
-      ],
-      "vi": "Chị ấy đã mời chúng tôi ăn cơm.",
-      "explain_vi": "Câu kiêm ngữ: Chủ ngữ + 请 + người + việc."
-    },
-    {
-      "id": "e6",
-      "kind": "reorder",
-      "tiles": [
-        "是",
-        "我",
-        "坐飞机",
-        "来",
-        "的"
-      ],
-      "answers": [
-        "我是坐飞机来的"
-      ],
-      "vi": "Tôi đến bằng máy bay.",
-      "explain_vi": "是 + cách thức + động từ + 的."
-    },
-    {
-      "id": "e7",
-      "kind": "listenPick",
-      "audioText": "我们是来旅游的。",
-      "options": [
+        "吃了北京烤鸭"
+       ],
+       "answers": [
+        "她请我们吃了北京烤鸭"
+       ],
+       "vi": "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh.",
+       "explain_vi": "请 + người + động từ."
+      },
+      {
+       "id": "hsk2p1-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "王老师",
+        "让",
+        "我们",
+        "说中文"
+       ],
+       "answers": [
+        "王老师让我们说中文"
+       ],
+       "vi": "Cô Vương bảo chúng tôi nói tiếng Trung.",
+       "explain_vi": "让 + người + động từ."
+      },
+      {
+       "id": "hsk2p1-3-10",
+       "kind": "matchQA",
+       "pairs": [
         {
-          "emoji": "🧳",
-          "label": "Đi du lịch"
+         "q": "我想请你",
+         "a": "帮个忙"
         },
         {
-          "emoji": "📚",
-          "label": "Đi học"
+         "q": "王老师让我们",
+         "a": "说中文"
         },
         {
-          "emoji": "💼",
-          "label": "Đi làm"
+         "q": "妈妈叫孩子们",
+         "a": "回家"
         }
-      ],
-      "answer": 0
-    },
-    {
-      "id": "e8",
-      "kind": "listenTF",
-      "audioText": "我是昨天晚上到北京的。",
-      "emoji": "✈️",
-      "statement_vi": "Người nói đến Bắc Kinh vào sáng nay.",
-      "answer": false,
-      "explain_vi": "昨天晚上 = tối hôm qua."
-    },
-    {
-      "id": "e9",
-      "kind": "pictureComplete",
-      "emoji": "🦆🍽️",
-      "sentence": "她请我们吃了___。",
-      "options": [
-        "北京烤鸭",
-        "苹果",
-        "米饭"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "e10",
-      "kind": "matchQA",
-      "pairs": [
-        {
-          "q": "你们是第一次来北京吗？",
-          "a": "不是，我们是第二次来。"
-        },
-        {
-          "q": "你是怎么来的？",
-          "a": "我是坐出租车来的。"
-        },
-        {
-          "q": "你能帮我个忙吗？",
-          "a": "好啊，什么事？"
-        }
-      ]
-    }
-  ],
-  "activity": {
-    "title_vi": "Đóng vai: Đón bạn ở ga tàu",
-    "steps_vi": [
-      "Làm việc theo cặp: một người vừa xuống tàu, một người ra đón.",
-      "Người đón hỏi: đến lần thứ mấy, đến khi nào, đến để làm gì, giờ muốn đi đâu.",
-      "Người mới đến trả lời bằng câu “是……的”.",
-      "Cố gắng dùng 请 / 让 / 叫 và 吧 ít nhất một lần."
-    ],
-    "patterns": [
-      {
-        "zh": "你是第一次来北京吗？",
-        "vi": "Bạn đến Bắc Kinh lần đầu à?"
-      },
-      {
-        "zh": "你是什么时候到的？",
-        "vi": "Bạn đến lúc nào?"
-      },
-      {
-        "zh": "我是来旅游的。",
-        "vi": "Tôi đến để du lịch."
-      },
-      {
-        "zh": "你有事就给我打电话吧。",
-        "vi": "Có việc thì gọi cho tôi nhé."
+       ],
+       "explain_vi": "Ghép theo nghĩa."
       }
-    ]
-  },
-  "culture": {
-    "title_vi": "Ăn vịt quay Bắc Kinh cho đúng điệu",
-    "body_vi": [
-      "Vịt quay Bắc Kinh (北京烤鸭) nổi tiếng với lớp da giòn bóng màu hổ phách. Đầu bếp thường lạng vịt ngay tại bàn thành hàng trăm miếng mỏng, miếng nào cũng có cả da lẫn thịt.",
-      "Cách ăn phổ biến nhất: lấy một miếng bánh tráng mỏng (荷叶饼), chấm thịt vịt vào tương ngọt (甜面酱), thêm hành lá và dưa chuột thái sợi, rồi cuộn lại ăn bằng tay.",
-      "Miếng da giòn đầu tiên thường được chấm với chút đường – hãy thử nếu có dịp!",
-      "Phần xương vịt còn lại có thể được nấu thành canh để kết thúc bữa ăn."
-    ],
-    "table": {
-      "head": [
-        "Món / Đồ chấm",
-        "Chữ Hán",
-        "Pinyin"
-      ],
-      "rows": [
-        [
-          "Vịt quay Bắc Kinh",
-          "北京烤鸭",
-          "Běijīng Kǎoyā"
-        ],
-        [
-          "Bánh tráng mỏng",
-          "荷叶饼",
-          "héyèbǐng"
-        ],
-        [
-          "Tương ngọt",
-          "甜面酱",
-          "tiánmiànjiàng"
-        ],
-        [
-          "Hành lá",
-          "葱",
-          "cōng"
-        ],
-        [
-          "Dưa chuột",
-          "黄瓜",
-          "huánggua"
-        ]
-      ]
+     ]
     }
+   ],
+   "pangdaTip": "不好意思 nhẹ nhàng hơn 对不起. Dùng khi từ chối, làm phiền hay hơi ngại, còn 对不起 dùng khi thực sự có lỗi.",
+   "practice": [
+    {
+     "id": "hsk2r1-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮",
+      "天中",
+      "一雪",
+      "李文"
+     ],
+     "answer": 1,
+     "prompt_zh": "谁给家月打电话？",
+     "explain_vi": "喂，家月……——不好意思，天中……"
+    },
+    {
+     "id": "hsk2r1-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "吃饭",
+      "帮个忙",
+      "看电影",
+      "去旅游"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中想让家月做什么？",
+     "explain_vi": "我想请你帮个忙。"
+    },
+    {
+     "id": "hsk2r1-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "今天早上",
+      "昨天早上",
+      "今天下午",
+      "昨天晚上"
+     ],
+     "answer": 0,
+     "prompt_zh": "家月是什么时候到北京的？",
+     "explain_vi": "我是今天早上到的。"
+    },
+    {
+     "id": "hsk2r1-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮",
+      "李文",
+      "王老师",
+      "一雪"
+     ],
+     "answer": 1,
+     "prompt_zh": "家月让天中找谁帮忙？",
+     "explain_vi": "你有事可以叫李文帮忙。"
+    },
+    {
+     "id": "hsk2r1-3-5",
+     "kind": "judge",
+     "statement_zh": "李文还在学校。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "他还在学校呢。"
+    },
+    {
+     "id": "hsk2r1-3-6",
+     "kind": "judge",
+     "statement_zh": "家月明天有时间帮天中。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "家月已经到北京了，不能帮他。"
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "passage": true,
+   "context_vi": "Ở khách sạn, Gia Nguyệt nhắn tin cho cô Vương Nhất Phi.",
+   "scene": "💬",
+   "audio": "audio/hsk2/1-7.mp3",
+   "vocabAudio": "audio/hsk2/1-8.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Chị gái cô Vương mời Gia Nguyệt ăn gì?",
+     "options": [
+      "面包",
+      "饺子",
+      "北京烤鸭"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Vì sao Gia Nguyệt có lúc không hiểu ý chị gái cô Vương?",
+     "options": [
+      "她不会中文",
+      "她的中文不太好",
+      "没有王老师帮忙"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "王老师，我们已经到北京了，是您姐姐来接的我们。",
+     "vi": "Cô Vương ơi, bọn em đã đến Bắc Kinh rồi, chị gái cô ra đón bọn em.",
+     "t": 0.38
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "她请我们吃了北京烤鸭，还给我们介绍了很多东西。",
+     "vi": "Chị ấy mời bọn em ăn vịt quay Bắc Kinh, còn giới thiệu cho bọn em rất nhiều thứ.",
+     "t": 6.6
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我们的中文不太好，有时不太懂她的意思。",
+     "vi": "Tiếng Trung của bọn em chưa tốt lắm, có lúc không hiểu lắm ý chị ấy.",
+     "t": 12.41
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "介绍",
+     "pinyin": "jièshào",
+     "pos": "v.",
+     "vi": "giới thiệu",
+     "example": {
+      "zh": "我给你介绍一下，这是李文。",
+      "vi": "Để tôi giới thiệu, đây là Lý Văn."
+     }
+    },
+    {
+     "zh": "有时",
+     "pinyin": "yǒushí",
+     "pos": "adv.",
+     "vi": "đôi khi, có lúc",
+     "example": {
+      "zh": "我有时在家吃饭。",
+      "vi": "Thỉnh thoảng tôi ăn cơm ở nhà."
+     }
+    },
+    {
+     "zh": "懂",
+     "pinyin": "dǒng",
+     "pos": "v.",
+     "vi": "hiểu",
+     "example": {
+      "zh": "你懂我的意思吗？",
+      "vi": "Bạn hiểu ý tôi không?"
+     }
+    },
+    {
+     "zh": "意思",
+     "pinyin": "yìsi",
+     "pos": "n.",
+     "vi": "ý nghĩa, ý",
+     "example": {
+      "zh": "这是什么意思？",
+      "vi": "Cái này nghĩa là gì?"
+     }
+    },
+    {
+     "zh": "北京烤鸭",
+     "pinyin": "Běijīng Kǎoyā",
+     "pos": "proper",
+     "vi": "vịt quay Bắc Kinh",
+     "proper": true,
+     "example": {
+      "zh": "她请我们吃了北京烤鸭。",
+      "vi": "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh."
+     }
+    }
+   ],
+   "pangdaTip": "Câu 是您姐姐来接的我们 dùng “是……的” để nhấn mạnh AI ra đón. Tân ngữ 我们 có thể đứng sau 的 trong khẩu ngữ.",
+   "practice": [
+    {
+     "id": "hsk2r1-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "天中",
+      "一雪",
+      "李文",
+      "王老师"
+     ],
+     "answer": 3,
+     "prompt_zh": "这些话是家月写给谁的？",
+     "explain_vi": "王老师，我们已经到北京了。"
+    },
+    {
+     "id": "hsk2r1-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师的姐姐",
+      "王老师",
+      "天中",
+      "李文"
+     ],
+     "answer": 0,
+     "prompt_zh": "谁来接她们？",
+     "explain_vi": "是您姐姐来接的我们。"
+    },
+    {
+     "id": "hsk2r1-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "鱼",
+      "面条",
+      "北京烤鸭",
+      "米饭"
+     ],
+     "answer": 2,
+     "prompt_zh": "一雪请她们吃了什么？",
+     "explain_vi": "她请我们吃了北京烤鸭。"
+    },
+    {
+     "id": "hsk2r1-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "她们太累了",
+      "一雪说得太快",
+      "一雪不说中文",
+      "她们的中文不太好"
+     ],
+     "answer": 3,
+     "prompt_zh": "她们有时为什么不太懂一雪的意思？",
+     "explain_vi": "我们的中文不太好，有时不太懂她的意思。"
+    },
+    {
+     "id": "hsk2r1-4-5",
+     "kind": "judge",
+     "statement_zh": "一雪给她们介绍了很多东西。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "还给我们介绍了很多东西。"
+    },
+    {
+     "id": "hsk2r1-4-6",
+     "kind": "judge",
+     "statement_zh": "家月的中文很好，都能听懂。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "我们的中文不太好。"
+    }
+   ]
   }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "kind": "fill",
+   "sentence": "我___到学校了，你在哪儿？",
+   "bank": [
+    "已经",
+    "有时",
+    "介绍"
+   ],
+   "answer": "已经",
+   "explain_vi": "已经……了 = đã … rồi."
+  },
+  {
+   "id": "e2",
+   "kind": "fill",
+   "sentence": "这个字是什么___？",
+   "bank": [
+    "意思",
+    "帮忙",
+    "旅游"
+   ],
+   "answer": "意思"
+  },
+  {
+   "id": "e3",
+   "kind": "fill",
+   "sentence": "我来___一下，这是我朋友李文。",
+   "bank": [
+    "介绍",
+    "接",
+    "懂"
+   ],
+   "answer": "介绍"
+  },
+  {
+   "id": "e4",
+   "kind": "fill",
+   "sentence": "我___在家吃饭，有时去饭店吃。",
+   "bank": [
+    "有时",
+    "已经",
+    "就"
+   ],
+   "answer": "有时",
+   "explain_vi": "有时……有时…… = lúc thì…, lúc thì…."
+  },
+  {
+   "id": "e5",
+   "kind": "reorder",
+   "tiles": [
+    "请",
+    "我们",
+    "她",
+    "吃饭",
+    "了"
+   ],
+   "answers": [
+    "她请我们吃饭了"
+   ],
+   "vi": "Chị ấy đã mời chúng tôi ăn cơm.",
+   "explain_vi": "Câu kiêm ngữ: Chủ ngữ + 请 + người + việc."
+  },
+  {
+   "id": "e6",
+   "kind": "reorder",
+   "tiles": [
+    "是",
+    "我",
+    "坐飞机",
+    "来",
+    "的"
+   ],
+   "answers": [
+    "我是坐飞机来的"
+   ],
+   "vi": "Tôi đến bằng máy bay.",
+   "explain_vi": "是 + cách thức + động từ + 的."
+  },
+  {
+   "id": "e7",
+   "kind": "listenPick",
+   "audioText": "我们是来旅游的。",
+   "options": [
+    {
+     "emoji": "🧳",
+     "label": "Đi du lịch"
+    },
+    {
+     "emoji": "📚",
+     "label": "Đi học"
+    },
+    {
+     "emoji": "💼",
+     "label": "Đi làm"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e8",
+   "kind": "listenTF",
+   "audioText": "我是昨天晚上到北京的。",
+   "emoji": "✈️",
+   "statement_vi": "Người nói đến Bắc Kinh vào sáng nay.",
+   "answer": false,
+   "explain_vi": "昨天晚上 = tối hôm qua."
+  },
+  {
+   "id": "e9",
+   "kind": "pictureComplete",
+   "emoji": "🦆🍽️",
+   "sentence": "她请我们吃了___。",
+   "options": [
+    "北京烤鸭",
+    "苹果",
+    "米饭"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e10",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你们是第一次来北京吗？",
+     "a": "不是，我们是第二次来。"
+    },
+    {
+     "q": "你是怎么来的？",
+     "a": "我是坐出租车来的。"
+    },
+    {
+     "q": "你能帮我个忙吗？",
+     "a": "好啊，什么事？"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Đóng vai: Đón bạn ở ga tàu",
+  "steps_vi": [
+   "Làm việc theo cặp: một người vừa xuống tàu, một người ra đón.",
+   "Người đón hỏi: đến lần thứ mấy, đến khi nào, đến để làm gì, giờ muốn đi đâu.",
+   "Người mới đến trả lời bằng câu “是……的”.",
+   "Cố gắng dùng 请 / 让 / 叫 và 吧 ít nhất một lần."
+  ],
+  "patterns": [
+   {
+    "zh": "你是第一次来北京吗？",
+    "vi": "Bạn đến Bắc Kinh lần đầu à?"
+   },
+   {
+    "zh": "你是什么时候到的？",
+    "vi": "Bạn đến lúc nào?"
+   },
+   {
+    "zh": "我是来旅游的。",
+    "vi": "Tôi đến để du lịch."
+   },
+   {
+    "zh": "你有事就给我打电话吧。",
+    "vi": "Có việc thì gọi cho tôi nhé."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Ăn vịt quay Bắc Kinh cho đúng điệu",
+  "body_vi": [
+   "Vịt quay Bắc Kinh (北京烤鸭) nổi tiếng với lớp da giòn bóng màu hổ phách. Đầu bếp thường lạng vịt ngay tại bàn thành hàng trăm miếng mỏng, miếng nào cũng có cả da lẫn thịt.",
+   "Cách ăn phổ biến nhất: lấy một miếng bánh tráng mỏng (荷叶饼), chấm thịt vịt vào tương ngọt (甜面酱), thêm hành lá và dưa chuột thái sợi, rồi cuộn lại ăn bằng tay.",
+   "Miếng da giòn đầu tiên thường được chấm với chút đường – hãy thử nếu có dịp!",
+   "Phần xương vịt còn lại có thể được nấu thành canh để kết thúc bữa ăn."
+  ],
+  "table": {
+   "head": [
+    "Món / Đồ chấm",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Vịt quay Bắc Kinh",
+     "北京烤鸭",
+     "Běijīng Kǎoyā"
+    ],
+    [
+     "Bánh tráng mỏng",
+     "荷叶饼",
+     "héyèbǐng"
+    ],
+    [
+     "Tương ngọt",
+     "甜面酱",
+     "tiánmiànjiàng"
+    ],
+    [
+     "Hành lá",
+     "葱",
+     "cōng"
+    ],
+    [
+     "Dưa chuột",
+     "黄瓜",
+     "huánggua"
+    ]
+   ]
+  }
+ }
 }
