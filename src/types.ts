@@ -76,6 +76,7 @@ export interface GrammarPoint {
   examples: { zh: string; vi: string }[];
   mistakes?: { wrong: string; right: string; why_vi: string }[];
   quiz?: MiniQuiz[];
+  practice?: ExerciseItem[]; // luyện ngữ pháp nhiều dạng (≥10 câu)
 }
 
 export interface TextSection {
@@ -92,6 +93,7 @@ export interface TextSection {
   pangdaTip?: string;
   passage?: boolean; // bài đọc dạng đoạn văn (không phải hội thoại)
   listenQuiz?: MiniQuiz[]; // nghe hai lần rồi chọn đáp án (trước khi đọc)
+  practice?: ExerciseItem[]; // đọc hiểu / nghe hiểu sau bài khoá (5–10 câu)
 }
 
 export type ExerciseItem =
@@ -101,7 +103,8 @@ export type ExerciseItem =
   | { id: string; kind: 'listenTF'; audioText: string; emoji: string; statement_vi: string; answer: boolean; explain_vi?: string }
   | { id: string; kind: 'pictureComplete'; emoji: string; sentence: string; options: string[]; answer: number; explain_vi?: string }
   | { id: string; kind: 'matchQA'; pairs: { q: string; a: string }[]; explain_vi?: string }
-  | { id: string; kind: 'choice'; prompt_vi: string; prompt_zh?: string; options: string[]; answer: number; explain_vi?: string };
+  | { id: string; kind: 'choice'; prompt_vi: string; prompt_zh?: string; options: string[]; answer: number; explain_vi?: string }
+  | { id: string; kind: 'judge'; statement_zh: string; statement_vi?: string; answer: boolean; explain_vi?: string };
 
 export interface PinyinIntro {
   initials: string[][];
