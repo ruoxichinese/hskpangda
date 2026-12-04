@@ -1,4 +1,5 @@
 import { daysBetween } from './util';
+import { mergeRoom } from '../room/bamboo';
 import type { ExamProg, GlobalProg, HwProg, LessonProg, LevelProg, ReviewProg } from '../store/ProgressStore';
 
 /** Ảnh chụp tiến độ để đồng bộ (không gồm cài đặt giao diện – mỗi máy giữ riêng) */
@@ -100,6 +101,7 @@ export function mergeGlobal(a: GlobalProg, b: GlobalProg): GlobalProg {
     streak,
     lastLevel: newer.lastLevel,
     lastVisit: later(a.lastVisit, b.lastVisit),
+    ...(a.room || b.room ? { room: mergeRoom(a.room, b.room) } : {}),
   };
 }
 
