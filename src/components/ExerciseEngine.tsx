@@ -17,6 +17,7 @@ const KIND_LABEL: Record<ExerciseItem['kind'], string> = {
   pictureComplete: 'Nhìn tranh hoàn thành câu',
   matchQA: 'Nối câu hỏi – câu trả lời',
   choice: 'Chọn đáp án đúng',
+  judge: 'Đúng hay sai?',
 };
 
 interface ItemState { done: boolean; firstTry: boolean | null; wrong: number }
@@ -29,6 +30,7 @@ function correctAnswer(item: ExerciseItem): string {
     case 'listenTF': return item.answer ? 'Đúng' : 'Sai';
     case 'pictureComplete': return item.options[item.answer];
     case 'choice': return item.options[item.answer];
+    case 'judge': return item.answer ? 'Đúng' : 'Sai';
     case 'matchQA': return item.pairs.map((p) => `${p.q} → ${p.a}`).join(' · ');
   }
 }
@@ -174,6 +176,15 @@ function ExerciseCard({ item, n, levelId, upTo, onResult }: {
         </>
       );
       break;
+    case 'judge':
+      body = (
+        <>
+          {item.statement_vi && <p className="mb-2 font-semibold">{item.statement_vi}</p>}
+          <p className="mb-3"><ZhText text={item.statement_zh} levelId={levelId} pinyin={pinyin} upTo={upTo} size="lg" /></p>
+          {choice(['✓ Đúng', '✗ Sai'], item.answer ? 0 : 1, 'grid-cols-2')}
+        </>
+      );
+      break;
     case 'matchQA':
       body = (
         <MatchBoard
@@ -205,7 +216,7 @@ function ExerciseCard({ item, n, levelId, upTo, onResult }: {
           <span className="mr-2 inline-flex h-7 w-7 items-center justify-center rounded-full bg-primary/20 text-sm">{n}</span>
           {KIND_LABEL[item.kind]}
         </h3>
-        {canHint && item.kind !== 'matchQA' && (
+        {canHint && item.kind !== 'matchQA' && item.kind !== 'judge' && (
           <button className="chip" onClick={hint}>💡 Gợi ý ({difficulty.hintsPerQuestion - hintsUsed})</button>
         )}
       </header>
@@ -231,7 +242,7 @@ function ExerciseCard({ item, n, levelId, upTo, onResult }: {
  * Luyện tập tổng hợp trên lớp: phản hồi đúng/sai ngay, có giải thích, gợi ý theo cấp.
  * onComplete(score%) khi mọi câu đã được làm đúng (điểm tính theo lần thử đầu).
  */
-export function ExerciseEngine({ items, levelId, upTo, onComplete }: { items: ExerciseItem[]; levelId: string; upTo: number; onComplete?: (score: number) => void }) {
+export function ExerciseEngine({ items, levelId, upTo, onComplete, compact }: { items: ExerciseItem[]; levelId: string; upTo: number; onComplete?: (score: number) => void; compact?: boolean }) {
   const [st, setSt] = useState<Record<string, ItemState>>({});
   const reported = useRef(false);
   const doneCount = Object.values(st).filter((s) => s.done).length;
@@ -246,7 +257,7 @@ export function ExerciseEngine({ items, levelId, upTo, onComplete }: { items: Ex
 
   return (
     <div className="space-y-4">
-      <div className="sticky top-[7.5rem] z-10 rounded-full bg-bg/90 py-1 backdrop-blur" aria-live="polite">
+      <div className={cls(!compact && 'sticky top-[7.5rem] z-10', 'rounded-full bg-bg/90 py-1 backdrop-blur')} aria-live="polite">
         <p className="text-center text-sm font-semibold">Đã xong {doneCount}/{items.length} câu · Đúng ngay lần đầu: {firstRight}</p>
       </div>
       {items.map((it, i) => (
@@ -270,7 +281,7 @@ export function ExerciseEngine({ items, levelId, upTo, onComplete }: { items: Ex
           <PandaMascot mood={firstRight / items.length >= 0.8 ? 'celebrate' : 'cheer'} size={80} />
           <div>
             <p className="text-xl font-extrabold">Hoàn thành luyện tập: {Math.round((firstRight / items.length) * 100)}%</p>
-            <p className="text-muted">{firstRight / items.length >= 0.8 ? 'Xuất sắc! Bài học được thêm 1 sao ⭐' : 'Đạt từ 80% sẽ được thêm 1 sao. Tải lại phần này để luyện lại nhé.'}</p>
+            <p className="text-muted">{compact ? (firstRight / items.length >= 0.8 ? 'Xuất sắc! Em đã nắm chắc phần này.' : 'Xem lại phần trên rồi tải lại trang để luyện thêm nhé.') : firstRight / items.length >= 0.8 ? 'Xuất sắc! Bài học được thêm 1 sao ⭐' : 'Đạt từ 80% sẽ được thêm 1 sao. Tải lại phần này để luyện lại nhé.'}</p>
           </div>
         </div>
       )}

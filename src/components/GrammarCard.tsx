@@ -1,3 +1,4 @@
+import { ExerciseEngine } from './ExerciseEngine';
 import { useState } from 'react';
 import { useLevelPrefs } from '../store/ProgressStore';
 import type { GrammarPoint, MiniQuiz } from '../types';
@@ -105,6 +106,13 @@ export function GrammarCard({ g, levelId, lessonId, defaultOpen = true }: { g: G
           <div className="space-y-2">
             {g.quiz.map((q, i) => <QuickCheck key={i} q={q} levelId={levelId} upTo={lessonId} n={i + 1} />)}
           </div>
+        )}
+
+        {g.practice && g.practice.length > 0 && (
+          <details className="rounded-2xl border-2 border-dashed border-primary/40 p-3">
+            <summary className="cursor-pointer list-none font-bold">✍️ Luyện ngữ pháp này ({g.practice.length} câu) ▸</summary>
+            <div className="mt-3"><ExerciseEngine key={g.id} items={g.practice} levelId={levelId} upTo={lessonId} compact /></div>
+          </details>
         )}
       </div>
     </details>
