@@ -1,0 +1,2074 @@
+{
+ "id": 6,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "我陪你去看病",
+  "pinyin": "Wǒ péi nǐ qù kànbìng",
+  "vi": "Mình đi khám bệnh cùng bạn"
+ },
+ "grammarTopics_vi": [
+  "Tính từ 厉害: (mức độ) ghê, lắm",
+  "Cấu trúc (没)有什么(好)X的",
+  "Phó từ tần suất 偶尔: thỉnh thoảng",
+  "Câu mục đích ……，好……"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về tình trạng sức khoẻ và cách điều trị",
+   "doneWhen": [
+    "text-1",
+    "text-3"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết về quá trình đi khám bệnh",
+   "doneWhen": [
+    "text-2",
+    "text-3"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu các bước cơ bản khi đi khám bệnh ở Trung Quốc",
+   "doneWhen": [
+    "text-4"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "💦",
+   "word": "汗",
+   "pinyin": "hàn",
+   "vi": "mồ hôi"
+  },
+  {
+   "emoji": "⏰",
+   "word": "醒",
+   "pinyin": "xǐng",
+   "vi": "tỉnh dậy"
+  },
+  {
+   "emoji": "👩‍⚕️",
+   "word": "护士",
+   "pinyin": "hùshi",
+   "vi": "y tá"
+  },
+  {
+   "emoji": "💉",
+   "word": "打针",
+   "pinyin": "dǎzhēn",
+   "vi": "tiêm"
+  },
+  {
+   "emoji": "🤧",
+   "word": "咳嗽",
+   "pinyin": "késou",
+   "vi": "ho"
+  },
+  {
+   "emoji": "🏥",
+   "word": "大厅",
+   "pinyin": "dàtīng",
+   "vi": "đại sảnh"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở nhà, Bạch Gia Nguyệt nằm trên giường gọi điện cho Lý Văn.",
+   "scene": "🤒",
+   "audio": "audio/hsk4/6-1.mp3",
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "喂，李文，我身体不舒服。",
+     "vi": "Alô, Lý Văn, mình thấy trong người không khoẻ.",
+     "t": 0
+    },
+    {
+     "speaker": "liwen",
+     "zh": "你怎么了？听你的声音，好像感冒了。",
+     "vi": "Cậu sao thế? Nghe giọng cậu hình như bị cảm rồi.",
+     "t": 5.02
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "对，我还发烧，一直咳嗽，咳得很厉害。",
+     "vi": "Ừ, mình còn sốt, ho suốt, ho dữ lắm.",
+     "t": 9.68
+    },
+    {
+     "speaker": "liwen",
+     "zh": "那挺严重的，最好赶快去医院检查一下。",
+     "vi": "Thế thì khá nặng đấy, tốt nhất là mau đi bệnh viện khám đi.",
+     "t": 13.45
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我也这么想，不过我来中国后还没去过医院，不知道怎么在中国的医院看病。",
+     "vi": "Mình cũng nghĩ vậy, có điều từ khi sang Trung Quốc mình chưa đi bệnh viện lần nào, không biết khám bệnh ở bệnh viện Trung Quốc thế nào.",
+     "t": 19.4
+    },
+    {
+     "speaker": "liwen",
+     "zh": "没关系，我陪你一起去，还能帮你翻译。你在家等一下，我现在就去接你。",
+     "vi": "Không sao, mình đi cùng cậu, còn phiên dịch giúp cậu được. Cậu ở nhà đợi chút, mình qua đón cậu ngay.",
+     "t": 31.83
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "太好了！有你陪着，我就放心多了。",
+     "vi": "Tốt quá! Có cậu đi cùng mình yên tâm hơn nhiều.",
+     "t": 40.65
+    }
+   ],
+   "vocabAudio": "audio/hsk4/6-2.mp3",
+   "vocab": [
+    {
+     "zh": "咳嗽",
+     "pinyin": "késou",
+     "pos": "v.",
+     "vi": "ho",
+     "example": {
+      "zh": "他感冒了，一直咳嗽。",
+      "vi": "Anh ấy bị cảm, ho suốt."
+     }
+    },
+    {
+     "zh": "咳",
+     "pinyin": "ké",
+     "pos": "v.",
+     "vi": "ho",
+     "example": {
+      "zh": "他咳了一个晚上。",
+      "vi": "Anh ấy ho cả đêm."
+     }
+    },
+    {
+     "zh": "厉害",
+     "pinyin": "lìhai",
+     "pos": "adj.",
+     "vi": "dữ dội, ghê gớm; giỏi",
+     "example": {
+      "zh": "她的中文真厉害！",
+      "vi": "Tiếng Trung của cô ấy giỏi thật!"
+     }
+    },
+    {
+     "zh": "严重",
+     "pinyin": "yánzhòng",
+     "pos": "adj.",
+     "vi": "nghiêm trọng, nặng",
+     "example": {
+      "zh": "这个问题很严重。",
+      "vi": "Vấn đề này rất nghiêm trọng."
+     }
+    },
+    {
+     "zh": "赶快",
+     "pinyin": "gǎnkuài",
+     "pos": "adv.",
+     "vi": "mau, nhanh chóng",
+     "example": {
+      "zh": "要下雨了，赶快回家吧。",
+      "vi": "Sắp mưa rồi, mau về nhà đi."
+     }
+    },
+    {
+     "zh": "陪",
+     "pinyin": "péi",
+     "pos": "v.",
+     "vi": "đi cùng, ở bên",
+     "example": {
+      "zh": "周末我陪妈妈去买东西。",
+      "vi": "Cuối tuần tôi đi mua đồ cùng mẹ."
+     }
+    },
+    {
+     "zh": "翻译",
+     "pinyin": "fānyì",
+     "pos": "v./n.",
+     "vi": "phiên dịch; phiên dịch viên",
+     "example": {
+      "zh": "你能帮我翻译一下吗？",
+      "vi": "Bạn dịch giúp tôi một chút được không?"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g6-1",
+     "title_zh": "形容词“厉害”",
+     "title_vi": "V / Adj + 得 + 厉害: … dữ lắm, … ghê",
+     "formula": [
+      [
+       {
+        "zh": "咳",
+        "label": "Động từ"
+       },
+       {
+        "zh": "tính từ",
+        "label": "V"
+       },
+       {
+        "zh": "得",
+        "label": "Trợ từ",
+        "role": "PART"
+       },
+       {
+        "zh": "很",
+        "label": "(phó từ)",
+        "role": "ADV"
+       },
+       {
+        "zh": "厉害",
+        "label": "dữ, ghê",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "厉害 đặt sau động từ hoặc tính từ (qua 得) để chỉ mức độ rất cao, thường là điều không mong muốn: 疼得厉害, 咳得厉害. Cấu trúc: động từ + 得 + (phó từ) + 厉害, hoặc tính từ + 得 + 厉害.",
+     "examples": [
+      {
+       "zh": "我还发烧，一直咳嗽，咳得很厉害。",
+       "vi": "Mình còn sốt, ho suốt, ho dữ lắm."
+      },
+      {
+       "zh": "我昨天跑步跑多了，今天腿疼得厉害。",
+       "vi": "Hôm qua tôi chạy nhiều quá, hôm nay chân đau ghê lắm."
+      },
+      {
+       "zh": "这道菜辣得厉害，我吃了一口就不敢再吃了。",
+       "vi": "Món này cay dữ dội, tôi ăn một miếng là không dám ăn nữa."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我很厉害头疼。",
+       "right": "我头疼得厉害。",
+       "why_vi": "厉害 đứng SAU động từ / tính từ, nối bằng 得."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Hôm nay đau đầu dữ lắm.”",
+       "options": [
+        "今天头疼得厉害。",
+        "今天厉害头疼。",
+        "今天头厉害得疼。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p6-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "厉害",
+        "难",
+        "多",
+        "严重地"
+       ],
+       "answer": 0,
+       "prompt_zh": "我发烧了，还一直咳嗽，咳得很___。",
+       "explain_vi": "V + 得 + 厉害."
+      },
+      {
+       "id": "p6-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "了",
+        "的",
+        "地",
+        "得"
+       ],
+       "answer": 3,
+       "prompt_zh": "我昨天跑步跑多了，今天腿疼___厉害。"
+      },
+      {
+       "id": "p6-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "这道菜厉害辣。",
+        "这道菜辣得厉害。",
+        "这道菜辣厉害得。"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "p6-1-4",
+       "kind": "judge",
+       "statement_zh": "他感冒了，头疼得厉害。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p6-1-5",
+       "kind": "judge",
+       "statement_zh": "我很厉害头疼。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "厉害 đứng sau động từ/tính từ: 头疼得厉害."
+      },
+      {
+       "id": "p6-1-6",
+       "kind": "fill",
+       "sentence": "外面风刮得很___，你别出去了。",
+       "bank": [
+        "厉害",
+        "赶快",
+        "严重地",
+        "偶尔"
+       ],
+       "answer": "厉害"
+      },
+      {
+       "id": "p6-1-7",
+       "kind": "fill",
+       "sentence": "我今天咳___厉害，不想说话。",
+       "bank": [
+        "得",
+        "地",
+        "的",
+        "着"
+       ],
+       "answer": "得"
+      },
+      {
+       "id": "p6-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "得",
+        "厉害",
+        "肚子",
+        "疼",
+        "我"
+       ],
+       "answers": [
+        "我肚子疼得厉害"
+       ],
+       "vi": "Tôi đau bụng dữ lắm."
+      },
+      {
+       "id": "p6-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "他",
+        "得",
+        "厉害",
+        "很",
+        "紧张"
+       ],
+       "answers": [
+        "他紧张得很厉害"
+       ],
+       "vi": "Anh ấy căng thẳng dữ lắm."
+      },
+      {
+       "id": "p6-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我一直咳嗽",
+         "a": "咳得很厉害"
+        },
+        {
+         "q": "我跑步跑多了",
+         "a": "今天腿疼得厉害"
+        },
+        {
+         "q": "这道菜太辣了",
+         "a": "辣得厉害"
+        }
+       ],
+       "explain_vi": "V/Adj + 得 + 厉害."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Lý Văn bảo Bạch Gia Nguyệt làm gì?",
+     "prompt_zh": "李文让白家月做什么？",
+     "options": [
+      "在家休息",
+      "陪他去医院",
+      "去医院检查",
+      "给他当翻译"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Bạch Gia Nguyệt lo lắng điều gì?",
+     "prompt_zh": "白家月担心什么？",
+     "options": [
+      "不知道吃什么药",
+      "不知道怎么看病",
+      "不知道哪家医院好",
+      "身体越来越不舒服"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "Bệnh nhẹ ở Trung Quốc người ta hay nói 看病 (đi khám bệnh), 生病 (bị ốm), 感冒 (bị cảm), 发烧 (bị sốt).",
+   "practice": [
+    {
+     "id": "r6-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "肚子疼",
+      "感冒了，还发烧、咳嗽",
+      "眼睛不舒服",
+      "腿疼"
+     ],
+     "answer": 1,
+     "prompt_zh": "白家月怎么了？"
+    },
+    {
+     "id": "r6-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在家多休息",
+      "吃点儿药",
+      "多喝水",
+      "赶快去医院检查"
+     ],
+     "answer": 3,
+     "prompt_zh": "李文建议白家月做什么？"
+    },
+    {
+     "id": "r6-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没有钱",
+      "医院太远",
+      "不知道在中国的医院怎么看病",
+      "不想打针"
+     ],
+     "answer": 2,
+     "prompt_zh": "白家月为什么有点儿担心？"
+    },
+    {
+     "id": "r6-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "帮她请假",
+      "给她买药",
+      "陪她去医院，还帮她翻译",
+      "给她做饭"
+     ],
+     "answer": 2,
+     "prompt_zh": "李文要怎么帮白家月？"
+    },
+    {
+     "id": "r6-1-5",
+     "kind": "judge",
+     "statement_zh": "白家月来中国后已经去过好几次医院。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô nói 还没去过医院."
+    },
+    {
+     "id": "r6-1-6",
+     "kind": "judge",
+     "statement_zh": "有李文陪着，白家月放心多了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Ở sảnh bệnh viện, Lý Văn giúp Bạch Gia Nguyệt làm thủ tục khám bệnh.",
+   "scene": "🏥",
+   "audio": "audio/hsk4/6-3.mp3",
+   "lines": [
+    {
+     "speaker": "liwen",
+     "zh": "护士，您好，我的这位外国朋友生病了，第一次来这里看病，需要怎么做？",
+     "vi": "Chào chị y tá, người bạn nước ngoài của em bị ốm, lần đầu đến đây khám, cần làm thế nào ạ?",
+     "t": 0
+    },
+    {
+     "speaker": "hushi",
+     "zh": "请在这张表上写上病人的姓名、性别、国籍、年龄、电话号码和家庭地址。",
+     "vi": "Em điền vào tờ này họ tên, giới tính, quốc tịch, tuổi, số điện thoại và địa chỉ nhà của bệnh nhân nhé.",
+     "t": 9.49
+    },
+    {
+     "speaker": "liwen",
+     "zh": "我写好了，您看看，这样可以吗？",
+     "vi": "Em điền xong rồi, chị xem như này được chưa ạ?",
+     "t": 19.74
+    },
+    {
+     "speaker": "hushi",
+     "zh": "没问题，您拿着病人的护照去挂号吧。",
+     "vi": "Được rồi, em cầm hộ chiếu của bệnh nhân đi đăng ký khám nhé.",
+     "t": 24.48
+    },
+    {
+     "speaker": "liwen",
+     "zh": "家月，我去排队挂号，你先在大厅休息，别着急。",
+     "vi": "Gia Nguyệt, mình đi xếp hàng lấy số, cậu ngồi nghỉ ở sảnh trước, đừng sốt ruột.",
+     "t": 29.16
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "好的，真是太感谢你了！",
+     "vi": "Ừ, thật sự cảm ơn cậu nhiều lắm!",
+     "t": 35.35
+    },
+    {
+     "speaker": "liwen",
+     "zh": "你跟我有什么好客气的。",
+     "vi": "Cậu với mình thì có gì phải khách sáo.",
+     "t": 38.92
+    }
+   ],
+   "vocabAudio": "audio/hsk4/6-4.mp3",
+   "vocab": [
+    {
+     "zh": "护士",
+     "pinyin": "hùshi",
+     "pos": "n.",
+     "vi": "y tá",
+     "example": {
+      "zh": "护士让我们在这儿等一下。",
+      "vi": "Y tá bảo chúng tôi đợi ở đây một chút."
+     }
+    },
+    {
+     "zh": "表",
+     "pinyin": "biǎo",
+     "pos": "n.",
+     "vi": "bảng, tờ khai",
+     "example": {
+      "zh": "请先在这张表上写上名字。",
+      "vi": "Vui lòng viết tên vào tờ khai này trước."
+     }
+    },
+    {
+     "zh": "性别",
+     "pinyin": "xìngbié",
+     "pos": "n.",
+     "vi": "giới tính",
+     "example": {
+      "zh": "表上要写性别和年龄。",
+      "vi": "Trên tờ khai phải ghi giới tính và tuổi."
+     }
+    },
+    {
+     "zh": "国籍",
+     "pinyin": "guójí",
+     "pos": "n.",
+     "vi": "quốc tịch",
+     "example": {
+      "zh": "你的国籍是什么？",
+      "vi": "Quốc tịch của bạn là gì?"
+     }
+    },
+    {
+     "zh": "家庭",
+     "pinyin": "jiātíng",
+     "pos": "n.",
+     "vi": "gia đình",
+     "example": {
+      "zh": "他有一个幸福的家庭。",
+      "vi": "Anh ấy có một gia đình hạnh phúc."
+     }
+    },
+    {
+     "zh": "地址",
+     "pinyin": "dìzhǐ",
+     "pos": "n.",
+     "vi": "địa chỉ",
+     "example": {
+      "zh": "请把你的地址告诉我。",
+      "vi": "Hãy cho tôi biết địa chỉ của bạn."
+     }
+    },
+    {
+     "zh": "挂号",
+     "pinyin": "guàhào",
+     "pos": "v.",
+     "vi": "đăng ký khám, lấy số (ở bệnh viện)",
+     "example": {
+      "zh": "看病要先挂号。",
+      "vi": "Đi khám bệnh phải đăng ký trước."
+     }
+    },
+    {
+     "zh": "排队",
+     "pinyin": "páiduì",
+     "pos": "v.",
+     "vi": "xếp hàng",
+     "example": {
+      "zh": "买票的人都在排队。",
+      "vi": "Người mua vé đều đang xếp hàng."
+     }
+    },
+    {
+     "zh": "大厅",
+     "pinyin": "dàtīng",
+     "pos": "n.",
+     "vi": "đại sảnh, sảnh lớn",
+     "example": {
+      "zh": "我在大厅等你。",
+      "vi": "Tôi đợi bạn ở sảnh."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g6-2",
+     "title_zh": "固定格式“（没）有什么（好）X的”",
+     "title_vi": "(没)有什么(好)X的: có gì mà phải X / chẳng có gì X",
+     "formula": [
+      [
+       {
+        "zh": "你跟我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "有什么",
+        "label": "có gì",
+        "role": "V"
+       },
+       {
+        "zh": "好",
+        "label": "(đáng)",
+        "role": "ADV"
+       },
+       {
+        "zh": "客气",
+        "label": "X",
+        "role": "X"
+       },
+       {
+        "zh": "的",
+        "label": "Trợ từ",
+        "role": "PART"
+       }
+      ]
+     ],
+     "explain_vi": "Dùng để nói “không cần làm việc gì đó” hoặc “chẳng có cảm giác / tính chất gì đặc biệt”. 有什么好X的 là câu hỏi tu từ, nghĩa thật là “không cần X”; 没有什么X的 nói thẳng “không có gì X”.",
+     "examples": [
+      {
+       "zh": "你跟我有什么好客气的。",
+       "vi": "Cậu với mình thì có gì phải khách sáo."
+      },
+      {
+       "zh": "这种事在网上有很多，没有什么奇怪的。",
+       "vi": "Chuyện này trên mạng nhiều lắm, chẳng có gì lạ cả."
+      },
+      {
+       "zh": "我觉得这家商场里的东西都很一般，没有什么好买的。",
+       "vi": "Tôi thấy đồ trong trung tâm này rất bình thường, chẳng có gì đáng mua."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "有什么好客气。",
+       "right": "有什么好客气的。",
+       "why_vi": "Cuối câu cần có 的."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Bệnh nhẹ thôi, có gì phải lo đâu.”",
+       "options": [
+        "小感冒，有什么好担心的。",
+        "小感冒，有好什么担心的。",
+        "小感冒，担心有什么好。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p6-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "客气",
+        "感谢了",
+        "谢谢地",
+        "对不起了"
+       ],
+       "answer": 0,
+       "prompt_zh": "你跟我有什么好___的。"
+      },
+      {
+       "id": "p6-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不奇怪",
+        "奇怪了",
+        "奇怪",
+        "奇怪地"
+       ],
+       "answer": 2,
+       "prompt_zh": "这种事在网上有很多，没有什么___的。"
+      },
+      {
+       "id": "p6-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "看见",
+        "卖",
+        "买",
+        "买到"
+       ],
+       "answer": 2,
+       "prompt_zh": "这家商场的东西很一般，没有什么好___的。"
+      },
+      {
+       "id": "p6-2-4",
+       "kind": "judge",
+       "statement_zh": "小感冒，有什么好担心的。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p6-2-5",
+       "kind": "judge",
+       "statement_zh": "有什么好客气。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Cuối câu cần 的: 有什么好客气的."
+      },
+      {
+       "id": "p6-2-6",
+       "kind": "fill",
+       "sentence": "你都学过了，___什么好怕的？",
+       "bank": [
+        "有",
+        "没",
+        "是",
+        "在"
+       ],
+       "answer": "有"
+      },
+      {
+       "id": "p6-2-7",
+       "kind": "fill",
+       "sentence": "我的病不严重，没有什么好担心___。",
+       "bank": [
+        "的",
+        "了",
+        "吗",
+        "呢"
+       ],
+       "answer": "的"
+      },
+      {
+       "id": "p6-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "有什么",
+        "好",
+        "着急的",
+        "你"
+       ],
+       "answers": [
+        "你有什么好着急的"
+       ],
+       "vi": "Bạn có gì mà phải sốt ruột."
+      },
+      {
+       "id": "p6-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "没有什么",
+        "这个电影",
+        "好看的"
+       ],
+       "answers": [
+        "这个电影没有什么好看的"
+       ],
+       "vi": "Phim này chẳng có gì hay."
+      },
+      {
+       "id": "p6-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你跟我",
+         "a": "有什么好客气的"
+        },
+        {
+         "q": "这种事在网上有很多",
+         "a": "没有什么奇怪的"
+        },
+        {
+         "q": "这家商场的东西很一般",
+         "a": "没有什么好买的"
+        }
+       ],
+       "explain_vi": "(没)有什么(好)X的."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Y tá bảo Lý Văn làm gì?",
+     "prompt_zh": "护士让李文做什么？",
+     "options": [
+      "排队等医生",
+      "在大厅休息",
+      "把护照交给她",
+      "在表上写病人的信息"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt_vi": "Lý Văn đi làm gì?",
+     "prompt_zh": "李文要去做什么？",
+     "options": [
+      "挂号",
+      "买药",
+      "办护照",
+      "找医生"
+     ],
+     "answer": 0
+    }
+   ],
+   "pangdaTip": "挂号 nghĩa gốc là “ghi số”: ở bệnh viện phải 挂号 trước rồi mới vào phòng gặp bác sĩ. Bây giờ nhiều người 挂号 bằng app trên điện thoại.",
+   "practice": [
+    {
+     "id": "r6-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "医生的名字",
+      "病人的信息",
+      "药的名字",
+      "自己的名字"
+     ],
+     "answer": 1,
+     "prompt_zh": "护士让李文在表上写什么？"
+    },
+    {
+     "id": "r6-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "工作时间",
+      "性别",
+      "家庭地址",
+      "国籍"
+     ],
+     "answer": 0,
+     "prompt_zh": "下面哪个信息表上不用写？",
+     "explain_vi": "Tờ khai có 姓名、性别、国籍、年龄、电话号码、家庭地址."
+    },
+    {
+     "id": "r6-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "病人的护照",
+      "学生证",
+      "入学通知书",
+      "银行卡"
+     ],
+     "answer": 0,
+     "prompt_zh": "挂号要拿什么？"
+    },
+    {
+     "id": "r6-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "大厅",
+      "医生那里",
+      "门口",
+      "护士办公室"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文让白家月在哪儿休息？"
+    },
+    {
+     "id": "r6-2-5",
+     "kind": "judge",
+     "statement_zh": "白家月是第一次来这家医院看病。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r6-2-6",
+     "kind": "judge",
+     "statement_zh": "白家月自己去排队挂号。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Lý Văn đi xếp hàng."
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "title": "一次看病的经历",
+   "passage": true,
+   "context_vi": "Bài đọc: Một lần đi khám bệnh.",
+   "scene": "🌡️",
+   "audio": "audio/hsk4/6-5.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "下午白家月去看病了，她告诉医生，自己平时身体不错，偶尔才会生一次病。",
+     "vi": "Buổi chiều Bạch Gia Nguyệt đi khám, cô nói với bác sĩ là bình thường sức khoẻ mình khá tốt, thỉnh thoảng mới ốm một lần.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "这次她病得很厉害，头也一直疼，身上一点儿力气都没有。",
+     "vi": "Lần này cô ốm rất nặng, đầu cũng đau liên tục, người không còn chút sức lực nào.",
+     "t": 10.67
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "医生给她做了检查，检查结果出来后，发现她得了比较严重的流行性感冒。",
+     "vi": "Bác sĩ cho cô làm kiểm tra, có kết quả thì phát hiện cô bị cúm khá nặng.",
+     "t": 17.87
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "医生告诉她，现在需要把体温降下来，光吃药恐怕不够，打针会更有效。",
+     "vi": "Bác sĩ bảo cô bây giờ cần hạ nhiệt độ cơ thể xuống, chỉ uống thuốc e là không đủ, tiêm sẽ hiệu quả hơn.",
+     "t": 27.25
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "医生还让她回家以后按时吃药，多喝水，多休息。",
+     "vi": "Bác sĩ còn dặn cô về nhà uống thuốc đúng giờ, uống nhiều nước, nghỉ ngơi nhiều.",
+     "t": 36.21
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "晚上，白家月睡觉时出了一身汗。",
+     "vi": "Buổi tối, lúc ngủ Bạch Gia Nguyệt đổ mồ hôi khắp người.",
+     "t": 42.62
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "第二天醒来时，她感觉头不那么疼了，体温也低了一些，身体不那么难受了。",
+     "vi": "Sáng hôm sau tỉnh dậy, cô thấy đầu không đau như trước nữa, nhiệt độ cũng hạ bớt, người dễ chịu hơn.",
+     "t": 46.49
+    }
+   ],
+   "vocabAudio": "audio/hsk4/6-6.mp3",
+   "vocab": [
+    {
+     "zh": "偶尔",
+     "pinyin": "ǒu'ěr",
+     "pos": "adv./adj.",
+     "vi": "thỉnh thoảng",
+     "example": {
+      "zh": "我偶尔也去看电影。",
+      "vi": "Thỉnh thoảng tôi cũng đi xem phim."
+     }
+    },
+    {
+     "zh": "身",
+     "pinyin": "shēn",
+     "pos": "n./m.",
+     "vi": "thân thể, người; (lượng từ) bộ, cả người",
+     "example": {
+      "zh": "他穿了一身新衣服。",
+      "vi": "Anh ấy mặc một bộ quần áo mới."
+     }
+    },
+    {
+     "zh": "结果",
+     "pinyin": "jiéguǒ",
+     "pos": "n./conj.",
+     "vi": "kết quả; kết cục là",
+     "example": {
+      "zh": "考试结果明天出来。",
+      "vi": "Ngày mai có kết quả thi."
+     }
+    },
+    {
+     "zh": "性",
+     "pinyin": "xìng",
+     "pos": "suf.",
+     "vi": "tính, -tính (hậu tố)",
+     "example": {
+      "zh": "这是一种流行性感冒。",
+      "vi": "Đây là một loại cúm."
+     }
+    },
+    {
+     "zh": "体温",
+     "pinyin": "tǐwēn",
+     "pos": "n.",
+     "vi": "nhiệt độ cơ thể",
+     "example": {
+      "zh": "护士问了他的体温。",
+      "vi": "Y tá hỏi nhiệt độ cơ thể của anh ấy."
+     }
+    },
+    {
+     "zh": "降",
+     "pinyin": "jiàng",
+     "pos": "v.",
+     "vi": "hạ, giảm xuống",
+     "example": {
+      "zh": "吃了药以后，体温降下来了。",
+      "vi": "Uống thuốc xong, nhiệt độ hạ xuống rồi."
+     }
+    },
+    {
+     "zh": "光",
+     "pinyin": "guāng",
+     "pos": "adv.",
+     "vi": "chỉ, chỉ có",
+     "example": {
+      "zh": "光说不做是不行的。",
+      "vi": "Chỉ nói mà không làm thì không được."
+     }
+    },
+    {
+     "zh": "打针",
+     "pinyin": "dǎzhēn",
+     "pos": "v.",
+     "vi": "tiêm",
+     "example": {
+      "zh": "孩子很怕打针。",
+      "vi": "Bọn trẻ rất sợ tiêm."
+     }
+    },
+    {
+     "zh": "有效",
+     "pinyin": "yǒuxiào",
+     "pos": "v.",
+     "vi": "có hiệu quả, có hiệu lực",
+     "example": {
+      "zh": "这个方法很有效。",
+      "vi": "Cách này rất hiệu quả."
+     }
+    },
+    {
+     "zh": "按时",
+     "pinyin": "ànshí",
+     "pos": "adv.",
+     "vi": "đúng giờ, đúng hạn",
+     "example": {
+      "zh": "请按时交作业。",
+      "vi": "Hãy nộp bài tập đúng hạn."
+     }
+    },
+    {
+     "zh": "汗",
+     "pinyin": "hàn",
+     "pos": "n.",
+     "vi": "mồ hôi",
+     "example": {
+      "zh": "跑完步，他出了很多汗。",
+      "vi": "Chạy xong anh ấy ra rất nhiều mồ hôi."
+     }
+    },
+    {
+     "zh": "醒",
+     "pinyin": "xǐng",
+     "pos": "v.",
+     "vi": "tỉnh, thức dậy",
+     "example": {
+      "zh": "我今天六点就醒了。",
+      "vi": "Hôm nay sáu giờ tôi đã thức dậy."
+     }
+    },
+    {
+     "zh": "感觉",
+     "pinyin": "gǎnjué",
+     "pos": "v./n.",
+     "vi": "cảm thấy; cảm giác",
+     "example": {
+      "zh": "我感觉有点儿冷。",
+      "vi": "Tôi cảm thấy hơi lạnh."
+     }
+    },
+    {
+     "zh": "低",
+     "pinyin": "dī",
+     "pos": "adj.",
+     "vi": "thấp",
+     "example": {
+      "zh": "今天的气温很低。",
+      "vi": "Hôm nay nhiệt độ rất thấp."
+     }
+    },
+    {
+     "zh": "难受",
+     "pinyin": "nánshòu",
+     "pos": "adj.",
+     "vi": "khó chịu, mệt",
+     "example": {
+      "zh": "感冒了，全身都很难受。",
+      "vi": "Bị cảm, cả người khó chịu."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g6-3",
+     "title_zh": "频率副词“偶尔”",
+     "title_vi": "偶尔: thỉnh thoảng, đôi khi",
+     "formula": [
+      [
+       {
+        "zh": "自己",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "偶尔",
+        "label": "thỉnh thoảng",
+        "role": "ADV"
+       },
+       {
+        "zh": "才会生一次病",
+        "label": "Hành động",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "偶尔 chỉ hành động / tình huống xảy ra rất ít lần. Đứng trước động từ. Hay đi kèm vế trước có 一般, 经常 để đối chiếu: 我一般…，偶尔….",
+     "examples": [
+      {
+       "zh": "她告诉医生，自己平时身体不错，偶尔才会生一次病。",
+       "vi": "Cô nói với bác sĩ là bình thường sức khoẻ mình tốt, thỉnh thoảng mới ốm một lần."
+      },
+      {
+       "zh": "他经常在家看电影，偶尔去电影院看。",
+       "vi": "Anh ấy hay xem phim ở nhà, thỉnh thoảng mới ra rạp."
+      },
+      {
+       "zh": "我一般都在学校食堂吃饭，偶尔会跟朋友一起出去吃。",
+       "vi": "Tôi thường ăn ở nhà ăn trường, thỉnh thoảng đi ăn ngoài với bạn."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我吃饭偶尔在外边。",
+       "right": "我偶尔在外边吃饭。",
+       "why_vi": "偶尔 đứng trước cụm động từ (cả cụm giới từ chỉ nơi chốn)."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 我一般坐公交车来学校，___骑自行车来。",
+       "options": [
+        "偶尔",
+        "从来",
+        "按时"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p6-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "赶快",
+        "从来",
+        "按时",
+        "偶尔"
+       ],
+       "answer": 3,
+       "prompt_zh": "我一般坐公交车来学校，___骑自行车来。"
+      },
+      {
+       "id": "p6-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "才",
+        "就",
+        "都",
+        "又"
+       ],
+       "answer": 0,
+       "prompt_zh": "她平时身体不错，偶尔___会生一次病。"
+      },
+      {
+       "id": "p6-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我吃饭偶尔在外边。",
+        "我偶尔在外边吃饭。",
+        "偶尔我在外边吃饭偶尔。"
+       ],
+       "answer": 1,
+       "explain_vi": "偶尔 đứng trước cụm động từ."
+      },
+      {
+       "id": "p6-3-4",
+       "kind": "judge",
+       "statement_zh": "他经常在家看电影，偶尔去电影院看。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p6-3-5",
+       "kind": "judge",
+       "statement_zh": "我每天偶尔喝咖啡。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "每天 và 偶尔 mâu thuẫn nhau."
+      },
+      {
+       "id": "p6-3-6",
+       "kind": "fill",
+       "sentence": "我喜欢吃辣的菜，不过___也吃甜的。",
+       "bank": [
+        "偶尔",
+        "按时",
+        "赶快",
+        "光"
+       ],
+       "answer": "偶尔"
+      },
+      {
+       "id": "p6-3-7",
+       "kind": "fill",
+       "sentence": "我一般在网上买东西，___去商场。",
+       "bank": [
+        "偶尔",
+        "经常",
+        "每天",
+        "总是"
+       ],
+       "answer": "偶尔"
+      },
+      {
+       "id": "p6-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "偶尔",
+        "我",
+        "也",
+        "去图书馆",
+        "学习"
+       ],
+       "answers": [
+        "我偶尔也去图书馆学习"
+       ],
+       "vi": "Thỉnh thoảng tôi cũng đến thư viện học."
+      },
+      {
+       "id": "p6-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "他",
+        "一般在家做饭",
+        "偶尔",
+        "出去吃"
+       ],
+       "answers": [
+        "他一般在家做饭偶尔出去吃"
+       ],
+       "vi": "Anh ấy thường nấu ăn ở nhà, thỉnh thoảng ra ngoài ăn."
+      },
+      {
+       "id": "p6-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我一般在学校食堂吃饭",
+         "a": "偶尔跟朋友出去吃"
+        },
+        {
+         "q": "她平时身体不错",
+         "a": "偶尔才会生一次病"
+        },
+        {
+         "q": "他经常在家看电影",
+         "a": "偶尔去电影院看"
+        }
+       ],
+       "explain_vi": "一般/经常 … 偶尔 …."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Bạch Gia Nguyệt nói gì với bác sĩ?",
+     "prompt_zh": "白家月告诉医生什么了？",
+     "options": [
+      "她总出汗",
+      "她吃过药了",
+      "她体温很低",
+      "她一直头疼"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt_vi": "Ngày hôm sau Bạch Gia Nguyệt thế nào?",
+     "prompt_zh": "第二天，白家月怎么样了？",
+     "options": [
+      "头更疼了",
+      "更不舒服了",
+      "体温变高了",
+      "不那么难受了"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "Hậu tố 性 tạo từ chỉ tính chất: 流行性 (có tính lây lan, dịch), 重要性 (tính quan trọng), 安全性 (tính an toàn).",
+   "practice": [
+    {
+     "id": "r6-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不错，偶尔才生病",
+      "每个月都生病",
+      "很不好",
+      "经常生病"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月平时身体怎么样？"
+    },
+    {
+     "id": "r6-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "头疼",
+      "肚子疼",
+      "比较严重的流行性感冒",
+      "普通的小感冒"
+     ],
+     "answer": 2,
+     "prompt_zh": "检查结果出来后，医生发现她得了什么病？"
+    },
+    {
+     "id": "r6-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "光吃药恐怕不够，打针更有效",
+      "打针不疼",
+      "打针便宜",
+      "她不想吃药"
+     ],
+     "answer": 0,
+     "prompt_zh": "医生为什么建议她打针？"
+    },
+    {
+     "id": "r6-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不那么难受了",
+      "头更疼了",
+      "体温更高了",
+      "更难受了"
+     ],
+     "answer": 0,
+     "prompt_zh": "第二天醒来时，白家月觉得怎么样？"
+    },
+    {
+     "id": "r6-3-5",
+     "kind": "judge",
+     "statement_zh": "医生让白家月回家后多喝水、多休息。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r6-3-6",
+     "kind": "judge",
+     "statement_zh": "晚上睡觉时，白家月一点儿汗也没出。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô 出了一身汗."
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "怎么在中国看病",
+   "passage": true,
+   "context_vi": "Bài đọc: Đi khám bệnh ở Trung Quốc như thế nào.",
+   "scene": "🩺",
+   "audio": "audio/hsk4/6-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "外国人第一次在中国看病，可能会担心语言不通，或者觉得看病的过程和自己的国家不同。",
+     "vi": "Người nước ngoài lần đầu khám bệnh ở Trung Quốc có thể lo không hiểu ngôn ngữ, hoặc thấy quy trình khám khác nước mình.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "其实，这些问题都有办法解决。",
+     "vi": "Thật ra những vấn đề này đều có cách giải quyết.",
+     "t": 9.95
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "有的医院有国际部，那里的医生一般会说英文，交流比较方便，但是国际部的收费比较高。",
+     "vi": "Có bệnh viện có khoa quốc tế, bác sĩ ở đó thường nói được tiếng Anh, giao tiếp khá tiện, nhưng khoa quốc tế thu phí khá cao.",
+     "t": 13.99
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "如果没有特别需要，可以选择普通部，用简单的中文和医生交流。",
+     "vi": "Nếu không có nhu cầu đặc biệt thì có thể chọn khoa thường, dùng tiếng Trung đơn giản để nói chuyện với bác sĩ.",
+     "t": 23.88
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "在中国看病要先挂号，然后再去找医生。",
+     "vi": "Khám bệnh ở Trung Quốc phải đăng ký trước rồi mới đi gặp bác sĩ.",
+     "t": 31.03
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "医生会问病人的情况，有时还会做一些检查，好给出合适的治疗方法。",
+     "vi": "Bác sĩ sẽ hỏi tình hình bệnh nhân, có khi còn làm vài xét nghiệm để đưa ra cách điều trị phù hợp.",
+     "t": 35.83
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "只要按照医生说的一步一步来，一般都可以顺利得到治疗。",
+     "vi": "Chỉ cần làm theo lời bác sĩ từng bước một, thường đều được điều trị thuận lợi.",
+     "t": 43.49
+    }
+   ],
+   "vocabAudio": "audio/hsk4/6-8.mp3",
+   "vocab": [
+    {
+     "zh": "通",
+     "pinyin": "tōng",
+     "pos": "v.",
+     "vi": "thông, hiểu",
+     "example": {
+      "zh": "我和他语言不通。",
+      "vi": "Tôi và anh ấy không hiểu ngôn ngữ của nhau."
+     }
+    },
+    {
+     "zh": "过程",
+     "pinyin": "guòchéng",
+     "pos": "n.",
+     "vi": "quá trình",
+     "example": {
+      "zh": "学习的过程很重要。",
+      "vi": "Quá trình học rất quan trọng."
+     }
+    },
+    {
+     "zh": "部",
+     "pinyin": "bù",
+     "pos": "n.",
+     "vi": "bộ phận, khoa, phòng",
+     "example": {
+      "zh": "他在市场部工作。",
+      "vi": "Anh ấy làm ở phòng thị trường."
+     }
+    },
+    {
+     "zh": "收费",
+     "pinyin": "shōufèi",
+     "pos": "v.",
+     "vi": "thu phí",
+     "example": {
+      "zh": "这个公园不收费。",
+      "vi": "Công viên này không thu phí."
+     }
+    },
+    {
+     "zh": "情况",
+     "pinyin": "qíngkuàng",
+     "pos": "n.",
+     "vi": "tình hình, tình huống",
+     "example": {
+      "zh": "你了解他的情况吗？",
+      "vi": "Bạn có biết tình hình của anh ấy không?"
+     }
+    },
+    {
+     "zh": "好",
+     "pinyin": "hǎo",
+     "pos": "v.",
+     "vi": "để (tiện cho việc gì đó)",
+     "example": {
+      "zh": "带上雨伞，下雨了好用。",
+      "vi": "Mang ô theo để lúc mưa dùng."
+     }
+    },
+    {
+     "zh": "治疗",
+     "pinyin": "zhìliáo",
+     "pos": "v.",
+     "vi": "điều trị, chữa bệnh",
+     "example": {
+      "zh": "这种病要早治疗。",
+      "vi": "Bệnh này phải điều trị sớm."
+     }
+    },
+    {
+     "zh": "步",
+     "pinyin": "bù",
+     "pos": "n.",
+     "vi": "bước",
+     "example": {
+      "zh": "我们一步一步来。",
+      "vi": "Chúng ta làm từng bước một."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g6-4",
+     "title_zh": "目的复句“……，好……”",
+     "title_vi": "……，好……: …, để (tiện)…",
+     "formula": [
+      [
+       {
+        "zh": "医生会做一些检查",
+        "label": "Hành động",
+        "role": "X"
+       },
+       {
+        "zh": "，好",
+        "label": "để",
+        "role": "ADV"
+       },
+       {
+        "zh": "给出合适的治疗方法",
+        "label": "Mục đích",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Vế trước nói một hành động / tình huống, vế sau bắt đầu bằng 好 nói mục đích của nó: làm vậy để tiện / để có thể…. 好 đứng sau chủ ngữ của vế sau (nếu có).",
+     "examples": [
+      {
+       "zh": "医生有时还会做一些检查，好给出合适的治疗方法。",
+       "vi": "Bác sĩ có khi còn làm vài xét nghiệm để đưa ra cách điều trị phù hợp."
+      },
+      {
+       "zh": "你们先了解一下情况，好做出决定。",
+       "vi": "Các bạn tìm hiểu tình hình trước đã để còn quyết định."
+      },
+      {
+       "zh": "我把电话号码告诉你，以后有什么事好联系我。",
+       "vi": "Tôi cho bạn số điện thoại, sau này có việc gì thì tiện liên lạc với tôi."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "好你联系我，我告诉你电话。",
+       "right": "我告诉你电话号码，你好联系我。",
+       "why_vi": "Vế có 好 (mục đích) đứng SAU, 好 đứng sau chủ ngữ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 我每天都给家人打电话，___让他们放心。",
+       "options": [
+        "好",
+        "偶尔",
+        "光"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p6-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "好",
+        "按时",
+        "偶尔",
+        "光"
+       ],
+       "answer": 0,
+       "prompt_zh": "医生会做一些检查，___给出合适的治疗方法。",
+       "explain_vi": "好: để (tiện)…"
+      },
+      {
+       "id": "p6-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "好",
+        "就是",
+        "才",
+        "又"
+       ],
+       "answer": 0,
+       "prompt_zh": "我把电话号码告诉你，以后有什么事___联系我。"
+      },
+      {
+       "id": "p6-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "好你们先了解情况，做出决定。",
+        "你们先了解一下情况，好做出决定。",
+        "你们好先了解情况做出决定。"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "p6-4-4",
+       "kind": "judge",
+       "statement_zh": "带上雨伞，下雨了好用。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p6-4-5",
+       "kind": "judge",
+       "statement_zh": "好我联系你，你把电话告诉我。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Vế có 好 (mục đích) đứng sau."
+      },
+      {
+       "id": "p6-4-6",
+       "kind": "fill",
+       "sentence": "你早点儿睡，明天___早起。",
+       "bank": [
+        "好",
+        "光",
+        "偶尔",
+        "厉害"
+       ],
+       "answer": "好"
+      },
+      {
+       "id": "p6-4-7",
+       "kind": "fill",
+       "sentence": "我每天都给家人打电话，___让他们放心。",
+       "bank": [
+        "好",
+        "光",
+        "并",
+        "再说"
+       ],
+       "answer": "好"
+      },
+      {
+       "id": "p6-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "好",
+        "多准备几个问题",
+        "和客户交流"
+       ],
+       "answers": [
+        "多准备几个问题好和客户交流"
+       ],
+       "vi": "Chuẩn bị thêm vài câu hỏi để tiện trao đổi với khách hàng."
+      },
+      {
+       "id": "p6-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "把地址",
+        "好",
+        "发给你",
+        "你找我"
+       ],
+       "answers": [
+        "我把地址发给你你好找我"
+       ],
+       "vi": "Tôi gửi địa chỉ cho bạn để bạn tiện tìm tôi."
+      },
+      {
+       "id": "p6-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "医生会做一些检查",
+         "a": "好给出合适的治疗方法"
+        },
+        {
+         "q": "你们先了解一下情况",
+         "a": "好做出决定"
+        },
+        {
+         "q": "我把电话号码告诉你",
+         "a": "以后有事好联系我"
+        }
+       ],
+       "explain_vi": "…, 好 + mục đích."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Câu nào đúng về bác sĩ ở khoa quốc tế?",
+     "prompt_zh": "关于国际部里的医生，下列哪项正确？",
+     "options": [
+      "更专业",
+      "是外国医生",
+      "年龄比较大",
+      "一般会说英文"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt_vi": "Theo bài, làm thế nào để được điều trị thuận lợi?",
+     "prompt_zh": "根据课文，在中国看病，怎么做能顺利得到治疗？",
+     "options": [
+      "找一个翻译",
+      "去国际部看病",
+      "按照医生说的做",
+      "跟中国朋友一起去"
+     ],
+     "answer": 2
+    }
+   ],
+   "pangdaTip": "Khoa quốc tế = 国际部; khoa khám thường = 普通部 / 普通门诊. Cấp cứu = 急诊 (jízhěn).",
+   "practice": [
+    {
+     "id": "r6-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "医生太少",
+      "没有医院",
+      "语言不通",
+      "没有药"
+     ],
+     "answer": 2,
+     "prompt_zh": "外国人第一次在中国看病可能担心什么？"
+    },
+    {
+     "id": "r6-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "医生一般会说英文，但收费比较高",
+      "收费很低",
+      "不用挂号",
+      "医生都是外国人"
+     ],
+     "answer": 0,
+     "prompt_zh": "国际部怎么样？"
+    },
+    {
+     "id": "r6-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "国际部",
+      "学校",
+      "药店",
+      "普通部"
+     ],
+     "answer": 3,
+     "prompt_zh": "没有特别需要时，可以选择哪里？"
+    },
+    {
+     "id": "r6-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "找医生",
+      "挂号",
+      "做检查",
+      "买药"
+     ],
+     "answer": 1,
+     "prompt_zh": "在中国看病，第一步做什么？"
+    },
+    {
+     "id": "r6-4-5",
+     "kind": "judge",
+     "statement_zh": "医生有时会做一些检查，好给出合适的治疗方法。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r6-4-6",
+     "kind": "judge",
+     "statement_zh": "只要按照医生说的做，一般都能顺利得到治疗。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "咱们过去问问___，看病应该去几楼。",
+   "bank": [
+    "地址",
+    "咳嗽",
+    "赶快",
+    "护士",
+    "严重"
+   ],
+   "answer": "护士",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "我这两天有点儿___，不知道是不是感冒了。",
+   "bank": [
+    "地址",
+    "咳嗽",
+    "赶快",
+    "护士",
+    "严重"
+   ],
+   "answer": "咳嗽",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "把你的___给我吧，我给你寄点儿东西。",
+   "bank": [
+    "地址",
+    "咳嗽",
+    "赶快",
+    "护士",
+    "严重"
+   ],
+   "answer": "地址",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "这个问题很___，我们必须马上想办法解决。",
+   "bank": [
+    "地址",
+    "咳嗽",
+    "赶快",
+    "护士",
+    "严重"
+   ],
+   "answer": "严重",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "你都发烧好几天了，___去医院检查一下吧。",
+   "bank": [
+    "地址",
+    "咳嗽",
+    "赶快",
+    "护士",
+    "严重"
+   ],
+   "answer": "赶快",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：这道菜是怎么做的？ B：下次我把做菜的___记下来发给你。",
+   "bank": [
+    "光",
+    "醒",
+    "有效",
+    "过程",
+    "情况"
+   ],
+   "answer": "过程",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：你今天怎么这么饿？ B：白天太忙了，___喝了点儿水，一口饭都没吃。",
+   "bank": [
+    "光",
+    "醒",
+    "有效",
+    "过程",
+    "情况"
+   ],
+   "answer": "光",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "sentence": "A：经理叫你过去，要了解一下最近的工作___。 B：好的，我现在就去他的办公室。",
+   "bank": [
+    "光",
+    "醒",
+    "有效",
+    "过程",
+    "情况"
+   ],
+   "answer": "情况",
+   "kind": "fill"
+  },
+  {
+   "id": "e9",
+   "sentence": "A：我早上给你打电话，你怎么没接啊？ B：昨天睡得太晚了，今天10点才___。",
+   "bank": [
+    "光",
+    "醒",
+    "有效",
+    "过程",
+    "情况"
+   ],
+   "answer": "醒",
+   "kind": "fill"
+  },
+  {
+   "id": "e10",
+   "sentence": "A：你觉得看电影学中文怎么样？ B：我觉得这种方法很___，不但能学语言，还能了解中国文化。",
+   "bank": [
+    "光",
+    "醒",
+    "有效",
+    "过程",
+    "情况"
+   ],
+   "answer": "有效",
+   "kind": "fill"
+  },
+  {
+   "id": "e11",
+   "kind": "reorder",
+   "tiles": [
+    "得",
+    "厉害",
+    "疼",
+    "我的头"
+   ],
+   "answers": [
+    "我的头疼得厉害"
+   ],
+   "vi": "Đầu tôi đau dữ lắm.",
+   "explain_vi": "Động từ / tính từ + 得 + 厉害."
+  },
+  {
+   "id": "e12",
+   "kind": "reorder",
+   "tiles": [
+    "你",
+    "好联系我",
+    "把电话号码",
+    "告诉你",
+    "我"
+   ],
+   "answers": [
+    "我把电话号码告诉你你好联系我"
+   ],
+   "vi": "Tôi cho bạn số điện thoại để bạn tiện liên lạc với tôi.",
+   "explain_vi": "……，(chủ ngữ) + 好 + mục đích."
+  },
+  {
+   "id": "e13",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你怎么了？",
+     "a": "我发烧了，还一直咳嗽。"
+    },
+    {
+     "q": "看病需要先做什么？",
+     "a": "先挂号，然后再去找医生。"
+    },
+    {
+     "q": "医生让你怎么做？",
+     "a": "按时吃药，多喝水，多休息。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Khám bệnh ở các nước",
+  "steps_vi": [
+   "Thảo luận nhóm 4 người: ở nước em, hệ thống y tế, quy trình đi khám, cách xử lý bệnh thường gặp thế nào? Một người đại diện trình bày.",
+   "Viết: một người bạn Trung Quốc đang du lịch ở nước em thì bị ốm, nhắn WeChat hỏi cách đi khám. Viết trả lời (ít nhất 120 chữ).",
+   "Dùng V得厉害, 有什么好X的, 偶尔, ……好……"
+  ],
+  "patterns": [
+   {
+    "zh": "我头疼得厉害，还有点儿发烧。",
+    "vi": "Tôi đau đầu dữ lắm, còn hơi sốt."
+   },
+   {
+    "zh": "你先去挂号，然后再去找医生。",
+    "vi": "Bạn đi đăng ký trước rồi mới đi gặp bác sĩ."
+   },
+   {
+    "zh": "医生让我按时吃药，多休息。",
+    "vi": "Bác sĩ dặn tôi uống thuốc đúng giờ, nghỉ ngơi nhiều."
+   },
+   {
+    "zh": "我陪你去吧，好帮你翻译。",
+    "vi": "Để mình đi cùng bạn, tiện phiên dịch giúp bạn."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Đi khám bệnh ở Trung Quốc",
+  "body_vi": [
+   "Các bước thường gặp: đăng ký (挂号) → khám ở phòng khám (门诊) → làm xét nghiệm (检查) nếu cần → nhận kết quả, bác sĩ kê đơn → trả tiền (缴费) → lấy thuốc ở quầy thuốc (取药).",
+   "Hiện nay hầu hết bệnh viện lớn cho đăng ký khám trước qua app, tài khoản WeChat của bệnh viện hoặc máy tự phục vụ ở sảnh, nên đỡ phải xếp hàng.",
+   "Bệnh viện lớn ở Trung Quốc thường là bệnh viện “hạng ba” (三甲医院) – cấp cao nhất. Ca nặng, khẩn cấp đi thẳng vào khoa cấp cứu (急诊) hoặc gọi 120.",
+   "Du học sinh nên giữ kỹ thẻ bảo hiểm và hoá đơn (发票) để làm thủ tục bảo hiểm sau khi khám."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Phòng khám (ngoại trú)",
+     "门诊",
+     "ménzhěn"
+    ],
+    [
+     "Cấp cứu",
+     "急诊",
+     "jízhěn"
+    ],
+    [
+     "Lấy thuốc",
+     "取药",
+     "qǔyào"
+    ],
+    [
+     "Đơn thuốc",
+     "药方",
+     "yàofāng"
+    ],
+    [
+     "Đo nhiệt độ",
+     "量体温",
+     "liáng tǐwēn"
+    ]
+   ]
+  }
+ }
+}

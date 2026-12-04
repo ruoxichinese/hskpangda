@@ -1,0 +1,474 @@
+{
+ "_note": "Từ ngoài danh sách của HSK 4 (từ trong bài khoá, tên riêng).",
+ "words": [
+  {
+   "zh": "语言",
+   "pinyin": "yǔyán",
+   "vi": "ngôn ngữ",
+   "known": true
+  },
+  {
+   "zh": "不光",
+   "pinyin": "bùguāng",
+   "vi": "không chỉ",
+   "known": true
+  },
+  {
+   "zh": "丽丽",
+   "pinyin": "Lìli",
+   "vi": "Lệ Lệ (tên người)",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "下列",
+   "pinyin": "xiàliè",
+   "vi": "dưới đây, sau đây",
+   "known": true
+  },
+  {
+   "zh": "哪项",
+   "pinyin": "nǎ xiàng",
+   "vi": "điều nào, mục nào",
+   "known": true
+  },
+  {
+   "zh": "口味",
+   "pinyin": "kǒuwèi",
+   "vi": "khẩu vị",
+   "known": true
+  },
+  {
+   "zh": "微信",
+   "pinyin": "Wēixìn",
+   "vi": "WeChat",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "支付宝",
+   "pinyin": "Zhīfùbǎo",
+   "vi": "Alipay",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "水煮鱼",
+   "pinyin": "Shuǐzhǔyú",
+   "vi": "cá luộc cay (món Tứ Xuyên)",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "辣子鸡",
+   "pinyin": "Làzǐjī",
+   "vi": "gà xào ớt khô",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "松鼠鳜鱼",
+   "pinyin": "Sōngshǔ Guìyú",
+   "vi": "cá quế sốt chua ngọt hình con sóc",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "红烧羊肉",
+   "pinyin": "Hóngshāo Yángròu",
+   "vi": "thịt cừu kho tàu",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "贵州",
+   "pinyin": "Guìzhōu",
+   "vi": "Quý Châu (tỉnh)",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "酸汤米线",
+   "pinyin": "Suāntāng Mǐxiàn",
+   "vi": "bún canh chua",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "网络安全法",
+   "pinyin": "Wǎngluò Ānquán Fǎ",
+   "vi": "Luật An ninh mạng",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "个人信息保护法",
+   "pinyin": "Gèrén Xìnxī Bǎohù Fǎ",
+   "vi": "Luật Bảo vệ thông tin cá nhân",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "花园小区",
+   "pinyin": "Huāyuán Xiǎoqū",
+   "vi": "khu chung cư Hoa Viên",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "北京大学站",
+   "pinyin": "Běijīng Dàxué Zhàn",
+   "vi": "ga Đại học Bắc Kinh",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "快递员",
+   "pinyin": "kuàidìyuán",
+   "vi": "nhân viên giao hàng",
+   "known": true
+  },
+  {
+   "zh": "停机",
+   "pinyin": "tíngjī",
+   "vi": "bị khoá thuê bao",
+   "known": true
+  },
+  {
+   "zh": "网站",
+   "pinyin": "wǎngzhàn",
+   "vi": "trang web",
+   "known": true
+  },
+  {
+   "zh": "到期",
+   "pinyin": "dàoqī",
+   "vi": "hết hạn",
+   "known": true
+  },
+  {
+   "zh": "四级",
+   "pinyin": "sì jí",
+   "vi": "cấp 4",
+   "known": true
+  },
+  {
+   "zh": "成绩单",
+   "pinyin": "chéngjìdān",
+   "vi": "bảng điểm",
+   "known": true
+  },
+  {
+   "zh": "介绍信",
+   "pinyin": "jièshàoxìn",
+   "vi": "thư giới thiệu",
+   "known": true
+  },
+  {
+   "zh": "书桌",
+   "pinyin": "shūzhuō",
+   "vi": "bàn học",
+   "known": true
+  },
+  {
+   "zh": "租房",
+   "pinyin": "zūfáng",
+   "vi": "thuê nhà",
+   "known": true
+  },
+  {
+   "zh": "买房",
+   "pinyin": "mǎifáng",
+   "vi": "mua nhà",
+   "known": true
+  },
+  {
+   "zh": "房",
+   "pinyin": "fáng",
+   "vi": "nhà",
+   "known": true
+  },
+  {
+   "zh": "安全",
+   "pinyin": "ānquán",
+   "vi": "an toàn",
+   "known": true
+  },
+  {
+   "zh": "北",
+   "pinyin": "běi",
+   "vi": "bắc",
+   "known": true
+  },
+  {
+   "zh": "东",
+   "pinyin": "dōng",
+   "vi": "đông",
+   "known": true
+  },
+  {
+   "zh": "日语",
+   "pinyin": "Rìyǔ",
+   "vi": "tiếng Nhật",
+   "known": true
+  },
+  {
+   "zh": "法",
+   "pinyin": "fǎ",
+   "vi": "luật; cách",
+   "known": true
+  },
+  {
+   "zh": "扫",
+   "pinyin": "sǎo",
+   "vi": "quét",
+   "known": true
+  },
+  {
+   "zh": "码",
+   "pinyin": "mǎ",
+   "vi": "mã",
+   "known": true
+  },
+  {
+   "zh": "网",
+   "pinyin": "wǎng",
+   "vi": "mạng",
+   "known": true
+  },
+  {
+   "zh": "西餐",
+   "pinyin": "xīcān",
+   "vi": "món Tây",
+   "known": true
+  },
+  {
+   "zh": "我校",
+   "pinyin": "wǒ xiào",
+   "vi": "trường chúng tôi",
+   "known": true
+  },
+  {
+   "zh": "达",
+   "pinyin": "dá",
+   "vi": "đạt",
+   "known": true
+  },
+  {
+   "zh": "员工",
+   "pinyin": "yuángōng",
+   "vi": "nhân viên",
+   "known": true
+  },
+  {
+   "zh": "买房子",
+   "pinyin": "mǎi fángzi",
+   "vi": "mua nhà",
+   "known": true
+  },
+  {
+   "zh": "租房子",
+   "pinyin": "zū fángzi",
+   "vi": "thuê nhà",
+   "known": true
+  },
+  {
+   "zh": "与",
+   "pinyin": "yǔ",
+   "vi": "và, với",
+   "known": true
+  },
+  {
+   "zh": "职业",
+   "pinyin": "zhíyè",
+   "vi": "nghề nghiệp",
+   "known": true
+  },
+  {
+   "zh": "体验",
+   "pinyin": "tǐyàn",
+   "vi": "trải nghiệm",
+   "known": true
+  },
+  {
+   "zh": "贴心",
+   "pinyin": "tiēxīn",
+   "vi": "chu đáo, ân cần",
+   "known": true
+  },
+  {
+   "zh": "因此",
+   "pinyin": "yīncǐ",
+   "vi": "vì vậy",
+   "known": true
+  },
+  {
+   "zh": "正确",
+   "pinyin": "zhèngquè",
+   "vi": "đúng, chính xác",
+   "known": true
+  },
+  {
+   "zh": "哥",
+   "pinyin": "gē",
+   "vi": "anh (xưng hô)",
+   "known": true
+  },
+  {
+   "zh": "分钟",
+   "pinyin": "fēnzhōng",
+   "vi": "phút",
+   "known": true
+  },
+  {
+   "zh": "优缺点",
+   "pinyin": "yōuquēdiǎn",
+   "vi": "ưu nhược điểm",
+   "known": true
+  },
+  {
+   "zh": "请客户",
+   "pinyin": "qǐng kèhù",
+   "vi": "mời khách hàng",
+   "known": true
+  },
+  {
+   "zh": "非",
+   "pinyin": "fēi",
+   "vi": "không phải, chẳng",
+   "known": true
+  },
+  {
+   "zh": "好汉",
+   "pinyin": "hǎohàn",
+   "vi": "hảo hán, người hùng",
+   "known": true
+  },
+  {
+   "zh": "安安静静",
+   "pinyin": "ān'ānjìngjìng",
+   "vi": "yên yên tĩnh tĩnh",
+   "known": true
+  },
+  {
+   "zh": "故宫",
+   "pinyin": "Gùgōng",
+   "vi": "Cố Cung",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "农家乐",
+   "pinyin": "nóngjiālè",
+   "vi": "du lịch nhà vườn",
+   "known": true
+  },
+  {
+   "zh": "定",
+   "pinyin": "dìng",
+   "vi": "định, quyết định",
+   "known": true
+  },
+  {
+   "zh": "广州",
+   "pinyin": "Guǎngzhōu",
+   "vi": "Quảng Châu",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "哈尔滨",
+   "pinyin": "Hā'ěrbīn",
+   "vi": "Cáp Nhĩ Tân",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "开满",
+   "pinyin": "kāimǎn",
+   "vi": "nở đầy",
+   "known": true
+  },
+  {
+   "zh": "兴奋",
+   "pinyin": "xīngfèn",
+   "vi": "phấn khởi, háo hức",
+   "known": true
+  },
+  {
+   "zh": "餐餐",
+   "pinyin": "cāncān",
+   "vi": "bữa nào cũng",
+   "known": true
+  },
+  {
+   "zh": "光盘",
+   "pinyin": "guāngpán",
+   "vi": "ăn sạch đĩa",
+   "known": true
+  },
+  {
+   "zh": "校学生会",
+   "pinyin": "xiào xuéshēnghuì",
+   "vi": "hội sinh viên trường",
+   "known": true
+  },
+  {
+   "zh": "学生会",
+   "pinyin": "xuéshēnghuì",
+   "vi": "hội sinh viên",
+   "known": true
+  },
+  {
+   "zh": "长城",
+   "pinyin": "Chángchéng",
+   "vi": "Vạn Lý Trường Thành",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "一飞",
+   "pinyin": "Yīfēi",
+   "vi": "Nhất Phi",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "东北",
+   "pinyin": "Dōngběi",
+   "vi": "vùng Đông Bắc",
+   "known": true,
+   "proper": true
+  },
+  {
+   "zh": "介绍人",
+   "pinyin": "jièshàorén",
+   "vi": "người giới thiệu",
+   "known": true
+  },
+  {
+   "zh": "关注点",
+   "pinyin": "guānzhùdiǎn",
+   "vi": "điểm quan tâm",
+   "known": true
+  },
+  {
+   "zh": "关注",
+   "pinyin": "guānzhù",
+   "vi": "quan tâm, chú ý",
+   "known": true
+  },
+  {
+   "zh": "十分钟",
+   "pinyin": "shí fēnzhōng",
+   "vi": "mười phút",
+   "known": true
+  },
+  {
+   "zh": "受得了",
+   "pinyin": "shòudeliǎo",
+   "vi": "chịu được",
+   "known": true
+  }
+ ]
+}

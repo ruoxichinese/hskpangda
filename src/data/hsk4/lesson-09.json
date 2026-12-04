@@ -1,0 +1,2098 @@
+{
+ "id": 9,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "遇见你，刚刚好",
+  "pinyin": "Yùjiàn nǐ, gānggāng hǎo",
+  "vi": "Gặp được em, thật vừa vặn"
+ },
+ "grammarTopics_vi": [
+  "Câu rút gọn 不……也……",
+  "Câu chuyển ý 尽管……，但是 / 可是……",
+  "Đại từ chỉ thị 此: này",
+  "Phó từ thời gian 从来: từ trước đến nay"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về tình yêu, tình bạn",
+   "doneWhen": [
+    "text-1",
+    "text-2"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết về giá trị, ý nghĩa của tình yêu và tình bạn",
+   "doneWhen": [
+    "text-3",
+    "text-4"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu quan niệm về tình yêu và tình bạn của người Trung Quốc",
+   "doneWhen": [
+    "text-4"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "🌹",
+   "word": "浪漫",
+   "pinyin": "làngmàn",
+   "vi": "lãng mạn"
+  },
+  {
+   "emoji": "🚶",
+   "word": "人生",
+   "pinyin": "rénshēng",
+   "vi": "đời người"
+  },
+  {
+   "emoji": "🍫",
+   "word": "巧克力",
+   "pinyin": "qiǎokèlì",
+   "vi": "sô-cô-la"
+  },
+  {
+   "emoji": "🙌",
+   "word": "支持",
+   "pinyin": "zhīchí",
+   "vi": "ủng hộ"
+  },
+  {
+   "emoji": "⏳",
+   "word": "耐心",
+   "pinyin": "nàixīn",
+   "vi": "kiên nhẫn"
+  },
+  {
+   "emoji": "🎂",
+   "word": "祝",
+   "pinyin": "zhù",
+   "vi": "chúc"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Trong nhà hàng, Lý Văn tổ chức sinh nhật cho Bạch Gia Nguyệt.",
+   "scene": "🎂",
+   "audio": "audio/hsk4/9-1.mp3",
+   "lines": [
+    {
+     "speaker": "liwen",
+     "zh": "家月，给你的，祝你生日快乐！",
+     "vi": "Gia Nguyệt, tặng em, chúc em sinh nhật vui vẻ!",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "啊，好漂亮的花！还有巧克力！你怎么知道我喜欢这个巧克力？",
+     "vi": "A, hoa đẹp quá! Còn có cả sô-cô-la nữa! Sao anh biết em thích loại sô-cô-la này?",
+     "t": 4.3
+    },
+    {
+     "speaker": "liwen",
+     "zh": "上次咱们去超市，看你拿起来看了看又放下了，我就记住了。",
+     "vi": "Lần trước mình đi siêu thị, thấy em cầm lên xem rồi lại đặt xuống, anh liền nhớ luôn.",
+     "t": 10.83
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "好感动！我不说你也懂我在想什么，你真是细心又浪漫。其实刚认识不久，你的幽默和耐心就很吸引我，不过我当时也只把你{当|dàng}普通朋友。如果你没有一直找我聊天儿，我们可能就错过了。",
+     "vi": "Cảm động quá! Em không nói anh cũng hiểu em đang nghĩ gì, anh thật là chu đáo lại lãng mạn. Thật ra mới quen chưa lâu, sự hài hước và kiên nhẫn của anh đã thu hút em, có điều lúc đó em chỉ coi anh là bạn bình thường. Nếu anh không luôn tìm em trò chuyện, có lẽ chúng mình đã lỡ mất nhau rồi.",
+     "t": 18.16
+    },
+    {
+     "speaker": "liwen",
+     "zh": "我终于遇见了对的人，哪能错过呢？",
+     "vi": "Cuối cùng anh đã gặp được đúng người, sao có thể bỏ lỡ được chứ?",
+     "t": 40.05
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "遇见你，我也觉得很幸运。",
+     "vi": "Gặp được anh, em cũng thấy mình thật may mắn.",
+     "t": 44.59
+    }
+   ],
+   "vocabAudio": "audio/hsk4/9-2.mp3",
+   "vocab": [
+    {
+     "zh": "祝",
+     "pinyin": "zhù",
+     "pos": "v.",
+     "vi": "chúc",
+     "example": {
+      "zh": "祝你工作顺利！",
+      "vi": "Chúc bạn công việc thuận lợi!"
+     }
+    },
+    {
+     "zh": "巧克力",
+     "pinyin": "qiǎokèlì",
+     "pos": "n.",
+     "vi": "sô-cô-la",
+     "example": {
+      "zh": "孩子们都喜欢吃巧克力。",
+      "vi": "Trẻ con đều thích ăn sô-cô-la."
+     }
+    },
+    {
+     "zh": "感动",
+     "pinyin": "gǎndòng",
+     "pos": "adj./v.",
+     "vi": "cảm động",
+     "example": {
+      "zh": "这个电影让我很感动。",
+      "vi": "Bộ phim này làm tôi rất cảm động."
+     }
+    },
+    {
+     "zh": "浪漫",
+     "pinyin": "làngmàn",
+     "pos": "adj.",
+     "vi": "lãng mạn",
+     "example": {
+      "zh": "他是一个很浪漫的人。",
+      "vi": "Anh ấy là một người rất lãng mạn."
+     }
+    },
+    {
+     "zh": "幽默",
+     "pinyin": "yōumò",
+     "pos": "adj.",
+     "vi": "hài hước",
+     "example": {
+      "zh": "我们老师说话很幽默。",
+      "vi": "Thầy giáo chúng tôi nói chuyện rất hài hước."
+     }
+    },
+    {
+     "zh": "耐心",
+     "pinyin": "nàixīn",
+     "pos": "adj./n.",
+     "vi": "kiên nhẫn; sự kiên nhẫn",
+     "example": {
+      "zh": "妈妈很耐心地回答我的问题。",
+      "vi": "Mẹ rất kiên nhẫn trả lời câu hỏi của tôi."
+     }
+    },
+    {
+     "zh": "吸引",
+     "pinyin": "xīyǐn",
+     "pos": "v.",
+     "vi": "thu hút, hấp dẫn",
+     "example": {
+      "zh": "这本书很吸引人。",
+      "vi": "Cuốn sách này rất thu hút."
+     }
+    },
+    {
+     "zh": "当时",
+     "pinyin": "dāngshí",
+     "pos": "n.",
+     "vi": "lúc đó, khi ấy",
+     "example": {
+      "zh": "当时我还是一个学生。",
+      "vi": "Khi ấy tôi vẫn còn là sinh viên."
+     }
+    },
+    {
+     "zh": "错过",
+     "pinyin": "cuòguò",
+     "pos": "v.",
+     "vi": "bỏ lỡ",
+     "example": {
+      "zh": "别错过这次机会。",
+      "vi": "Đừng bỏ lỡ cơ hội lần này."
+     }
+    },
+    {
+     "zh": "幸运",
+     "pinyin": "xìngyùn",
+     "pos": "adj./n.",
+     "vi": "may mắn",
+     "example": {
+      "zh": "认识你是我的幸运。",
+      "vi": "Quen biết bạn là may mắn của tôi."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g9-1",
+     "title_zh": "紧缩复句“不……也……”",
+     "title_vi": "不……也……: dù không… cũng…",
+     "formula": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "不说",
+        "label": "Điều kiện phủ định",
+        "role": "X"
+       },
+       {
+        "zh": "你也懂",
+        "label": "Kết quả vẫn xảy ra",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "Câu rút gọn từ “即使不……，也……”: dù điều kiện (phủ định) ở vế trước không xảy ra, kết quả ở vế sau vẫn chắc chắn như vậy. Hai vế ngắn, không có dấu phẩy, rất hay dùng trong khẩu ngữ.",
+     "examples": [
+      {
+       "zh": "我不说你也懂我在想什么。",
+       "vi": "Em không nói anh cũng hiểu em đang nghĩ gì."
+      },
+      {
+       "zh": "他不复习也能考出好成绩。",
+       "vi": "Cậu ấy không ôn bài cũng thi được điểm tốt."
+      },
+      {
+       "zh": "我很清楚他为什么生气，不问我也知道。",
+       "vi": "Tôi biết rõ vì sao anh ấy giận, không hỏi tôi cũng biết."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "不你说我也知道。",
+       "right": "你不说我也知道。",
+       "why_vi": "不 đứng sau chủ ngữ, ngay trước động từ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Không ăn sáng tôi cũng không thấy đói.”",
+       "options": [
+        "我不吃早饭也不饿。",
+        "我不吃早饭就不饿。",
+        "不我吃早饭也不饿。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p9-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "才",
+        "也",
+        "就",
+        "还"
+       ],
+       "answer": 1,
+       "prompt_zh": "我不说你___懂我在想什么。",
+       "explain_vi": "不……也……"
+      },
+      {
+       "id": "p9-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "也",
+        "就",
+        "才",
+        "都是"
+       ],
+       "answer": 0,
+       "prompt_zh": "他不复习___能考出好成绩。"
+      },
+      {
+       "id": "p9-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "不你说我也知道。",
+        "你不说我也知道。",
+        "你不说也我知道。"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "p9-1-4",
+       "kind": "judge",
+       "statement_zh": "我不吃早饭也不饿。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p9-1-5",
+       "kind": "judge",
+       "statement_zh": "不他来我们也开始。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đúng là: 他不来我们也开始."
+      },
+      {
+       "id": "p9-1-6",
+       "kind": "fill",
+       "sentence": "这条路我很熟，不用地图___能找到。",
+       "bank": [
+        "也",
+        "就",
+        "才",
+        "还"
+       ],
+       "answer": "也"
+      },
+      {
+       "id": "p9-1-7",
+       "kind": "fill",
+       "sentence": "他不说我也___他为什么不高兴。",
+       "bank": [
+        "知道",
+        "不知道",
+        "说",
+        "问"
+       ],
+       "answer": "知道"
+      },
+      {
+       "id": "p9-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "不",
+        "也",
+        "你",
+        "问",
+        "我",
+        "知道"
+       ],
+       "answers": [
+        "你不问我也知道"
+       ],
+       "vi": "Bạn không hỏi tôi cũng biết."
+      },
+      {
+       "id": "p9-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "不",
+        "也",
+        "他",
+        "休息",
+        "不累"
+       ],
+       "answers": [
+        "他不休息也不累"
+       ],
+       "vi": "Anh ấy không nghỉ cũng không mệt."
+      },
+      {
+       "id": "p9-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我中午吃得太饱了",
+         "a": "晚上不吃也不饿"
+        },
+        {
+         "q": "我很清楚他为什么生气",
+         "a": "不问我也知道"
+        },
+        {
+         "q": "这个地方我去过",
+         "a": "不查地址也能找到"
+        }
+       ],
+       "explain_vi": "不……也……."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Lý Văn tặng Bạch Gia Nguyệt quà sinh nhật gì?",
+     "prompt_zh": "白家月过生日时，李文送了什么生日礼物？",
+     "options": [
+      "水果",
+      "生日蛋糕",
+      "花和巧克力",
+      "什么都没送"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Bạch Gia Nguyệt cho rằng Lý Văn là người thế nào?",
+     "prompt_zh": "白家月认为李文是个什么样的人？",
+     "options": [
+      "非常负责",
+      "没有耐心",
+      "喜欢运动",
+      "特别幽默"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "把A当B (dàng) = coi A là B: 把你当普通朋友 = coi anh là bạn bình thường. Chú ý đọc dàng, khác 当 dāng (làm, đảm nhiệm) ở bài 1.",
+   "practice": [
+    {
+     "id": "r9-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一件衣服",
+      "一本书",
+      "生日蛋糕",
+      "花和巧克力"
+     ],
+     "answer": 3,
+     "prompt_zh": "李文送了白家月什么？"
+    },
+    {
+     "id": "r9-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮告诉他的",
+      "他问了别人",
+      "上次在超市看她拿起来又放下了",
+      "白家月告诉他的"
+     ],
+     "answer": 2,
+     "prompt_zh": "李文怎么知道白家月喜欢这个巧克力？"
+    },
+    {
+     "id": "r9-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "幽默和耐心",
+      "房子和车",
+      "工作和工资",
+      "中文水平"
+     ],
+     "answer": 0,
+     "prompt_zh": "刚认识不久，李文的什么吸引了白家月？"
+    },
+    {
+     "id": "r9-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "同事",
+      "男朋友",
+      "普通朋友",
+      "老师"
+     ],
+     "answer": 2,
+     "prompt_zh": "白家月当时把李文当什么？"
+    },
+    {
+     "id": "r9-1-5",
+     "kind": "judge",
+     "statement_zh": "白家月觉得李文细心又浪漫。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r9-1-6",
+     "kind": "judge",
+     "statement_zh": "李文一直不找白家月聊天儿。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Anh luôn tìm cô trò chuyện."
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Ở nhà, Vương Nhất Tuyết và Lưu Minh nói chuyện về cuộc hôn nhân của Vương Nhất Phi và Dương Đồng Lạc.",
+   "scene": "💑",
+   "audio": "audio/hsk4/9-3.mp3",
+   "lines": [
+    {
+     "speaker": "wangyixue",
+     "zh": "看到一飞和同乐结婚后这么幸福，我这个介绍人也特别开心。",
+     "vi": "Thấy Nhất Phi và Đồng Lạc cưới nhau xong hạnh phúc thế này, em – người giới thiệu – cũng đặc biệt vui.",
+     "t": 0
+    },
+    {
+     "speaker": "liuming",
+     "zh": "是啊，同乐是你的好朋友，一飞是你妹妹，你都很了解。",
+     "vi": "Đúng thế, Đồng Lạc là bạn thân của em, Nhất Phi là em gái em, em đều hiểu rõ cả.",
+     "t": 7.17
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "嗯，他们尽管性格不同，但是有很多共同爱好。特别是同乐人好，性格也好，很有责任感。",
+     "vi": "Ừ, tuy tính cách hai đứa khác nhau nhưng có nhiều sở thích chung. Nhất là Đồng Lạc người tốt, tính tình cũng tốt, rất có trách nhiệm.",
+     "t": 13.75
+    },
+    {
+     "speaker": "liuming",
+     "zh": "是的，一飞也算在对的时间遇到了对的人。后边的路还很长，希望他们能一直相互理解、相互支持。",
+     "vi": "Phải, Nhất Phi cũng coi như gặp đúng người vào đúng lúc. Đường phía trước còn dài, mong hai đứa luôn hiểu nhau, ủng hộ nhau.",
+     "t": 24.64
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "我了解同乐，更了解一飞，相信他们会一直走下去的。",
+     "vi": "Em hiểu Đồng Lạc, càng hiểu Nhất Phi, em tin hai đứa sẽ mãi bên nhau.",
+     "t": 36.11
+    },
+    {
+     "speaker": "liuming",
+     "zh": "祝他们越来越幸福。",
+     "vi": "Chúc hai đứa ngày càng hạnh phúc.",
+     "t": 42.67
+    }
+   ],
+   "vocabAudio": "audio/hsk4/9-4.mp3",
+   "vocab": [
+    {
+     "zh": "幸福",
+     "pinyin": "xìngfú",
+     "pos": "adj./n.",
+     "vi": "hạnh phúc",
+     "example": {
+      "zh": "祝你们生活幸福！",
+      "vi": "Chúc các bạn sống hạnh phúc!"
+     }
+    },
+    {
+     "zh": "尽管",
+     "pinyin": "jǐnguǎn",
+     "pos": "conj.",
+     "vi": "mặc dù",
+     "example": {
+      "zh": "尽管下雨，他还是来了。",
+      "vi": "Mặc dù trời mưa, anh ấy vẫn đến."
+     }
+    },
+    {
+     "zh": "性格",
+     "pinyin": "xìnggé",
+     "pos": "n.",
+     "vi": "tính cách",
+     "example": {
+      "zh": "她的性格很好。",
+      "vi": "Tính cách cô ấy rất tốt."
+     }
+    },
+    {
+     "zh": "共同",
+     "pinyin": "gòngtóng",
+     "pos": "adj.",
+     "vi": "chung, cùng",
+     "example": {
+      "zh": "我们有很多共同的爱好。",
+      "vi": "Chúng tôi có nhiều sở thích chung."
+     }
+    },
+    {
+     "zh": "责任",
+     "pinyin": "zérèn",
+     "pos": "n.",
+     "vi": "trách nhiệm",
+     "example": {
+      "zh": "保护环境是大家的责任。",
+      "vi": "Bảo vệ môi trường là trách nhiệm của mọi người."
+     }
+    },
+    {
+     "zh": "相互",
+     "pinyin": "xiānghù",
+     "pos": "adv.",
+     "vi": "lẫn nhau",
+     "example": {
+      "zh": "朋友之间要相互帮助。",
+      "vi": "Bạn bè phải giúp đỡ lẫn nhau."
+     }
+    },
+    {
+     "zh": "理解",
+     "pinyin": "lǐjiě",
+     "pos": "v.",
+     "vi": "hiểu, thông cảm",
+     "example": {
+      "zh": "谢谢你的理解。",
+      "vi": "Cảm ơn sự thông cảm của bạn."
+     }
+    },
+    {
+     "zh": "支持",
+     "pinyin": "zhīchí",
+     "pos": "v.",
+     "vi": "ủng hộ",
+     "example": {
+      "zh": "家人都很支持我的决定。",
+      "vi": "Gia đình đều ủng hộ quyết định của tôi."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g9-2",
+     "title_zh": "转折复句“尽管……，但是/可是……”",
+     "title_vi": "尽管……，但是 / 可是……: mặc dù…, nhưng…",
+     "formula": [
+      [
+       {
+        "zh": "他们",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "尽管",
+        "label": "mặc dù",
+        "role": "ADV"
+       },
+       {
+        "zh": "性格不同",
+        "label": "Tình huống thừa nhận",
+        "role": "X"
+       },
+       {
+        "zh": "，但是"
+       },
+       {
+        "zh": "可是",
+        "label": "nhưng",
+        "role": "ADV"
+       },
+       {
+        "zh": "有很多共同爱好",
+        "label": "Kết quả ngược lại",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "尽管 = 虽然 (mặc dù), dẫn ra một tình huống đã có thật; vế sau dùng 但是 / 可是 / 还是 nói kết quả ngược lại. 尽管 có thể đứng trước hoặc sau chủ ngữ.",
+     "examples": [
+      {
+       "zh": "他们尽管性格不同，但是有很多共同爱好。",
+       "vi": "Tuy tính cách khác nhau nhưng họ có nhiều sở thích chung."
+      },
+      {
+       "zh": "尽管时间紧张，压力很大，但是他们还是完成了任务。",
+       "vi": "Mặc dù thời gian gấp, áp lực lớn nhưng họ vẫn hoàn thành nhiệm vụ."
+      },
+      {
+       "zh": "尽管她已经很累了，可是还是很耐心地给女儿读睡前故事。",
+       "vi": "Mặc dù đã rất mệt nhưng cô ấy vẫn kiên nhẫn đọc truyện trước khi ngủ cho con gái."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "尽管下雨，所以他没来。",
+       "right": "尽管下雨，但是他还是来了。",
+       "why_vi": "尽管 đi với 但是 / 可是 (chuyển ý), không đi với 所以."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: ___很久没见了，但我一眼就认出了她。",
+       "options": [
+        "尽管",
+        "既然",
+        "不管"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p9-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "既然",
+        "由于",
+        "不管",
+        "尽管"
+       ],
+       "answer": 3,
+       "prompt_zh": "___他们性格不同，但是有很多共同爱好。"
+      },
+      {
+       "id": "p9-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "所以",
+        "于是",
+        "因此",
+        "但是"
+       ],
+       "answer": 3,
+       "prompt_zh": "尽管时间紧张，___他们还是完成了任务。"
+      },
+      {
+       "id": "p9-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "尽管下雨，所以他没来。",
+        "尽管下雨，他还是来了。",
+        "尽管下雨，于是他来了。"
+       ],
+       "answer": 1,
+       "explain_vi": "尽管 đi với 但是/可是/还是."
+      },
+      {
+       "id": "p9-2-4",
+       "kind": "judge",
+       "statement_zh": "尽管她已经很累了，可是还是给女儿读了故事。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p9-2-5",
+       "kind": "judge",
+       "statement_zh": "尽管他很忙，所以没来参加聚会。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "尽管 không đi với 所以."
+      },
+      {
+       "id": "p9-2-6",
+       "kind": "fill",
+       "sentence": "___很久没见了，但我们还是很熟悉。",
+       "bank": [
+        "尽管",
+        "既然",
+        "不管",
+        "由于"
+       ],
+       "answer": "尽管"
+      },
+      {
+       "id": "p9-2-7",
+       "kind": "fill",
+       "sentence": "尽管工作很累，___她每天都很开心。",
+       "bank": [
+        "但是",
+        "所以",
+        "于是",
+        "因此"
+       ],
+       "answer": "但是"
+      },
+      {
+       "id": "p9-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "尽管",
+        "但是",
+        "房子不大",
+        "住着很舒服"
+       ],
+       "answers": [
+        "尽管房子不大但是住着很舒服"
+       ],
+       "vi": "Mặc dù nhà không rộng nhưng ở rất dễ chịu."
+      },
+      {
+       "id": "p9-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "尽管",
+        "可是",
+        "他",
+        "找到了工作",
+        "他还是很担心"
+       ],
+       "answers": [
+        "尽管他找到了工作可是他还是很担心"
+       ],
+       "vi": "Mặc dù đã tìm được việc nhưng anh ấy vẫn rất lo."
+      },
+      {
+       "id": "p9-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "尽管他们性格不同",
+         "a": "但是有很多共同爱好"
+        },
+        {
+         "q": "尽管时间紧张、压力很大",
+         "a": "但是他们还是完成了任务"
+        },
+        {
+         "q": "尽管她已经很累了",
+         "a": "可是还是很耐心地给女儿读故事"
+        }
+       ],
+       "explain_vi": "尽管…, 但是/可是…."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Sau khi kết hôn, Vương Nhất Phi và Dương Đồng Lạc thế nào?",
+     "prompt_zh": "王一飞和杨同乐结婚后怎么样？",
+     "options": [
+      "比较高兴",
+      "不太适应",
+      "非常幸福",
+      "不太开心"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Lưu Minh mong điều gì ở Vương Nhất Phi và Dương Đồng Lạc?",
+     "prompt_zh": "刘明对王一飞和杨同乐有什么希望？",
+     "options": [
+      "互相学习",
+      "相互理解与支持",
+      "有更多共同爱好",
+      "把爱情放在第一位"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "责任感 = tinh thần trách nhiệm (责任 + hậu tố 感 đã học ở bài 2). Khen ai “很有责任感” là lời khen rất được coi trọng ở Trung Quốc.",
+   "practice": [
+    {
+     "id": "r9-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很幸福",
+      "不太适应",
+      "不太开心",
+      "经常生气"
+     ],
+     "answer": 0,
+     "prompt_zh": "王一飞和杨同乐结婚后怎么样？"
+    },
+    {
+     "id": "r9-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "夫妻",
+      "邻居",
+      "好朋友",
+      "同学"
+     ],
+     "answer": 2,
+     "prompt_zh": "王一雪和杨同乐是什么关系？",
+     "explain_vi": "Đồng Lạc là bạn thân của Nhất Tuyết."
+    },
+    {
+     "id": "r9-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "性格一样",
+      "有很多共同爱好",
+      "年龄一样",
+      "专业一样"
+     ],
+     "answer": 1,
+     "prompt_zh": "王一飞和杨同乐有什么共同点？"
+    },
+    {
+     "id": "r9-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "人好、性格好、很有责任感",
+      "很浪漫",
+      "很幽默",
+      "很细心"
+     ],
+     "answer": 0,
+     "prompt_zh": "王一雪觉得杨同乐是个什么样的人？"
+    },
+    {
+     "id": "r9-2-5",
+     "kind": "judge",
+     "statement_zh": "王一雪是王一飞和杨同乐的介绍人。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r9-2-6",
+     "kind": "judge",
+     "statement_zh": "王一飞和杨同乐的性格完全一样。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他们尽管性格不同."
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "title": "杨同乐的双份幸运",
+   "passage": true,
+   "context_vi": "Bài đọc: Hai lần may mắn của Dương Đồng Lạc.",
+   "scene": "🍀",
+   "audio": "audio/hsk4/9-5.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "王一雪比杨同乐更早进入公司。",
+     "vi": "Vương Nhất Tuyết vào công ty sớm hơn Dương Đồng Lạc.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "杨同乐刚来不久，王一雪对他印象就非常好：人很实在，性格阳光，工作负责，表现积极……",
+     "vi": "Dương Đồng Lạc mới đến chưa lâu, Vương Nhất Tuyết đã có ấn tượng rất tốt về anh: người thật thà, tính cách vui tươi, làm việc có trách nhiệm, tích cực…",
+     "t": 4.51
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "后来他们一起出了次差，此次出差，让两人熟悉了起来，从此成了好朋友。",
+     "vi": "Sau đó họ cùng đi công tác một chuyến, chuyến công tác này khiến hai người thân nhau, từ đó trở thành bạn tốt.",
+     "t": 15.95
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "一次聊天儿时，王一雪了解到杨同乐还没女朋友，正好自己的妹妹王一飞也没有男朋友，于是王一雪就把王一飞介绍给了他。",
+     "vi": "Một lần nói chuyện, Vương Nhất Tuyết biết Dương Đồng Lạc chưa có bạn gái, vừa hay em gái mình là Vương Nhất Phi cũng chưa có bạn trai, thế là chị giới thiệu Vương Nhất Phi cho anh.",
+     "t": 23.61
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "杨同乐和王一飞认识后，很聊得来，两人之间慢慢产生了爱情，最后成了夫妻。",
+     "vi": "Quen nhau rồi, Dương Đồng Lạc và Vương Nhất Phi rất hợp chuyện, giữa hai người dần nảy sinh tình yêu, cuối cùng nên vợ nên chồng.",
+     "t": 41.14
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "杨同乐说自己很幸运，和王一雪这份同事间的友情，给他带来了美好的爱情。",
+     "vi": "Dương Đồng Lạc nói mình rất may mắn, tình bạn đồng nghiệp với Vương Nhất Tuyết đã mang đến cho anh một tình yêu đẹp.",
+     "t": 50.85
+    }
+   ],
+   "vocabAudio": "audio/hsk4/9-6.mp3",
+   "vocab": [
+    {
+     "zh": "印象",
+     "pinyin": "yìnxiàng",
+     "pos": "n.",
+     "vi": "ấn tượng",
+     "example": {
+      "zh": "他给我的印象很好。",
+      "vi": "Anh ấy để lại ấn tượng rất tốt với tôi."
+     }
+    },
+    {
+     "zh": "实在",
+     "pinyin": "shízài",
+     "pos": "adj./adv.",
+     "vi": "thật thà; thật sự",
+     "example": {
+      "zh": "他这个人很实在。",
+      "vi": "Anh ấy là người rất thật thà."
+     }
+    },
+    {
+     "zh": "阳光",
+     "pinyin": "yángguāng",
+     "pos": "adj./n.",
+     "vi": "tươi sáng, vui vẻ; ánh nắng",
+     "example": {
+      "zh": "他是一个很阳光的人。",
+      "vi": "Anh ấy là một người rất vui tươi."
+     }
+    },
+    {
+     "zh": "负责",
+     "pinyin": "fùzé",
+     "pos": "adj./v.",
+     "vi": "có trách nhiệm; phụ trách",
+     "example": {
+      "zh": "这件事我来负责。",
+      "vi": "Việc này để tôi phụ trách."
+     }
+    },
+    {
+     "zh": "积极",
+     "pinyin": "jījí",
+     "pos": "adj.",
+     "vi": "tích cực",
+     "example": {
+      "zh": "他上课回答问题很积极。",
+      "vi": "Trên lớp cậu ấy trả lời câu hỏi rất tích cực."
+     }
+    },
+    {
+     "zh": "此",
+     "pinyin": "cǐ",
+     "pos": "pron.",
+     "vi": "này, đây",
+     "example": {
+      "zh": "此人很有能力。",
+      "vi": "Người này rất có năng lực."
+     }
+    },
+    {
+     "zh": "从此",
+     "pinyin": "cóngcǐ",
+     "pos": "adv.",
+     "vi": "từ đó, từ đấy",
+     "example": {
+      "zh": "他们从此成了好朋友。",
+      "vi": "Từ đó họ trở thành bạn tốt."
+     }
+    },
+    {
+     "zh": "产生",
+     "pinyin": "chǎnshēng",
+     "pos": "v.",
+     "vi": "nảy sinh, sinh ra",
+     "example": {
+      "zh": "我对中文产生了兴趣。",
+      "vi": "Tôi đã nảy sinh hứng thú với tiếng Trung."
+     }
+    },
+    {
+     "zh": "爱情",
+     "pinyin": "àiqíng",
+     "pos": "n.",
+     "vi": "tình yêu",
+     "example": {
+      "zh": "这是一个关于爱情的故事。",
+      "vi": "Đây là một câu chuyện về tình yêu."
+     }
+    },
+    {
+     "zh": "间",
+     "pinyin": "jiān",
+     "pos": "n.",
+     "vi": "giữa (khoảng giữa)",
+     "example": {
+      "zh": "朋友间要相互帮助。",
+      "vi": "Bạn bè với nhau phải giúp nhau."
+     }
+    },
+    {
+     "zh": "友情",
+     "pinyin": "yǒuqíng",
+     "pos": "n.",
+     "vi": "tình bạn",
+     "example": {
+      "zh": "我很重视我们的友情。",
+      "vi": "Tôi rất coi trọng tình bạn của chúng ta."
+     }
+    },
+    {
+     "zh": "美好",
+     "pinyin": "měihǎo",
+     "pos": "adj.",
+     "vi": "tốt đẹp",
+     "example": {
+      "zh": "祝你们的生活越来越美好。",
+      "vi": "Chúc cuộc sống của các bạn ngày càng tốt đẹp."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g9-3",
+     "title_zh": "指示代词“此”",
+     "title_vi": "此: này, đây (văn viết)",
+     "formula": [
+      [
+       {
+        "zh": "此",
+        "label": "này",
+        "role": "ATTR"
+       },
+       {
+        "zh": "次出差",
+        "label": "Danh từ"
+       },
+       {
+        "zh": "lượng từ",
+        "label": "N"
+       },
+       {
+        "zh": "，让两人熟悉了起来",
+        "label": "Vị ngữ",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "此 nghĩa là 这 / 这个, chủ yếu dùng trong văn viết hoặc dịp trang trọng: 此次 (lần này), 此人 (người này), 此事 (việc này). Một số từ cố định: 从此, 因此, 此外.",
+     "examples": [
+      {
+       "zh": "此次出差，让两人熟悉了起来，从此成了好朋友。",
+       "vi": "Chuyến công tác lần này khiến hai người thân nhau, từ đó trở thành bạn tốt."
+      },
+      {
+       "zh": "此人聪明、有能力，一定能顺利完成任务。",
+       "vi": "Người này thông minh, có năng lực, nhất định sẽ hoàn thành nhiệm vụ thuận lợi."
+      },
+      {
+       "zh": "此材料很重要，必须直接交给他。",
+       "vi": "Tài liệu này rất quan trọng, phải đưa tận tay anh ấy."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "此个人很好。",
+       "right": "此人很好。",
+       "why_vi": "此 đứng trực tiếp trước danh từ hoặc lượng từ, không dùng 此个."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Chọn câu dùng 此 đúng:",
+       "options": [
+        "此次会议很重要。",
+        "此个会议很重要。",
+        "会议此次很重要。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p9-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "每",
+        "这个",
+        "那个",
+        "此"
+       ],
+       "answer": 3,
+       "prompt_zh": "___次出差让两个人熟悉了起来。",
+       "explain_vi": "此次 = lần này (văn viết)."
+      },
+      {
+       "id": "p9-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "个",
+        "个人",
+        "的人",
+        "人"
+       ],
+       "answer": 3,
+       "prompt_zh": "此___聪明、有能力，一定能完成任务。"
+      },
+      {
+       "id": "p9-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "此个会议很重要。",
+        "此次会议很重要。",
+        "会议此次很重要。"
+       ],
+       "answer": 1,
+       "explain_vi": "此 + danh từ / lượng từ, không dùng 此个."
+      },
+      {
+       "id": "p9-3-4",
+       "kind": "judge",
+       "statement_zh": "他们从此成了好朋友。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p9-3-5",
+       "kind": "judge",
+       "statement_zh": "此个材料很重要。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đúng là: 此材料很重要."
+      },
+      {
+       "id": "p9-3-6",
+       "kind": "fill",
+       "sentence": "___材料很重要，必须直接交给经理。",
+       "bank": [
+        "此",
+        "这个是",
+        "那些",
+        "每"
+       ],
+       "answer": "此"
+      },
+      {
+       "id": "p9-3-7",
+       "kind": "fill",
+       "sentence": "他们一起出了次差，从___成了好朋友。",
+       "bank": [
+        "此",
+        "这",
+        "那",
+        "每"
+       ],
+       "answer": "此"
+      },
+      {
+       "id": "p9-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "此",
+        "交给你",
+        "次任务",
+        "负责"
+       ],
+       "answers": [
+        "此次任务交给你负责"
+       ],
+       "vi": "Nhiệm vụ lần này giao cho bạn phụ trách."
+      },
+      {
+       "id": "p9-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "此",
+        "地点",
+        "活动",
+        "是校园图书馆",
+        "的"
+       ],
+       "answers": [
+        "此活动的地点是校园图书馆"
+       ],
+       "vi": "Địa điểm của hoạt động này là thư viện trường."
+      },
+      {
+       "id": "p9-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "此次出差",
+         "a": "让两人熟悉了起来"
+        },
+        {
+         "q": "此人聪明、有能力",
+         "a": "一定能顺利完成任务"
+        },
+        {
+         "q": "此材料很重要",
+         "a": "必须直接交给他"
+        }
+       ],
+       "explain_vi": "此 = này (văn viết)."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Dương Đồng Lạc quen Vương Nhất Tuyết khi nào?",
+     "prompt_zh": "杨同乐是什么时候认识王一雪的？",
+     "options": [
+      "打篮球时",
+      "看电影时",
+      "来公司后",
+      "来公司前"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Vương Nhất Tuyết và Dương Đồng Lạc trở nên thân nhau thế nào?",
+     "prompt_zh": "王一雪和杨同乐是怎么熟悉起来的？",
+     "options": [
+      "一起开会",
+      "一起出差",
+      "一起做项目",
+      "一起吃午饭"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "出差 là động từ li hợp nên có thể tách: 出了次差 = đi công tác một chuyến. Tương tự: 见过一次面, 帮个忙.",
+   "practice": [
+    {
+     "id": "r9-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王一飞",
+      "刘明",
+      "王一雪",
+      "杨同乐"
+     ],
+     "answer": 2,
+     "prompt_zh": "谁先进入公司？"
+    },
+    {
+     "id": "r9-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一般",
+      "没有印象",
+      "非常好",
+      "不太好"
+     ],
+     "answer": 2,
+     "prompt_zh": "王一雪对刚来公司的杨同乐印象怎么样？"
+    },
+    {
+     "id": "r9-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一起吃饭",
+      "一起出差",
+      "一起上课",
+      "一起旅游"
+     ],
+     "answer": 1,
+     "prompt_zh": "王一雪和杨同乐是怎么熟悉起来的？"
+    },
+    {
+     "id": "r9-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "他们是同学",
+      "杨同乐没有女朋友，妹妹也没有男朋友",
+      "杨同乐让她介绍的",
+      "妹妹让她介绍的"
+     ],
+     "answer": 1,
+     "prompt_zh": "王一雪为什么把妹妹介绍给杨同乐？"
+    },
+    {
+     "id": "r9-3-5",
+     "kind": "judge",
+     "statement_zh": "杨同乐和王一飞认识后很聊得来。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r9-3-6",
+     "kind": "judge",
+     "statement_zh": "杨同乐觉得同事间的友情给他带来了爱情。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "爱更需要经营",
+   "passage": true,
+   "context_vi": "Bài đọc: Tình yêu càng cần vun đắp.",
+   "scene": "❤️",
+   "audio": "audio/hsk4/9-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "李文在校园里遇见白家月，从此，他们的人生变得更加精彩；",
+     "vi": "Lý Văn gặp Bạch Gia Nguyệt trong khuôn viên trường, từ đó cuộc sống của họ trở nên tươi đẹp hơn;",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "王一飞和杨同乐通过王一雪介绍认识后，感情越来越深，最后两人幸福地走到了一起。",
+     "vi": "Vương Nhất Phi và Dương Đồng Lạc quen nhau qua Vương Nhất Tuyết giới thiệu, tình cảm ngày càng sâu đậm, cuối cùng hạnh phúc về chung một nhà.",
+     "t": 7.9
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "在我看来，遇见爱情的方式并不重要，重要的是在合适的时间遇到合适的人。",
+     "vi": "Theo tôi, gặp tình yêu bằng cách nào không quan trọng, quan trọng là gặp đúng người vào đúng lúc.",
+     "t": 18.54
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "遇见你，刚刚好。",
+     "vi": "Gặp được em, thật vừa vặn.",
+     "t": 27.26
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "不过美好的遇见只是爱的开始，爱更需要经营。",
+     "vi": "Nhưng cuộc gặp gỡ đẹp đẽ chỉ là khởi đầu của tình yêu, tình yêu càng cần vun đắp.",
+     "t": 30.08
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "在一段感情中，两个人要多关注对方的感受，尤其是结婚后，更要共同经营好家庭，日子才能越过越好。",
+     "vi": "Trong một mối quan hệ, hai người phải quan tâm nhiều đến cảm nhận của đối phương, nhất là sau khi kết hôn càng phải cùng nhau vun đắp gia đình, cuộc sống mới ngày càng tốt đẹp.",
+     "t": 36.18
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "爱，从来都是相互尊重、理解与支持，不是吗？",
+     "vi": "Tình yêu từ trước đến nay luôn là tôn trọng, thấu hiểu và ủng hộ lẫn nhau, phải không?",
+     "t": 49.24
+    }
+   ],
+   "vocabAudio": "audio/hsk4/9-8.mp3",
+   "vocab": [
+    {
+     "zh": "人生",
+     "pinyin": "rénshēng",
+     "pos": "n.",
+     "vi": "đời người, cuộc đời",
+     "example": {
+      "zh": "人生中有很多选择。",
+      "vi": "Đời người có rất nhiều lựa chọn."
+     }
+    },
+    {
+     "zh": "精彩",
+     "pinyin": "jīngcǎi",
+     "pos": "adj.",
+     "vi": "đặc sắc, tuyệt vời",
+     "example": {
+      "zh": "昨天的比赛很精彩。",
+      "vi": "Trận đấu hôm qua rất đặc sắc."
+     }
+    },
+    {
+     "zh": "感情",
+     "pinyin": "gǎnqíng",
+     "pos": "n.",
+     "vi": "tình cảm",
+     "example": {
+      "zh": "他们俩的感情很好。",
+      "vi": "Tình cảm của hai người họ rất tốt."
+     }
+    },
+    {
+     "zh": "深",
+     "pinyin": "shēn",
+     "pos": "adj.",
+     "vi": "sâu, sâu sắc",
+     "example": {
+      "zh": "这条河很深。",
+      "vi": "Con sông này rất sâu."
+     }
+    },
+    {
+     "zh": "经营",
+     "pinyin": "jīngyíng",
+     "pos": "v.",
+     "vi": "kinh doanh; vun đắp, gây dựng",
+     "example": {
+      "zh": "他经营着一家小饭馆。",
+      "vi": "Anh ấy kinh doanh một quán ăn nhỏ."
+     }
+    },
+    {
+     "zh": "对方",
+     "pinyin": "duìfāng",
+     "pos": "n.",
+     "vi": "đối phương, bên kia",
+     "example": {
+      "zh": "说话的时候要看着对方。",
+      "vi": "Khi nói chuyện phải nhìn vào người đối diện."
+     }
+    },
+    {
+     "zh": "感受",
+     "pinyin": "gǎnshòu",
+     "pos": "n./v.",
+     "vi": "cảm nhận",
+     "example": {
+      "zh": "说说你的感受吧。",
+      "vi": "Nói cảm nhận của bạn đi."
+     }
+    },
+    {
+     "zh": "尤其",
+     "pinyin": "yóuqí",
+     "pos": "adv.",
+     "vi": "nhất là, đặc biệt là",
+     "example": {
+      "zh": "我喜欢水果，尤其是苹果。",
+      "vi": "Tôi thích hoa quả, nhất là táo."
+     }
+    },
+    {
+     "zh": "日子",
+     "pinyin": "rìzi",
+     "pos": "n.",
+     "vi": "ngày; cuộc sống",
+     "example": {
+      "zh": "今天是个好日子。",
+      "vi": "Hôm nay là một ngày đẹp."
+     }
+    },
+    {
+     "zh": "从来",
+     "pinyin": "cónglái",
+     "pos": "adv.",
+     "vi": "từ trước tới nay",
+     "example": {
+      "zh": "我从来没去过上海。",
+      "vi": "Tôi chưa từng đến Thượng Hải."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g9-4",
+     "title_zh": "时间副词“从来”",
+     "title_vi": "从来: từ trước đến nay (luôn / chưa bao giờ)",
+     "formula": [
+      [
+       {
+        "zh": "爱",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "从来",
+        "label": "từ trước tới nay",
+        "role": "ADV"
+       },
+       {
+        "zh": "都是相互尊重",
+        "label": "Vị ngữ",
+        "role": "V"
+       }
+      ],
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "从来",
+        "label": "từ trước tới nay",
+        "role": "ADV"
+       },
+       {
+        "zh": "没"
+       },
+       {
+        "zh": "不",
+        "label": "chưa"
+       },
+       {
+        "zh": "không",
+        "label": "ADV"
+       },
+       {
+        "zh": "见过",
+        "label": "Động từ",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "从来 chỉ tình huống từ quá khứ đến hiện tại luôn như vậy. Hay dùng trong câu phủ định: 从来没(有)…过 (chưa bao giờ), 从来不… (không bao giờ). Câu khẳng định thường thêm 都 / 就.",
+     "examples": [
+      {
+       "zh": "爱，从来都是相互尊重、理解与支持，不是吗？",
+       "vi": "Tình yêu từ trước đến nay luôn là tôn trọng, thấu hiểu và ủng hộ lẫn nhau, phải không?"
+      },
+      {
+       "zh": "我从来没见过这个颜色的花，它叫什么名字啊？",
+       "vi": "Tôi chưa bao giờ thấy hoa màu này, nó tên là gì vậy?"
+      },
+      {
+       "zh": "我从来不喜欢一个人旅游，每次都要和家人或朋友一起去。",
+       "vi": "Tôi chưa bao giờ thích đi du lịch một mình, lần nào cũng đi cùng gia đình hoặc bạn bè."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我从来没去过上海了。",
+       "right": "我从来没去过上海。",
+       "why_vi": "从来没…过 không dùng thêm 了 ở cuối."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Anh ấy chưa bao giờ đến muộn.”",
+       "options": [
+        "他从来没迟到过。",
+        "他从来迟到没过。",
+        "他没从来迟到过。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p9-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "已经",
+        "从来",
+        "偶尔",
+        "马上"
+       ],
+       "answer": 1,
+       "prompt_zh": "我___没见过这个颜色的花。"
+      },
+      {
+       "id": "p9-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "没",
+        "不",
+        "也不",
+        "都"
+       ],
+       "answer": 3,
+       "prompt_zh": "爱，从来___是相互尊重、理解与支持。",
+       "explain_vi": "Câu khẳng định thường thêm 都."
+      },
+      {
+       "id": "p9-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "他从来迟到没过。",
+        "他从来没迟到过。",
+        "他没从来迟到过。"
+       ],
+       "answer": 1,
+       "explain_vi": "从来没 + V + 过."
+      },
+      {
+       "id": "p9-4-4",
+       "kind": "judge",
+       "statement_zh": "我从来不喜欢一个人旅游。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p9-4-5",
+       "kind": "judge",
+       "statement_zh": "我从来没去过上海了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "从来没…过 không thêm 了."
+      },
+      {
+       "id": "p9-4-6",
+       "kind": "fill",
+       "sentence": "她性格很好，从来___生气。",
+       "bank": [
+        "不",
+        "没",
+        "别",
+        "都"
+       ],
+       "answer": "不"
+      },
+      {
+       "id": "p9-4-7",
+       "kind": "fill",
+       "sentence": "我住的地方离公司很近，从来没___过。",
+       "bank": [
+        "迟到",
+        "早到",
+        "来到",
+        "看到"
+       ],
+       "answer": "迟到"
+      },
+      {
+       "id": "p9-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "从来",
+        "没",
+        "我",
+        "吃过",
+        "这么辣的菜"
+       ],
+       "answers": [
+        "我从来没吃过这么辣的菜"
+       ],
+       "vi": "Tôi chưa bao giờ ăn món cay thế này."
+      },
+      {
+       "id": "p9-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "从来",
+        "他",
+        "不",
+        "熬夜"
+       ],
+       "answers": [
+        "他从来不熬夜"
+       ],
+       "vi": "Anh ấy không bao giờ thức khuya."
+      },
+      {
+       "id": "p9-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "爱从来都是",
+         "a": "相互尊重、理解与支持"
+        },
+        {
+         "q": "我从来没见过这个颜色的花",
+         "a": "它叫什么名字"
+        },
+        {
+         "q": "我从来不喜欢一个人旅游",
+         "a": "每次都和家人一起去"
+        }
+       ],
+       "explain_vi": "从来 + 都/不/没…."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Lý Văn gặp Bạch Gia Nguyệt ở đâu?",
+     "prompt_zh": "李文是在哪儿遇见白家月的？",
+     "options": [
+      "饭馆里",
+      "超市里",
+      "校园里",
+      "书店外"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "“遇见你，刚刚好” có nghĩa là gì?",
+     "prompt_zh": "“遇见你，刚刚好”是什么意思？",
+     "options": [
+      "刚刚才认识你",
+      "遇到你时天气刚刚好",
+      "在合适的地点遇见你",
+      "在合适的时间遇到合适的人"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "过日子 = sống, sinh hoạt hằng ngày (nhất là cuộc sống gia đình). 日子越过越好 = cuộc sống ngày càng tốt đẹp.",
+   "practice": [
+    {
+     "id": "r9-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "书店外",
+      "饭馆里",
+      "校园里",
+      "超市里"
+     ],
+     "answer": 2,
+     "prompt_zh": "李文在哪儿遇见了白家月？"
+    },
+    {
+     "id": "r9-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在公司",
+      "在网上",
+      "在学校",
+      "通过王一雪介绍"
+     ],
+     "answer": 3,
+     "prompt_zh": "王一飞和杨同乐是怎么认识的？"
+    },
+    {
+     "id": "r9-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "对方的工资",
+      "在合适的时间遇到合适的人",
+      "遇见的方式",
+      "对方的年龄"
+     ],
+     "answer": 1,
+     "prompt_zh": "他认为遇见爱情什么最重要？"
+    },
+    {
+     "id": "r9-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "少说话",
+      "共同经营好家庭",
+      "各忙各的",
+      "多加班"
+     ],
+     "answer": 1,
+     "prompt_zh": "结婚后，两个人更要做什么？"
+    },
+    {
+     "id": "r9-4-5",
+     "kind": "judge",
+     "statement_zh": "美好的遇见只是爱的开始。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r9-4-6",
+     "kind": "judge",
+     "statement_zh": "他认为在感情中不用关注对方的感受。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Phải 多关注对方的感受."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "这次比赛___了很多同学参加，大家都表现得非常积极。",
+   "bank": [
+    "祝",
+    "尤其",
+    "性格",
+    "吸引",
+    "负责"
+   ],
+   "answer": "吸引",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "我特别喜欢吃水果，___喜欢吃香蕉。",
+   "bank": [
+    "祝",
+    "尤其",
+    "性格",
+    "吸引",
+    "负责"
+   ],
+   "answer": "尤其",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "今天是妈妈的生日，我们给她买了生日蛋糕，___她生日快乐。",
+   "bank": [
+    "祝",
+    "尤其",
+    "性格",
+    "吸引",
+    "负责"
+   ],
+   "answer": "祝",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "人要对自己说过的话___，说到就一定要做到。",
+   "bank": [
+    "祝",
+    "尤其",
+    "性格",
+    "吸引",
+    "负责"
+   ],
+   "answer": "负责",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "这位新同事做事积极，___也很好，大家都很喜欢她。",
+   "bank": [
+    "祝",
+    "尤其",
+    "性格",
+    "吸引",
+    "负责"
+   ],
+   "answer": "性格",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：他们夫妻两人的___一直特别好。 B：是的，他们家真是一个幸福的家庭。",
+   "bank": [
+    "日子",
+    "感受",
+    "感情",
+    "深",
+    "爱情"
+   ],
+   "answer": "感情",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：你结婚的___定了吗？ B：嗯，定在了下周六，到时候你一定要来啊！",
+   "bank": [
+    "日子",
+    "感受",
+    "感情",
+    "深",
+    "爱情"
+   ],
+   "answer": "日子",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "sentence": "A：我希望自己遇见的___简单、美好，你呢？ B：我也希望遇到简单的人，结婚后过简单的日子。",
+   "bank": [
+    "日子",
+    "感受",
+    "感情",
+    "深",
+    "爱情"
+   ],
+   "answer": "爱情",
+   "kind": "fill"
+  },
+  {
+   "id": "e9",
+   "sentence": "A：我记得第一次看这个电影时，我都感动得哭了。 B：嗯，我对它的印象也很___。",
+   "bank": [
+    "日子",
+    "感受",
+    "感情",
+    "深",
+    "爱情"
+   ],
+   "answer": "深",
+   "kind": "fill"
+  },
+  {
+   "id": "e10",
+   "sentence": "A：看完刚才的足球比赛，你有什么___？ B：我觉得比赛很精彩，尤其是8号，表现特别好。",
+   "bank": [
+    "日子",
+    "感受",
+    "感情",
+    "深",
+    "爱情"
+   ],
+   "answer": "感受",
+   "kind": "fill"
+  },
+  {
+   "id": "e11",
+   "kind": "reorder",
+   "tiles": [
+    "尽管",
+    "但是",
+    "工作很忙",
+    "他",
+    "每天都锻炼"
+   ],
+   "answers": [
+    "尽管工作很忙但是他每天都锻炼",
+    "他尽管工作很忙但是每天都锻炼"
+   ],
+   "vi": "Mặc dù công việc rất bận nhưng ngày nào anh ấy cũng tập thể dục.",
+   "explain_vi": "尽管……，但是……"
+  },
+  {
+   "id": "e12",
+   "kind": "reorder",
+   "tiles": [
+    "这么好吃的菜",
+    "从来",
+    "我",
+    "没吃过"
+   ],
+   "answers": [
+    "我从来没吃过这么好吃的菜"
+   ],
+   "vi": "Tôi chưa bao giờ ăn món nào ngon thế này.",
+   "explain_vi": "从来没 + V + 过."
+  },
+  {
+   "id": "e13",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你怎么知道我喜欢这个？",
+     "a": "上次看你拿起来看了看，我就记住了。"
+    },
+    {
+     "q": "他们结婚后怎么样？",
+     "a": "非常幸福。"
+    },
+    {
+     "q": "你对他印象怎么样？",
+     "a": "人很实在，工作也负责。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Tình bạn và tình yêu",
+  "steps_vi": [
+   "Thảo luận cặp: em và người bạn thân nhất quen nhau thế nào? Theo em, một người bạn tốt / một người yêu tốt cần có những phẩm chất gì?",
+   "Viết: “Tình yêu / tình bạn cần vun đắp” – nêu quan điểm của em và một ví dụ (khoảng 100 chữ).",
+   "Dùng 不……也……, 尽管……但是……, 此, 从来"
+  ],
+  "patterns": [
+   {
+    "zh": "我们是在大学里认识的，从此成了好朋友。",
+    "vi": "Chúng tôi quen nhau ở đại học, từ đó trở thành bạn tốt."
+   },
+   {
+    "zh": "尽管我们性格不同，但是有很多共同爱好。",
+    "vi": "Tuy tính cách khác nhau nhưng chúng tôi có nhiều sở thích chung."
+   },
+   {
+    "zh": "好朋友之间要相互理解、相互支持。",
+    "vi": "Bạn tốt với nhau phải thấu hiểu, ủng hộ lẫn nhau."
+   },
+   {
+    "zh": "他不说我也知道他在想什么。",
+    "vi": "Anh ấy không nói tôi cũng biết anh ấy đang nghĩ gì."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Tình yêu và tình bạn trong văn hoá Trung Quốc",
+  "body_vi": [
+   "Lễ Thất Tịch (七夕), ngày 7 tháng 7 âm lịch, gắn với truyện Ngưu Lang – Chức Nữ, được gọi là “lễ tình nhân Trung Quốc”. Giới trẻ còn tặng quà nhau ngày 20/5 vì “520” đọc gần giống “我爱你”.",
+   "Người giới thiệu cho hai người quen nhau được gọi vui là “bà mối” (红娘 hóngniáng) – trong bài, Vương Nhất Tuyết chính là 红娘 của em gái mình.",
+   "Về tình bạn, người Trung Quốc rất thích câu chuyện Bá Nha – Tử Kỳ: Bá Nha gảy đàn, chỉ Tử Kỳ hiểu được tiếng đàn. Từ đó có từ 知音 (zhīyīn – tri âm) chỉ người bạn hiểu mình nhất.",
+   "Câu hay dùng khi nói về duyên phận: “有缘千里来相会” – có duyên thì dù cách ngàn dặm cũng gặp nhau."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Lễ Thất Tịch",
+     "七夕",
+     "Qīxī"
+    ],
+    [
+     "Bà mối",
+     "红娘",
+     "hóngniáng"
+    ],
+    [
+     "Tri âm",
+     "知音",
+     "zhīyīn"
+    ],
+    [
+     "Duyên phận",
+     "缘分",
+     "yuánfèn"
+    ],
+    [
+     "Bạn thân",
+     "好朋友",
+     "hǎo péngyou"
+    ]
+   ]
+  }
+ }
+}

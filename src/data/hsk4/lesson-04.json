@@ -1,0 +1,2068 @@
+{
+ "id": 4,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "很高兴能帮到你",
+  "pinyin": "Hěn gāoxìng néng bāngdào nǐ",
+  "vi": "Rất vui vì đã giúp được bạn"
+ },
+ "grammarTopics_vi": [
+  "Bổ ngữ khả năng: động từ + 得 / 不 + 了",
+  "Liên từ 再说: hơn nữa",
+  "Câu song song 既……，又 / 也……",
+  "Cụm cố định 来得及 / 来不及"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về nhờ giúp đỡ, giúp đỡ người khác trong cuộc sống",
+   "doneWhen": [
+    "text-1",
+    "text-2"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết về các phương tiện đi lại và ưu nhược điểm",
+   "doneWhen": [
+    "text-3"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu các dịch vụ tiện ích ở thành phố Trung Quốc",
+   "doneWhen": [
+    "text-4"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "👜",
+   "word": "袋子",
+   "pinyin": "dàizi",
+   "vi": "túi"
+  },
+  {
+   "emoji": "🙏",
+   "word": "感谢",
+   "pinyin": "gǎnxiè",
+   "vi": "cảm ơn"
+  },
+  {
+   "emoji": "🥟",
+   "word": "早餐",
+   "pinyin": "zǎocān",
+   "vi": "bữa sáng"
+  },
+  {
+   "emoji": "🚇",
+   "word": "乘客",
+   "pinyin": "chéngkè",
+   "vi": "hành khách"
+  },
+  {
+   "emoji": "💐",
+   "word": "鲜花",
+   "pinyin": "xiānhuā",
+   "vi": "hoa tươi"
+  },
+  {
+   "emoji": "🛵",
+   "word": "电动车",
+   "pinyin": "diàndòngchē",
+   "vi": "xe điện"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở ga tàu điện ngầm, Trần Thiên Trung định mua vé vào ga.",
+   "scene": "🚇",
+   "audio": "audio/hsk4/4-1.mp3",
+   "lines": [
+    {
+     "speaker": "chentianzhong",
+     "zh": "啊，我的手机停机了！怎么办啊？",
+     "vi": "Á, điện thoại của mình bị khoá thuê bao rồi! Làm sao bây giờ?",
+     "t": 0
+    },
+    {
+     "speaker": "luren",
+     "zh": "你好，你看上去很着急，需要帮忙吗？",
+     "vi": "Chào bạn, trông bạn có vẻ sốt ruột, cần giúp không?",
+     "t": 5.14
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我忘了交电话费，手机停机了。我没带现金，手机没有信号，上不了网，买不了地铁票了。",
+     "vi": "Mình quên nộp tiền điện thoại nên bị khoá máy. Mình không mang tiền mặt, điện thoại không có sóng, không lên mạng được, không mua được vé tàu.",
+     "t": 10.63
+    },
+    {
+     "speaker": "luren",
+     "zh": "你要去哪儿？我帮你买张票。",
+     "vi": "Bạn đi đâu? Mình mua giúp bạn một vé.",
+     "t": 20.22
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "太感谢你了，我要去北京大学站。对了，能不能告诉我你的联系方式？我想把钱{还|huán}给你。",
+     "vi": "Cảm ơn bạn nhiều lắm, mình đi ga Đại học Bắc Kinh. À, bạn cho mình xin cách liên lạc được không? Mình muốn trả lại tiền cho bạn.",
+     "t": 23.68
+    },
+    {
+     "speaker": "luren",
+     "zh": "别客气，很高兴能帮到你。",
+     "vi": "Đừng khách sáo, rất vui vì giúp được bạn.",
+     "t": 33.28
+    }
+   ],
+   "vocabAudio": "audio/hsk4/4-2.mp3",
+   "vocab": [
+    {
+     "zh": "啊",
+     "pinyin": "á",
+     "pos": "int.",
+     "vi": "á, hả (ngạc nhiên)",
+     "example": {
+      "zh": "啊，下雨了！",
+      "vi": "Á, mưa rồi!"
+     }
+    },
+    {
+     "zh": "停",
+     "pinyin": "tíng",
+     "pos": "v.",
+     "vi": "dừng, ngừng; đỗ (xe)",
+     "example": {
+      "zh": "雨停了，我们走吧。",
+      "vi": "Mưa tạnh rồi, mình đi thôi."
+     }
+    },
+    {
+     "zh": "交",
+     "pinyin": "jiāo",
+     "pos": "v.",
+     "vi": "nộp, giao",
+     "example": {
+      "zh": "明天要交作业。",
+      "vi": "Mai phải nộp bài tập."
+     }
+    },
+    {
+     "zh": "费",
+     "pinyin": "fèi",
+     "pos": "n./v.",
+     "vi": "phí; tốn",
+     "example": {
+      "zh": "这个月的电话费是多少？",
+      "vi": "Tiền điện thoại tháng này bao nhiêu?"
+     }
+    },
+    {
+     "zh": "信号",
+     "pinyin": "xìnhào",
+     "pos": "n.",
+     "vi": "tín hiệu, sóng",
+     "example": {
+      "zh": "山上手机没有信号。",
+      "vi": "Trên núi điện thoại không có sóng."
+     }
+    },
+    {
+     "zh": "感谢",
+     "pinyin": "gǎnxiè",
+     "pos": "v.",
+     "vi": "cảm ơn, cảm tạ",
+     "example": {
+      "zh": "感谢你的帮助！",
+      "vi": "Cảm ơn sự giúp đỡ của bạn!"
+     }
+    },
+    {
+     "zh": "联系",
+     "pinyin": "liánxì",
+     "pos": "v.",
+     "vi": "liên lạc, liên hệ",
+     "example": {
+      "zh": "到了北京就联系我。",
+      "vi": "Đến Bắc Kinh thì liên lạc với tôi."
+     }
+    },
+    {
+     "zh": "方式",
+     "pinyin": "fāngshì",
+     "pos": "n.",
+     "vi": "cách thức, phương thức",
+     "example": {
+      "zh": "你喜欢什么样的学习方式？",
+      "vi": "Bạn thích cách học nào?"
+     }
+    },
+    {
+     "zh": "客气",
+     "pinyin": "kèqi",
+     "pos": "v./adj.",
+     "vi": "khách sáo; lịch sự",
+     "example": {
+      "zh": "别客气，这是我应该做的。",
+      "vi": "Đừng khách sáo, đây là việc tôi nên làm."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g4-1",
+     "title_zh": "可能补语“动词+得/不+了”",
+     "title_vi": "Động từ + 得了 / 不了: làm được / không làm được",
+     "formula": [
+      [
+       {
+        "zh": "手机",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "上",
+        "label": "Động từ",
+        "role": "V"
+       },
+       {
+        "zh": "不了"
+       },
+       {
+        "zh": "得了",
+        "label": "không được"
+       },
+       {
+        "zh": "được",
+        "label": "PART"
+       },
+       {
+        "zh": "网",
+        "label": "Tân ngữ",
+        "role": "O"
+       }
+      ]
+     ],
+     "explain_vi": "得了 / 不了 (liǎo) đặt sau động từ (hoặc chen vào giữa động từ li hợp như 上网 → 上不了网) để nói hành động có thể / không thể thực hiện, hoặc kết quả có thể / không thể đạt được. Câu hỏi: V得了V不了？ hoặc V得了吗？",
+     "examples": [
+      {
+       "zh": "手机没有信号，上不了网，买不了地铁票了。",
+       "vi": "Điện thoại không có sóng, không lên mạng được, không mua được vé tàu."
+      },
+      {
+       "zh": "她刚才给我发信息，说她今天来不了了。",
+       "vi": "Lúc nãy cô ấy nhắn cho tôi, nói hôm nay cô ấy không đến được."
+      },
+      {
+       "zh": "明天的足球比赛，你们班男生参加得了吗？",
+       "vi": "Trận bóng đá ngày mai, các bạn nam lớp cậu tham gia được không?"
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我不能上了网。",
+       "right": "我上不了网。",
+       "why_vi": "Muốn nói “không thể (do điều kiện)” thì dùng V不了, không nói 不能V了."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Nhiều món thế này, chúng ta ăn không hết đâu.”",
+       "options": [
+        "这么多菜，我们吃不了。",
+        "这么多菜，我们不吃了。",
+        "这么多菜，我们了不吃。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p4-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不了",
+        "没了",
+        "不到",
+        "得了"
+       ],
+       "answer": 0,
+       "prompt_zh": "手机没有信号，我上___网了。",
+       "explain_vi": "上网 là động từ li hợp: 上不了网."
+      },
+      {
+       "id": "p4-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不了",
+        "了不",
+        "得不",
+        "没了"
+       ],
+       "answer": 0,
+       "prompt_zh": "这么多菜，我们两个人吃___。"
+      },
+      {
+       "id": "p4-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "她今天不来得了。",
+        "她今天来不了了。",
+        "她今天不能来了了。"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "p4-1-4",
+       "kind": "judge",
+       "statement_zh": "明天的比赛你参加得了吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p4-1-5",
+       "kind": "judge",
+       "statement_zh": "我不能上了网。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đúng là: 我上不了网."
+      },
+      {
+       "id": "p4-1-6",
+       "kind": "fill",
+       "sentence": "我的腿疼得厉害，明天的比赛参加___了。",
+       "bank": [
+        "不",
+        "得",
+        "没",
+        "也"
+       ],
+       "answer": "不"
+      },
+      {
+       "id": "p4-1-7",
+       "kind": "fill",
+       "sentence": "你一个人拿得___这么多东西吗？",
+       "bank": [
+        "了",
+        "不",
+        "到",
+        "好"
+       ],
+       "answer": "了"
+      },
+      {
+       "id": "p4-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "买不了",
+        "地铁票",
+        "我",
+        "没带现金"
+       ],
+       "answers": [
+        "我没带现金买不了地铁票"
+       ],
+       "vi": "Tôi không mang tiền mặt, không mua được vé tàu."
+      },
+      {
+       "id": "p4-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "去不了",
+        "我",
+        "明天",
+        "有事",
+        "了"
+       ],
+       "answers": [
+        "我明天有事去不了了"
+       ],
+       "vi": "Mai tôi có việc, không đi được rồi."
+      },
+      {
+       "id": "p4-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "手机没有信号",
+         "a": "上不了网"
+        },
+        {
+         "q": "她病了",
+         "a": "今天来不了了"
+        },
+        {
+         "q": "东西太多了",
+         "a": "我一个人拿不了"
+        }
+       ],
+       "explain_vi": "V + 不了: không thể thực hiện."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Điện thoại của Trần Thiên Trung bị làm sao?",
+     "prompt_zh": "陈天中的手机怎么了？",
+     "options": [
+      "丢了",
+      "坏了",
+      "停机了",
+      "忘带了"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Trần Thiên Trung muốn đi đâu?",
+     "prompt_zh": "陈天中要去哪儿？",
+     "options": [
+      "饭馆",
+      "机场",
+      "手机店",
+      "北京大学站"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "停机 = điện thoại bị nhà mạng tạm ngừng dịch vụ (thường vì hết tiền). 路人 = người qua đường, người lạ trên phố.",
+   "practice": [
+    {
+     "id": "r4-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "手机坏了",
+      "手机没电了",
+      "忘了交电话费",
+      "手机丢了"
+     ],
+     "answer": 2,
+     "prompt_zh": "陈天中的手机为什么停机了？"
+    },
+    {
+     "id": "r4-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "打开手机",
+      "上网买地铁票",
+      "拍照",
+      "看时间"
+     ],
+     "answer": 1,
+     "prompt_zh": "手机停机后，陈天中不能做什么？"
+    },
+    {
+     "id": "r4-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "白家月",
+      "一个路人",
+      "李文",
+      "地铁站的工作人员"
+     ],
+     "answer": 1,
+     "prompt_zh": "谁帮陈天中买了地铁票？"
+    },
+    {
+     "id": "r4-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "想跟她交朋友",
+      "想请她吃饭",
+      "想问路",
+      "想把钱还给她"
+     ],
+     "answer": 3,
+     "prompt_zh": "陈天中为什么想要那个人的联系方式？"
+    },
+    {
+     "id": "r4-1-5",
+     "kind": "judge",
+     "statement_zh": "陈天中带了很多现金。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cậu nói 我没带现金."
+    },
+    {
+     "id": "r4-1-6",
+     "kind": "judge",
+     "statement_zh": "那个人很高兴能帮到陈天中。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Dưới tầng, Bạch Gia Nguyệt gặp một bác hàng xóm cùng tầng.",
+   "scene": "🛍️",
+   "audio": "audio/hsk4/4-3.mp3",
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "阿姨，您怎么站在这儿不上楼？",
+     "vi": "Bác ơi, sao bác đứng đây không lên lầu ạ?",
+     "t": 0
+    },
+    {
+     "speaker": "linju",
+     "zh": "我开车去超市买了不少东西，刚拿过来了一些。我先休息一会儿，再去车里拿剩下的。",
+     "vi": "Bác lái xe đi siêu thị mua khá nhiều đồ, vừa mang vào được một ít. Bác nghỉ một lát rồi ra xe lấy chỗ còn lại.",
+     "t": 4.11
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我正好要上楼，我帮您提上去吧。",
+     "vi": "Cháu vừa hay đang định lên lầu, cháu xách lên giúp bác nhé.",
+     "t": 12.78
+    },
+    {
+     "speaker": "linju",
+     "zh": "不用不用，这几个袋子太重了，我自己拿吧。",
+     "vi": "Thôi thôi, mấy túi này nặng lắm, để bác tự mang.",
+     "t": 16.28
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "没事，我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。",
+     "vi": "Không sao đâu ạ, cháu xách mấy thứ này coi như tập thể dục, hơn nữa hàng xóm với nhau thì phải giúp đỡ lẫn nhau mà.",
+     "t": 22.05
+    },
+    {
+     "speaker": "linju",
+     "zh": "谢谢家月！那就辛苦你了。",
+     "vi": "Cảm ơn Gia Nguyệt! Vậy vất vả cho cháu rồi.",
+     "t": 30.53
+    }
+   ],
+   "vocabAudio": "audio/hsk4/4-4.mp3",
+   "vocab": [
+    {
+     "zh": "剩",
+     "pinyin": "shèng",
+     "pos": "v.",
+     "vi": "còn lại, thừa",
+     "example": {
+      "zh": "饭还剩一点儿。",
+      "vi": "Cơm vẫn còn thừa một ít."
+     }
+    },
+    {
+     "zh": "提",
+     "pinyin": "tí",
+     "pos": "v.",
+     "vi": "xách",
+     "example": {
+      "zh": "她提着一个大袋子。",
+      "vi": "Cô ấy đang xách một túi to."
+     }
+    },
+    {
+     "zh": "袋子",
+     "pinyin": "dàizi",
+     "pos": "n.",
+     "vi": "cái túi",
+     "example": {
+      "zh": "我把水果放进了袋子里。",
+      "vi": "Tôi cho hoa quả vào túi."
+     }
+    },
+    {
+     "zh": "重",
+     "pinyin": "zhòng",
+     "pos": "adj./n.",
+     "vi": "nặng; trọng lượng",
+     "example": {
+      "zh": "这个箱子太重了。",
+      "vi": "Cái vali này nặng quá."
+     }
+    },
+    {
+     "zh": "算",
+     "pinyin": "suàn",
+     "pos": "v.",
+     "vi": "tính, coi như",
+     "example": {
+      "zh": "这次不算，我们再来一次。",
+      "vi": "Lần này không tính, chúng ta làm lại lần nữa."
+     }
+    },
+    {
+     "zh": "再说",
+     "pinyin": "zàishuō",
+     "pos": "conj.",
+     "vi": "hơn nữa, vả lại",
+     "example": {
+      "zh": "别去了，太晚了，再说外边还在下雨。",
+      "vi": "Đừng đi nữa, muộn quá rồi, vả lại bên ngoài vẫn đang mưa."
+     }
+    },
+    {
+     "zh": "之间",
+     "pinyin": "zhījiān",
+     "pos": "n.",
+     "vi": "giữa",
+     "example": {
+      "zh": "朋友之间要互相帮助。",
+      "vi": "Bạn bè với nhau phải giúp đỡ nhau."
+     }
+    },
+    {
+     "zh": "互相",
+     "pinyin": "hùxiāng",
+     "pos": "adv.",
+     "vi": "lẫn nhau",
+     "example": {
+      "zh": "同学们互相学习。",
+      "vi": "Các bạn học hỏi lẫn nhau."
+     }
+    },
+    {
+     "zh": "辛苦",
+     "pinyin": "xīnkǔ",
+     "pos": "v./adj.",
+     "vi": "vất vả",
+     "example": {
+      "zh": "这么晚还在工作，辛苦了！",
+      "vi": "Muộn thế này còn làm việc, vất vả rồi!"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g4-2",
+     "title_zh": "连词“再说”",
+     "title_vi": "再说: hơn nữa, vả lại",
+     "formula": [
+      [
+       {
+        "zh": "提东西算锻炼身体",
+        "label": "Lý do 1",
+        "role": "X"
+       },
+       {
+        "zh": "，再说",
+        "label": "hơn nữa",
+        "role": "ADV"
+       },
+       {
+        "zh": "邻居之间要互相帮助",
+        "label": "Lý do bổ sung",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "再说 đứng đầu vế sau, nêu thêm một lý do / tình huống sau khi đã nói một lý do. Dùng nhiều trong khẩu ngữ, giống “vả lại, với lại”.",
+     "examples": [
+      {
+       "zh": "我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。",
+       "vi": "Cháu xách mấy thứ này coi như tập thể dục, hơn nữa hàng xóm thì phải giúp nhau mà."
+      },
+      {
+       "zh": "今天太晚了，别去超市了，再说外面还在下雨呢。",
+       "vi": "Hôm nay muộn quá rồi, đừng đi siêu thị nữa, vả lại bên ngoài còn đang mưa."
+      },
+      {
+       "zh": "你就跟我们一起参加活动吧。你今天正好有时间，再说人多也更热闹。",
+       "vi": "Cậu tham gia hoạt động với tụi mình đi. Hôm nay cậu vừa hay rảnh, với lại đông người càng vui."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "再说我很累，所以不去。",
+       "right": "我很累，再说时间也晚了，就不去了。",
+       "why_vi": "再说 bổ sung lý do thứ hai, nên phải có lý do thứ nhất ở trước."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 这件衣服太贵了，___颜色也不好看，别买了。",
+       "options": [
+        "再说",
+        "于是",
+        "由于"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p4-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "再说",
+        "于是",
+        "由于",
+        "所以"
+       ],
+       "answer": 0,
+       "prompt_zh": "别去超市了，太晚了，___外边还在下雨。",
+       "explain_vi": "再说: vả lại."
+      },
+      {
+       "id": "p4-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "因此",
+        "不过",
+        "再说",
+        "但是"
+       ],
+       "answer": 2,
+       "prompt_zh": "你跟我们一起去吧，你正好有时间，___人多更热闹。"
+      },
+      {
+       "id": "p4-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "工资",
+        "价格",
+        "颜色",
+        "时间"
+       ],
+       "answer": 2,
+       "prompt_zh": "这件衣服太贵了，再说___也不好看，别买了。",
+       "explain_vi": "再说 thêm một lý do cùng chiều."
+      },
+      {
+       "id": "p4-2-4",
+       "kind": "judge",
+       "statement_zh": "我提着这些东西就算锻炼身体了，再说邻居之间要互相帮助。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p4-2-5",
+       "kind": "judge",
+       "statement_zh": "我很喜欢这个房子，再说房租太贵了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Hai lý do ngược chiều, không dùng 再说."
+      },
+      {
+       "id": "p4-2-6",
+       "kind": "fill",
+       "sentence": "今天别出去了，你还感冒呢，___外面风很大。",
+       "bank": [
+        "再说",
+        "于是",
+        "所以",
+        "不过"
+       ],
+       "answer": "再说"
+      },
+      {
+       "id": "p4-2-7",
+       "kind": "fill",
+       "sentence": "我们坐地铁吧，又快又便宜，再说___也很近。",
+       "bank": [
+        "地铁站",
+        "出租车",
+        "机场",
+        "电动车"
+       ],
+       "answer": "地铁站"
+      },
+      {
+       "id": "p4-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "再说",
+        "太远了",
+        "我们别去了",
+        "天也快黑了"
+       ],
+       "answers": [
+        "太远了我们别去了再说天也快黑了",
+        "我们别去了太远了再说天也快黑了"
+       ],
+       "vi": "Xa quá, mình đừng đi nữa, vả lại trời cũng sắp tối."
+      },
+      {
+       "id": "p4-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "再说",
+        "你帮我",
+        "我们是邻居",
+        "不用客气"
+       ],
+       "answers": [
+        "不用客气我们是邻居再说你帮我"
+       ],
+       "vi": "Đừng khách sáo, chúng ta là hàng xóm, vả lại bạn cũng giúp tôi mà."
+      },
+      {
+       "id": "p4-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "今天太晚了，别去超市了",
+         "a": "再说外面还在下雨"
+        },
+        {
+         "q": "我提着东西就算锻炼身体了",
+         "a": "再说邻居之间要互相帮助"
+        },
+        {
+         "q": "你今天正好有时间",
+         "a": "再说人多也更热闹"
+        }
+       ],
+       "explain_vi": "Vế sau 再说 bổ sung lý do."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Bạch Gia Nguyệt bây giờ định làm gì?",
+     "prompt_zh": "白家月现在要做什么？",
+     "options": [
+      "上楼",
+      "去超市",
+      "去邻居家",
+      "去锻炼身体"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Bạch Gia Nguyệt muốn giúp hàng xóm việc gì?",
+     "prompt_zh": "白家月要帮邻居做什么？",
+     "options": [
+      "开车",
+      "买东西",
+      "去车里拿东西",
+      "把东西提上楼"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "“辛苦你了” / “辛苦了” là câu cảm ơn rất hay dùng khi ai đó bỏ công sức giúp mình, giống “vất vả cho bạn quá”.",
+   "practice": [
+    {
+     "id": "r4-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没带钥匙",
+      "不舒服",
+      "买的东西太多，想先休息一会儿",
+      "在等朋友"
+     ],
+     "answer": 2,
+     "prompt_zh": "邻居为什么站在楼下不上楼？"
+    },
+    {
+     "id": "r4-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "走路",
+      "开车",
+      "骑自行车",
+      "坐地铁"
+     ],
+     "answer": 1,
+     "prompt_zh": "邻居是怎么去超市的？"
+    },
+    {
+     "id": "r4-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "把东西提上楼",
+      "开车",
+      "去超市",
+      "做饭"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月要帮邻居做什么？"
+    },
+    {
+     "id": "r4-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一个任务",
+      "一件难事",
+      "一个游戏",
+      "锻炼身体"
+     ],
+     "answer": 3,
+     "prompt_zh": "白家月觉得提东西算什么？"
+    },
+    {
+     "id": "r4-2-5",
+     "kind": "judge",
+     "statement_zh": "邻居一开始不想让白家月帮忙。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "Bác nói 不用不用…我自己拿吧."
+    },
+    {
+     "id": "r4-2-6",
+     "kind": "judge",
+     "statement_zh": "白家月认为邻居之间不用互相帮助。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô nói 邻居之间就是要互相帮助."
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "title": "短距离出行的新选择",
+   "passage": true,
+   "context_vi": "Bài đọc: Lựa chọn mới cho quãng đường ngắn.",
+   "scene": "🚲",
+   "audio": "audio/hsk4/4-5.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "在城市里，人们出行的方式越来越多。",
+     "vi": "Ở thành phố, cách đi lại của mọi người ngày càng nhiều.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "短距离出行时，骑自行车往往是人们常见的选择。",
+     "vi": "Khi đi quãng đường ngắn, đi xe đạp thường là lựa chọn phổ biến.",
+     "t": 6.12
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "白家月就很喜欢骑车去学校，她觉得这样既方便，又能锻炼身体，还能保护环境。",
+     "vi": "Bạch Gia Nguyệt rất thích đạp xe đến trường, cô thấy như vậy vừa tiện, vừa rèn luyện được sức khoẻ, lại bảo vệ được môi trường.",
+     "t": 12.68
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "除了骑自行车，人们还会选择骑电动车。",
+     "vi": "Ngoài xe đạp, mọi người còn chọn đi xe điện.",
+     "t": 22.83
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "电动车速度快，价格不高，充电也很方便，所以越来越流行。",
+     "vi": "Xe điện đi nhanh, giá không cao, sạc điện cũng tiện nên ngày càng thịnh hành.",
+     "t": 27.65
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "陈天中平时也骑自行车，不过为了省力气，他最近打算买一辆电动车。",
+     "vi": "Trần Thiên Trung bình thường cũng đi xe đạp, nhưng để đỡ tốn sức, gần đây cậu định mua một chiếc xe điện.",
+     "t": 35.52
+    }
+   ],
+   "vocabAudio": "audio/hsk4/4-6.mp3",
+   "vocab": [
+    {
+     "zh": "出行",
+     "pinyin": "chūxíng",
+     "pos": "v.",
+     "vi": "đi lại, ra ngoài",
+     "example": {
+      "zh": "下雨天出行要注意安全。",
+      "vi": "Trời mưa đi lại phải chú ý an toàn."
+     }
+    },
+    {
+     "zh": "距离",
+     "pinyin": "jùlí",
+     "pos": "n./v.",
+     "vi": "khoảng cách; cách",
+     "example": {
+      "zh": "我家距离学校不远。",
+      "vi": "Nhà tôi cách trường không xa."
+     }
+    },
+    {
+     "zh": "往往",
+     "pinyin": "wǎngwǎng",
+     "pos": "adv.",
+     "vi": "thường thường",
+     "example": {
+      "zh": "周末公园里往往人很多。",
+      "vi": "Cuối tuần công viên thường rất đông người."
+     }
+    },
+    {
+     "zh": "既",
+     "pinyin": "jì",
+     "pos": "adv.",
+     "vi": "vừa… (vừa…)",
+     "example": {
+      "zh": "这个房间既大又亮。",
+      "vi": "Phòng này vừa rộng vừa sáng."
+     }
+    },
+    {
+     "zh": "电动车",
+     "pinyin": "diàndòngchē",
+     "pos": "n.",
+     "vi": "xe điện",
+     "example": {
+      "zh": "他每天骑电动车上班。",
+      "vi": "Anh ấy ngày nào cũng đi xe điện đi làm."
+     }
+    },
+    {
+     "zh": "速度",
+     "pinyin": "sùdù",
+     "pos": "n.",
+     "vi": "tốc độ",
+     "example": {
+      "zh": "这辆车速度很快。",
+      "vi": "Chiếc xe này tốc độ rất nhanh."
+     }
+    },
+    {
+     "zh": "充电",
+     "pinyin": "chōngdiàn",
+     "pos": "v.",
+     "vi": "sạc điện",
+     "example": {
+      "zh": "我的手机要充电了。",
+      "vi": "Điện thoại tôi cần sạc rồi."
+     }
+    },
+    {
+     "zh": "流行",
+     "pinyin": "liúxíng",
+     "pos": "v.",
+     "vi": "thịnh hành, thời thượng",
+     "example": {
+      "zh": "今年流行这种颜色。",
+      "vi": "Năm nay đang thịnh hành màu này."
+     }
+    },
+    {
+     "zh": "省",
+     "pinyin": "shěng",
+     "pos": "v.",
+     "vi": "tiết kiệm, đỡ tốn",
+     "example": {
+      "zh": "坐地铁能省不少时间。",
+      "vi": "Đi tàu điện ngầm tiết kiệm được khá nhiều thời gian."
+     }
+    },
+    {
+     "zh": "力气",
+     "pinyin": "lìqi",
+     "pos": "n.",
+     "vi": "sức lực",
+     "example": {
+      "zh": "他力气很大。",
+      "vi": "Anh ấy rất khoẻ."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g4-3",
+     "title_zh": "并列复句“既……，又/也……”",
+     "title_vi": "既……，又 / 也……: vừa… vừa… / đã… lại…",
+     "formula": [
+      [
+       {
+        "zh": "这样",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "既",
+        "label": "vừa",
+        "role": "ADV"
+       },
+       {
+        "zh": "方便",
+        "label": "Tính chất 1",
+        "role": "V"
+       },
+       {
+        "zh": "，又"
+       },
+       {
+        "zh": "也",
+        "label": "lại",
+        "role": "ADV"
+       },
+       {
+        "zh": "能锻炼身体",
+        "label": "Tính chất 2",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Nối tính từ, động từ hoặc cụm từ, nói nhiều tính chất / tình huống cùng tồn tại. 既 đứng sau chủ ngữ. Có thể nối tiếp thêm “还……” cho ý thứ ba.",
+     "examples": [
+      {
+       "zh": "她觉得这样既方便，又能锻炼身体，还能保护环境。",
+       "vi": "Cô thấy như vậy vừa tiện, vừa rèn luyện được sức khoẻ, lại bảo vệ được môi trường."
+      },
+      {
+       "zh": "这家饭馆的菜既好吃，又便宜。",
+       "vi": "Món ăn ở quán này vừa ngon vừa rẻ."
+      },
+      {
+       "zh": "我很喜欢这门课程，既能提高中文水平，也能学到历史知识。",
+       "vi": "Tôi rất thích môn này, vừa nâng cao được trình độ tiếng Trung, vừa học được kiến thức lịch sử."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "既他很高，又很聪明。",
+       "right": "他既很高，又很聪明。",
+       "why_vi": "既 đứng SAU chủ ngữ, trước vị ngữ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Chiếc xe này vừa nhanh vừa an toàn.”",
+       "options": [
+        "这辆车既快又安全。",
+        "既这辆车快，又安全。",
+        "这辆车快既又安全。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p4-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "就",
+        "也",
+        "都",
+        "既"
+       ],
+       "answer": 3,
+       "prompt_zh": "骑自行车___方便，又能锻炼身体。",
+       "explain_vi": "既…又…"
+      },
+      {
+       "id": "p4-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "还是",
+        "才",
+        "就",
+        "又"
+       ],
+       "answer": 3,
+       "prompt_zh": "这家饭馆的菜既好吃，___便宜。"
+      },
+      {
+       "id": "p4-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "既他聪明又努力。",
+        "他既聪明又努力。",
+        "他聪明既又努力。"
+       ],
+       "answer": 1,
+       "explain_vi": "既 đứng sau chủ ngữ."
+      },
+      {
+       "id": "p4-3-4",
+       "kind": "judge",
+       "statement_zh": "这门课程既能提高中文水平，也能学到历史知识。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p4-3-5",
+       "kind": "judge",
+       "statement_zh": "既这个房间大，又亮。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "既 đứng sau chủ ngữ: 这个房间既大又亮."
+      },
+      {
+       "id": "p4-3-6",
+       "kind": "fill",
+       "sentence": "电动车既快___省力气。",
+       "bank": [
+        "又",
+        "还是",
+        "就",
+        "才"
+       ],
+       "answer": "又"
+      },
+      {
+       "id": "p4-3-7",
+       "kind": "fill",
+       "sentence": "我喜欢在学校里面住，___方便又安全。",
+       "bank": [
+        "既",
+        "也",
+        "都",
+        "又是"
+       ],
+       "answer": "既"
+      },
+      {
+       "id": "p4-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "既",
+        "又",
+        "这个房间",
+        "大",
+        "亮"
+       ],
+       "answers": [
+        "这个房间既大又亮",
+        "这个房间既亮又大"
+       ],
+       "vi": "Phòng này vừa rộng vừa sáng."
+      },
+      {
+       "id": "p4-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "既",
+        "也",
+        "学中文",
+        "能了解中国文化",
+        "能交朋友"
+       ],
+       "answers": [
+        "学中文既能了解中国文化也能交朋友",
+        "学中文既能交朋友也能了解中国文化"
+       ],
+       "vi": "Học tiếng Trung vừa hiểu được văn hoá Trung Quốc vừa kết bạn được."
+      },
+      {
+       "id": "p4-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "骑车去学校既方便",
+         "a": "又能锻炼身体"
+        },
+        {
+         "q": "这家饭馆的菜既好吃",
+         "a": "又便宜"
+        },
+        {
+         "q": "这门课既能提高中文水平",
+         "a": "也能学到历史知识"
+        }
+       ],
+       "explain_vi": "既 … 又/也 …."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Bạch Gia Nguyệt đi học bằng gì?",
+     "prompt_zh": "白家月怎么去学校？",
+     "options": [
+      "走路",
+      "坐地铁",
+      "骑自行车",
+      "骑电动车"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Gần đây Trần Thiên Trung định mua gì?",
+     "prompt_zh": "最近陈天中打算买什么？",
+     "options": [
+      "手机",
+      "自行车",
+      "电动车",
+      "运动鞋"
+     ],
+     "answer": 2
+    }
+   ],
+   "pangdaTip": "往往 nói về quy luật thường xảy ra (dựa trên kinh nghiệm), không dùng cho ý định tương lai. 常常 dùng rộng hơn: 我以后会常常来 (không nói 往往来).",
+   "practice": [
+    {
+     "id": "r4-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "坐飞机",
+      "骑自行车",
+      "开车",
+      "坐出租车"
+     ],
+     "answer": 1,
+     "prompt_zh": "短距离出行时，人们常常选择什么？"
+    },
+    {
+     "id": "r4-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很快、很省钱",
+      "很安全、很舒服",
+      "不累、不热",
+      "方便、锻炼身体、保护环境"
+     ],
+     "answer": 3,
+     "prompt_zh": "白家月觉得骑车怎么样？"
+    },
+    {
+     "id": "r4-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "可以带很多人",
+      "不用充电",
+      "很漂亮",
+      "速度快、价格不高、充电方便"
+     ],
+     "answer": 3,
+     "prompt_zh": "电动车为什么越来越流行？"
+    },
+    {
+     "id": "r4-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "为了省力气",
+      "为了保护环境",
+      "因为白家月也买了",
+      "因为自行车坏了"
+     ],
+     "answer": 0,
+     "prompt_zh": "陈天中为什么打算买电动车？"
+    },
+    {
+     "id": "r4-3-5",
+     "kind": "judge",
+     "statement_zh": "陈天中平时也骑自行车。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r4-3-6",
+     "kind": "judge",
+     "statement_zh": "电动车的价格很高。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Bài nói 价格不高."
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "地铁站里的贴心服务",
+   "passage": true,
+   "context_vi": "Bài đọc: Những dịch vụ chu đáo trong ga tàu điện ngầm.",
+   "scene": "🚉",
+   "audio": "audio/hsk4/4-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "在中国，乘客可以在不少地铁站里直接扫码购买食物和饮料，有的地铁站还提供免费借雨伞、发雨衣等服务。",
+     "vi": "Ở Trung Quốc, hành khách có thể quét mã mua đồ ăn thức uống ngay trong nhiều ga tàu điện ngầm, có ga còn cho mượn ô, phát áo mưa miễn phí.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "有些地铁站附近公司比较多，工作日站里还有早餐车，没来得及吃早饭的人在这里就能买到热包子和牛奶等，省了不少时间。",
+     "vi": "Một số ga gần nhiều công ty, ngày làm việc trong ga còn có xe bán đồ ăn sáng, ai chưa kịp ăn sáng có thể mua bánh bao nóng, sữa… ở đây, tiết kiệm khá nhiều thời gian.",
+     "t": 13.59
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "有的地铁站里甚至还有鲜花店，乘客下班时可以顺便买花送给家人。",
+     "vi": "Có ga thậm chí còn có cửa hàng hoa tươi, hành khách tan làm có thể tiện mua hoa tặng người nhà.",
+     "t": 27.15
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "这些小小的服务，不仅方便了人们的出行，也让大家的心情变得更加愉快。",
+     "vi": "Những dịch vụ nho nhỏ này không chỉ giúp mọi người đi lại thuận tiện mà còn khiến tâm trạng ai nấy vui vẻ hơn.",
+     "t": 35.24
+    }
+   ],
+   "vocabAudio": "audio/hsk4/4-8.mp3",
+   "vocab": [
+    {
+     "zh": "乘客",
+     "pinyin": "chéngkè",
+     "pos": "n.",
+     "vi": "hành khách",
+     "example": {
+      "zh": "地铁上乘客很多。",
+      "vi": "Trên tàu điện ngầm rất đông hành khách."
+     }
+    },
+    {
+     "zh": "购买",
+     "pinyin": "gòumǎi",
+     "pos": "v.",
+     "vi": "mua",
+     "example": {
+      "zh": "你可以在网上购买车票。",
+      "vi": "Bạn có thể mua vé xe trên mạng."
+     }
+    },
+    {
+     "zh": "食物",
+     "pinyin": "shíwù",
+     "pos": "n.",
+     "vi": "thức ăn",
+     "example": {
+      "zh": "冰箱里有很多食物。",
+      "vi": "Trong tủ lạnh có nhiều đồ ăn."
+     }
+    },
+    {
+     "zh": "免费",
+     "pinyin": "miǎnfèi",
+     "pos": "v.",
+     "vi": "miễn phí",
+     "example": {
+      "zh": "这个公园免费，大家都可以进去。",
+      "vi": "Công viên này miễn phí, ai cũng vào được."
+     }
+    },
+    {
+     "zh": "早餐",
+     "pinyin": "zǎocān",
+     "pos": "n.",
+     "vi": "bữa sáng",
+     "example": {
+      "zh": "早餐我一般喝牛奶。",
+      "vi": "Bữa sáng tôi thường uống sữa."
+     }
+    },
+    {
+     "zh": "来得及",
+     "pinyin": "láidejí",
+     "pos": "v.",
+     "vi": "kịp",
+     "example": {
+      "zh": "现在出发还来得及。",
+      "vi": "Bây giờ xuất phát vẫn còn kịp."
+     }
+    },
+    {
+     "zh": "鲜花",
+     "pinyin": "xiānhuā",
+     "pos": "n.",
+     "vi": "hoa tươi",
+     "example": {
+      "zh": "她收到了很多鲜花。",
+      "vi": "Cô ấy nhận được rất nhiều hoa tươi."
+     }
+    },
+    {
+     "zh": "顺便",
+     "pinyin": "shùnbiàn",
+     "pos": "adv.",
+     "vi": "tiện thể, nhân tiện",
+     "example": {
+      "zh": "你去超市的时候顺便帮我买瓶水。",
+      "vi": "Bạn đi siêu thị thì tiện mua giúp tôi chai nước."
+     }
+    },
+    {
+     "zh": "心情",
+     "pinyin": "xīnqíng",
+     "pos": "n.",
+     "vi": "tâm trạng",
+     "example": {
+      "zh": "今天天气好，我心情也很好。",
+      "vi": "Hôm nay trời đẹp, tâm trạng tôi cũng rất tốt."
+     }
+    },
+    {
+     "zh": "更加",
+     "pinyin": "gèngjiā",
+     "pos": "adv.",
+     "vi": "càng thêm, hơn nữa",
+     "example": {
+      "zh": "学了中文以后，我更加喜欢中国了。",
+      "vi": "Học tiếng Trung xong tôi càng thích Trung Quốc hơn."
+     }
+    },
+    {
+     "zh": "愉快",
+     "pinyin": "yúkuài",
+     "pos": "adj.",
+     "vi": "vui vẻ",
+     "example": {
+      "zh": "祝你周末愉快！",
+      "vi": "Chúc bạn cuối tuần vui vẻ!"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g4-4",
+     "title_zh": "固定短语“来得及/来不及”",
+     "title_vi": "来得及 / 来不及: kịp / không kịp",
+     "formula": [
+      [
+       {
+        "zh": "没",
+        "label": "Phủ định",
+        "role": "ADV"
+       },
+       {
+        "zh": "来得及",
+        "label": "kịp",
+        "role": "V"
+       },
+       {
+        "zh": "吃早饭",
+        "label": "Việc cần làm",
+        "role": "V"
+       }
+      ],
+      [
+       {
+        "zh": "现在出发",
+        "label": "Tình huống",
+        "role": "X"
+       },
+       {
+        "zh": "来不及"
+       },
+       {
+        "zh": "来得及",
+        "label": "không kịp"
+       },
+       {
+        "zh": "kịp",
+        "label": "V"
+       }
+      ]
+     ],
+     "explain_vi": "来得及: còn thời gian, làm kịp / đuổi kịp. 来不及: vì thời gian gấp, không làm kịp. Có thể đứng trước động từ (来不及吃饭) hoặc đứng một mình ở cuối câu (现在去还来得及吗？). Phủ định của 来得及 cũng có thể nói 没来得及 (đã không kịp).",
+     "examples": [
+      {
+       "zh": "没来得及吃早饭的人在这里就能买到热包子和牛奶等。",
+       "vi": "Ai chưa kịp ăn sáng có thể mua bánh bao nóng và sữa ở đây."
+      },
+      {
+       "zh": "你现在才告诉我，我来不及通知大家了。",
+       "vi": "Giờ bạn mới nói với tôi, tôi không kịp báo cho mọi người nữa."
+      },
+      {
+       "zh": "中午12点的飞机，咱们9点出发来得及吗？",
+       "vi": "Máy bay lúc 12 giờ trưa, chúng ta 9 giờ xuất phát có kịp không?"
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我不来得及吃饭。",
+       "right": "我来不及吃饭。",
+       "why_vi": "Phủ định là 来不及 (hoặc 没来得及), không nói 不来得及."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 别着急，还有15分钟，咱们___。",
+       "options": [
+        "来得及",
+        "来不及",
+        "不来得及"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p4-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "来不了",
+        "来得及",
+        "来不及",
+        "来得了"
+       ],
+       "answer": 1,
+       "prompt_zh": "别着急，还有15分钟，咱们___。"
+      },
+      {
+       "id": "p4-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "来得及",
+        "来不及",
+        "来了",
+        "来得了"
+       ],
+       "answer": 1,
+       "prompt_zh": "你现在才告诉我，我___通知大家了。"
+      },
+      {
+       "id": "p4-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "来了",
+        "来得了",
+        "来不及",
+        "来得及"
+       ],
+       "answer": 3,
+       "prompt_zh": "今天早上起晚了，我没___吃早饭。",
+       "explain_vi": "没来得及 = đã không kịp."
+      },
+      {
+       "id": "p4-4-4",
+       "kind": "judge",
+       "statement_zh": "中午12点的飞机，咱们9点出发来得及吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p4-4-5",
+       "kind": "judge",
+       "statement_zh": "我不来得及吃饭了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Phủ định là 来不及."
+      },
+      {
+       "id": "p4-4-6",
+       "kind": "fill",
+       "sentence": "时间太晚了，你___回家了，就住在我们这儿吧。",
+       "bank": [
+        "来不及",
+        "来得及",
+        "没来得及",
+        "来得了"
+       ],
+       "answer": "来不及"
+      },
+      {
+       "id": "p4-4-7",
+       "kind": "fill",
+       "sentence": "现在去火车站还___，快走吧！",
+       "bank": [
+        "来得及",
+        "来不及",
+        "来不了",
+        "没来得及"
+       ],
+       "answer": "来得及"
+      },
+      {
+       "id": "p4-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "来不及",
+        "我",
+        "吃午饭了",
+        "还要准备会议材料"
+       ],
+       "answers": [
+        "我还要准备会议材料来不及吃午饭了"
+       ],
+       "vi": "Tôi còn phải chuẩn bị tài liệu họp, không kịp ăn trưa nữa."
+      },
+      {
+       "id": "p4-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "没",
+        "来得及",
+        "他",
+        "说再见",
+        "就走了"
+       ],
+       "answers": [
+        "他没来得及说再见就走了"
+       ],
+       "vi": "Anh ấy chưa kịp nói tạm biệt đã đi rồi."
+      },
+      {
+       "id": "p4-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "还有十五分钟",
+         "a": "咱们来得及"
+        },
+        {
+         "q": "现在才告诉我",
+         "a": "我来不及通知大家了"
+        },
+        {
+         "q": "早上起晚了",
+         "a": "没来得及吃早饭"
+        }
+       ],
+       "explain_vi": "来得及 / 来不及 / 没来得及."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Theo bài, ga tàu điện ngầm nào dễ có xe bán đồ ăn sáng nhất?",
+     "prompt_zh": "根据课文，什么样的地铁站里最可能有早餐车？",
+     "options": [
+      "很大的",
+      "附近公司多的",
+      "在学校旁边的",
+      "坐车乘客多的"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Theo bài, trong ga tàu người ta dễ mua được gì nhất?",
+     "prompt_zh": "根据课文，人们在地铁站里最可能买到：",
+     "options": [
+      "包子",
+      "雨衣",
+      "雨伞",
+      "地图"
+     ],
+     "answer": 0
+    }
+   ],
+   "pangdaTip": "购买 = 买 nhưng trang trọng hơn, hay gặp trên biển báo, thông báo: 请扫码购买 (vui lòng quét mã để mua).",
+   "practice": [
+    {
+     "id": "r4-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "直接扫码购买",
+      "上网订",
+      "用现金购买",
+      "找工作人员"
+     ],
+     "answer": 0,
+     "prompt_zh": "在不少地铁站里，乘客可以怎么买食物？"
+    },
+    {
+     "id": "r4-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "借雨伞、发雨衣",
+      "送早餐",
+      "借自行车",
+      "送鲜花"
+     ],
+     "answer": 0,
+     "prompt_zh": "有的地铁站免费提供什么服务？"
+    },
+    {
+     "id": "r4-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在学校旁边的",
+      "在郊区的",
+      "附近公司比较多的",
+      "很大的"
+     ],
+     "answer": 2,
+     "prompt_zh": "早餐车一般在什么样的地铁站里？"
+    },
+    {
+     "id": "r4-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "电脑店",
+      "书店",
+      "鲜花店",
+      "咖啡店"
+     ],
+     "answer": 2,
+     "prompt_zh": "有的地铁站里甚至有什么店？"
+    },
+    {
+     "id": "r4-4-5",
+     "kind": "judge",
+     "statement_zh": "早餐车每天都有，周末也有。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Bài nói 工作日 (ngày làm việc)."
+    },
+    {
+     "id": "r4-4-6",
+     "kind": "judge",
+     "statement_zh": "这些小服务让大家的心情更加愉快。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "还___不少菜，我们带回家吃吧。",
+   "bank": [
+    "停",
+    "算",
+    "剩",
+    "联系",
+    "之间"
+   ],
+   "answer": "剩",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "外面的雨___了，咱们出去走走吧。",
+   "bank": [
+    "停",
+    "算",
+    "剩",
+    "联系",
+    "之间"
+   ],
+   "answer": "停",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "同学___应该互相帮助、互相学习。",
+   "bank": [
+    "停",
+    "算",
+    "剩",
+    "联系",
+    "之间"
+   ],
+   "answer": "之间",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "今天我再准备一下材料，明天跟您___。",
+   "bank": [
+    "停",
+    "算",
+    "剩",
+    "联系",
+    "之间"
+   ],
+   "answer": "联系",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "奶奶说她每天打扫房间，就___做运动了。",
+   "bank": [
+    "停",
+    "算",
+    "剩",
+    "联系",
+    "之间"
+   ],
+   "answer": "算",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：你要去超市吗？能不能___帮我买个面包？ B：没问题。",
+   "bank": [
+    "更加",
+    "距离",
+    "顺便",
+    "流行",
+    "力气"
+   ],
+   "answer": "顺便",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：听说你最近一直坚持锻炼。 B：是的，我希望自己的身体___健康。",
+   "bank": [
+    "更加",
+    "距离",
+    "顺便",
+    "流行",
+    "力气"
+   ],
+   "answer": "更加",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "sentence": "A：我发现街上很多人都穿绿色的衣服。 B：是啊，看来今年比较___绿色。",
+   "bank": [
+    "更加",
+    "距离",
+    "顺便",
+    "流行",
+    "力气"
+   ],
+   "answer": "流行",
+   "kind": "fill"
+  },
+  {
+   "id": "e9",
+   "sentence": "A：咱们先休息休息吧，我一点儿___也没有了。 B：好，你先坐一会儿，我去给你买瓶饮料。",
+   "bank": [
+    "更加",
+    "距离",
+    "顺便",
+    "流行",
+    "力气"
+   ],
+   "answer": "力气",
+   "kind": "fill"
+  },
+  {
+   "id": "e10",
+   "sentence": "A：你每天走路上下班吗？ B：对，我家到公司的___不算远，走路大概半个小时。",
+   "bank": [
+    "更加",
+    "距离",
+    "顺便",
+    "流行",
+    "力气"
+   ],
+   "answer": "距离",
+   "kind": "fill"
+  },
+  {
+   "id": "e11",
+   "kind": "reorder",
+   "tiles": [
+    "既",
+    "又",
+    "这家饭馆的菜",
+    "好吃",
+    "便宜"
+   ],
+   "answers": [
+    "这家饭馆的菜既好吃又便宜",
+    "这家饭馆的菜既便宜又好吃"
+   ],
+   "vi": "Món ăn ở quán này vừa ngon vừa rẻ.",
+   "explain_vi": "S + 既 + A + 又 + B."
+  },
+  {
+   "id": "e12",
+   "kind": "reorder",
+   "tiles": [
+    "上不了",
+    "没有信号",
+    "网",
+    "手机"
+   ],
+   "answers": [
+    "手机没有信号上不了网"
+   ],
+   "vi": "Điện thoại không có sóng, không lên mạng được.",
+   "explain_vi": "上网 là động từ li hợp: 上 + 不了 + 网."
+  },
+  {
+   "id": "e13",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "需要帮忙吗？",
+     "a": "太感谢你了！"
+    },
+    {
+     "q": "现在出发还来得及吗？",
+     "a": "来得及，还有半个小时。"
+    },
+    {
+     "q": "这几个袋子太重了吧？",
+     "a": "没事，就算锻炼身体了。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Người tốt việc tốt",
+  "steps_vi": [
+   "Đóng vai: chọn một tình huống – quên ví ở siêu thị, lạc đường, điện thoại hết pin… A nhờ giúp, B giúp đỡ. Cuối cùng A cảm ơn, B đáp lại.",
+   "Viết: em đi học / đi làm bằng phương tiện gì? Ưu và nhược điểm của nó? (khoảng 100 chữ)",
+   "Dùng V得了 / V不了, 再说, 既……又……, 来得及 / 来不及"
+  ],
+  "patterns": [
+   {
+    "zh": "你看上去很着急，需要帮忙吗？",
+    "vi": "Trông bạn có vẻ sốt ruột, cần giúp không?"
+   },
+   {
+    "zh": "太感谢你了，能告诉我你的联系方式吗？",
+    "vi": "Cảm ơn bạn nhiều lắm, cho mình xin cách liên lạc được không?"
+   },
+   {
+    "zh": "别客气，很高兴能帮到你。",
+    "vi": "Đừng khách sáo, rất vui vì giúp được bạn."
+   },
+   {
+    "zh": "骑电动车既快又省力气。",
+    "vi": "Đi xe điện vừa nhanh vừa đỡ tốn sức."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Dịch vụ tiện ích ở thành phố Trung Quốc",
+  "body_vi": [
+   "Xe đạp công cộng (共享单车 gòngxiǎng dānchē) có mặt ở hầu hết các thành phố: quét mã trên xe để mở khoá, đi xong đỗ đúng khu vực quy định rồi khoá lại, tiền trừ qua ví điện tử.",
+   "Nhiều ga tàu điện ngầm có máy bán hàng tự động, tủ sạc điện thoại cho thuê (共享充电宝), nhà vệ sinh miễn phí, và nhân viên tình nguyện (志愿者) chỉ đường.",
+   "Đường dây nóng 12345 (市民服务热线) tiếp nhận phản ánh, thắc mắc của người dân về các dịch vụ công trong thành phố.",
+   "Gặp chuyện khẩn cấp: gọi 110 (công an), 120 (cấp cứu), 119 (cứu hoả)."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Xe đạp công cộng",
+     "共享单车",
+     "gòngxiǎng dānchē"
+    ],
+    [
+     "Sạc dự phòng cho thuê",
+     "共享充电宝",
+     "gòngxiǎng chōngdiànbǎo"
+    ],
+    [
+     "Tình nguyện viên",
+     "志愿者",
+     "zhìyuànzhě"
+    ],
+    [
+     "Cấp cứu",
+     "急救",
+     "jíjiù"
+    ]
+   ]
+  }
+ }
+}

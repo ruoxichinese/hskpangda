@@ -1,0 +1,2073 @@
+{
+ "id": 1,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "我们来中国学习了",
+  "pinyin": "Wǒmen lái Zhōngguó xuéxí le",
+  "vi": "Chúng tôi đến Trung Quốc du học rồi"
+ },
+ "grammarTopics_vi": [
+  "Đại từ 任何: bất kỳ",
+  "Câu giả thiết 要是……，就……",
+  "Giới từ 随着: cùng với, theo",
+  "Câu song song 一方面……，另一方面……"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về thủ tục nhập học, xin học bổng",
+   "doneWhen": [
+    "text-1",
+    "text-2"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết về lý do chọn ngành và định hướng nghề nghiệp",
+   "doneWhen": [
+    "text-4"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu việc học tập và cuộc sống của sinh viên nước ngoài ở đại học Trung Quốc",
+   "doneWhen": [
+    "text-3"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "🪪",
+   "word": "证件",
+   "pinyin": "zhèngjiàn",
+   "vi": "giấy tờ"
+  },
+  {
+   "emoji": "🎓",
+   "word": "博士",
+   "pinyin": "bóshì",
+   "vi": "tiến sĩ"
+  },
+  {
+   "emoji": "🍱",
+   "word": "食堂",
+   "pinyin": "shítáng",
+   "vi": "nhà ăn"
+  },
+  {
+   "emoji": "📄",
+   "word": "材料",
+   "pinyin": "cáiliào",
+   "vi": "tài liệu, hồ sơ"
+  },
+  {
+   "emoji": "👩‍🏫",
+   "word": "教师",
+   "pinyin": "jiàoshī",
+   "vi": "giáo viên"
+  },
+  {
+   "emoji": "💪",
+   "word": "加油",
+   "pinyin": "jiāyóu",
+   "vi": "cố lên"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Tại văn phòng khoa, Bạch Gia Nguyệt và Trần Thiên Trung đang làm thủ tục nhập học.",
+   "scene": "🏫",
+   "audio": "audio/hsk4/1-1.mp3",
+   "lines": [
+    {
+     "speaker": "laoshi",
+     "zh": "你们好，欢迎来到中国留学！请把护照、签证和入学通知书给我。",
+     "vi": "Chào các em, chào mừng các em đến Trung Quốc du học! Các em đưa cô hộ chiếu, thị thực và giấy báo nhập học nhé.",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "好的。这是我们的证件和材料。",
+     "vi": "Vâng ạ. Đây là giấy tờ và hồ sơ của chúng em.",
+     "t": 8.25
+    },
+    {
+     "speaker": "laoshi",
+     "zh": "办好了，这是你们的学生证，下周一开始上课。先试听两周，然后在网上选课。",
+     "vi": "Xong rồi, đây là thẻ sinh viên của các em, thứ Hai tuần sau bắt đầu học. Các em học thử hai tuần trước, sau đó đăng ký môn học trên mạng.",
+     "t": 13.06
+    },
+    {
+     "speaker": "students",
+     "zh": "谢谢老师。",
+     "vi": "Chúng em cảm ơn cô ạ.",
+     "t": 22.2
+    },
+    {
+     "speaker": "laoshi",
+     "zh": "不客气，你们以后有任何问题都可以来找我。",
+     "vi": "Không có gì, sau này có bất kỳ vấn đề gì các em cũng có thể đến tìm cô.",
+     "t": 23.97
+    }
+   ],
+   "vocabAudio": "audio/hsk4/1-2.mp3",
+   "vocab": [
+    {
+     "zh": "签证",
+     "pinyin": "qiānzhèng",
+     "pos": "n.",
+     "vi": "thị thực, visa",
+     "example": {
+      "zh": "我的签证下个月就到期了。",
+      "vi": "Visa của tôi tháng sau là hết hạn rồi."
+     }
+    },
+    {
+     "zh": "入学",
+     "pinyin": "rùxué",
+     "pos": "v.",
+     "vi": "nhập học",
+     "example": {
+      "zh": "新同学下周一入学。",
+      "vi": "Các bạn mới nhập học vào thứ Hai tuần sau."
+     }
+    },
+    {
+     "zh": "通知",
+     "pinyin": "tōngzhī",
+     "pos": "v./n.",
+     "vi": "thông báo, giấy báo",
+     "example": {
+      "zh": "学校通知我们明天开会。",
+      "vi": "Nhà trường thông báo chúng tôi ngày mai họp."
+     }
+    },
+    {
+     "zh": "证件",
+     "pinyin": "zhèngjiàn",
+     "pos": "n.",
+     "vi": "giấy tờ (tuỳ thân)",
+     "example": {
+      "zh": "出国的时候一定要带好证件。",
+      "vi": "Khi ra nước ngoài nhất định phải mang đủ giấy tờ."
+     }
+    },
+    {
+     "zh": "材料",
+     "pinyin": "cáiliào",
+     "pos": "n.",
+     "vi": "tài liệu, hồ sơ; vật liệu",
+     "example": {
+      "zh": "申请需要准备哪些材料？",
+      "vi": "Đăng ký cần chuẩn bị những hồ sơ nào?"
+     }
+    },
+    {
+     "zh": "证",
+     "pinyin": "zhèng",
+     "pos": "n.",
+     "vi": "thẻ, giấy chứng nhận",
+     "example": {
+      "zh": "没有学生证不能进图书馆。",
+      "vi": "Không có thẻ sinh viên thì không vào được thư viện."
+     }
+    },
+    {
+     "zh": "任何",
+     "pinyin": "rènhé",
+     "pos": "pron.",
+     "vi": "bất kỳ, bất cứ",
+     "example": {
+      "zh": "任何人都可以参加这个活动。",
+      "vi": "Bất kỳ ai cũng có thể tham gia hoạt động này."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g1-1",
+     "title_zh": "指示代词“任何”",
+     "title_vi": "任何: bất kỳ, bất cứ",
+     "formula": [
+      [
+       {
+        "zh": "任何",
+        "label": "bất kỳ",
+        "role": "ATTR"
+       },
+       {
+        "zh": "问题",
+        "label": "Danh từ",
+        "role": "N"
+       },
+       {
+        "zh": "都"
+       },
+       {
+        "zh": "也",
+        "label": "đều"
+       },
+       {
+        "zh": "cũng",
+        "label": "ADV"
+       },
+       {
+        "zh": "可以来找我",
+        "label": "Vị ngữ",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "任何 nghĩa là “bất kỳ, bất cứ… nào”. Đứng trước danh từ và thường KHÔNG cần 的; phía sau hay đi với 都 (khẳng định) hoặc 也 (thường trong câu phủ định).",
+     "examples": [
+      {
+       "zh": "你们以后有任何问题都可以来找我。",
+       "vi": "Sau này có bất kỳ vấn đề gì các em cũng có thể đến tìm cô."
+      },
+      {
+       "zh": "明天我们8点出发，任何人也不能迟到。",
+       "vi": "Ngày mai chúng ta xuất phát lúc 8 giờ, bất kỳ ai cũng không được đến muộn."
+      },
+      {
+       "zh": "学校有任何通知，我都会第一时间告诉你。",
+       "vi": "Trường có bất kỳ thông báo gì, tôi đều sẽ báo bạn ngay lập tức."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "任何的人都可以参加。",
+       "right": "任何人都可以参加。",
+       "why_vi": "Sau 任何 thường không thêm 的."
+      },
+      {
+       "wrong": "任何问题可以问我。",
+       "right": "任何问题都可以问我。",
+       "why_vi": "Câu khẳng định với 任何 cần có 都 ở phía sau."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Bất kỳ ai cũng không được vào.”",
+       "options": [
+        "任何人也不能进去。",
+        "任何的人不能进去。",
+        "人任何也不能进去。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p1-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "什么都",
+        "任何",
+        "多少",
+        "每"
+       ],
+       "answer": 1,
+       "prompt_zh": "你们以后有___问题都可以来找我。",
+       "explain_vi": "任何 + danh từ: bất kỳ."
+      },
+      {
+       "id": "p1-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "还",
+        "就",
+        "才",
+        "也"
+       ],
+       "answer": 3,
+       "prompt_zh": "明天我们八点出发，任何人___不能迟到。",
+       "explain_vi": "Câu phủ định với 任何 hay dùng 也."
+      },
+      {
+       "id": "p1-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "学校有任何的通知，我会告诉你。",
+        "学校有任何通知，我都会告诉你。",
+        "学校有通知任何，我都会告诉你。"
+       ],
+       "answer": 1,
+       "explain_vi": "Sau 任何 không dùng 的, câu khẳng định cần 都."
+      },
+      {
+       "id": "p1-1-4",
+       "kind": "judge",
+       "statement_zh": "任何的人都可以参加这个活动。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sau 任何 thường không thêm 的."
+      },
+      {
+       "id": "p1-1-5",
+       "kind": "judge",
+       "statement_zh": "这件事任何人都不知道。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p1-1-6",
+       "kind": "fill",
+       "sentence": "你有___问题，都可以给我打电话。",
+       "bank": [
+        "任何",
+        "一些",
+        "每个",
+        "很多"
+       ],
+       "answer": "任何"
+      },
+      {
+       "id": "p1-1-7",
+       "kind": "fill",
+       "sentence": "任何人___可以申请这个奖学金。",
+       "bank": [
+        "都",
+        "就",
+        "才",
+        "还"
+       ],
+       "answer": "都"
+      },
+      {
+       "id": "p1-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "任何",
+        "都",
+        "问题",
+        "有",
+        "可以问老师"
+       ],
+       "answers": [
+        "有任何问题都可以问老师"
+       ],
+       "vi": "Có bất kỳ vấn đề gì đều có thể hỏi thầy cô.",
+       "explain_vi": "有 + 任何 + N + 都…"
+      },
+      {
+       "id": "p1-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "任何人",
+        "不能",
+        "也",
+        "进去"
+       ],
+       "answers": [
+        "任何人也不能进去"
+       ],
+       "vi": "Bất kỳ ai cũng không được vào."
+      },
+      {
+       "id": "p1-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你有任何问题",
+         "a": "都可以来找我"
+        },
+        {
+         "q": "学校有任何通知",
+         "a": "我都会第一时间告诉你"
+        },
+        {
+         "q": "明天任何人",
+         "a": "也不能迟到"
+        }
+       ],
+       "explain_vi": "Ghép vế trước có 任何 với vế sau có 都 / 也."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Cô giáo đưa cho Bạch Gia Nguyệt cái gì?",
+     "prompt_zh": "老师给白家月什么了？",
+     "options": [
+      "护照",
+      "签证",
+      "学生证",
+      "入学通知书"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Khi nào họ bắt đầu lên lớp?",
+     "prompt_zh": "他们什么时候开始上课？",
+     "options": [
+      "今天",
+      "明天",
+      "下周一",
+      "两周后"
+     ],
+     "answer": 2
+    }
+   ],
+   "pangdaTip": "Thẻ sinh viên = 学生证, giấy báo nhập học = 入学通知书. Chữ 证 đứng cuối thường là “thẻ / giấy chứng nhận”: 学生证, 工作证, 身份证 (căn cước).",
+   "practice": [
+    {
+     "id": "r1-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "图书馆",
+      "学校食堂",
+      "学校办公室",
+      "机场"
+     ],
+     "answer": 2,
+     "prompt_zh": "白家月和陈天中在哪儿？",
+     "explain_vi": "Bối cảnh: tại văn phòng khoa."
+    },
+    {
+     "id": "r1-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "护照、签证和入学通知书",
+      "学生证和成绩",
+      "电脑和手机",
+      "钱和照片"
+     ],
+     "answer": 0,
+     "prompt_zh": "老师先让他们给她什么？"
+    },
+    {
+     "id": "r1-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "两周后",
+      "明天",
+      "今天下午",
+      "下周一"
+     ],
+     "answer": 3,
+     "prompt_zh": "他们什么时候开始上课？"
+    },
+    {
+     "id": "r1-1-4",
+     "kind": "judge",
+     "statement_zh": "他们先试听两周，然后在网上选课。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r1-1-5",
+     "kind": "judge",
+     "statement_zh": "老师说，以后有问题不要来找她。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô nói 有任何问题都可以来找我."
+    },
+    {
+     "id": "r1-1-6",
+     "kind": "judge",
+     "statement_zh": "老师给了他们学生证。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Trong khuôn viên trường đại học, Bạch Gia Nguyệt và Trần Thiên Trung vừa đi dạo vừa trò chuyện.",
+   "scene": "🌳",
+   "audio": "audio/hsk4/1-3.mp3",
+   "lines": [
+    {
+     "speaker": "chentianzhong",
+     "zh": "你看，咱们的校园真大！有图书馆、体育馆、超市，还有好几个食堂。",
+     "vi": "Cậu xem, khuôn viên trường mình rộng thật! Có thư viện, nhà thi đấu, siêu thị, còn có mấy nhà ăn nữa.",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "是啊，我觉得学校就像一座小城市，什么都有，方便极了。",
+     "vi": "Đúng thế, mình thấy trường giống như một thành phố nhỏ, cái gì cũng có, tiện cực kỳ.",
+     "t": 9.26
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "刚才老师说，咱们可以申请奖学金，你了解过吗？",
+     "vi": "Lúc nãy cô giáo nói bọn mình có thể xin học bổng, cậu đã tìm hiểu chưa?",
+     "t": 16.09
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我听说过一点儿，好像成绩好、表现好的学生都有机会获得奖学金。",
+     "vi": "Mình có nghe nói một chút, hình như sinh viên có thành tích tốt, biểu hiện tốt đều có cơ hội nhận học bổng.",
+     "t": 21.63
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "那太好了，要是申请到奖学金，就能减轻不少经济压力。",
+     "vi": "Thế thì tốt quá, nếu xin được học bổng thì sẽ giảm được kha khá áp lực kinh tế.",
+     "t": 29.31
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "没错，我们一起加油吧！",
+     "vi": "Đúng vậy, chúng mình cùng cố gắng nhé!",
+     "t": 35.4
+    }
+   ],
+   "vocabAudio": "audio/hsk4/1-4.mp3",
+   "vocab": [
+    {
+     "zh": "食堂",
+     "pinyin": "shítáng",
+     "pos": "n.",
+     "vi": "nhà ăn (trường, cơ quan)",
+     "example": {
+      "zh": "学校的食堂又便宜又好吃。",
+      "vi": "Nhà ăn của trường vừa rẻ vừa ngon."
+     }
+    },
+    {
+     "zh": "座",
+     "pinyin": "zuò",
+     "pos": "m.",
+     "vi": "toà, ngọn (lượng từ cho núi, nhà, thành phố…)",
+     "example": {
+      "zh": "那座山很高。",
+      "vi": "Ngọn núi kia rất cao."
+     }
+    },
+    {
+     "zh": "申请",
+     "pinyin": "shēnqǐng",
+     "pos": "v.",
+     "vi": "xin, đăng ký",
+     "example": {
+      "zh": "我想申请去中国留学。",
+      "vi": "Tôi muốn xin đi du học Trung Quốc."
+     }
+    },
+    {
+     "zh": "奖学金",
+     "pinyin": "jiǎngxuéjīn",
+     "pos": "n.",
+     "vi": "học bổng",
+     "example": {
+      "zh": "她获得了一年的奖学金。",
+      "vi": "Cô ấy nhận được học bổng một năm."
+     }
+    },
+    {
+     "zh": "表现",
+     "pinyin": "biǎoxiàn",
+     "pos": "v.",
+     "vi": "thể hiện, biểu hiện",
+     "example": {
+      "zh": "他在比赛中表现得很好。",
+      "vi": "Anh ấy thể hiện rất tốt trong cuộc thi."
+     }
+    },
+    {
+     "zh": "获得",
+     "pinyin": "huòdé",
+     "pos": "v.",
+     "vi": "giành được, nhận được",
+     "example": {
+      "zh": "这本书获得了很多人的喜欢。",
+      "vi": "Cuốn sách này được nhiều người yêu thích."
+     }
+    },
+    {
+     "zh": "要是",
+     "pinyin": "yàoshi",
+     "pos": "conj.",
+     "vi": "nếu, giá mà",
+     "example": {
+      "zh": "要是明天下雨，我们就不去了。",
+      "vi": "Nếu mai mưa thì chúng ta không đi nữa."
+     }
+    },
+    {
+     "zh": "减轻",
+     "pinyin": "jiǎnqīng",
+     "pos": "v.",
+     "vi": "giảm nhẹ",
+     "example": {
+      "zh": "运动可以减轻压力。",
+      "vi": "Vận động có thể giảm áp lực."
+     }
+    },
+    {
+     "zh": "经济",
+     "pinyin": "jīngjì",
+     "pos": "n.",
+     "vi": "kinh tế; tài chính",
+     "example": {
+      "zh": "这几年这个城市的经济发展得很快。",
+      "vi": "Mấy năm nay kinh tế thành phố này phát triển rất nhanh."
+     }
+    },
+    {
+     "zh": "压力",
+     "pinyin": "yālì",
+     "pos": "n.",
+     "vi": "áp lực",
+     "example": {
+      "zh": "考试前大家的压力都很大。",
+      "vi": "Trước kỳ thi ai cũng chịu áp lực lớn."
+     }
+    },
+    {
+     "zh": "加油",
+     "pinyin": "jiāyóu",
+     "pos": "v.",
+     "vi": "cố lên, cố gắng",
+     "example": {
+      "zh": "明天就考试了，加油！",
+      "vi": "Mai thi rồi, cố lên nhé!"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g1-2",
+     "title_zh": "假设复句“要是……，就……”",
+     "title_vi": "要是……，就……: nếu… thì…",
+     "formula": [
+      [
+       {
+        "zh": "要是",
+        "label": "nếu",
+        "role": "ADV"
+       },
+       {
+        "zh": "申请到奖学金",
+        "label": "Giả thiết",
+        "role": "X"
+       },
+       {
+        "zh": "就",
+        "label": "thì",
+        "role": "ADV"
+       },
+       {
+        "zh": "能减轻压力",
+        "label": "Kết quả",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Vế trước nêu giả thiết, vế sau nêu kết quả nếu giả thiết thành hiện thực. 要是 hay dùng trong khẩu ngữ, giống 如果. 就 đứng sau chủ ngữ của vế sau (nếu có).",
+     "examples": [
+      {
+       "zh": "要是申请到奖学金，就能减轻不少经济压力。",
+       "vi": "Nếu xin được học bổng thì sẽ giảm được kha khá áp lực kinh tế."
+      },
+      {
+       "zh": "你要是明天有时间，就跟我一起去爬山吧。",
+       "vi": "Nếu mai cậu rảnh thì đi leo núi với mình nhé."
+      },
+      {
+       "zh": "要是她不愿意参加比赛，我们就再问问别人。",
+       "vi": "Nếu cô ấy không muốn tham gia cuộc thi thì chúng ta hỏi người khác xem."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "要是你有时间，你就来。",
+       "right": "要是你有时间，就来吧。",
+       "why_vi": "Hai vế cùng chủ ngữ thì vế sau thường lược chủ ngữ; nếu giữ thì 就 đứng SAU chủ ngữ: 你就来."
+      },
+      {
+       "wrong": "要是下雨，就我们不去。",
+       "right": "要是下雨，我们就不去。",
+       "why_vi": "就 là phó từ, phải đứng sau chủ ngữ 我们."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Nếu bạn không vui thì đi xem phim với mình.”",
+       "options": [
+        "你要是不开心，就跟我去看电影。",
+        "要是你不开心，跟我就去看电影。",
+        "你就不开心，要是跟我去看电影。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p1-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不但",
+        "因为",
+        "虽然",
+        "要是"
+       ],
+       "answer": 3,
+       "prompt_zh": "___明天下雨，我们就不去爬山了。",
+       "explain_vi": "要是…就…: nếu… thì…"
+      },
+      {
+       "id": "p1-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "还",
+        "才",
+        "也",
+        "就"
+       ],
+       "answer": 3,
+       "prompt_zh": "要是你有时间，___跟我一起去看电影吧。"
+      },
+      {
+       "id": "p1-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "才",
+        "又",
+        "还是",
+        "就"
+       ],
+       "answer": 3,
+       "prompt_zh": "你要是不开心，___跟我说说吧。"
+      },
+      {
+       "id": "p1-2-4",
+       "kind": "judge",
+       "statement_zh": "要是申请到奖学金，就我能减轻压力。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "就 phải đứng sau chủ ngữ: 我就能…"
+      },
+      {
+       "id": "p1-2-5",
+       "kind": "judge",
+       "statement_zh": "要是你不想去，就别去了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p1-2-6",
+       "kind": "fill",
+       "sentence": "___你不愿意参加比赛，我们就再问问别人。",
+       "bank": [
+        "要是",
+        "虽然",
+        "因为",
+        "随着"
+       ],
+       "answer": "要是"
+      },
+      {
+       "id": "p1-2-7",
+       "kind": "fill",
+       "sentence": "要是明天天气好，我们___去公园。",
+       "bank": [
+        "就",
+        "才",
+        "都",
+        "也"
+       ],
+       "answer": "就"
+      },
+      {
+       "id": "p1-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "要是",
+        "就",
+        "你",
+        "累了",
+        "早点儿休息吧"
+       ],
+       "answers": [
+        "要是你累了就早点儿休息吧",
+        "你要是累了就早点儿休息吧"
+       ],
+       "vi": "Nếu bạn mệt thì nghỉ sớm đi."
+      },
+      {
+       "id": "p1-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "就",
+        "要是",
+        "下雨",
+        "在家看电视"
+       ],
+       "answers": [
+        "要是下雨我们就在家看电视"
+       ],
+       "vi": "Nếu mưa thì chúng ta ở nhà xem TV."
+      },
+      {
+       "id": "p1-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "要是申请到奖学金",
+         "a": "就能减轻经济压力"
+        },
+        {
+         "q": "要是你明天有时间",
+         "a": "就跟我一起去爬山吧"
+        },
+        {
+         "q": "要是她不愿意参加",
+         "a": "我们就再问问别人"
+        }
+       ],
+       "explain_vi": "Vế giả thiết (要是) + vế kết quả (就)."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Bạch Gia Nguyệt thấy trường thế nào?",
+     "prompt_zh": "白家月觉得学校怎么样？",
+     "options": [
+      "不太大",
+      "很安静",
+      "非常不方便",
+      "像座小城市"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt_vi": "Vì sao Trần Thiên Trung muốn xin học bổng?",
+     "prompt_zh": "陈天中为什么想申请奖学金？",
+     "options": [
+      "想提高成绩",
+      "想让家人高兴",
+      "为了减轻经济压力",
+      "为了认识表现好的同学"
+     ],
+     "answer": 2
+    }
+   ],
+   "pangdaTip": "咱们 (zánmen) = “chúng mình”, LUÔN gồm cả người nghe. 我们 có thể không gồm người nghe. Hai người bạn nói về trường chung nên dùng 咱们.",
+   "practice": [
+    {
+     "id": "r1-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一个大公园",
+      "一座小城市",
+      "一个体育馆",
+      "一家大超市"
+     ],
+     "answer": 1,
+     "prompt_zh": "白家月觉得学校像什么？"
+    },
+    {
+     "id": "r1-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "体育馆",
+      "超市",
+      "图书馆",
+      "医院"
+     ],
+     "answer": 3,
+     "prompt_zh": "校园里没有说到什么？",
+     "explain_vi": "Bài nói có 图书馆、体育馆、超市、食堂."
+    },
+    {
+     "id": "r1-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "家在外国的",
+      "成绩好、表现好的",
+      "年龄小的",
+      "中文水平高的"
+     ],
+     "answer": 1,
+     "prompt_zh": "什么样的学生有机会获得奖学金？"
+    },
+    {
+     "id": "r1-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "能减轻经济压力",
+      "不用考试",
+      "能早点儿毕业",
+      "能住在学校里"
+     ],
+     "answer": 0,
+     "prompt_zh": "申请到奖学金能怎么样？"
+    },
+    {
+     "id": "r1-2-5",
+     "kind": "judge",
+     "statement_zh": "白家月已经申请到了奖学金。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Họ mới định xin, chưa có."
+    },
+    {
+     "id": "r1-2-6",
+     "kind": "judge",
+     "statement_zh": "学校里有好几个食堂。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "title": "外国学生在中国大学的学习和生活",
+   "passage": true,
+   "context_vi": "Bài đọc: Việc học tập và cuộc sống của sinh viên nước ngoài ở đại học Trung Quốc.",
+   "scene": "🎓",
+   "audio": "audio/hsk4/1-5.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "随着中国的发展，越来越多的外国学生来到中国的大学学习。",
+     "vi": "Cùng với sự phát triển của Trung Quốc, ngày càng nhiều sinh viên nước ngoài đến học ở các trường đại học Trung Quốc.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "他们可以先上一年的中文课程，然后根据自己的兴趣和需要选择专业。",
+     "vi": "Họ có thể học khoá tiếng Trung một năm trước, sau đó chọn ngành theo sở thích và nhu cầu của mình.",
+     "t": 7.09
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "除了读本科课程，他们还可以申请读硕士研究生或者博士研究生。",
+     "vi": "Ngoài học đại học, họ còn có thể đăng ký học thạc sĩ hoặc tiến sĩ.",
+     "t": 14.59
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "在大学里，外国学生可以和中国学生一起学习、做研究、参加校园活动。",
+     "vi": "Ở trường, sinh viên nước ngoài có thể cùng sinh viên Trung Quốc học tập, nghiên cứu, tham gia hoạt động của trường.",
+     "t": 21.81
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "通过这些交流，外国学生能更快地适应中国的大学生活。",
+     "vi": "Thông qua những giao lưu này, sinh viên nước ngoài có thể thích nghi nhanh hơn với cuộc sống đại học ở Trung Quốc.",
+     "t": 30.32
+    }
+   ],
+   "vocabAudio": "audio/hsk4/1-6.mp3",
+   "vocab": [
+    {
+     "zh": "随着",
+     "pinyin": "suízhe",
+     "pos": "prep.",
+     "vi": "cùng với, theo (sự thay đổi)",
+     "example": {
+      "zh": "随着时间的变化，这个城市越来越漂亮了。",
+      "vi": "Theo thời gian, thành phố này ngày càng đẹp."
+     }
+    },
+    {
+     "zh": "课程",
+     "pinyin": "kèchéng",
+     "pos": "n.",
+     "vi": "khoá học, chương trình học",
+     "example": {
+      "zh": "这学期的课程有点儿多。",
+      "vi": "Học kỳ này các môn học hơi nhiều."
+     }
+    },
+    {
+     "zh": "专业",
+     "pinyin": "zhuānyè",
+     "pos": "n./adj.",
+     "vi": "chuyên ngành; chuyên nghiệp",
+     "example": {
+      "zh": "你学的是什么专业？",
+      "vi": "Bạn học chuyên ngành gì?"
+     }
+    },
+    {
+     "zh": "本科",
+     "pinyin": "běnkē",
+     "pos": "n.",
+     "vi": "đại học (hệ chính quy, cử nhân)",
+     "example": {
+      "zh": "他本科学的是中文。",
+      "vi": "Hồi đại học anh ấy học tiếng Trung."
+     }
+    },
+    {
+     "zh": "硕士",
+     "pinyin": "shuòshì",
+     "pos": "n.",
+     "vi": "thạc sĩ",
+     "example": {
+      "zh": "她打算明年读硕士。",
+      "vi": "Cô ấy định sang năm học thạc sĩ."
+     }
+    },
+    {
+     "zh": "研究生",
+     "pinyin": "yánjiūshēng",
+     "pos": "n.",
+     "vi": "nghiên cứu sinh, học viên cao học",
+     "example": {
+      "zh": "研究生的课比本科少。",
+      "vi": "Cao học ít tiết hơn đại học."
+     }
+    },
+    {
+     "zh": "博士",
+     "pinyin": "bóshì",
+     "pos": "n.",
+     "vi": "tiến sĩ",
+     "example": {
+      "zh": "他是经济学博士。",
+      "vi": "Ông ấy là tiến sĩ kinh tế học."
+     }
+    },
+    {
+     "zh": "研究",
+     "pinyin": "yánjiū",
+     "pos": "v.",
+     "vi": "nghiên cứu",
+     "example": {
+      "zh": "我们研究一下这个问题吧。",
+      "vi": "Chúng ta nghiên cứu vấn đề này một chút nhé."
+     }
+    },
+    {
+     "zh": "活动",
+     "pinyin": "huódòng",
+     "pos": "n./v.",
+     "vi": "hoạt động; vận động",
+     "example": {
+      "zh": "周末学校有很多活动。",
+      "vi": "Cuối tuần trường có nhiều hoạt động."
+     }
+    },
+    {
+     "zh": "通过",
+     "pinyin": "tōngguò",
+     "pos": "prep./v.",
+     "vi": "thông qua; vượt qua (kỳ thi)",
+     "example": {
+      "zh": "他通过了HSK四级考试。",
+      "vi": "Anh ấy đã thi đỗ HSK 4."
+     }
+    },
+    {
+     "zh": "交流",
+     "pinyin": "jiāoliú",
+     "pos": "v.",
+     "vi": "giao lưu, trao đổi",
+     "example": {
+      "zh": "我常常跟中国朋友交流。",
+      "vi": "Tôi thường giao lưu với bạn Trung Quốc."
+     }
+    },
+    {
+     "zh": "适应",
+     "pinyin": "shìyìng",
+     "pos": "v.",
+     "vi": "thích nghi, thích ứng",
+     "example": {
+      "zh": "我已经适应了这里的天气。",
+      "vi": "Tôi đã quen với thời tiết ở đây."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g1-3",
+     "title_zh": "介词“随着”",
+     "title_vi": "随着: cùng với, theo đà",
+     "formula": [
+      [
+       {
+        "zh": "随着",
+        "label": "cùng với",
+        "role": "ADV"
+       },
+       {
+        "zh": "中国的发展",
+        "label": "Sự thay đổi",
+        "role": "X"
+       },
+       {
+        "zh": "，越来越多的学生来中国",
+        "label": "Kết quả",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Sau 随着 thường là cụm từ chỉ sự thay đổi (发展, 提高, 变化…). Cả cụm 随着… làm điều kiện, vế sau nói sự việc thay đổi theo – hay đi với 越来越.",
+     "examples": [
+      {
+       "zh": "随着中国的发展，越来越多的外国学生来到中国的大学学习。",
+       "vi": "Cùng với sự phát triển của Trung Quốc, ngày càng nhiều sinh viên nước ngoài đến học ở đại học Trung Quốc."
+      },
+      {
+       "zh": "随着中文水平的提高，我现在能看懂中文报纸了。",
+       "vi": "Nhờ trình độ tiếng Trung được nâng lên, giờ tôi đọc hiểu được báo tiếng Trung rồi."
+      },
+      {
+       "zh": "随着小区的环境越来越好，来这里买房子的人也变多了。",
+       "vi": "Môi trường khu dân cư càng ngày càng tốt, người đến đây mua nhà cũng nhiều lên."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "随着他来中国，他很高兴。",
+       "right": "他来中国以后很高兴。",
+       "why_vi": "随着 đi với sự thay đổi dần dần, không dùng cho một hành động đơn lẻ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "随着天气变冷，人们都穿上了更多的衣服。",
+        "随着天气，人们都穿上了更多的衣服变冷。",
+        "天气随着变冷，人们都穿上了更多的衣服。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p1-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "对",
+        "随着",
+        "通过",
+        "根据"
+       ],
+       "answer": 1,
+       "prompt_zh": "___中国的发展，越来越多的外国学生来中国学习。",
+       "explain_vi": "随着 + sự thay đổi."
+      },
+      {
+       "id": "p1-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "老师",
+        "专业",
+        "提高",
+        "学习"
+       ],
+       "answer": 2,
+       "prompt_zh": "随着中文水平的___，我能看懂中文报纸了。",
+       "explain_vi": "Sau 随着 là từ chỉ sự thay đổi."
+      },
+      {
+       "id": "p1-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "上",
+        "着",
+        "下",
+        "过"
+       ],
+       "answer": 0,
+       "prompt_zh": "随着天气越来越冷，人们都穿___了厚衣服。"
+      },
+      {
+       "id": "p1-3-4",
+       "kind": "judge",
+       "statement_zh": "随着中文水平的提高，我能和中国朋友聊天了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p1-3-5",
+       "kind": "judge",
+       "statement_zh": "随着他昨天来中国，他很高兴。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "随着 đi với sự thay đổi dần dần, không dùng cho một việc đơn lẻ."
+      },
+      {
+       "id": "p1-3-6",
+       "kind": "fill",
+       "sentence": "___来中国留学的人越来越多，学校的活动也变多了。",
+       "bank": [
+        "随着",
+        "要是",
+        "任何",
+        "另"
+       ],
+       "answer": "随着"
+      },
+      {
+       "id": "p1-3-7",
+       "kind": "fill",
+       "sentence": "随着经济的___，这个城市越来越漂亮了。",
+       "bank": [
+        "发展",
+        "学生",
+        "方面",
+        "知识"
+       ],
+       "answer": "发展"
+      },
+      {
+       "id": "p1-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "随着",
+        "的发展",
+        "中国",
+        "越来越多的人学中文"
+       ],
+       "answers": [
+        "随着中国的发展越来越多的人学中文"
+       ],
+       "vi": "Cùng với sự phát triển của Trung Quốc, ngày càng nhiều người học tiếng Trung."
+      },
+      {
+       "id": "p1-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "随着",
+        "越来越好",
+        "环境",
+        "小区的",
+        "买房子的人也变多了"
+       ],
+       "answers": [
+        "随着小区的环境越来越好买房子的人也变多了"
+       ],
+       "vi": "Môi trường khu nhà càng tốt, người mua nhà cũng nhiều lên."
+      },
+      {
+       "id": "p1-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "随着中文水平的提高",
+         "a": "我能看懂中文电影了"
+        },
+        {
+         "q": "随着天气越来越冷",
+         "a": "人们都穿上了厚衣服"
+        },
+        {
+         "q": "随着中国的发展",
+         "a": "越来越多的外国学生来中国学习"
+        }
+       ],
+       "explain_vi": "随着 + thay đổi → kết quả."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Sinh viên nước ngoài chọn ngành dựa vào điều gì?",
+     "prompt_zh": "外国学生可以根据什么选择专业？",
+     "options": [
+      "中文水平",
+      "自己的兴趣",
+      "学校的要求",
+      "家人的需要"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Làm thế nào để sinh viên nước ngoài thích nghi nhanh hơn?",
+     "prompt_zh": "外国学生怎么能更快地适应中国的大学生活？",
+     "options": [
+      "多上中文课程",
+      "多去图书馆学习",
+      "多研究中国文化",
+      "多跟中国学生交流"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "Bậc học: 本科 (đại học) → 硕士 (thạc sĩ) → 博士 (tiến sĩ). 研究生 dùng chung cho người học sau đại học: 硕士研究生, 博士研究生.",
+   "practice": [
+    {
+     "id": "r1-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "天气的变化",
+      "中国的发展",
+      "朋友的介绍",
+      "学校的变化"
+     ],
+     "answer": 1,
+     "prompt_zh": "越来越多的外国学生来中国学习，是随着什么？"
+    },
+    {
+     "id": "r1-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "两年",
+      "半年",
+      "一个月",
+      "一年"
+     ],
+     "answer": 3,
+     "prompt_zh": "外国学生可以先上多长时间的中文课程？"
+    },
+    {
+     "id": "r1-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "父母的要求",
+      "自己的兴趣和需要",
+      "学校的通知",
+      "老师的建议"
+     ],
+     "answer": 1,
+     "prompt_zh": "外国学生根据什么选择专业？"
+    },
+    {
+     "id": "r1-3-4",
+     "kind": "judge",
+     "statement_zh": "外国学生不能申请读硕士和博士研究生。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Họ có thể học thạc sĩ, tiến sĩ."
+    },
+    {
+     "id": "r1-3-5",
+     "kind": "judge",
+     "statement_zh": "外国学生可以和中国学生一起做研究。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r1-3-6",
+     "kind": "judge",
+     "statement_zh": "通过交流，外国学生能更快地适应大学生活。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "专业选择与职业发展",
+   "passage": true,
+   "context_vi": "Bài đọc: Chọn chuyên ngành và phát triển nghề nghiệp.",
+   "scene": "💼",
+   "audio": "audio/hsk4/1-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "很多外国学生来中国学习以前，就已经想好了自己的发展方向。",
+     "vi": "Nhiều sinh viên nước ngoài trước khi đến Trung Quốc học đã nghĩ kỹ hướng phát triển của mình.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "有人对经济感兴趣，希望将来在国际公司工作；",
+     "vi": "Có người thích kinh tế, mong sau này làm việc ở công ty quốc tế;",
+     "t": 7.7
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "有人喜欢学医，打算回国后当一名医生；",
+     "vi": "có người thích học y, định về nước làm bác sĩ;",
+     "t": 13.33
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "还有人对教育有热情，想要成为一名教师。",
+     "vi": "lại có người đam mê giáo dục, muốn trở thành giáo viên.",
+     "t": 18.41
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "陈天中想选择跟经济有关的专业，希望通过学习，了解更多国际贸易方面的知识。",
+     "vi": "Trần Thiên Trung muốn chọn ngành liên quan đến kinh tế, mong qua việc học sẽ hiểu thêm kiến thức về thương mại quốc tế.",
+     "t": 23.63
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "安妮以后想做一名中文老师，所以要选择国际中文教育专业。",
+     "vi": "Annie sau này muốn làm giáo viên tiếng Trung, nên sẽ chọn ngành Giáo dục tiếng Trung quốc tế.",
+     "t": 33.07
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "对他们来说，来到中国留学，一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+     "vi": "Với họ, du học Trung Quốc một mặt là để học ngôn ngữ và kiến thức, mặt khác cũng là chuẩn bị cho công việc và cuộc sống sau này.",
+     "t": 40.11
+    }
+   ],
+   "vocabAudio": "audio/hsk4/1-8.mp3",
+   "vocab": [
+    {
+     "zh": "将来",
+     "pinyin": "jiānglái",
+     "pos": "n.",
+     "vi": "tương lai, sau này",
+     "example": {
+      "zh": "你将来想做什么工作？",
+      "vi": "Sau này bạn muốn làm công việc gì?"
+     }
+    },
+    {
+     "zh": "国际",
+     "pinyin": "guójì",
+     "pos": "adj./n.",
+     "vi": "quốc tế",
+     "example": {
+      "zh": "她在一家国际公司工作。",
+      "vi": "Cô ấy làm ở một công ty quốc tế."
+     }
+    },
+    {
+     "zh": "当",
+     "pinyin": "dāng",
+     "pos": "v.",
+     "vi": "làm, đảm nhiệm",
+     "example": {
+      "zh": "我小时候想当医生。",
+      "vi": "Hồi nhỏ tôi muốn làm bác sĩ."
+     }
+    },
+    {
+     "zh": "教育",
+     "pinyin": "jiàoyù",
+     "pos": "n./v.",
+     "vi": "giáo dục",
+     "example": {
+      "zh": "父母对孩子的教育很重要。",
+      "vi": "Sự giáo dục của bố mẹ với con cái rất quan trọng."
+     }
+    },
+    {
+     "zh": "成为",
+     "pinyin": "chéngwéi",
+     "pos": "v.",
+     "vi": "trở thành",
+     "example": {
+      "zh": "她成为了一名老师。",
+      "vi": "Cô ấy đã trở thành giáo viên."
+     }
+    },
+    {
+     "zh": "教师",
+     "pinyin": "jiàoshī",
+     "pos": "n.",
+     "vi": "giáo viên",
+     "example": {
+      "zh": "我妈妈是一名中学教师。",
+      "vi": "Mẹ tôi là giáo viên trung học."
+     }
+    },
+    {
+     "zh": "贸易",
+     "pinyin": "màoyì",
+     "pos": "n.",
+     "vi": "thương mại, mậu dịch",
+     "example": {
+      "zh": "两个国家的贸易越来越多。",
+      "vi": "Thương mại giữa hai nước ngày càng nhiều."
+     }
+    },
+    {
+     "zh": "方面",
+     "pinyin": "fāngmiàn",
+     "pos": "n.",
+     "vi": "mặt, phương diện",
+     "example": {
+      "zh": "在学习方面，他很努力。",
+      "vi": "Về mặt học tập, cậu ấy rất chăm chỉ."
+     }
+    },
+    {
+     "zh": "知识",
+     "pinyin": "zhīshi",
+     "pos": "n.",
+     "vi": "kiến thức",
+     "example": {
+      "zh": "读书可以学到很多知识。",
+      "vi": "Đọc sách học được nhiều kiến thức."
+     }
+    },
+    {
+     "zh": "另",
+     "pinyin": "lìng",
+     "pos": "pron.",
+     "vi": "khác, kia",
+     "example": {
+      "zh": "这是一个问题，另一个问题是时间。",
+      "vi": "Đây là một vấn đề, vấn đề khác là thời gian."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g1-4",
+     "title_zh": "并列复句“一方面……，另一方面……”",
+     "title_vi": "一方面……，另一方面……: một mặt…, mặt khác…",
+     "formula": [
+      [
+       {
+        "zh": "一方面",
+        "label": "một mặt",
+        "role": "ADV"
+       },
+       {
+        "zh": "为了学习语言",
+        "label": "Lý do 1",
+        "role": "X"
+       },
+       {
+        "zh": "，另一方面",
+        "label": "mặt khác",
+        "role": "ADV"
+       },
+       {
+        "zh": "为将来做准备",
+        "label": "Lý do 2",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "Dùng để nói hai mặt (hai lý do, hai tình huống) cùng tồn tại. Vế sau hay thêm 也 hoặc 还: 另一方面也…",
+     "examples": [
+      {
+       "zh": "来到中国留学，一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+       "vi": "Du học Trung Quốc một mặt để học ngôn ngữ và kiến thức, mặt khác cũng là chuẩn bị cho công việc và cuộc sống sau này."
+      },
+      {
+       "zh": "他经常在网上买东西，一方面因为便宜，另一方面因为方便。",
+       "vi": "Anh ấy hay mua đồ trên mạng, một là vì rẻ, hai là vì tiện."
+      },
+      {
+       "zh": "多做运动一方面能让身体更健康，另一方面也能减轻压力。",
+       "vi": "Tập thể dục nhiều một mặt giúp cơ thể khoẻ hơn, mặt khác cũng giảm được áp lực."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "一方面因为便宜，一方面因为方便。",
+       "right": "一方面因为便宜，另一方面因为方便。",
+       "why_vi": "Vế sau dùng 另一方面 (mặt khác)."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 我喜欢旅游，一方面能看到漂亮的风景，___也能认识新朋友。",
+       "options": [
+        "另一方面",
+        "一方面",
+        "方面"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p1-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "另一方面",
+        "一方面",
+        "另一个",
+        "方面"
+       ],
+       "answer": 0,
+       "prompt_zh": "来中国留学，一方面为了学习，___也是为了工作做准备。"
+      },
+      {
+       "id": "p1-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "贵",
+        "不方便",
+        "远",
+        "方便"
+       ],
+       "answer": 3,
+       "prompt_zh": "他常常网购，一方面因为便宜，另一方面因为___。",
+       "explain_vi": "Hai lý do cùng chiều."
+      },
+      {
+       "id": "p1-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "运动一方面能让身体健康，一方面也能减轻压力。",
+        "运动一方面能让身体健康，另一方面也能减轻压力。",
+        "运动另一方面能让身体健康，一方面也能减轻压力。"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "p1-4-4",
+       "kind": "judge",
+       "statement_zh": "我学中文，一方面是喜欢中国文化，另一方面是想去中国工作。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p1-4-5",
+       "kind": "judge",
+       "statement_zh": "一方面他很忙，另方面他很累。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Phải nói đủ 另一方面."
+      },
+      {
+       "id": "p1-4-6",
+       "kind": "fill",
+       "sentence": "多看书一方面能学到知识，___也能让心情变好。",
+       "bank": [
+        "另一方面",
+        "一方面",
+        "方面",
+        "而且"
+       ],
+       "answer": "另一方面"
+      },
+      {
+       "id": "p1-4-7",
+       "kind": "fill",
+       "sentence": "她来北京，___是为了学习，另一方面是为了看朋友。",
+       "bank": [
+        "一方面",
+        "另一方面",
+        "随着",
+        "任何"
+       ],
+       "answer": "一方面"
+      },
+      {
+       "id": "p1-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "一方面",
+        "另一方面",
+        "我喜欢旅游",
+        "能看风景",
+        "能认识朋友"
+       ],
+       "answers": [
+        "我喜欢旅游一方面能看风景另一方面能认识朋友"
+       ],
+       "vi": "Tôi thích du lịch, một là ngắm cảnh, hai là quen bạn mới."
+      },
+      {
+       "id": "p1-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "另一方面",
+        "他选择这个专业",
+        "一方面因为兴趣",
+        "因为工作机会多"
+       ],
+       "answers": [
+        "他选择这个专业一方面因为兴趣另一方面因为工作机会多"
+       ],
+       "vi": "Anh ấy chọn ngành này một là vì hứng thú, hai là vì nhiều cơ hội việc làm."
+      },
+      {
+       "id": "p1-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "来中国留学一方面是为了学习语言",
+         "a": "另一方面是为将来的工作做准备"
+        },
+        {
+         "q": "他在网上买东西一方面因为便宜",
+         "a": "另一方面因为方便"
+        },
+        {
+         "q": "多运动一方面能让身体健康",
+         "a": "另一方面能减轻压力"
+        }
+       ],
+       "explain_vi": "Ghép 一方面… với 另一方面…."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Trước khi sang Trung Quốc, nhiều sinh viên nước ngoài đã chuẩn bị gì?",
+     "prompt_zh": "很多外国学生来中国学习以前，做了什么准备？",
+     "options": [
+      "学会了中文",
+      "找好了工作",
+      "想好了发展方向",
+      "认识了很多中国朋友"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Sau này Annie muốn làm gì?",
+     "prompt_zh": "安妮以后想做什么？",
+     "options": [
+      "当医生",
+      "成为老师",
+      "自己开公司",
+      "做国际贸易"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "当 dāng + nghề nghiệp = “làm (nghề)”: 当医生, 当老师. 成为 = “trở thành”, trang trọng hơn và nhấn vào kết quả: 成为一名教师.",
+   "practice": [
+    {
+     "id": "r1-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "要住的地方",
+      "要交的朋友",
+      "自己的发展方向",
+      "回国的时间"
+     ],
+     "answer": 2,
+     "prompt_zh": "很多外国学生来中国以前已经想好了什么？"
+    },
+    {
+     "id": "r1-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在国际公司工作",
+      "做国际贸易",
+      "回国当医生",
+      "当中文老师"
+     ],
+     "answer": 2,
+     "prompt_zh": "喜欢学医的人打算做什么？"
+    },
+    {
+     "id": "r1-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "历史",
+      "跟经济有关的专业",
+      "医学",
+      "国际中文教育"
+     ],
+     "answer": 1,
+     "prompt_zh": "陈天中想选择什么专业？"
+    },
+    {
+     "id": "r1-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "以后想当中文老师",
+      "对经济感兴趣",
+      "想当医生",
+      "想去国际公司"
+     ],
+     "answer": 0,
+     "prompt_zh": "安妮为什么要选择国际中文教育专业？"
+    },
+    {
+     "id": "r1-4-5",
+     "kind": "judge",
+     "statement_zh": "对他们来说，来中国留学只是为了学习语言。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Còn để chuẩn bị cho công việc và cuộc sống sau này."
+    },
+    {
+     "id": "r1-4-6",
+     "kind": "judge",
+     "statement_zh": "陈天中希望了解更多国际贸易方面的知识。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "她___了三年的奖学金，高兴极了。",
+   "bank": [
+    "入学",
+    "签证",
+    "获得",
+    "专业",
+    "食堂"
+   ],
+   "answer": "获得",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "我是2024年___的，学的是国际经济专业。",
+   "bank": [
+    "入学",
+    "签证",
+    "获得",
+    "专业",
+    "食堂"
+   ],
+   "answer": "入学",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "我打算考研究生，提高自己的___水平。",
+   "bank": [
+    "入学",
+    "签证",
+    "获得",
+    "专业",
+    "食堂"
+   ],
+   "answer": "专业",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "咱们晚上别去___吃饭了，我请你出去吃饭吧。",
+   "bank": [
+    "入学",
+    "签证",
+    "获得",
+    "专业",
+    "食堂"
+   ],
+   "answer": "食堂",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "王经理今天下午去办___了，您明天再来找他吧。",
+   "bank": [
+    "入学",
+    "签证",
+    "获得",
+    "专业",
+    "食堂"
+   ],
+   "answer": "签证",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：你___想做什么工作？ B：我想在国际公司工作，有更多的发展机会。",
+   "bank": [
+    "加油",
+    "研究",
+    "活动",
+    "任何",
+    "将来"
+   ],
+   "answer": "将来",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：你为什么选择这门课程？ B：因为我想认真___中国的历史和文化。",
+   "bank": [
+    "加油",
+    "研究",
+    "活动",
+    "任何",
+    "将来"
+   ],
+   "answer": "研究",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "sentence": "A：今天下午公司有___，我晚点儿回家。 B：好，需要我去接你吗？",
+   "bank": [
+    "加油",
+    "研究",
+    "活动",
+    "任何",
+    "将来"
+   ],
+   "answer": "活动",
+   "kind": "fill"
+  },
+  {
+   "id": "e9",
+   "sentence": "A：你们要去哪儿？ B：我们要去给参加比赛的同学___，你去吗？",
+   "bank": [
+    "加油",
+    "研究",
+    "活动",
+    "任何",
+    "将来"
+   ],
+   "answer": "加油",
+   "kind": "fill"
+  },
+  {
+   "id": "e10",
+   "sentence": "A：你这次旅游怎么样？ B：虽然天气不太好，但是和朋友在一起，做___事情都很有意思。",
+   "bank": [
+    "加油",
+    "研究",
+    "活动",
+    "任何",
+    "将来"
+   ],
+   "answer": "任何",
+   "kind": "fill"
+  },
+  {
+   "id": "e11",
+   "kind": "reorder",
+   "tiles": [
+    "就",
+    "要是",
+    "你",
+    "有时间",
+    "来找我吧"
+   ],
+   "answers": [
+    "你要是有时间就来找我吧",
+    "要是你有时间就来找我吧"
+   ],
+   "vi": "Nếu bạn có thời gian thì đến tìm tôi nhé.",
+   "explain_vi": "要是 + giả thiết, (chủ ngữ) + 就 + kết quả."
+  },
+  {
+   "id": "e12",
+   "kind": "reorder",
+   "tiles": [
+    "随着",
+    "的提高",
+    "中文水平",
+    "我能看懂中文电影了"
+   ],
+   "answers": [
+    "随着中文水平的提高我能看懂中文电影了"
+   ],
+   "vi": "Nhờ trình độ tiếng Trung nâng lên, tôi đã xem hiểu phim tiếng Trung.",
+   "explain_vi": "随着 + sự thay đổi, kết quả."
+  },
+  {
+   "id": "e13",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你学的是什么专业？",
+     "a": "国际贸易。"
+    },
+    {
+     "q": "申请奖学金需要什么材料？",
+     "a": "成绩单和老师的介绍信。"
+    },
+    {
+     "q": "你为什么来中国留学？",
+     "a": "一方面学中文，另一方面了解中国文化。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Tư vấn du học Trung Quốc",
+  "steps_vi": [
+   "Đóng vai: bạn thân của em sang năm cũng muốn sang Trung Quốc du học nhưng chưa rõ thủ tục, việc học và cuộc sống. Hôm nay gọi video, em kể kinh nghiệm của mình và cho lời khuyên.",
+   "Viết: trường sắp tổ chức buổi giới thiệu “Du học Trung Quốc”. Viết một đoạn (ít nhất 120 chữ) giới thiệu việc học và cuộc sống của sinh viên nước ngoài ở đại học Trung Quốc.",
+   "Dùng 任何, 要是……就……, 随着, 一方面……另一方面……"
+  ],
+  "patterns": [
+   {
+    "zh": "申请的时候要准备护照、成绩单和其他材料。",
+    "vi": "Khi đăng ký cần chuẩn bị hộ chiếu, bảng điểm và các hồ sơ khác."
+   },
+   {
+    "zh": "要是成绩好，就有机会获得奖学金。",
+    "vi": "Nếu thành tích tốt thì có cơ hội nhận học bổng."
+   },
+   {
+    "zh": "你可以先上一年中文课，然后再选专业。",
+    "vi": "Bạn có thể học tiếng Trung một năm trước rồi mới chọn ngành."
+   },
+   {
+    "zh": "有任何问题都可以问我。",
+    "vi": "Có bất kỳ vấn đề gì cũng có thể hỏi mình."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Học bổng du học Trung Quốc",
+  "body_vi": [
+   "Học bổng phổ biến nhất là Học bổng Chính phủ Trung Quốc (中国政府奖学金, thường gọi là học bổng CSC). Loại toàn phần miễn học phí, có ký túc xá, bảo hiểm và tiền sinh hoạt hằng tháng.",
+   "Ngoài ra còn có học bổng của các tỉnh, thành phố, của từng trường đại học, và học bổng dành cho người học tiếng Trung (国际中文教师奖学金) – thường dành cho khoá tiếng hoặc ngành Giáo dục tiếng Trung quốc tế.",
+   "Muốn học đại học bằng tiếng Trung, nhiều trường yêu cầu chứng chỉ HSK 4 trở lên; một số ngành yêu cầu HSK 5. Hồ sơ thường gồm: hộ chiếu, bằng cấp và bảng điểm, thư giới thiệu, kế hoạch học tập và giấy khám sức khoẻ.",
+   "Mẹo: bắt đầu chuẩn bị hồ sơ từ tháng 12 đến tháng 3 năm trước khi nhập học, vì phần lớn học bổng nhận hồ sơ vào khoảng thời gian này."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Đại học (cử nhân)",
+     "本科",
+     "běnkē"
+    ],
+    [
+     "Thạc sĩ",
+     "硕士",
+     "shuòshì"
+    ],
+    [
+     "Tiến sĩ",
+     "博士",
+     "bóshì"
+    ],
+    [
+     "Học bổng",
+     "奖学金",
+     "jiǎngxuéjīn"
+    ],
+    [
+     "Giấy báo nhập học",
+     "入学通知书",
+     "rùxué tōngzhīshū"
+    ],
+    [
+     "Thẻ sinh viên",
+     "学生证",
+     "xuéshēngzhèng"
+    ]
+   ]
+  }
+ }
+}

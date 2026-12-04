@@ -1,0 +1,2028 @@
+{
+ "id": 2,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "租到了合适的房子",
+  "pinyin": "Zūdào le héshì de fángzi",
+  "vi": "Thuê được căn nhà ưng ý"
+ },
+ "grammarTopics_vi": [
+  "Cấu trúc “X 就是了”",
+  "Câu chuyển ý ……，不过……",
+  "Liên từ / phó từ 并",
+  "Liên từ / giới từ 由于"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về chuyện thuê nhà",
+   "doneWhen": [
+    "text-1",
+    "text-2"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết về mong muốn, yêu cầu khi thuê nhà",
+   "doneWhen": [
+    "text-3",
+    "text-4"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu quan niệm về nhà ở của người Trung Quốc",
+   "doneWhen": [
+    "text-4"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "🛋️",
+   "word": "客厅",
+   "pinyin": "kètīng",
+   "vi": "phòng khách"
+  },
+  {
+   "emoji": "🍳",
+   "word": "厨房",
+   "pinyin": "chúfáng",
+   "vi": "nhà bếp"
+  },
+  {
+   "emoji": "🧹",
+   "word": "收拾",
+   "pinyin": "shōushi",
+   "vi": "dọn dẹp"
+  },
+  {
+   "emoji": "🎓",
+   "word": "毕业",
+   "pinyin": "bìyè",
+   "vi": "tốt nghiệp"
+  },
+  {
+   "emoji": "🏷️",
+   "word": "价格",
+   "pinyin": "jiàgé",
+   "vi": "giá cả"
+  },
+  {
+   "emoji": "🌱",
+   "word": "种",
+   "pinyin": "zhòng",
+   "vi": "trồng"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Bạch Gia Nguyệt muốn thuê nhà, Lý Văn đi cùng cô đi xem nhà.",
+   "scene": "🏠",
+   "audio": "audio/hsk4/2-1.mp3",
+   "lines": [
+    {
+     "speaker": "fangdong",
+     "zh": "请进！我给你们介绍一下，这个房子有两个房间，那个大房间出租，房租每月5500元。现在已经收拾好了，想租的话，今天就可以搬进来。",
+     "vi": "Mời vào! Tôi giới thiệu một chút nhé, căn hộ này có hai phòng, phòng lớn kia cho thuê, tiền thuê 5500 tệ mỗi tháng. Giờ đã dọn dẹp xong rồi, nếu muốn thuê thì hôm nay có thể dọn vào luôn.",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "嗯，这个房间真不小，还挺亮。小区离我们学校也不远。",
+     "vi": "Vâng, phòng này rộng thật, lại khá sáng. Khu chung cư cũng không xa trường chúng cháu.",
+     "t": 15.09
+    },
+    {
+     "speaker": "fangdong",
+     "zh": "是的，我们小区离地铁站也很近，生活上很方便。如果决定租了，告诉我就是了。",
+     "vi": "Đúng vậy, khu nhà mình cũng gần ga tàu điện ngầm, sinh hoạt rất tiện. Nếu quyết định thuê thì cứ báo tôi là được.",
+     "t": 21.2
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "好的，我们再去看看外边的环境。",
+     "vi": "Vâng ạ, chúng cháu đi xem môi trường bên ngoài thêm chút nữa.",
+     "t": 29.93
+    }
+   ],
+   "vocabAudio": "audio/hsk4/2-2.mp3",
+   "vocab": [
+    {
+     "zh": "房东",
+     "pinyin": "fángdōng",
+     "pos": "n.",
+     "vi": "chủ nhà (cho thuê)",
+     "example": {
+      "zh": "房东人很好，常常来帮助我们。",
+      "vi": "Chủ nhà rất tốt, hay đến giúp đỡ chúng tôi."
+     }
+    },
+    {
+     "zh": "出租",
+     "pinyin": "chūzū",
+     "pos": "v.",
+     "vi": "cho thuê",
+     "example": {
+      "zh": "这个房子要出租吗？",
+      "vi": "Căn nhà này có cho thuê không?"
+     }
+    },
+    {
+     "zh": "房租",
+     "pinyin": "fángzū",
+     "pos": "n.",
+     "vi": "tiền thuê nhà",
+     "example": {
+      "zh": "这儿的房租有点儿贵。",
+      "vi": "Tiền thuê nhà ở đây hơi đắt."
+     }
+    },
+    {
+     "zh": "收拾",
+     "pinyin": "shōushi",
+     "pos": "v.",
+     "vi": "dọn dẹp, thu dọn",
+     "example": {
+      "zh": "周末我要收拾一下房间。",
+      "vi": "Cuối tuần tôi phải dọn phòng một chút."
+     }
+    },
+    {
+     "zh": "租",
+     "pinyin": "zū",
+     "pos": "v.",
+     "vi": "thuê",
+     "example": {
+      "zh": "我想租一个离公司近的房子。",
+      "vi": "Tôi muốn thuê một căn nhà gần công ty."
+     }
+    },
+    {
+     "zh": "嗯",
+     "pinyin": "ǹg",
+     "pos": "int.",
+     "vi": "ừ, vâng",
+     "example": {
+      "zh": "嗯，我知道了。",
+      "vi": "Ừ, tôi biết rồi."
+     }
+    },
+    {
+     "zh": "亮",
+     "pinyin": "liàng",
+     "pos": "adj./v.",
+     "vi": "sáng; sáng lên",
+     "example": {
+      "zh": "这个房间又大又亮。",
+      "vi": "Phòng này vừa rộng vừa sáng."
+     }
+    },
+    {
+     "zh": "就是",
+     "pinyin": "jiùshì",
+     "pos": "part.",
+     "vi": "(cuối câu, thường với 了) cứ… là được",
+     "example": {
+      "zh": "有问题你告诉我就是了。",
+      "vi": "Có vấn đề gì bạn cứ nói với tôi là được."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g2-1",
+     "title_zh": "固定格式“X就是了”",
+     "title_vi": "X 就是了: cứ X là được",
+     "formula": [
+      [
+       {
+        "zh": "告诉我",
+        "label": "Việc cần làm",
+        "role": "V"
+       },
+       {
+        "zh": "就是了",
+        "label": "là được",
+        "role": "PART"
+       }
+      ]
+     ],
+     "explain_vi": "Dùng trong khẩu ngữ, đặt ở cuối câu để khẳng định chắc chắn, mang ý “cứ làm vậy là được, đừng lo”. Thường dùng khi trấn an, hứa hẹn hoặc khuyên nhủ.",
+     "examples": [
+      {
+       "zh": "如果决定租了，告诉我就是了。",
+       "vi": "Nếu quyết định thuê thì cứ báo tôi là được."
+      },
+      {
+       "zh": "我一定能办到，您放心就是了。",
+       "vi": "Tôi nhất định làm được, ông cứ yên tâm."
+      },
+      {
+       "zh": "这次考得不好没关系，下次努力就是了。",
+       "vi": "Lần này thi không tốt cũng không sao, lần sau cố gắng là được."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "就是了你告诉我。",
+       "right": "你告诉我就是了。",
+       "why_vi": "就是了 luôn đứng ở CUỐI câu."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Cậu cứ yên tâm là được.”",
+       "options": [
+        "你放心就是了。",
+        "你就是了放心。",
+        "就是你放心了。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p2-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "就是了",
+        "就是",
+        "了就",
+        "是就"
+       ],
+       "answer": 0,
+       "prompt_zh": "如果你决定租了，告诉我___。",
+       "explain_vi": "Cấu trúc: …就是了 ở cuối câu."
+      },
+      {
+       "id": "p2-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "就是了",
+        "了",
+        "吧了",
+        "就"
+       ],
+       "answer": 0,
+       "prompt_zh": "你放心___，我一定按时完成。"
+      },
+      {
+       "id": "p2-1-3",
+       "kind": "choice",
+       "prompt_vi": "Câu nào dùng 就是了 đúng?",
+       "options": [
+        "有问题就是了你问我。",
+        "有问题你问我就是了。",
+        "就是了有问题你问我。"
+       ],
+       "answer": 1,
+       "explain_vi": "就是了 luôn ở cuối câu."
+      },
+      {
+       "id": "p2-1-4",
+       "kind": "judge",
+       "statement_zh": "这次考得不好没关系，下次努力就是了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p2-1-5",
+       "kind": "judge",
+       "statement_zh": "就是了你明天再来。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "就是了 phải đứng cuối câu."
+      },
+      {
+       "id": "p2-1-6",
+       "kind": "fill",
+       "sentence": "东西太多了？你先拿一些，剩下的我帮你拿___。",
+       "bank": [
+        "就是了",
+        "不过",
+        "并",
+        "由于"
+       ],
+       "answer": "就是了"
+      },
+      {
+       "id": "p2-1-7",
+       "kind": "fill",
+       "sentence": "你不喜欢吃就别吃了，我再做别的___。",
+       "bank": [
+        "就是了",
+        "就是",
+        "了",
+        "吗"
+       ],
+       "answer": "就是了"
+      },
+      {
+       "id": "p2-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "就是了",
+        "告诉我",
+        "你",
+        "有什么需要"
+       ],
+       "answers": [
+        "你有什么需要告诉我就是了",
+        "有什么需要你告诉我就是了"
+       ],
+       "vi": "Bạn cần gì cứ nói với tôi là được."
+      },
+      {
+       "id": "p2-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "下次",
+        "就是了",
+        "注意",
+        "别着急"
+       ],
+       "answers": [
+        "别着急下次注意就是了"
+       ],
+       "vi": "Đừng lo, lần sau chú ý là được."
+      },
+      {
+       "id": "p2-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "如果决定租了",
+         "a": "告诉我就是了"
+        },
+        {
+         "q": "我一定能办到",
+         "a": "您放心就是了"
+        },
+        {
+         "q": "这次考得不好没关系",
+         "a": "下次努力就是了"
+        }
+       ],
+       "explain_vi": "Vế sau kết thúc bằng 就是了 để trấn an."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Căn phòng Bạch Gia Nguyệt đang xem giá thuê mỗi tháng bao nhiêu?",
+     "prompt_zh": "白家月在看的房子每个月房租是多少？",
+     "options": [
+      "3500元",
+      "5000元",
+      "5500元",
+      "6500元"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Căn nhà Bạch Gia Nguyệt đang xem gần chỗ nào?",
+     "prompt_zh": "白家月在看的房子离哪里近？",
+     "options": [
+      "公司",
+      "地铁站",
+      "公交站",
+      "大超市"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "Thuê nhà = 租房; cho thuê = 出租; tiền thuê = 房租. 出租车 (taxi) nghĩa gốc cũng là “xe cho thuê”.",
+   "practice": [
+    {
+     "id": "r2-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "看房子",
+      "买东西",
+      "看医生",
+      "上课"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文陪白家月去做什么？"
+    },
+    {
+     "id": "r2-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "小房间",
+      "客厅",
+      "厨房",
+      "大房间"
+     ],
+     "answer": 3,
+     "prompt_zh": "出租的是哪个房间？"
+    },
+    {
+     "id": "r2-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "5500元",
+      "6500元",
+      "5000元",
+      "3500元"
+     ],
+     "answer": 0,
+     "prompt_zh": "那个房间每个月房租多少钱？"
+    },
+    {
+     "id": "r2-1-4",
+     "kind": "judge",
+     "statement_zh": "房子已经收拾好了，今天就能搬进去。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r2-1-5",
+     "kind": "judge",
+     "statement_zh": "白家月觉得房间太小了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô nói 这个房间真不小，还挺亮."
+    },
+    {
+     "id": "r2-1-6",
+     "kind": "judge",
+     "statement_zh": "小区离地铁站很远。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Chủ nhà nói 离地铁站也很近."
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Trong khu chung cư, Bạch Gia Nguyệt và Lý Văn tiếp tục xem xung quanh.",
+   "scene": "🌳",
+   "audio": "audio/hsk4/2-3.mp3",
+   "lines": [
+    {
+     "speaker": "liwen",
+     "zh": "家月，你看，那边还有个小花园。",
+     "vi": "Gia Nguyệt, cậu xem, bên kia còn có một vườn hoa nhỏ.",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "嗯，这个小区到处是花，还种了不少树，周围也很安静。",
+     "vi": "Ừ, khu này đâu đâu cũng có hoa, còn trồng khá nhiều cây, xung quanh cũng rất yên tĩnh.",
+     "t": 5.91
+    },
+    {
+     "speaker": "liwen",
+     "zh": "是啊！这个小区的环境真不错，不过我听说，附近有十几家公司，很多刚毕业的学生都租住在这里。周末他们可能会玩到很晚，恐怕会影响你休息。",
+     "vi": "Đúng thế! Môi trường khu này tốt thật, có điều mình nghe nói gần đây có hơn chục công ty, nhiều sinh viên mới tốt nghiệp thuê ở đây. Cuối tuần họ có thể chơi đến khuya, e là sẽ ảnh hưởng đến việc nghỉ ngơi của cậu.",
+     "t": 13.26
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "没关系，我还想多认识一些朋友，和他们一起玩儿呢。",
+     "vi": "Không sao, mình còn muốn làm quen thêm bạn bè, chơi cùng họ nữa.",
+     "t": 30.94
+    },
+    {
+     "speaker": "liwen",
+     "zh": "是呢，大家可以一起热闹热闹。",
+     "vi": "Cũng phải, mọi người có thể cùng vui vẻ náo nhiệt.",
+     "t": 37.78
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "这里房租合适，环境很好，而且房东也热情，所以我决定租这个房子了，明天就入住新家。",
+     "vi": "Ở đây giá thuê hợp lý, môi trường tốt, chủ nhà lại nhiệt tình, nên mình quyết định thuê căn này, mai dọn vào nhà mới luôn.",
+     "t": 41.1
+    }
+   ],
+   "vocabAudio": "audio/hsk4/2-4.mp3",
+   "vocab": [
+    {
+     "zh": "种",
+     "pinyin": "zhòng",
+     "pos": "v.",
+     "vi": "trồng",
+     "example": {
+      "zh": "爷爷在家门口种了很多花。",
+      "vi": "Ông trồng rất nhiều hoa trước cửa nhà."
+     }
+    },
+    {
+     "zh": "周围",
+     "pinyin": "zhōuwéi",
+     "pos": "n.",
+     "vi": "xung quanh",
+     "example": {
+      "zh": "学校周围有很多饭馆。",
+      "vi": "Xung quanh trường có nhiều quán ăn."
+     }
+    },
+    {
+     "zh": "不过",
+     "pinyin": "búguò",
+     "pos": "conj.",
+     "vi": "nhưng, có điều",
+     "example": {
+      "zh": "这件衣服很好看，不过有点儿贵。",
+      "vi": "Cái áo này đẹp, có điều hơi đắt."
+     }
+    },
+    {
+     "zh": "毕业",
+     "pinyin": "bìyè",
+     "pos": "v.",
+     "vi": "tốt nghiệp",
+     "example": {
+      "zh": "他大学毕业以后去了北京工作。",
+      "vi": "Tốt nghiệp đại học xong anh ấy đi Bắc Kinh làm việc."
+     }
+    },
+    {
+     "zh": "恐怕",
+     "pinyin": "kǒngpà",
+     "pos": "adv.",
+     "vi": "e rằng, có lẽ",
+     "example": {
+      "zh": "今天恐怕要下雨。",
+      "vi": "Hôm nay e là sắp mưa."
+     }
+    },
+    {
+     "zh": "热闹",
+     "pinyin": "rènao",
+     "pos": "v./adj./n.",
+     "vi": "náo nhiệt; vui vẻ",
+     "example": {
+      "zh": "过年的时候家里特别热闹。",
+      "vi": "Dịp Tết trong nhà đặc biệt náo nhiệt."
+     }
+    },
+    {
+     "zh": "入住",
+     "pinyin": "rùzhù",
+     "pos": "v.",
+     "vi": "dọn vào ở; nhận phòng (khách sạn)",
+     "example": {
+      "zh": "我们下午两点以后才能入住。",
+      "vi": "Sau 2 giờ chiều chúng ta mới nhận phòng được."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g2-2",
+     "title_zh": "转折复句“……，不过……”",
+     "title_vi": "……，不过……: …, có điều / nhưng…",
+     "formula": [
+      [
+       {
+        "zh": "这个小区的环境真不错",
+        "label": "Ý thứ nhất",
+        "role": "X"
+       },
+       {
+        "zh": "，不过",
+        "label": "có điều",
+        "role": "ADV"
+       },
+       {
+        "zh": "周末可能会影响休息",
+        "label": "Ý chuyển ngoặt",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "不过 đứng đầu vế sau, báo hiệu ý chuyển ngoặt hoặc bổ sung một điểm hạn chế. Giọng nhẹ hơn 但是, rất hay dùng trong khẩu ngữ.",
+     "examples": [
+      {
+       "zh": "这个小区的环境真不错，不过我听说，附近有十几家公司。",
+       "vi": "Môi trường khu này tốt thật, có điều mình nghe nói gần đây có hơn chục công ty."
+      },
+      {
+       "zh": "我们在动物园看见了很多动物，不过没看见大熊猫。",
+       "vi": "Chúng tôi thấy rất nhiều động vật ở sở thú, nhưng không thấy gấu trúc."
+      },
+      {
+       "zh": "我刚来北京时还不太习惯这里的天气，不过很快就适应了。",
+       "vi": "Mới đến Bắc Kinh tôi chưa quen thời tiết ở đây lắm, nhưng rất nhanh đã thích nghi."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "虽然很好看，不过虽然有点儿贵。",
+       "right": "这件衣服很好看，不过有点儿贵。",
+       "why_vi": "不过 chỉ đứng ở đầu vế sau, không lặp 虽然 ở vế sau."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 这个手机还可以，___有点儿贵。",
+       "options": [
+        "不过",
+        "所以",
+        "而且"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p2-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不过",
+        "所以",
+        "要是",
+        "因为"
+       ],
+       "answer": 0,
+       "prompt_zh": "这个小区环境真不错，___周末可能很热闹。",
+       "explain_vi": "不过: chuyển ý."
+      },
+      {
+       "id": "p2-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "贵",
+        "好看",
+        "漂亮",
+        "便宜"
+       ],
+       "answer": 0,
+       "prompt_zh": "这件衣服很好看，不过有点儿___。",
+       "explain_vi": "Vế sau 不过 nêu điểm hạn chế."
+      },
+      {
+       "id": "p2-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "所以",
+        "由于",
+        "不过",
+        "而且"
+       ],
+       "answer": 2,
+       "prompt_zh": "我刚来的时候不习惯，___很快就适应了。"
+      },
+      {
+       "id": "p2-2-4",
+       "kind": "judge",
+       "statement_zh": "这个房间很亮，不过有点儿小。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p2-2-5",
+       "kind": "judge",
+       "statement_zh": "我很喜欢这个房子，不过我决定租它。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Hai vế không có ý ngược nhau, không dùng 不过."
+      },
+      {
+       "id": "p2-2-6",
+       "kind": "fill",
+       "sentence": "我们看见了很多动物，___没看见大熊猫。",
+       "bank": [
+        "不过",
+        "而且",
+        "所以",
+        "由于"
+       ],
+       "answer": "不过"
+      },
+      {
+       "id": "p2-2-7",
+       "kind": "fill",
+       "sentence": "这个手机还可以，不过___。",
+       "bank": [
+        "有点儿贵",
+        "很好用",
+        "很便宜",
+        "很漂亮"
+       ],
+       "answer": "有点儿贵"
+      },
+      {
+       "id": "p2-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "不过",
+        "这家饭馆的菜很好吃",
+        "人太多了"
+       ],
+       "answers": [
+        "这家饭馆的菜很好吃不过人太多了"
+       ],
+       "vi": "Món ở quán này rất ngon, có điều đông người quá."
+      },
+      {
+       "id": "p2-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "房租不高",
+        "不过",
+        "离学校有点儿远"
+       ],
+       "answers": [
+        "房租不高不过离学校有点儿远"
+       ],
+       "vi": "Tiền thuê không cao, có điều hơi xa trường."
+      },
+      {
+       "id": "p2-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "这个小区环境真不错",
+         "a": "不过周末可能会很热闹"
+        },
+        {
+         "q": "我们在动物园看见了很多动物",
+         "a": "不过没看见大熊猫"
+        },
+        {
+         "q": "我刚来北京时不习惯这里的天气",
+         "a": "不过很快就适应了"
+        }
+       ],
+       "explain_vi": "Vế sau 不过 chuyển ý."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Bạch Gia Nguyệt thấy môi trường khu chung cư thế nào?",
+     "prompt_zh": "白家月觉得小区的环境怎么样？",
+     "options": [
+      "树太少",
+      "不太好",
+      "很安静",
+      "很干净"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Khi nào Bạch Gia Nguyệt chuyển vào nhà mới?",
+     "prompt_zh": "白家月想什么时候搬进新房子？",
+     "options": [
+      "今天",
+      "明天",
+      "后天下午",
+      "后天晚上"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "Tính từ hai âm tiết lặp lại theo kiểu ABAB thì thành động từ: 热闹热闹 = “vui vẻ náo nhiệt một chút”, giống 休息休息, 高兴高兴.",
+   "practice": [
+    {
+     "id": "r2-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一个大超市",
+      "很多花和树",
+      "很多饭馆",
+      "一个体育馆"
+     ],
+     "answer": 1,
+     "prompt_zh": "小区里有什么？"
+    },
+    {
+     "id": "r2-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "周末太热闹，影响休息",
+      "房租太贵",
+      "房东不热情",
+      "离学校太远"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文担心什么？"
+    },
+    {
+     "id": "r2-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "附近有大学",
+      "房租很便宜",
+      "附近有地铁站",
+      "附近有十几家公司"
+     ],
+     "answer": 3,
+     "prompt_zh": "附近为什么住着很多年轻人？"
+    },
+    {
+     "id": "r2-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "房租合适、环境好、房东热情",
+      "离公司近",
+      "朋友住在这里",
+      "房间很大"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月最后为什么决定租这个房子？"
+    },
+    {
+     "id": "r2-2-5",
+     "kind": "judge",
+     "statement_zh": "白家月不想认识新朋友。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô nói 我还想多认识一些朋友."
+    },
+    {
+     "id": "r2-2-6",
+     "kind": "judge",
+     "statement_zh": "白家月明天就要入住新家。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "passage": true,
+   "context_vi": "Chuyển vào nhà mới, Bạch Gia Nguyệt rất vui và viết một trang nhật ký.",
+   "scene": "📔",
+   "audio": "audio/hsk4/2-5.mp3",
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "8月25日，晴。",
+     "vi": "Ngày 25 tháng 8, trời nắng.",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "昨天我顺利租到了合适的房子，今天李文帮我搬家。",
+     "vi": "Hôm qua tôi đã thuận lợi thuê được căn nhà ưng ý, hôm nay Lý Văn giúp tôi chuyển nhà.",
+     "t": 3.63
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "搬进去的时候，房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。",
+     "vi": "Lúc dọn vào, chủ nhà lại giới thiệu cho tôi đồ đạc trong nhà và chỉ cho tôi cách dùng chúng.",
+     "t": 9.98
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我看了一下，客厅里有椅子、沙发，还有一台大电视；",
+     "vi": "Tôi xem qua, phòng khách có ghế, sofa, còn có một chiếc TV lớn;",
+     "t": 20.36
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "厨房里有冰箱和一些做饭用的东西，不过，我平常主要在学校食堂吃，基本上不做饭。",
+     "vi": "nhà bếp có tủ lạnh và một số đồ nấu ăn, có điều bình thường tôi chủ yếu ăn ở nhà ăn trường, hầu như không nấu.",
+     "t": 25.67
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我租的房间里，除了一张床以外，还有一台空调、一张书桌和一把椅子。",
+     "vi": "Trong phòng tôi thuê, ngoài một chiếc giường còn có một cái điều hoà, một cái bàn học và một cái ghế.",
+     "t": 36.11
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "看完整个房子后，我准备再去买几条毛巾，其他东西还不需要。",
+     "vi": "Xem hết cả căn nhà, tôi định đi mua thêm mấy cái khăn mặt, những thứ khác chưa cần.",
+     "t": 44.3
+    }
+   ],
+   "vocabAudio": "audio/hsk4/2-6.mp3",
+   "vocab": [
+    {
+     "zh": "日记",
+     "pinyin": "rìjì",
+     "pos": "n.",
+     "vi": "nhật ký",
+     "example": {
+      "zh": "她每天晚上都写日记。",
+      "vi": "Tối nào cô ấy cũng viết nhật ký."
+     }
+    },
+    {
+     "zh": "顺利",
+     "pinyin": "shùnlì",
+     "pos": "adj.",
+     "vi": "thuận lợi, suôn sẻ",
+     "example": {
+      "zh": "祝你考试顺利！",
+      "vi": "Chúc bạn thi suôn sẻ!"
+     }
+    },
+    {
+     "zh": "并",
+     "pinyin": "bìng",
+     "pos": "conj./adv.",
+     "vi": "và, đồng thời; (trước phủ định) hoàn toàn (không)",
+     "example": {
+      "zh": "她考上了大学，并申请到了奖学金。",
+      "vi": "Cô ấy đỗ đại học, đồng thời xin được học bổng."
+     }
+    },
+    {
+     "zh": "客厅",
+     "pinyin": "kètīng",
+     "pos": "n.",
+     "vi": "phòng khách",
+     "example": {
+      "zh": "客厅里有一个大沙发。",
+      "vi": "Trong phòng khách có một chiếc sofa lớn."
+     }
+    },
+    {
+     "zh": "台",
+     "pinyin": "tái",
+     "pos": "m.",
+     "vi": "chiếc, cái (máy móc)",
+     "example": {
+      "zh": "我买了一台新电脑。",
+      "vi": "Tôi mua một chiếc máy tính mới."
+     }
+    },
+    {
+     "zh": "厨房",
+     "pinyin": "chúfáng",
+     "pos": "n.",
+     "vi": "nhà bếp",
+     "example": {
+      "zh": "妈妈在厨房做饭。",
+      "vi": "Mẹ đang nấu cơm trong bếp."
+     }
+    },
+    {
+     "zh": "平常",
+     "pinyin": "píngcháng",
+     "pos": "n./adj.",
+     "vi": "bình thường, thường ngày",
+     "example": {
+      "zh": "我平常七点起床。",
+      "vi": "Bình thường tôi dậy lúc bảy giờ."
+     }
+    },
+    {
+     "zh": "基本上",
+     "pinyin": "jīběnshang",
+     "pos": "adv.",
+     "vi": "về cơ bản, hầu như",
+     "example": {
+      "zh": "作业我基本上写完了。",
+      "vi": "Bài tập tôi về cơ bản làm xong rồi."
+     }
+    },
+    {
+     "zh": "整个",
+     "pinyin": "zhěnggè",
+     "pos": "adj.",
+     "vi": "cả, toàn bộ",
+     "example": {
+      "zh": "整个下午他都在图书馆。",
+      "vi": "Cả buổi chiều anh ấy ở thư viện."
+     }
+    },
+    {
+     "zh": "毛巾",
+     "pinyin": "máojīn",
+     "pos": "n.",
+     "vi": "khăn mặt, khăn tắm",
+     "example": {
+      "zh": "这条毛巾又大又舒服。",
+      "vi": "Chiếc khăn này vừa to vừa dễ chịu."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g2-3",
+     "title_zh": "连词/副词“并”",
+     "title_vi": "并: và, đồng thời / (trước phủ định) hoàn toàn không",
+     "formula": [
+      [
+       {
+        "zh": "介绍了房子里的东西",
+        "label": "Việc 1",
+        "role": "V"
+       },
+       {
+        "zh": "，并",
+        "label": "đồng thời",
+        "role": "ADV"
+       },
+       {
+        "zh": "告诉我怎么用",
+        "label": "Việc 2",
+        "role": "V"
+       }
+      ],
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "并",
+        "label": "thật ra",
+        "role": "ADV"
+       },
+       {
+        "zh": "没有答应",
+        "label": "Phủ định",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "(1) Liên từ: nối hai động từ / cụm động từ / vế câu, việc sau tiến thêm một bước – trang trọng hơn 和, 而且. (2) Phó từ: đứng trước 不 / 没, nhấn mạnh “thật ra hoàn toàn không như (bạn) nghĩ”.",
+     "examples": [
+      {
+       "zh": "房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。",
+       "vi": "Chủ nhà lại giới thiệu đồ đạc trong nhà và chỉ cho tôi cách dùng."
+      },
+      {
+       "zh": "她考上了北京大学并申请到了奖学金。",
+       "vi": "Cô ấy đỗ Đại học Bắc Kinh và còn xin được học bổng."
+      },
+      {
+       "zh": "我并没有说要租这个房子，我还要再想想。",
+       "vi": "Tôi đâu có nói là sẽ thuê căn này, tôi còn phải nghĩ thêm."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我并不知道他来了吗？",
+       "right": "我并不知道他来了。",
+       "why_vi": "并 + phủ định dùng để phản bác, là câu trần thuật, không phải câu hỏi."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Chọn câu dùng 并 đúng:",
+       "options": [
+        "这个问题并不难。",
+        "这个问题不并难。",
+        "并这个问题不难。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p2-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "但是",
+        "所以",
+        "并",
+        "由于"
+       ],
+       "answer": 2,
+       "prompt_zh": "房东介绍了房子里的东西，___告诉我怎么用。",
+       "explain_vi": "并 nối hai việc, việc sau tiến thêm."
+      },
+      {
+       "id": "p2-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "才",
+        "并",
+        "就",
+        "也"
+       ],
+       "answer": 1,
+       "prompt_zh": "我___没有说要租这个房子。",
+       "explain_vi": "并 + phủ định: thật ra không…"
+      },
+      {
+       "id": "p2-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "都",
+        "很",
+        "才",
+        "并"
+       ],
+       "answer": 3,
+       "prompt_zh": "这个问题___不难，你再想想。"
+      },
+      {
+       "id": "p2-3-4",
+       "kind": "judge",
+       "statement_zh": "她考上了大学，并申请到了奖学金。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p2-3-5",
+       "kind": "judge",
+       "statement_zh": "这个房子不并贵。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "并 đứng trước 不: 并不贵."
+      },
+      {
+       "id": "p2-3-6",
+       "kind": "fill",
+       "sentence": "学校通知了大家考试时间，___要求大家按时到。",
+       "bank": [
+        "并",
+        "不过",
+        "由于",
+        "就是了"
+       ],
+       "answer": "并"
+      },
+      {
+       "id": "p2-3-7",
+       "kind": "fill",
+       "sentence": "你以为他不来了？其实他___没有说不来。",
+       "bank": [
+        "并",
+        "不",
+        "都",
+        "就"
+       ],
+       "answer": "并"
+      },
+      {
+       "id": "p2-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "并",
+        "这件事",
+        "不",
+        "容易"
+       ],
+       "answers": [
+        "这件事并不容易"
+       ],
+       "vi": "Việc này thật ra không dễ."
+      },
+      {
+       "id": "p2-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "他",
+        "找到了工作",
+        "并",
+        "租了房子"
+       ],
+       "answers": [
+        "他找到了工作并租了房子"
+       ],
+       "vi": "Anh ấy tìm được việc và thuê nhà."
+      },
+      {
+       "id": "p2-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "房东向我介绍了房子里的东西",
+         "a": "并告诉我怎么用"
+        },
+        {
+         "q": "她考上了北京大学",
+         "a": "并申请到了奖学金"
+        },
+        {
+         "q": "我并没有说要租这个房子",
+         "a": "我还要再想想"
+        }
+       ],
+       "explain_vi": "并 nối hai việc / nhấn mạnh phủ định."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Phòng khách nhà Bạch Gia Nguyệt thuê có gì?",
+     "prompt_zh": "白家月租的房子，客厅里有什么？",
+     "options": [
+      "椅子、沙发和电视",
+      "椅子、空调和书桌",
+      "冰箱、电视和空调",
+      "书桌、椅子和沙发"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Bình thường Bạch Gia Nguyệt chủ yếu ăn ở đâu?",
+     "prompt_zh": "白家月平常主要在哪儿吃饭？",
+     "options": [
+      "家里",
+      "饭馆",
+      "邻居家",
+      "学校食堂"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "Lượng từ: 一台电视 / 空调 / 电脑 (máy móc), 一张床 / 书桌 (vật có mặt phẳng), 一把椅子 (vật có tay cầm), 一条毛巾 (vật dài).",
+   "practice": [
+    {
+     "id": "r2-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "8月24日",
+      "8月20日",
+      "9月25日",
+      "8月25日"
+     ],
+     "answer": 3,
+     "prompt_zh": "白家月的日记是哪天写的？"
+    },
+    {
+     "id": "r2-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "房东",
+      "李文",
+      "陈天中",
+      "安妮"
+     ],
+     "answer": 1,
+     "prompt_zh": "今天谁帮白家月搬家？"
+    },
+    {
+     "id": "r2-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "电视",
+      "空调",
+      "床",
+      "书桌"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月的房间里没有什么？",
+     "explain_vi": "TV ở phòng khách."
+    },
+    {
+     "id": "r2-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "几条毛巾",
+      "一个冰箱",
+      "一把椅子",
+      "一台电视"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月准备再去买什么？"
+    },
+    {
+     "id": "r2-3-5",
+     "kind": "judge",
+     "statement_zh": "白家月平常常常在家做饭。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô chủ yếu ăn ở nhà ăn trường, hầu như không nấu."
+    },
+    {
+     "id": "r2-3-6",
+     "kind": "judge",
+     "statement_zh": "房东告诉白家月房子里的东西怎么用。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "怎样租到合适的房子",
+   "passage": true,
+   "context_vi": "Bài đọc: Làm sao thuê được căn nhà phù hợp.",
+   "scene": "🔑",
+   "audio": "audio/hsk4/2-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "在李文的帮助下，白家月租到了合适的房子。",
+     "vi": "Nhờ sự giúp đỡ của Lý Văn, Bạch Gia Nguyệt đã thuê được căn nhà phù hợp.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "对白家月来说，这次租房并不容易。",
+     "vi": "Với Bạch Gia Nguyệt, lần thuê nhà này thật ra không dễ.",
+     "t": 6.02
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "根据李文的建议，她先在租房网站和App上查看有关信息，查找合适的房子，接着又去看了看房子，同时了解了房子周围的环境。",
+     "vi": "Theo gợi ý của Lý Văn, trước tiên cô xem thông tin trên các trang web và app thuê nhà, tìm căn phù hợp, tiếp đó đi xem nhà, đồng thời tìm hiểu môi trường xung quanh.",
+     "t": 10.52
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "她看了好几个房子，才找到一个位置、环境和价格都合适的，最后顺利租到了理想的房子。",
+     "vi": "Cô xem mấy căn mới tìm được một căn vị trí, môi trường và giá cả đều hợp, cuối cùng thuê được căn nhà lý tưởng.",
+     "t": 25.67
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "租房的时候，李文告诉白家月，在中国，由于很多刚工作的年轻人工资还不太高，所以他们一开始也不买房，都选择租房。",
+     "vi": "Lúc thuê nhà, Lý Văn kể với Bạch Gia Nguyệt rằng ở Trung Quốc, do nhiều người trẻ mới đi làm lương chưa cao nên lúc đầu họ không mua nhà mà đều chọn thuê.",
+     "t": 36.89
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "工作几年后，不少人就会买房，因为大家一直觉得，有房才有家，有自己的房子会更有安全感。",
+     "vi": "Đi làm vài năm, nhiều người sẽ mua nhà, vì mọi người vẫn luôn cho rằng có nhà mới có gia đình, có nhà riêng sẽ thấy an tâm hơn.",
+     "t": 50.96
+    }
+   ],
+   "vocabAudio": "audio/hsk4/2-8.mp3",
+   "vocab": [
+    {
+     "zh": "建议",
+     "pinyin": "jiànyì",
+     "pos": "n./v.",
+     "vi": "đề nghị, lời khuyên; khuyên",
+     "example": {
+      "zh": "医生建议他多运动。",
+      "vi": "Bác sĩ khuyên anh ấy vận động nhiều."
+     }
+    },
+    {
+     "zh": "查看",
+     "pinyin": "chákàn",
+     "pos": "v.",
+     "vi": "xem, kiểm tra",
+     "example": {
+      "zh": "请查看一下你的邮件。",
+      "vi": "Bạn xem email của mình một chút nhé."
+     }
+    },
+    {
+     "zh": "信息",
+     "pinyin": "xìnxī",
+     "pos": "n.",
+     "vi": "thông tin",
+     "example": {
+      "zh": "我在网上找到了很多信息。",
+      "vi": "Tôi tìm được nhiều thông tin trên mạng."
+     }
+    },
+    {
+     "zh": "查找",
+     "pinyin": "cházhǎo",
+     "pos": "v.",
+     "vi": "tìm kiếm, tra",
+     "example": {
+      "zh": "我在电脑上查找学习材料。",
+      "vi": "Tôi tìm tài liệu học trên máy tính."
+     }
+    },
+    {
+     "zh": "接着",
+     "pinyin": "jiēzhe",
+     "pos": "adv./v.",
+     "vi": "tiếp theo, tiếp đó; tiếp tục",
+     "example": {
+      "zh": "你先说，接着我再说。",
+      "vi": "Bạn nói trước, sau đó tôi nói."
+     }
+    },
+    {
+     "zh": "同时",
+     "pinyin": "tóngshí",
+     "pos": "conj./n.",
+     "vi": "đồng thời; cùng lúc",
+     "example": {
+      "zh": "他们两个人同时到了。",
+      "vi": "Hai người họ đến cùng lúc."
+     }
+    },
+    {
+     "zh": "位置",
+     "pinyin": "wèizhi",
+     "pos": "n.",
+     "vi": "vị trí",
+     "example": {
+      "zh": "这个饭馆的位置很好。",
+      "vi": "Quán ăn này vị trí rất tốt."
+     }
+    },
+    {
+     "zh": "价格",
+     "pinyin": "jiàgé",
+     "pos": "n.",
+     "vi": "giá cả",
+     "example": {
+      "zh": "这里的东西价格不高。",
+      "vi": "Đồ ở đây giá không cao."
+     }
+    },
+    {
+     "zh": "理想",
+     "pinyin": "lǐxiǎng",
+     "pos": "adj./n.",
+     "vi": "lý tưởng; ước mơ",
+     "example": {
+      "zh": "我的理想是当一名医生。",
+      "vi": "Ước mơ của tôi là làm bác sĩ."
+     }
+    },
+    {
+     "zh": "由于",
+     "pinyin": "yóuyú",
+     "pos": "conj./prep.",
+     "vi": "do, bởi vì",
+     "example": {
+      "zh": "由于下雨，比赛不得不停了。",
+      "vi": "Do trời mưa, trận đấu buộc phải dừng."
+     }
+    },
+    {
+     "zh": "工资",
+     "pinyin": "gōngzī",
+     "pos": "n.",
+     "vi": "tiền lương",
+     "example": {
+      "zh": "他每个月的工资不太高。",
+      "vi": "Lương mỗi tháng của anh ấy không cao lắm."
+     }
+    },
+    {
+     "zh": "感",
+     "pinyin": "gǎn",
+     "pos": "suf.",
+     "vi": "cảm giác (hậu tố)",
+     "example": {
+      "zh": "有自己的房子会更有安全感。",
+      "vi": "Có nhà riêng sẽ thấy an tâm hơn."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g2-4",
+     "title_zh": "连词/介词“由于”",
+     "title_vi": "由于: do, bởi vì",
+     "formula": [
+      [
+       {
+        "zh": "由于",
+        "label": "do",
+        "role": "ADV"
+       },
+       {
+        "zh": "工资还不太高",
+        "label": "Nguyên nhân",
+        "role": "X"
+       },
+       {
+        "zh": "，所以"
+       },
+       {
+        "zh": "因此",
+        "label": "nên",
+        "role": "ADV"
+       },
+       {
+        "zh": "选择租房",
+        "label": "Kết quả",
+        "role": "V"
+       }
+      ],
+      [
+       {
+        "zh": "由于",
+        "label": "do",
+        "role": "ADV"
+       },
+       {
+        "zh": "大家的努力",
+        "label": "Danh từ (nguyên nhân)",
+        "role": "N"
+       },
+       {
+        "zh": "，…",
+        "label": "Kết quả",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "(1) Liên từ: đứng đầu vế trước nêu nguyên nhân, vế sau hay có 所以 hoặc 因此. (2) Giới từ: 由于 + danh từ / cụm từ, chỉ nguyên nhân. 由于 trang trọng hơn 因为 và thường đứng đầu câu.",
+     "examples": [
+      {
+       "zh": "由于很多刚工作的年轻人工资还不太高，所以他们一开始也不买房。",
+       "vi": "Do nhiều người trẻ mới đi làm lương chưa cao nên lúc đầu họ không mua nhà."
+      },
+      {
+       "zh": "由于一直下大雨，所以我们决定不爬山了。",
+       "vi": "Do mưa to suốt nên chúng tôi quyết định không leo núi nữa."
+      },
+      {
+       "zh": "由于大家的努力，这次运动会我们班获得了第一名。",
+       "vi": "Nhờ sự cố gắng của mọi người, đại hội thể thao lần này lớp chúng tôi đạt giải nhất."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "由于下雨，但是比赛没停。",
+       "right": "虽然下雨，但是比赛没停。",
+       "why_vi": "由于 chỉ nguyên nhân – kết quả, không đi với 但是."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: ___手机没电了，我没给你打电话。",
+       "options": [
+        "由于",
+        "虽然",
+        "不过"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p2-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "要是",
+        "由于",
+        "不过",
+        "虽然"
+       ],
+       "answer": 1,
+       "prompt_zh": "___很多年轻人工资不高，所以他们选择租房。",
+       "explain_vi": "由于…所以…"
+      },
+      {
+       "id": "p2-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不过",
+        "但是",
+        "所以",
+        "并"
+       ],
+       "answer": 2,
+       "prompt_zh": "由于下大雨，___我们决定不去爬山了。"
+      },
+      {
+       "id": "p2-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "由于",
+        "不过",
+        "虽然",
+        "要是"
+       ],
+       "answer": 0,
+       "prompt_zh": "___大家的努力，我们班获得了第一名。",
+       "explain_vi": "由于 + danh từ (giới từ)."
+      },
+      {
+       "id": "p2-4-4",
+       "kind": "judge",
+       "statement_zh": "由于他每天都锻炼，所以身体很好。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p2-4-5",
+       "kind": "judge",
+       "statement_zh": "由于下雨，但是比赛没有停。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "由于 chỉ nguyên nhân – kết quả, không đi với 但是."
+      },
+      {
+       "id": "p2-4-6",
+       "kind": "fill",
+       "sentence": "___手机没电了，我没给你打电话。",
+       "bank": [
+        "由于",
+        "虽然",
+        "不过",
+        "并"
+       ],
+       "answer": "由于"
+      },
+      {
+       "id": "p2-4-7",
+       "kind": "fill",
+       "sentence": "由于这个小区很安静，___房子价格也不低。",
+       "bank": [
+        "因此",
+        "但是",
+        "不过",
+        "虽然"
+       ],
+       "answer": "因此"
+      },
+      {
+       "id": "p2-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "由于",
+        "所以",
+        "工作很忙",
+        "他",
+        "很少回家"
+       ],
+       "answers": [
+        "由于工作很忙所以他很少回家",
+        "由于他工作很忙所以很少回家"
+       ],
+       "vi": "Do công việc bận nên anh ấy ít về nhà."
+      },
+      {
+       "id": "p2-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "由于",
+        "大家的帮助",
+        "很快",
+        "我",
+        "适应了这里的生活"
+       ],
+       "answers": [
+        "由于大家的帮助我很快适应了这里的生活"
+       ],
+       "vi": "Nhờ mọi người giúp đỡ, tôi nhanh chóng thích nghi với cuộc sống ở đây."
+      },
+      {
+       "id": "p2-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "由于工资还不太高",
+         "a": "所以他们一开始不买房"
+        },
+        {
+         "q": "由于一直下大雨",
+         "a": "所以我们决定不爬山了"
+        },
+        {
+         "q": "由于大家的努力",
+         "a": "我们班获得了第一名"
+        }
+       ],
+       "explain_vi": "Nguyên nhân (由于) → kết quả."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Bạch Gia Nguyệt thấy lần thuê nhà này thế nào?",
+     "prompt_zh": "白家月觉得这次租房怎么样？",
+     "options": [
+      "很简单",
+      "不容易",
+      "不理想",
+      "有意思"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Theo bài, vì sao nhiều người trẻ mới đi làm chọn thuê nhà?",
+     "prompt_zh": "根据课文，很多刚工作的年轻人为什么选择租房？",
+     "options": [
+      "更有安全感",
+      "不喜欢买房",
+      "喜欢租房子住",
+      "工资还不太高"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "Hậu tố 感 = “cảm giác”: 安全感 (cảm giác an toàn), 幸福感 (cảm giác hạnh phúc), 方向感 (khả năng định hướng).",
+   "practice": [
+    {
+     "id": "r2-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "租房网站和App上",
+      "超市门口",
+      "报纸上",
+      "学校里"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月先在哪儿查看租房信息？"
+    },
+    {
+     "id": "r2-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "学校和公司",
+      "工资和房租",
+      "位置、环境和价格",
+      "房间、客厅和厨房"
+     ],
+     "answer": 2,
+     "prompt_zh": "白家月找到的房子什么都合适？"
+    },
+    {
+     "id": "r2-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "工资还不太高",
+      "租房更有安全感",
+      "房子太少",
+      "不喜欢买房"
+     ],
+     "answer": 0,
+     "prompt_zh": "很多刚工作的年轻人为什么租房？"
+    },
+    {
+     "id": "r2-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "想离公司近",
+      "想多认识朋友",
+      "觉得有自己的房子更有安全感",
+      "房租太贵了"
+     ],
+     "answer": 2,
+     "prompt_zh": "很多人为什么工作几年后买房？"
+    },
+    {
+     "id": "r2-4-5",
+     "kind": "judge",
+     "statement_zh": "白家月只看了一个房子就租了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô xem mấy căn (好几个房子) mới tìm được."
+    },
+    {
+     "id": "r2-4-6",
+     "kind": "judge",
+     "statement_zh": "对白家月来说，这次租房并不容易。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "这个小区环境好，___也不高，一个月才5000元。",
+   "bank": [
+    "收拾",
+    "房租",
+    "入住",
+    "租",
+    "查看"
+   ],
+   "answer": "房租",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "要___一个好房子也不容易，需要多多比较。",
+   "bank": [
+    "收拾",
+    "房租",
+    "入住",
+    "租",
+    "查看"
+   ],
+   "answer": "租",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "我女儿每天都把房间___得干干净净的。",
+   "bank": [
+    "收拾",
+    "房租",
+    "入住",
+    "租",
+    "查看"
+   ],
+   "answer": "收拾",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "这次比赛的通知已经发到大家的邮箱了，请注意___。",
+   "bank": [
+    "收拾",
+    "房租",
+    "入住",
+    "租",
+    "查看"
+   ],
+   "answer": "查看",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "___后我发现，宾馆房间的灯是坏的。",
+   "bank": [
+    "收拾",
+    "房租",
+    "入住",
+    "租",
+    "查看"
+   ],
+   "answer": "入住",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：我最近打算在公司附近租个房子。 B：那你上网___租房信息时，一定要小心，不要只看价格。",
+   "bank": [
+    "周围",
+    "建议",
+    "查找",
+    "客厅",
+    "接着"
+   ],
+   "answer": "查找",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：你假期打算做什么？ B：我要先回家住几天，___跟朋友去上海玩。",
+   "bank": [
+    "周围",
+    "建议",
+    "查找",
+    "客厅",
+    "接着"
+   ],
+   "answer": "接着",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "sentence": "A：听说小区___有很多公司，很多年轻人都租住在附近。 B：是的，所以周末时特别热闹。",
+   "bank": [
+    "周围",
+    "建议",
+    "查找",
+    "客厅",
+    "接着"
+   ],
+   "answer": "周围",
+   "kind": "fill"
+  },
+  {
+   "id": "e9",
+   "kind": "reorder",
+   "tiles": [
+    "告诉我",
+    "有问题",
+    "就是了",
+    "你"
+   ],
+   "answers": [
+    "你有问题告诉我就是了",
+    "有问题你告诉我就是了"
+   ],
+   "vi": "Có vấn đề gì bạn cứ nói với tôi là được.",
+   "explain_vi": "就是了 đứng cuối câu."
+  },
+  {
+   "id": "e10",
+   "kind": "reorder",
+   "tiles": [
+    "由于",
+    "所以",
+    "工资不高",
+    "他",
+    "租房住"
+   ],
+   "answers": [
+    "由于工资不高所以他租房住",
+    "由于他工资不高所以租房住"
+   ],
+   "vi": "Do lương không cao nên anh ấy thuê nhà ở.",
+   "explain_vi": "由于 + nguyên nhân, 所以 + kết quả."
+  },
+  {
+   "id": "e11",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "这个房子房租多少？",
+     "a": "每月5500元。"
+    },
+    {
+     "q": "小区离地铁站远吗？",
+     "a": "不远，走路五分钟。"
+    },
+    {
+     "q": "你什么时候搬进来？",
+     "a": "明天就入住。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Đi thuê nhà",
+  "steps_vi": [
+   "Đóng vai: A muốn thuê nhà, B là chủ nhà. A hỏi về phòng, giá thuê, vị trí, môi trường xung quanh; B giới thiệu căn nhà.",
+   "Viết: kể lại lần em (hoặc bạn em) đi thuê nhà, ít nhất 100 chữ: tìm nhà thế nào, thích điểm nào, chưa hài lòng điểm nào.",
+   "Dùng 就是了, 不过, 并, 由于……所以……"
+  ],
+  "patterns": [
+   {
+    "zh": "这个房子房租每月多少钱？",
+    "vi": "Căn này tiền thuê mỗi tháng bao nhiêu?"
+   },
+   {
+    "zh": "房子离地铁站远吗？周围环境怎么样？",
+    "vi": "Nhà có xa ga tàu điện ngầm không? Môi trường xung quanh thế nào?"
+   },
+   {
+    "zh": "房间很亮，不过有点儿小。",
+    "vi": "Phòng rất sáng, có điều hơi nhỏ."
+   },
+   {
+    "zh": "如果决定租了，告诉我就是了。",
+    "vi": "Nếu quyết định thuê thì cứ báo tôi là được."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Thuê nhà ở Trung Quốc",
+  "body_vi": [
+   "Cách trả tiền phổ biến là “押一付三” (yā yī fù sān): đặt cọc một tháng, trả trước tiền ba tháng. Cũng có nơi “押一付一” (cọc một, trả một) hoặc trả theo nửa năm.",
+   "Nhiều người tìm nhà qua công ty môi giới (中介 zhōngjiè). Phí môi giới thường khoảng một tháng tiền nhà; thuê trực tiếp chủ nhà (房东直租) thì không mất phí này.",
+   "Trước khi ký hợp đồng (合同), nên chụp ảnh tình trạng nhà, ghi rõ ai trả phí điện nước, phí quản lý (物业费), và điều kiện trả lại tiền cọc.",
+   "Người nước ngoài thuê nhà cần đăng ký tạm trú (住宿登记) ở đồn công an gần nhà trong vòng 24 giờ sau khi dọn vào."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Thuê nhà",
+     "租房",
+     "zūfáng"
+    ],
+    [
+     "Chủ nhà",
+     "房东",
+     "fángdōng"
+    ],
+    [
+     "Tiền thuê nhà",
+     "房租",
+     "fángzū"
+    ],
+    [
+     "Tiền cọc",
+     "押金",
+     "yājīn"
+    ],
+    [
+     "Môi giới",
+     "中介",
+     "zhōngjiè"
+    ],
+    [
+     "Hợp đồng",
+     "合同",
+     "hétong"
+    ]
+   ]
+  }
+ }
+}

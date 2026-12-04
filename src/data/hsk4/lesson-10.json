@@ -1,0 +1,2036 @@
+{
+ "id": 10,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "南方不懂北方的冷",
+  "pinyin": "Nánfāng bù dǒng běifāng de lěng",
+  "vi": "Miền Nam không hiểu cái lạnh miền Bắc"
+ },
+ "grammarTopics_vi": [
+  "Cấu trúc 说什么 / 怎么(着)也得X: dù thế nào cũng phải X",
+  "Cụm cố định 有的是: có thừa, nhiều lắm",
+  "Liên từ 而",
+  "Phó từ tần suất 再次: lại một lần nữa"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về quan hệ giữa khí hậu với môi trường và cuộc sống",
+   "doneWhen": [
+    "text-1",
+    "text-2"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết về tầm quan trọng và cách làm cụ thể để bảo vệ môi trường",
+   "doneWhen": [
+    "text-4"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu sự khác biệt về khí hậu và đời sống giữa miền Nam và miền Bắc Trung Quốc",
+   "doneWhen": [
+    "text-3"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "❄️",
+   "word": "寒假",
+   "pinyin": "hánjià",
+   "vi": "nghỉ đông"
+  },
+  {
+   "emoji": "🌡️",
+   "word": "温度",
+   "pinyin": "wēndù",
+   "vi": "nhiệt độ"
+  },
+  {
+   "emoji": "😕",
+   "word": "误会",
+   "pinyin": "wùhuì",
+   "vi": "hiểu lầm"
+  },
+  {
+   "emoji": "🪴",
+   "word": "植物",
+   "pinyin": "zhíwù",
+   "vi": "thực vật"
+  },
+  {
+   "emoji": "🙅",
+   "word": "拒绝",
+   "pinyin": "jùjué",
+   "vi": "từ chối"
+  },
+  {
+   "emoji": "🗑️",
+   "word": "垃圾",
+   "pinyin": "lājī",
+   "vi": "rác"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở nhà, Lưu Minh kể cho Vương Nhất Tuyết nghe một tin anh đọc được trên mạng.",
+   "scene": "🥶",
+   "audio": "audio/hsk4/10-1.mp3",
+   "lines": [
+    {
+     "speaker": "liuming",
+     "zh": "你看，这个小伙子从广州去哈尔滨出差，没想到哈尔滨的气温降到了零下二十几度，把他冻坏了。",
+     "vi": "Em xem, anh chàng này từ Quảng Châu đi Cáp Nhĩ Tân công tác, không ngờ nhiệt độ ở Cáp Nhĩ Tân xuống âm hơn hai mươi độ, làm cậu ấy rét cóng.",
+     "t": 0
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "他一定后悔自己穿少了吧？",
+     "vi": "Chắc cậu ấy hối hận vì mặc ít quá nhỉ?",
+     "t": 11.39
+    },
+    {
+     "speaker": "liuming",
+     "zh": "是啊，这就叫南方不懂北方的冷。",
+     "vi": "Đúng vậy, thế mới gọi là miền Nam không hiểu cái lạnh miền Bắc.",
+     "t": 14.52
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "就是呢，冬天北方和南方的温度差别还是很大的。",
+     "vi": "Đúng đấy, mùa đông nhiệt độ miền Bắc và miền Nam chênh lệch nhiều lắm.",
+     "t": 19.02
+    },
+    {
+     "speaker": "liuming",
+     "zh": "所以冬天来北方，尤其是东北，一定要提前查好目的地的天气，看看下不下雪，气温怎么样。",
+     "vi": "Nên mùa đông đến miền Bắc, nhất là vùng Đông Bắc, nhất định phải xem trước thời tiết nơi đến, có tuyết không, nhiệt độ thế nào.",
+     "t": 24.95
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "对。更重要的是，说什么也得穿上厚一点儿的衣服。",
+     "vi": "Phải. Quan trọng hơn là dù thế nào cũng phải mặc quần áo dày một chút.",
+     "t": 34.89
+    }
+   ],
+   "vocabAudio": "audio/hsk4/10-2.mp3",
+   "vocab": [
+    {
+     "zh": "小伙子",
+     "pinyin": "xiǎohuǒzi",
+     "pos": "n.",
+     "vi": "chàng trai trẻ",
+     "example": {
+      "zh": "这个小伙子很热情。",
+      "vi": "Chàng trai này rất nhiệt tình."
+     }
+    },
+    {
+     "zh": "气温",
+     "pinyin": "qìwēn",
+     "pos": "n.",
+     "vi": "nhiệt độ (không khí)",
+     "example": {
+      "zh": "今天的气温很高。",
+      "vi": "Hôm nay nhiệt độ rất cao."
+     }
+    },
+    {
+     "zh": "零下",
+     "pinyin": "língxià",
+     "pos": "n.",
+     "vi": "dưới không độ, âm",
+     "example": {
+      "zh": "北京冬天常常零下十度。",
+      "vi": "Mùa đông Bắc Kinh thường âm mười độ."
+     }
+    },
+    {
+     "zh": "度",
+     "pinyin": "dù",
+     "pos": "m.",
+     "vi": "độ",
+     "example": {
+      "zh": "今天三十五度，太热了。",
+      "vi": "Hôm nay 35 độ, nóng quá."
+     }
+    },
+    {
+     "zh": "冻",
+     "pinyin": "dòng",
+     "pos": "v.",
+     "vi": "lạnh cóng; đông lạnh",
+     "example": {
+      "zh": "外边太冷了，我的手都冻红了。",
+      "vi": "Ngoài trời lạnh quá, tay tôi cóng đỏ cả lên."
+     }
+    },
+    {
+     "zh": "后悔",
+     "pinyin": "hòuhuǐ",
+     "pos": "v.",
+     "vi": "hối hận",
+     "example": {
+      "zh": "我很后悔没去看那场比赛。",
+      "vi": "Tôi rất hối hận vì không đi xem trận đấu đó."
+     }
+    },
+    {
+     "zh": "就是",
+     "pinyin": "jiùshì",
+     "pos": "adv.",
+     "vi": "đúng vậy, phải rồi",
+     "example": {
+      "zh": "就是，你说得对。",
+      "vi": "Đúng thế, bạn nói đúng."
+     }
+    },
+    {
+     "zh": "温度",
+     "pinyin": "wēndù",
+     "pos": "n.",
+     "vi": "nhiệt độ",
+     "example": {
+      "zh": "房间里的温度有点儿低。",
+      "vi": "Nhiệt độ trong phòng hơi thấp."
+     }
+    },
+    {
+     "zh": "差别",
+     "pinyin": "chābié",
+     "pos": "n.",
+     "vi": "sự khác biệt, chênh lệch",
+     "example": {
+      "zh": "两个城市的差别很大。",
+      "vi": "Hai thành phố khác nhau rất nhiều."
+     }
+    },
+    {
+     "zh": "厚",
+     "pinyin": "hòu",
+     "pos": "adj.",
+     "vi": "dày",
+     "example": {
+      "zh": "冬天要穿厚衣服。",
+      "vi": "Mùa đông phải mặc áo dày."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g10-1",
+     "title_zh": "固定格式“说什么/怎么（着）也得×”",
+     "title_vi": "说什么 / 怎么(着)也得 X: dù thế nào cũng phải X",
+     "formula": [
+      [
+       {
+        "zh": "说什么"
+       },
+       {
+        "zh": "怎么(着)",
+        "label": "dù thế nào",
+        "role": "ADV"
+       },
+       {
+        "zh": "也得",
+        "label": "cũng phải",
+        "role": "ADV"
+       },
+       {
+        "zh": "穿上厚一点儿的衣服",
+        "label": "Việc nhất định phải làm",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Diễn tả sự cần thiết hoặc quyết tâm: trong bất cứ tình huống nào cũng nhất định phải làm. Rất hay dùng trong khẩu ngữ. 得 ở đây đọc děi (phải).",
+     "examples": [
+      {
+       "zh": "更重要的是，说什么也得穿上厚一点儿的衣服。",
+       "vi": "Quan trọng hơn là dù thế nào cũng phải mặc quần áo dày một chút."
+      },
+      {
+       "zh": "假期还有两天就结束了，我明天说什么也得把作业做完了。",
+       "vi": "Kỳ nghỉ còn hai ngày là hết, mai dù thế nào tôi cũng phải làm xong bài tập."
+      },
+      {
+       "zh": "我很后悔上次没参加这个活动，这次怎么着也得去。",
+       "vi": "Tôi rất hối hận lần trước không tham gia hoạt động này, lần này dù thế nào cũng phải đi."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "说什么也要得去。",
+       "right": "说什么也得去。",
+       "why_vi": "Khung cố định: 说什么也得 + V (không dùng 要得)."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Tết này dù thế nào tôi cũng phải về nhà.”",
+       "options": [
+        "今年春节我说什么也得回家。",
+        "今年春节我说什么得也回家。",
+        "今年春节说什么我回家也得。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p10-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "要得",
+        "得",
+        "才",
+        "就"
+       ],
+       "answer": 1,
+       "prompt_zh": "冬天去哈尔滨，说什么也___穿上厚衣服。",
+       "explain_vi": "说什么也得 + V."
+      },
+      {
+       "id": "p10-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "什么",
+        "为什么",
+        "怎么样",
+        "怎么着"
+       ],
+       "answer": 3,
+       "prompt_zh": "这次活动我___也得去。"
+      },
+      {
+       "id": "p10-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "假期快结束了，明天我说什么得也写完作业。",
+        "假期快结束了，明天我说什么也得写完作业。",
+        "假期快结束了，说什么我明天写完作业也得。"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "p10-1-4",
+       "kind": "judge",
+       "statement_zh": "上次没去，这次怎么也得去看看。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p10-1-5",
+       "kind": "judge",
+       "statement_zh": "说什么也要得去。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đúng là: 说什么也得去."
+      },
+      {
+       "id": "p10-1-6",
+       "kind": "fill",
+       "sentence": "今年春节我说什么___得回家。",
+       "bank": [
+        "也",
+        "都",
+        "就",
+        "才"
+       ],
+       "answer": "也"
+      },
+      {
+       "id": "p10-1-7",
+       "kind": "fill",
+       "sentence": "你病得这么厉害，说什么也得去___。",
+       "bank": [
+        "医院",
+        "公园",
+        "商场",
+        "学校"
+       ],
+       "answer": "医院"
+      },
+      {
+       "id": "p10-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "说什么",
+        "也得",
+        "我",
+        "今天",
+        "写完",
+        "作业"
+       ],
+       "answers": [
+        "我今天说什么也得写完作业",
+        "今天我说什么也得写完作业"
+       ],
+       "vi": "Hôm nay dù thế nào tôi cũng phải làm xong bài tập."
+      },
+      {
+       "id": "p10-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "怎么着",
+        "也得",
+        "这个机会",
+        "试一试"
+       ],
+       "answers": [
+        "这个机会怎么着也得试一试"
+       ],
+       "vi": "Cơ hội này dù thế nào cũng phải thử."
+      },
+      {
+       "id": "p10-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "冬天去东北",
+         "a": "说什么也得穿上厚衣服"
+        },
+        {
+         "q": "上次没参加这个活动",
+         "a": "这次怎么着也得去"
+        },
+        {
+         "q": "假期还有两天就结束了",
+         "a": "明天说什么也得把作业做完"
+        }
+       ],
+       "explain_vi": "说什么/怎么(着)也得 …."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Chàng trai đi công tác Cáp Nhĩ Tân, nhiệt độ ở đó xuống bao nhiêu độ?",
+     "prompt_zh": "小伙子去哈尔滨出差，那里的气温降到了多少度？",
+     "options": [
+      "零下二十几度",
+      "零下十几度",
+      "十几度",
+      "二十度"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "“南方不懂北方的冷” nghĩa là gì?",
+     "prompt_zh": "“南方不懂北方的冷”是什么意思？",
+     "options": [
+      "南方人比北方人更怕冷",
+      "南方人不知道北方天天下雪",
+      "南方人不知道北方的冬天有多冷",
+      "南方人不了解北方的冬天有多长"
+     ],
+     "answer": 2
+    }
+   ],
+   "pangdaTip": "广州 (Guǎngzhōu) = Quảng Châu, thành phố lớn ở phía nam. 哈尔滨 (Hā'ěrbīn) = Cáp Nhĩ Tân, ở vùng Đông Bắc (东北), nổi tiếng mùa đông rất lạnh.",
+   "practice": [
+    {
+     "id": "r10-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "广州",
+      "北京",
+      "上海",
+      "东北"
+     ],
+     "answer": 0,
+     "prompt_zh": "小伙子从哪儿去哈尔滨出差？"
+    },
+    {
+     "id": "r10-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "零度",
+      "零下十几度",
+      "十几度",
+      "零下二十几度"
+     ],
+     "answer": 3,
+     "prompt_zh": "哈尔滨的气温降到了多少度？"
+    },
+    {
+     "id": "r10-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没订酒店",
+      "穿少了",
+      "没带手机",
+      "去出差了"
+     ],
+     "answer": 1,
+     "prompt_zh": "王一雪觉得小伙子会后悔什么？"
+    },
+    {
+     "id": "r10-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "订好机票",
+      "学会方言",
+      "买好帽子",
+      "查好目的地的天气"
+     ],
+     "answer": 3,
+     "prompt_zh": "刘明建议冬天来北方要提前做什么？"
+    },
+    {
+     "id": "r10-1-5",
+     "kind": "judge",
+     "statement_zh": "冬天北方和南方的温度差别很大。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r10-1-6",
+     "kind": "judge",
+     "statement_zh": "王一雪觉得冬天去北方穿得少一点儿也没关系。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Chị nói 说什么也得穿上厚一点儿的衣服."
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Trong khuôn viên trường, tan học Vương Nhất Phi gặp Trần Thiên Trung và Bạch Gia Nguyệt.",
+   "scene": "🧣",
+   "audio": "audio/hsk4/10-3.mp3",
+   "lines": [
+    {
+     "speaker": "wangyifei",
+     "zh": "寒假你们打算做什么呢？",
+     "vi": "Kỳ nghỉ đông các em định làm gì?",
+     "t": 0
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我们刚刚还说呢，家月春节时要去广州，我计划去哈尔滨。",
+     "vi": "Tụi em vừa mới nói chuyện xong, Tết này Gia Nguyệt đi Quảng Châu, em định đi Cáp Nhĩ Tân.",
+     "t": 3.4
+    },
+    {
+     "speaker": "wangyifei",
+     "zh": "那时候广州暖和，但哈尔滨特别冷，气温一般都低于零下十摄氏度甚至零下二十摄氏度，这么低的温度你受不了吧？",
+     "vi": "Lúc đó Quảng Châu ấm áp, nhưng Cáp Nhĩ Tân lạnh lắm, nhiệt độ thường dưới âm mười độ C, thậm chí âm hai mươi độ C, nhiệt độ thấp thế em chịu nổi không?",
+     "t": 10.54
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "没问题，受得了，我有的是厚衣服。我去哈尔滨主要是想看雪，听说春节时那里会举办很多活动。",
+     "vi": "Không sao ạ, chịu được, em có cả đống áo dày. Em đi Cáp Nhĩ Tân chủ yếu là muốn ngắm tuyết, nghe nói dịp Tết ở đó tổ chức nhiều hoạt động lắm.",
+     "t": 25.12
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我想在广州过年，那里冬天比较暖和。而且我喜欢看花，听说广州的鲜花市场很有名，里面有各种植物。",
+     "vi": "Em muốn ăn Tết ở Quảng Châu, mùa đông ở đó khá ấm. Hơn nữa em thích ngắm hoa, nghe nói chợ hoa Quảng Châu rất nổi tiếng, có đủ loại cây cối.",
+     "t": 37.62
+    },
+    {
+     "speaker": "wangyifei",
+     "zh": "真不错！听你们这么一说，我也想外出旅游了。",
+     "vi": "Hay thật! Nghe các em nói vậy, chị cũng muốn đi du lịch rồi.",
+     "t": 50.06
+    }
+   ],
+   "vocabAudio": "audio/hsk4/10-4.mp3",
+   "vocab": [
+    {
+     "zh": "寒假",
+     "pinyin": "hánjià",
+     "pos": "n.",
+     "vi": "kỳ nghỉ đông",
+     "example": {
+      "zh": "寒假你回国吗？",
+      "vi": "Nghỉ đông bạn có về nước không?"
+     }
+    },
+    {
+     "zh": "暖和",
+     "pinyin": "nuǎnhuo",
+     "pos": "adj./v.",
+     "vi": "ấm áp; sưởi ấm",
+     "example": {
+      "zh": "今天比昨天暖和。",
+      "vi": "Hôm nay ấm hơn hôm qua."
+     }
+    },
+    {
+     "zh": "低于",
+     "pinyin": "dīyú",
+     "pos": "v.",
+     "vi": "thấp hơn",
+     "example": {
+      "zh": "今天的气温低于零度。",
+      "vi": "Nhiệt độ hôm nay dưới không độ."
+     }
+    },
+    {
+     "zh": "摄氏度",
+     "pinyin": "shèshìdù",
+     "pos": "m.",
+     "vi": "độ C",
+     "example": {
+      "zh": "今天最高气温二十五摄氏度。",
+      "vi": "Nhiệt độ cao nhất hôm nay là 25 độ C."
+     }
+    },
+    {
+     "zh": "受不了",
+     "pinyin": "shòubuliǎo",
+     "pos": "v.",
+     "vi": "không chịu nổi",
+     "example": {
+      "zh": "这里太热了，我受不了了。",
+      "vi": "Ở đây nóng quá, tôi chịu không nổi nữa."
+     }
+    },
+    {
+     "zh": "举办",
+     "pinyin": "jǔbàn",
+     "pos": "v.",
+     "vi": "tổ chức",
+     "example": {
+      "zh": "学校下个月举办运动会。",
+      "vi": "Tháng sau trường tổ chức hội thao."
+     }
+    },
+    {
+     "zh": "各种",
+     "pinyin": "gèzhǒng",
+     "pos": "pron.",
+     "vi": "các loại, đủ loại",
+     "example": {
+      "zh": "商店里有各种水果。",
+      "vi": "Trong cửa hàng có đủ loại hoa quả."
+     }
+    },
+    {
+     "zh": "植物",
+     "pinyin": "zhíwù",
+     "pos": "n.",
+     "vi": "thực vật, cây cối",
+     "example": {
+      "zh": "她家里有很多植物。",
+      "vi": "Nhà cô ấy có rất nhiều cây."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g10-2",
+     "title_zh": "固定短语“有的是”",
+     "title_vi": "有的是: có rất nhiều, có thừa",
+     "formula": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "有的是",
+        "label": "có thừa",
+        "role": "V"
+       },
+       {
+        "zh": "厚衣服",
+        "label": "Sự vật",
+        "role": "N"
+       }
+      ]
+     ],
+     "explain_vi": "Dùng trong khẩu ngữ, nhấn mạnh có rất nhiều thứ gì đó, không cần lo thiếu. 有的是 + danh từ, hoặc danh từ đưa lên trước: 时间我有的是.",
+     "examples": [
+      {
+       "zh": "没问题，受得了，我有的是厚衣服。",
+       "vi": "Không sao, chịu được, em có cả đống áo dày."
+      },
+      {
+       "zh": "过年时，家里有的是好吃的、好喝的，孩子们特别开心。",
+       "vi": "Dịp Tết trong nhà đồ ăn thức uống ngon có thừa, bọn trẻ đặc biệt vui."
+      },
+      {
+       "zh": "这个市场特别大，有的是水果和菜，你想买什么菜都能买到。",
+       "vi": "Chợ này rất lớn, hoa quả rau củ nhiều vô kể, muốn mua gì cũng có."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我有的是很多时间。",
+       "right": "我有的是时间。",
+       "why_vi": "有的是 đã mang nghĩa “rất nhiều”, không thêm 很多."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Đừng vội, thời gian còn nhiều lắm.”",
+       "options": [
+        "别着急，时间有的是。",
+        "别着急，有的是很多时间。",
+        "别着急，时间是有的很。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p10-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "有一点儿",
+        "没有",
+        "有的",
+        "有的是"
+       ],
+       "answer": 3,
+       "prompt_zh": "没问题，受得了，我___厚衣服。"
+      },
+      {
+       "id": "p10-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "看",
+        "卖",
+        "喝",
+        "买"
+       ],
+       "answer": 2,
+       "prompt_zh": "过年时，家里有的是好吃的、好___的。"
+      },
+      {
+       "id": "p10-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "别着急，有的是很多时间。",
+        "别着急，时间有的是。",
+        "别着急，时间是有的很。"
+       ],
+       "answer": 1,
+       "explain_vi": "有的是 đã có nghĩa “rất nhiều”."
+      },
+      {
+       "id": "p10-2-4",
+       "kind": "judge",
+       "statement_zh": "这个市场有的是水果和菜。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p10-2-5",
+       "kind": "judge",
+       "statement_zh": "我有的是很多钱。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Không thêm 很多 sau 有的是."
+      },
+      {
+       "id": "p10-2-6",
+       "kind": "fill",
+       "sentence": "你需要书？我家___，你随便拿。",
+       "bank": [
+        "有的是",
+        "有一些",
+        "没有",
+        "不够"
+       ],
+       "answer": "有的是"
+      },
+      {
+       "id": "p10-2-7",
+       "kind": "fill",
+       "sentence": "他力气大，___力气。",
+       "bank": [
+        "有的是",
+        "没有",
+        "一点儿也没有",
+        "不够"
+       ],
+       "answer": "有的是"
+      },
+      {
+       "id": "p10-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "有的是",
+        "我",
+        "时间",
+        "别着急"
+       ],
+       "answers": [
+        "别着急我有的是时间"
+       ],
+       "vi": "Đừng vội, tôi có thừa thời gian."
+      },
+      {
+       "id": "p10-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "有的是",
+        "机会",
+        "以后",
+        "还"
+       ],
+       "answers": [
+        "以后还有的是机会"
+       ],
+       "vi": "Sau này còn nhiều cơ hội."
+      },
+      {
+       "id": "p10-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "没问题，受得了",
+         "a": "我有的是厚衣服"
+        },
+        {
+         "q": "过年时家里",
+         "a": "有的是好吃的、好喝的"
+        },
+        {
+         "q": "这个市场特别大",
+         "a": "有的是水果和菜"
+        }
+       ],
+       "explain_vi": "有的是 = có rất nhiều."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Tết này Bạch Gia Nguyệt định làm gì?",
+     "prompt_zh": "白家月春节时打算做什么？",
+     "options": [
+      "去广州看花",
+      "去广州看海",
+      "去哈尔滨过年",
+      "去哈尔滨看雪"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Trần Thiên Trung đi Cáp Nhĩ Tân dịp Tết, Vương Nhất Phi lo gì cho cậu?",
+     "prompt_zh": "陈天中春节时去哈尔滨，王一飞担心他什么？",
+     "options": [
+      "受不了那里的雪",
+      "受不了那里的气温",
+      "不爱吃那里的食物",
+      "听不懂那里的人说话"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "Mùa đông Cáp Nhĩ Tân có Lễ hội băng tuyết (冰雪节) nổi tiếng thế giới; dịp Tết Quảng Châu có chợ hoa Tết (花市) rất đông vui.",
+   "practice": [
+    {
+     "id": "r10-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "广州",
+      "北京",
+      "上海",
+      "哈尔滨"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月春节打算去哪儿？"
+    },
+    {
+     "id": "r10-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "看雪",
+      "吃饭",
+      "看朋友",
+      "看花"
+     ],
+     "answer": 0,
+     "prompt_zh": "陈天中去哈尔滨主要想做什么？"
+    },
+    {
+     "id": "r10-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "受不了那里的冷",
+      "找不到路",
+      "没有钱",
+      "不会说方言"
+     ],
+     "answer": 0,
+     "prompt_zh": "王一飞担心陈天中什么？"
+    },
+    {
+     "id": "r10-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "想看雪",
+      "那里很冷",
+      "有朋友在那儿",
+      "冬天比较暖和，还喜欢看花"
+     ],
+     "answer": 3,
+     "prompt_zh": "白家月为什么想去广州过年？"
+    },
+    {
+     "id": "r10-2-5",
+     "kind": "judge",
+     "statement_zh": "陈天中说他有很多厚衣服。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r10-2-6",
+     "kind": "judge",
+     "statement_zh": "王一飞听了他们的计划，一点儿也不想去旅游。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Chị nói 我也想外出旅游了."
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "title": "广州与哈尔滨的不同",
+   "passage": true,
+   "context_vi": "Bài đọc: Sự khác nhau giữa Quảng Châu và Cáp Nhĩ Tân.",
+   "scene": "🗾",
+   "audio": "audio/hsk4/10-5.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "广州和哈尔滨，一个在南方，一个在北方，两个城市之间的距离有三千多公里，气候也大不相同。",
+     "vi": "Quảng Châu và Cáp Nhĩ Tân, một ở phía nam, một ở phía bắc, hai thành phố cách nhau hơn ba nghìn cây số, khí hậu cũng hoàn toàn khác nhau.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始，到第二年的三四月才结束。",
+     "vi": "Quảng Châu hầu như không có mùa đông, còn mùa đông Cáp Nhĩ Tân thường bắt đầu từ tháng mười, đến tháng ba, tháng tư năm sau mới kết thúc.",
+     "t": 13.48
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "广州四季开满鲜花，所以又叫“花城”；哈尔滨冬天冰雪多，所以也叫“冰城”。",
+     "vi": "Quảng Châu bốn mùa hoa nở, nên còn gọi là “thành phố hoa”; Cáp Nhĩ Tân mùa đông nhiều băng tuyết nên cũng gọi là “thành phố băng”.",
+     "t": 24.17
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "此外，两地的方言也不一样。",
+     "vi": "Ngoài ra, tiếng địa phương của hai nơi cũng khác nhau.",
+     "t": 33.91
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "哈尔滨方言和普通话听起来比较像，而广州方言和普通话差别较大。",
+     "vi": "Tiếng địa phương Cáp Nhĩ Tân nghe khá giống tiếng phổ thông, còn tiếng Quảng Châu thì khác tiếng phổ thông khá nhiều.",
+     "t": 37.27
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "如果广州人和哈尔滨人都只使用自己的方言，那么交流就很困难，甚至还可能引起误会。",
+     "vi": "Nếu người Quảng Châu và người Cáp Nhĩ Tân đều chỉ dùng tiếng địa phương của mình thì giao tiếp sẽ rất khó, thậm chí có thể gây hiểu lầm.",
+     "t": 46.37
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "其实，中国很多地方都有自己的方言，所以，为了顺利交流，中国人从小都要学习普通话。",
+     "vi": "Thật ra nhiều nơi ở Trung Quốc đều có tiếng địa phương riêng, nên để giao tiếp thuận lợi, người Trung Quốc từ nhỏ đều phải học tiếng phổ thông.",
+     "t": 57.15
+    }
+   ],
+   "vocabAudio": "audio/hsk4/10-6.mp3",
+   "vocab": [
+    {
+     "zh": "公里",
+     "pinyin": "gōnglǐ",
+     "pos": "m.",
+     "vi": "ki-lô-mét",
+     "example": {
+      "zh": "从这儿到机场有三十公里。",
+      "vi": "Từ đây ra sân bay 30 cây số."
+     }
+    },
+    {
+     "zh": "气候",
+     "pinyin": "qìhòu",
+     "pos": "n.",
+     "vi": "khí hậu",
+     "example": {
+      "zh": "这里的气候很好。",
+      "vi": "Khí hậu ở đây rất tốt."
+     }
+    },
+    {
+     "zh": "而",
+     "pinyin": "ér",
+     "pos": "conj.",
+     "vi": "còn, mà; và; nên (nối hai thành phần)",
+     "example": {
+      "zh": "他喜欢运动，而我喜欢看书。",
+      "vi": "Anh ấy thích thể thao, còn tôi thích đọc sách."
+     }
+    },
+    {
+     "zh": "此外",
+     "pinyin": "cǐwài",
+     "pos": "conj.",
+     "vi": "ngoài ra",
+     "example": {
+      "zh": "此外，我还想说一件事。",
+      "vi": "Ngoài ra, tôi còn muốn nói một việc."
+     }
+    },
+    {
+     "zh": "方言",
+     "pinyin": "fāngyán",
+     "pos": "n.",
+     "vi": "tiếng địa phương, phương ngữ",
+     "example": {
+      "zh": "我听不懂他说的方言。",
+      "vi": "Tôi nghe không hiểu tiếng địa phương anh ấy nói."
+     }
+    },
+    {
+     "zh": "普通话",
+     "pinyin": "pǔtōnghuà",
+     "pos": "n.",
+     "vi": "tiếng phổ thông (Trung Quốc)",
+     "example": {
+      "zh": "她的普通话说得很好。",
+      "vi": "Cô ấy nói tiếng phổ thông rất hay."
+     }
+    },
+    {
+     "zh": "较",
+     "pinyin": "jiào",
+     "pos": "adv.",
+     "vi": "khá, tương đối",
+     "example": {
+      "zh": "今天的气温较低。",
+      "vi": "Nhiệt độ hôm nay khá thấp."
+     }
+    },
+    {
+     "zh": "使用",
+     "pinyin": "shǐyòng",
+     "pos": "v.",
+     "vi": "sử dụng",
+     "example": {
+      "zh": "这个软件很容易使用。",
+      "vi": "Phần mềm này rất dễ sử dụng."
+     }
+    },
+    {
+     "zh": "引起",
+     "pinyin": "yǐnqǐ",
+     "pos": "v.",
+     "vi": "gây ra, dẫn đến",
+     "example": {
+      "zh": "他的话引起了大家的注意。",
+      "vi": "Lời anh ấy đã khiến mọi người chú ý."
+     }
+    },
+    {
+     "zh": "误会",
+     "pinyin": "wùhuì",
+     "pos": "n./v.",
+     "vi": "hiểu lầm",
+     "example": {
+      "zh": "这是一个误会。",
+      "vi": "Đây là một sự hiểu lầm."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g10-3",
+     "title_zh": "连词“而”",
+     "title_vi": "而: còn, mà (đối lập); và (nối tiếp); nên (nhân quả)",
+     "formula": [
+      [
+       {
+        "zh": "广州基本上没有冬天",
+        "label": "Ý 1",
+        "role": "X"
+       },
+       {
+        "zh": "，而",
+        "label": "còn",
+        "role": "ADV"
+       },
+       {
+        "zh": "哈尔滨的冬天很长",
+        "label": "Ý 2 (đối lập)",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "而 nối động từ, tính từ, cụm từ hoặc vế câu, có nhiều nghĩa. Bài này học ba cách: (1) chuyển ý / đối lập – “còn, mà”; (2) nối tiếp, tăng thêm – “và”; (3) nhân quả – “nên, vì thế mà”. 而 mang sắc thái văn viết.",
+     "examples": [
+      {
+       "zh": "广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始。",
+       "vi": "Quảng Châu hầu như không có mùa đông, còn mùa đông Cáp Nhĩ Tân thường bắt đầu từ tháng mười."
+      },
+      {
+       "zh": "在这个紧张而兴奋的日子里，我们都走出教室，为运动员们加油。",
+       "vi": "Trong ngày căng thẳng và háo hức này, chúng tôi đều ra khỏi lớp cổ vũ các vận động viên."
+      },
+      {
+       "zh": "冬天，这个城市因为天气暖和而吸引了很多游客。",
+       "vi": "Mùa đông, thành phố này thu hút nhiều du khách vì thời tiết ấm áp."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我喜欢猫，而且他喜欢狗。",
+       "right": "我喜欢猫，而他喜欢狗。",
+       "why_vi": "Nói hai ý đối lập dùng 而, không dùng 而且 (而且 = hơn nữa)."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 南方人爱吃米饭，___北方人更爱吃面。",
+       "options": [
+        "而",
+        "此外",
+        "再次"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p10-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "而",
+        "再次",
+        "而且",
+        "此外"
+       ],
+       "answer": 0,
+       "prompt_zh": "广州基本上没有冬天，___哈尔滨的冬天很长。",
+       "explain_vi": "而: còn (đối lập)."
+      },
+      {
+       "id": "p10-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "也",
+        "而",
+        "还",
+        "就"
+       ],
+       "answer": 1,
+       "prompt_zh": "冬天，这个城市因为天气暖和___吸引了很多游客。",
+       "explain_vi": "因为…而…: nên."
+      },
+      {
+       "id": "p10-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我喜欢猫，而且他喜欢狗。",
+        "我喜欢猫，而他喜欢狗。",
+        "我喜欢猫，此外他喜欢狗。"
+       ],
+       "answer": 1,
+       "explain_vi": "Hai ý đối lập dùng 而."
+      },
+      {
+       "id": "p10-3-4",
+       "kind": "judge",
+       "statement_zh": "哈尔滨方言和普通话很像，而广州方言差别较大。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p10-3-5",
+       "kind": "judge",
+       "statement_zh": "他因为下雨而，没来上课。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "而 phải đứng trước vế kết quả: 他因为下雨而没来上课."
+      },
+      {
+       "id": "p10-3-6",
+       "kind": "fill",
+       "sentence": "南方人爱吃米饭，___北方人更爱吃面。",
+       "bank": [
+        "而",
+        "此外",
+        "再次",
+        "而且"
+       ],
+       "answer": "而"
+      },
+      {
+       "id": "p10-3-7",
+       "kind": "fill",
+       "sentence": "这是一个紧张___愉快的日子。",
+       "bank": [
+        "而",
+        "但",
+        "就",
+        "才"
+       ],
+       "answer": "而"
+      },
+      {
+       "id": "p10-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "而",
+        "广州冬天很暖和",
+        "哈尔滨冬天很冷"
+       ],
+       "answers": [
+        "广州冬天很暖和而哈尔滨冬天很冷",
+        "哈尔滨冬天很冷而广州冬天很暖和"
+       ],
+       "vi": "Mùa đông Quảng Châu ấm áp, còn Cáp Nhĩ Tân rất lạnh."
+      },
+      {
+       "id": "p10-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "而",
+        "他",
+        "因为下雨",
+        "没来"
+       ],
+       "answers": [
+        "他因为下雨而没来"
+       ],
+       "vi": "Anh ấy không đến vì trời mưa."
+      },
+      {
+       "id": "p10-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "广州基本上没有冬天",
+         "a": "而哈尔滨的冬天很长"
+        },
+        {
+         "q": "哈尔滨方言和普通话比较像",
+         "a": "而广州方言和普通话差别较大"
+        },
+        {
+         "q": "这个城市因为天气暖和",
+         "a": "而吸引了很多游客"
+        }
+       ],
+       "explain_vi": "而: còn / nên."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Quảng Châu cách Cáp Nhĩ Tân bao xa?",
+     "prompt_zh": "广州和哈尔滨之间有多远？",
+     "options": [
+      "三千公里",
+      "三千多公里",
+      "坐飞机要三个小时",
+      "坐高铁要三个小时"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Về Quảng Châu và Cáp Nhĩ Tân, có thể biết điều gì?",
+     "prompt_zh": "关于广州和哈尔滨，可以知道什么？",
+     "options": [
+      "广州冬天很长",
+      "广州人才学普通话",
+      "人们讲相同的方言",
+      "哈尔滨冬天经常下雪"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "Tiếng Quảng Đông (粤语 Yuèyǔ) khác tiếng phổ thông rất nhiều, người miền Bắc Trung Quốc nghe hầu như không hiểu – giống như hai ngôn ngữ khác nhau.",
+   "practice": [
+    {
+     "id": "r10-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "三千多公里",
+      "三百多公里",
+      "一千公里",
+      "三千公里"
+     ],
+     "answer": 0,
+     "prompt_zh": "广州和哈尔滨之间有多远？"
+    },
+    {
+     "id": "r10-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "十二月",
+      "十月",
+      "第二年的一月",
+      "第二年的三四月"
+     ],
+     "answer": 3,
+     "prompt_zh": "哈尔滨的冬天一般什么时候结束？"
+    },
+    {
+     "id": "r10-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "人们都叫“花”",
+      "四季开满鲜花",
+      "有一个花园",
+      "有很多花店"
+     ],
+     "answer": 1,
+     "prompt_zh": "广州为什么叫“花城”？"
+    },
+    {
+     "id": "r10-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "哈尔滨",
+      "北京",
+      "东北",
+      "广州"
+     ],
+     "answer": 3,
+     "prompt_zh": "哪个地方的方言和普通话差别比较大？"
+    },
+    {
+     "id": "r10-3-5",
+     "kind": "judge",
+     "statement_zh": "如果只用自己的方言，广州人和哈尔滨人交流可能会有误会。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r10-3-6",
+     "kind": "judge",
+     "statement_zh": "中国人长大以后才学习普通话。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Họ 从小都要学习普通话."
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "“世界环境日”活动发起书",
+   "passage": true,
+   "context_vi": "Ngày Môi trường Thế giới, hội sinh viên trường Lưu Tiểu Tuyết phát thư kêu gọi tham gia hoạt động.",
+   "scene": "🌱",
+   "audio": "audio/hsk4/10-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "亲爱的同学们：",
+     "vi": "Các bạn sinh viên thân mến:",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "今年的“世界环境日”，我们再次开展“绿色生活”活动，希望同学们做到：",
+     "vi": "Ngày Môi trường Thế giới năm nay, chúng tôi một lần nữa tổ chức hoạt động “Sống xanh”, mong các bạn thực hiện:",
+     "t": 2.61
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "一、绿色出行。绿色一小步，环保一大步。",
+     "vi": "Một, đi lại xanh. Một bước nhỏ sống xanh, một bước lớn bảo vệ môi trường.",
+     "t": 10.14
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "根据距离选择绿色交通方式，距离短时可以走路或者骑自行车，距离长时多乘坐公交车或者地铁。",
+     "vi": "Chọn cách đi lại xanh tuỳ khoảng cách: gần thì đi bộ hoặc đạp xe, xa thì đi xe buýt hoặc tàu điện ngầm.",
+     "t": 16.2
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "二、拒绝浪费。节约资源，坚持一水多用、人走灯关、餐餐都“光盘”。",
+     "vi": "Hai, nói không với lãng phí. Tiết kiệm tài nguyên, kiên trì dùng nước nhiều lần, ra khỏi phòng tắt đèn, bữa nào cũng ăn sạch đĩa.",
+     "t": 29.35
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "三、垃圾分类。积极参加校园、小区环保活动，学习垃圾分类知识，从小事做起，做好垃圾分类。",
+     "vi": "Ba, phân loại rác. Tích cực tham gia hoạt động bảo vệ môi trường ở trường và khu dân cư, học kiến thức phân loại rác, bắt đầu từ việc nhỏ, phân loại rác cho tốt.",
+     "t": 37.94
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "保护环境是每一个人的责任。同学们，让我们共同努力，让绿色生活成为我们的日常习惯！",
+     "vi": "Bảo vệ môi trường là trách nhiệm của mỗi người. Các bạn, chúng ta hãy cùng cố gắng, để sống xanh trở thành thói quen hằng ngày của chúng ta!",
+     "t": 50.56
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "校学生会，2026年6月5日。",
+     "vi": "Hội sinh viên trường, ngày 5 tháng 6 năm 2026.",
+     "t": 60.97
+    }
+   ],
+   "vocabAudio": "audio/hsk4/10-8.mp3",
+   "vocab": [
+    {
+     "zh": "亲爱",
+     "pinyin": "qīn'ài",
+     "pos": "adj.",
+     "vi": "thân mến, thân yêu",
+     "example": {
+      "zh": "亲爱的妈妈，生日快乐！",
+      "vi": "Mẹ yêu quý, chúc mẹ sinh nhật vui vẻ!"
+     }
+    },
+    {
+     "zh": "再次",
+     "pinyin": "zàicì",
+     "pos": "adv.",
+     "vi": "lần nữa, lại một lần",
+     "example": {
+      "zh": "再次感谢大家！",
+      "vi": "Một lần nữa cảm ơn mọi người!"
+     }
+    },
+    {
+     "zh": "开展",
+     "pinyin": "kāizhǎn",
+     "pos": "v.",
+     "vi": "triển khai, tổ chức",
+     "example": {
+      "zh": "学校开展了很多活动。",
+      "vi": "Trường đã tổ chức nhiều hoạt động."
+     }
+    },
+    {
+     "zh": "绿色",
+     "pinyin": "lǜsè",
+     "pos": "adj.",
+     "vi": "xanh lá; xanh (thân thiện môi trường)",
+     "example": {
+      "zh": "绿色出行对环境好。",
+      "vi": "Đi lại xanh tốt cho môi trường."
+     }
+    },
+    {
+     "zh": "环保",
+     "pinyin": "huánbǎo",
+     "pos": "n./adj.",
+     "vi": "bảo vệ môi trường; thân thiện môi trường",
+     "example": {
+      "zh": "我们要有环保的习惯。",
+      "vi": "Chúng ta phải có thói quen bảo vệ môi trường."
+     }
+    },
+    {
+     "zh": "拒绝",
+     "pinyin": "jùjué",
+     "pos": "v.",
+     "vi": "từ chối",
+     "example": {
+      "zh": "他拒绝了我的帮助。",
+      "vi": "Anh ấy đã từ chối sự giúp đỡ của tôi."
+     }
+    },
+    {
+     "zh": "浪费",
+     "pinyin": "làngfèi",
+     "pos": "v.",
+     "vi": "lãng phí",
+     "example": {
+      "zh": "别浪费时间了。",
+      "vi": "Đừng lãng phí thời gian nữa."
+     }
+    },
+    {
+     "zh": "节约",
+     "pinyin": "jiéyuē",
+     "pos": "v.",
+     "vi": "tiết kiệm",
+     "example": {
+      "zh": "我们要节约用水。",
+      "vi": "Chúng ta phải tiết kiệm nước."
+     }
+    },
+    {
+     "zh": "资源",
+     "pinyin": "zīyuán",
+     "pos": "n.",
+     "vi": "tài nguyên",
+     "example": {
+      "zh": "水是重要的资源。",
+      "vi": "Nước là tài nguyên quan trọng."
+     }
+    },
+    {
+     "zh": "光",
+     "pinyin": "guāng",
+     "pos": "adj.",
+     "vi": "sạch trơn, hết sạch",
+     "example": {
+      "zh": "饭都吃光了。",
+      "vi": "Cơm ăn hết sạch rồi."
+     }
+    },
+    {
+     "zh": "垃圾",
+     "pinyin": "lājī",
+     "pos": "n.",
+     "vi": "rác",
+     "example": {
+      "zh": "请不要乱放垃圾。",
+      "vi": "Vui lòng không vứt rác bừa bãi."
+     }
+    },
+    {
+     "zh": "分类",
+     "pinyin": "fēnlèi",
+     "pos": "v.",
+     "vi": "phân loại",
+     "example": {
+      "zh": "这些书已经分类放好了。",
+      "vi": "Những cuốn sách này đã được phân loại xếp gọn."
+     }
+    },
+    {
+     "zh": "日常",
+     "pinyin": "rìcháng",
+     "pos": "adj.",
+     "vi": "hằng ngày, thường ngày",
+     "example": {
+      "zh": "手机已经是日常生活的一部分。",
+      "vi": "Điện thoại đã là một phần của cuộc sống hằng ngày."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g10-4",
+     "title_zh": "频率副词“再次”",
+     "title_vi": "再次: lại (lần nữa), một lần nữa",
+     "formula": [
+      [
+       {
+        "zh": "我们",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "再次",
+        "label": "lại lần nữa",
+        "role": "ADV"
+       },
+       {
+        "zh": "开展“绿色生活”活动",
+        "label": "Hành động",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "再次 đứng trước động từ, chỉ hành động xảy ra lần thứ hai hoặc lặp lại. Trang trọng hơn 又 / 再, hay dùng trong văn viết, thông báo, phát biểu.",
+     "examples": [
+      {
+       "zh": "今年的“世界环境日”，我们再次开展“绿色生活”活动。",
+       "vi": "Ngày Môi trường Thế giới năm nay, chúng tôi lại tổ chức hoạt động “Sống xanh”."
+      },
+      {
+       "zh": "我去年冬天去过一次哈尔滨，很喜欢那里的雪；今年冬天，我计划再次去哈尔滨看雪。",
+       "vi": "Mùa đông năm ngoái tôi đã đến Cáp Nhĩ Tân một lần, rất thích tuyết ở đó; mùa đông năm nay tôi định lại đến Cáp Nhĩ Tân ngắm tuyết."
+      },
+      {
+       "zh": "再次感谢您的支持与关心！",
+       "vi": "Một lần nữa xin cảm ơn sự ủng hộ và quan tâm của ông / bà!"
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我们开展再次活动。",
+       "right": "我们再次开展活动。",
+       "why_vi": "再次 đứng TRƯỚC động từ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 欢迎您___来我们学校参观！",
+       "options": [
+        "再次",
+        "从来",
+        "偶尔"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p10-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "从来",
+        "至少",
+        "再次",
+        "偶尔"
+       ],
+       "answer": 2,
+       "prompt_zh": "今年我们___开展“绿色生活”活动。"
+      },
+      {
+       "id": "p10-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "已经",
+        "一下",
+        "从来",
+        "再次"
+       ],
+       "answer": 3,
+       "prompt_zh": "欢迎您___来我们学校参观！"
+      },
+      {
+       "id": "p10-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "感谢再次大家的支持！",
+        "再次感谢大家的支持！",
+        "大家的支持再次感谢！"
+       ],
+       "answer": 1,
+       "explain_vi": "再次 đứng trước động từ."
+      },
+      {
+       "id": "p10-4-4",
+       "kind": "judge",
+       "statement_zh": "我去年去过哈尔滨，今年计划再次去看雪。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p10-4-5",
+       "kind": "judge",
+       "statement_zh": "我们开展再次活动。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đúng là: 我们再次开展活动."
+      },
+      {
+       "id": "p10-4-6",
+       "kind": "fill",
+       "sentence": "他出门前___看了看东西都带好了没有。",
+       "bank": [
+        "再次",
+        "从来",
+        "偶尔",
+        "而"
+       ],
+       "answer": "再次"
+      },
+      {
+       "id": "p10-4-7",
+       "kind": "fill",
+       "sentence": "欢迎您再次___我们学校！",
+       "bank": [
+        "来",
+        "去",
+        "走",
+        "回"
+       ],
+       "answer": "来"
+      },
+      {
+       "id": "p10-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "再次",
+        "大家",
+        "感谢",
+        "的帮助"
+       ],
+       "answers": [
+        "再次感谢大家的帮助"
+       ],
+       "vi": "Một lần nữa cảm ơn sự giúp đỡ của mọi người."
+      },
+      {
+       "id": "p10-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "再次",
+        "他",
+        "来到了",
+        "中国"
+       ],
+       "answers": [
+        "他再次来到了中国"
+       ],
+       "vi": "Anh ấy lại đến Trung Quốc lần nữa."
+      },
+      {
+       "id": "p10-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "今年的“世界环境日”",
+         "a": "我们再次开展“绿色生活”活动"
+        },
+        {
+         "q": "我去年冬天去过哈尔滨",
+         "a": "今年计划再次去看雪"
+        },
+        {
+         "q": "再次感谢",
+         "a": "您的支持与关心"
+        }
+       ],
+       "explain_vi": "再次 + động từ."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Vào “Ngày Môi trường Thế giới”, hội sinh viên lại tổ chức hoạt động gì?",
+     "prompt_zh": "“世界环境日”时，校学生会再次开展：",
+     "options": [
+      "“保护环境”活动",
+      "“垃圾分类”活动",
+      "“绿色生活”活动",
+      "“节约水资源”活动"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Điều nào KHÔNG phải cách tiết kiệm tài nguyên được nói trong bài?",
+     "prompt_zh": "下列哪项不是课文中说的节约资源的方法？",
+     "options": [
+      "人走灯关",
+      "少开空调",
+      "一水多用",
+      "餐餐“光盘”"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "光盘 nghĩa gốc là “đĩa CD”, nhưng ở đây là cách chơi chữ: 光 (sạch trơn) + 盘 (đĩa) = ăn sạch đĩa, không bỏ thừa đồ ăn – khẩu hiệu “光盘行动” rất phổ biến ở Trung Quốc.",
+   "practice": [
+    {
+     "id": "r10-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "白家月",
+      "老师",
+      "校学生会",
+      "环保公司"
+     ],
+     "answer": 2,
+     "prompt_zh": "这是谁写给同学们的？"
+    },
+    {
+     "id": "r10-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "走路或者骑自行车",
+      "开车",
+      "坐出租车",
+      "坐飞机"
+     ],
+     "answer": 0,
+     "prompt_zh": "根据课文，距离短的时候怎么出行？"
+    },
+    {
+     "id": "r10-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "买新盘子",
+      "吃完盘子里的饭菜",
+      "不用盘子",
+      "洗干净盘子"
+     ],
+     "answer": 1,
+     "prompt_zh": "“光盘”是什么意思？"
+    },
+    {
+     "id": "r10-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "垃圾分类知识",
+      "历史知识",
+      "经济知识",
+      "方言知识"
+     ],
+     "answer": 0,
+     "prompt_zh": "课文希望同学们学习什么知识？"
+    },
+    {
+     "id": "r10-4-5",
+     "kind": "judge",
+     "statement_zh": "今年是学校第一次开展“绿色生活”活动。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "我们再次开展 = lại tổ chức, không phải lần đầu."
+    },
+    {
+     "id": "r10-4-6",
+     "kind": "judge",
+     "statement_zh": "课文说，保护环境是每一个人的责任。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "这个时候你还是不要乱说话，否则可能会___更大的误会。",
+   "bank": [
+    "此外",
+    "节约",
+    "引起",
+    "厚",
+    "举办"
+   ],
+   "answer": "引起",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "为了保护环境，我们学校每年都___垃圾分类活动。",
+   "bank": [
+    "此外",
+    "节约",
+    "引起",
+    "厚",
+    "举办"
+   ],
+   "answer": "举办",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "老师说我们一定要学好知识、打好基础，___，还要多出去走走，了解市场情况。",
+   "bank": [
+    "此外",
+    "节约",
+    "引起",
+    "厚",
+    "举办"
+   ],
+   "answer": "此外",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "这本书太___了，一个星期都看不完。",
+   "bank": [
+    "此外",
+    "节约",
+    "引起",
+    "厚",
+    "举办"
+   ],
+   "answer": "厚",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "每个人平时都应该注意___用水，不要浪费。",
+   "bank": [
+    "此外",
+    "节约",
+    "引起",
+    "厚",
+    "举办"
+   ],
+   "answer": "节约",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：老师今天怎么一直咳嗽？ B：___啊，是不是感冒了？",
+   "bank": [
+    "受不了",
+    "环保",
+    "普通话",
+    "就是",
+    "摄氏度"
+   ],
+   "answer": "就是",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：北京那天只有零下五___，你们还是去了长城？ B：是的，我们去爬了长城。虽然温度低，但风不大，不觉得冷。",
+   "bank": [
+    "受不了",
+    "环保",
+    "普通话",
+    "就是",
+    "摄氏度"
+   ],
+   "answer": "摄氏度",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "kind": "reorder",
+   "tiles": [
+    "有的是",
+    "我",
+    "时间",
+    "别着急"
+   ],
+   "answers": [
+    "别着急我有的是时间"
+   ],
+   "vi": "Đừng vội, tôi có thừa thời gian.",
+   "explain_vi": "有的是 + danh từ = có rất nhiều."
+  },
+  {
+   "id": "e9",
+   "kind": "reorder",
+   "tiles": [
+    "说什么",
+    "明天",
+    "也得",
+    "我",
+    "去看他"
+   ],
+   "answers": [
+    "明天我说什么也得去看他",
+    "我明天说什么也得去看他"
+   ],
+   "vi": "Mai dù thế nào tôi cũng phải đi thăm anh ấy.",
+   "explain_vi": "说什么也得 + việc nhất định phải làm."
+  },
+  {
+   "id": "e10",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "哈尔滨冬天冷吗？",
+     "a": "特别冷，气温常常低于零下十度。"
+    },
+    {
+     "q": "寒假你打算做什么？",
+     "a": "我想去广州过年。"
+    },
+    {
+     "q": "怎么做才能节约资源？",
+     "a": "一水多用、人走灯关。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Khí hậu và cuộc sống",
+  "steps_vi": [
+   "Thảo luận nhóm: khí hậu ở quê em thế nào? Thời tiết ảnh hưởng gì đến ăn, mặc, ở, đi lại của mọi người?",
+   "Viết: soạn một thư kêu gọi “Sống xanh” cho lớp em, nêu ít nhất 3 việc cụ thể (khoảng 120 chữ).",
+   "Dùng 说什么也得, 有的是, 而, 再次"
+  ],
+  "patterns": [
+   {
+    "zh": "我的家乡冬天不太冷，而夏天特别热。",
+    "vi": "Quê tôi mùa đông không lạnh lắm, còn mùa hè thì rất nóng."
+   },
+   {
+    "zh": "冬天去北方，说什么也得多带几件厚衣服。",
+    "vi": "Mùa đông đi miền Bắc, dù thế nào cũng phải mang thêm mấy cái áo dày."
+   },
+   {
+    "zh": "保护环境是每一个人的责任。",
+    "vi": "Bảo vệ môi trường là trách nhiệm của mỗi người."
+   },
+   {
+    "zh": "我们要节约用水，拒绝浪费。",
+    "vi": "Chúng ta phải tiết kiệm nước, nói không với lãng phí."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Miền Nam – miền Bắc Trung Quốc",
+  "body_vi": [
+   "Ranh giới địa lý thường dùng để chia Nam – Bắc Trung Quốc là dãy núi Tần Lĩnh và sông Hoài (秦岭—淮河线). Phía bắc đường này mùa đông lạnh, phía nam ôn hoà, ẩm hơn.",
+   "Phía bắc có hệ thống sưởi tập trung (暖气) trong mùa đông, nên trong nhà rất ấm; phía nam phần lớn không có sưởi chung, trong nhà mùa đông có khi còn thấy lạnh hơn miền Bắc – đó cũng là một ý của câu đùa “南方不懂北方的冷，北方不懂南方的冷”.",
+   "Thói quen ăn uống cũng khác: miền Bắc trồng nhiều lúa mì nên hay ăn đồ bột mì (mì, bánh bao, sủi cảo); miền Nam trồng lúa nước nên cơm là món chính.",
+   "Ngày Môi trường Thế giới là 5 tháng 6. Nhiều thành phố lớn như Thượng Hải, Bắc Kinh đã áp dụng phân loại rác bắt buộc theo 4 nhóm: rác tái chế, rác nguy hại, rác bếp (rác ướt) và rác khác."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Hệ thống sưởi",
+     "暖气",
+     "nuǎnqì"
+    ],
+    [
+     "Rác tái chế",
+     "可回收物",
+     "kě huíshōu wù"
+    ],
+    [
+     "Rác bếp (rác ướt)",
+     "厨余垃圾",
+     "chúyú lājī"
+    ],
+    [
+     "Rác nguy hại",
+     "有害垃圾",
+     "yǒuhài lājī"
+    ],
+    [
+     "Rác khác",
+     "其他垃圾",
+     "qítā lājī"
+    ]
+   ]
+  }
+ }
+}

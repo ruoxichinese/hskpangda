@@ -1,0 +1,2089 @@
+{
+ "id": 5,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "“不怕辣”和“怕不辣”",
+  "pinyin": "“Bú pà là” hé “pà bú là”",
+  "vi": "“Không sợ cay” và “Sợ không cay”"
+ },
+ "grammarTopics_vi": [
+  "Phó từ phạm vi 至少: ít nhất",
+  "Phó từ / động từ 够",
+  "Cấu trúc 各 V 各的",
+  "Giới từ 等: đợi đến khi"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về thói quen ăn uống và chuyện đi ăn cùng nhau",
+   "doneWhen": [
+    "text-1",
+    "text-2",
+    "text-3"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết về khẩu vị và trải nghiệm ăn uống của bản thân",
+   "doneWhen": [
+    "text-2",
+    "text-3"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu thói quen ăn uống và phép tắc chỗ ngồi trong bữa tiệc trang trọng của người Trung Quốc",
+   "doneWhen": [
+    "text-4"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "🌶️",
+   "word": "辣",
+   "pinyin": "là",
+   "vi": "cay"
+  },
+  {
+   "emoji": "🍋",
+   "word": "酸",
+   "pinyin": "suān",
+   "vi": "chua"
+  },
+  {
+   "emoji": "🍰",
+   "word": "甜",
+   "pinyin": "tián",
+   "vi": "ngọt"
+  },
+  {
+   "emoji": "🧂",
+   "word": "咸",
+   "pinyin": "xián",
+   "vi": "mặn"
+  },
+  {
+   "emoji": "🍲",
+   "word": "汤",
+   "pinyin": "tāng",
+   "vi": "canh, súp"
+  },
+  {
+   "emoji": "🍱",
+   "word": "午餐",
+   "pinyin": "wǔcān",
+   "vi": "bữa trưa"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở nhà Lưu Minh và Vương Nhất Tuyết, hai vợ chồng mời Bạch Gia Nguyệt và Lý Văn ăn cơm.",
+   "scene": "🐟",
+   "audio": "audio/hsk4/5-1.mp3",
+   "lines": [
+    {
+     "speaker": "liuming",
+     "zh": "家月，你来中国至少两个月了，习惯吃中餐了吗？",
+     "vi": "Gia Nguyệt, em sang Trung Quốc ít nhất cũng hai tháng rồi, đã quen ăn đồ Trung chưa?",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "习惯了，而且我很喜欢吃中国菜。",
+     "vi": "Quen rồi ạ, mà em còn rất thích món Trung Quốc.",
+     "t": 5.69
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "你还没吃过水煮鱼吧？这是我专门为你做的。",
+     "vi": "Em chưa ăn cá luộc cay bao giờ đúng không? Đây là món chị làm riêng cho em đấy.",
+     "t": 10.06
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "看起来不像水煮鱼，更像“油煮鱼”。",
+     "vi": "Trông không giống “cá luộc nước” mà giống “cá luộc dầu” hơn.",
+     "t": 15.19
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "这道菜是先用水把鱼煮{熟|shóu}，最后再倒上辣椒油，其实只有最上面那一层是油。你尝尝，对你来说辣不辣？",
+     "vi": "Món này là luộc chín cá bằng nước trước, cuối cùng mới rưới dầu ớt lên, thật ra chỉ có lớp trên cùng là dầu thôi. Em nếm thử xem, với em có cay không?",
+     "t": 19.78
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "辣是辣，但是非常好吃！",
+     "vi": "Cay thì cay thật, nhưng rất ngon ạ!",
+     "t": 32.21
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "那你多吃点儿，不要客气。",
+     "vi": "Vậy em ăn nhiều vào, đừng khách sáo nhé.",
+     "t": 35.96
+    }
+   ],
+   "vocabAudio": "audio/hsk4/5-2.mp3",
+   "vocab": [
+    {
+     "zh": "至少",
+     "pinyin": "zhìshǎo",
+     "pos": "adv.",
+     "vi": "ít nhất",
+     "example": {
+      "zh": "这本书我至少看了三遍。",
+      "vi": "Cuốn sách này tôi đọc ít nhất ba lần rồi."
+     }
+    },
+    {
+     "zh": "中餐",
+     "pinyin": "zhōngcān",
+     "pos": "n.",
+     "vi": "món ăn Trung Quốc, cơm Tàu",
+     "example": {
+      "zh": "你喜欢吃中餐还是西餐？",
+      "vi": "Bạn thích ăn món Trung hay món Tây?"
+     }
+    },
+    {
+     "zh": "专门",
+     "pinyin": "zhuānmén",
+     "pos": "adv./adj.",
+     "vi": "chuyên, riêng; chuyên môn",
+     "example": {
+      "zh": "这是我专门给你买的。",
+      "vi": "Đây là đồ tôi mua riêng cho bạn."
+     }
+    },
+    {
+     "zh": "煮",
+     "pinyin": "zhǔ",
+     "pos": "v.",
+     "vi": "luộc, nấu",
+     "example": {
+      "zh": "妈妈在煮饺子。",
+      "vi": "Mẹ đang luộc sủi cảo."
+     }
+    },
+    {
+     "zh": "油",
+     "pinyin": "yóu",
+     "pos": "n.",
+     "vi": "dầu, mỡ",
+     "example": {
+      "zh": "这个菜油太多了。",
+      "vi": "Món này nhiều dầu quá."
+     }
+    },
+    {
+     "zh": "道",
+     "pinyin": "dào",
+     "pos": "m.",
+     "vi": "món (lượng từ cho món ăn); bước",
+     "example": {
+      "zh": "这道菜很有名。",
+      "vi": "Món này rất nổi tiếng."
+     }
+    },
+    {
+     "zh": "熟",
+     "pinyin": "shú",
+     "pos": "adj.",
+     "vi": "chín; quen thuộc (khẩu ngữ hay đọc shóu)",
+     "example": {
+      "zh": "鸡蛋已经煮熟了。",
+      "vi": "Trứng đã luộc chín rồi."
+     }
+    },
+    {
+     "zh": "倒",
+     "pinyin": "dào",
+     "pos": "v.",
+     "vi": "đổ, rót",
+     "example": {
+      "zh": "请给我倒杯水。",
+      "vi": "Rót giúp tôi cốc nước."
+     }
+    },
+    {
+     "zh": "辣椒",
+     "pinyin": "làjiāo",
+     "pos": "n.",
+     "vi": "ớt",
+     "example": {
+      "zh": "这个菜里放了很多辣椒。",
+      "vi": "Món này cho rất nhiều ớt."
+     }
+    },
+    {
+     "zh": "辣",
+     "pinyin": "là",
+     "pos": "adj.",
+     "vi": "cay",
+     "example": {
+      "zh": "你能吃辣的吗？",
+      "vi": "Bạn ăn cay được không?"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g5-1",
+     "title_zh": "范围副词“至少”",
+     "title_vi": "至少: ít nhất, tối thiểu",
+     "formula": [
+      [
+       {
+        "zh": "你来中国",
+        "label": "Chủ ngữ + việc",
+        "role": "S"
+       },
+       {
+        "zh": "至少",
+        "label": "ít nhất",
+        "role": "ADV"
+       },
+       {
+        "zh": "两个月了",
+        "label": "Số lượng"
+       },
+       {
+        "zh": "mức độ",
+        "label": "X"
+       }
+      ]
+     ],
+     "explain_vi": "至少 nói thời gian, số lượng hoặc mức độ không thấp hơn một giới hạn nào đó. Thường đứng trước động từ hoặc trước cụm số lượng. Trái nghĩa: 最多 (nhiều nhất).",
+     "examples": [
+      {
+       "zh": "家月，你来中国至少两个月了，习惯吃中餐了吗？",
+       "vi": "Gia Nguyệt, em sang Trung Quốc ít nhất hai tháng rồi, đã quen ăn đồ Trung chưa?"
+      },
+      {
+       "zh": "每年至少有两百名留学生来我校学习中文专业。",
+       "vi": "Mỗi năm có ít nhất hai trăm du học sinh đến trường chúng tôi học ngành tiếng Trung."
+      },
+      {
+       "zh": "我们虽然没有见过面，但至少在网上聊过很多次，也算比较熟悉了。",
+       "vi": "Tuy chưa gặp mặt nhưng ít nhất chúng tôi đã trò chuyện trên mạng nhiều lần, cũng coi như khá quen."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我等了你一个小时至少。",
+       "right": "我至少等了你一个小时。",
+       "why_vi": "至少 đứng TRƯỚC động từ hoặc số lượng, không đặt cuối câu."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Từ nhà tôi đến công ty ít nhất mất 40 phút.”",
+       "options": [
+        "从我家到公司至少要四十分钟。",
+        "从我家到公司要四十分钟至少。",
+        "至少从我家到公司要四十分钟。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p5-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "已经是",
+        "最多",
+        "至少",
+        "还是"
+       ],
+       "answer": 2,
+       "prompt_zh": "你来中国___两个月了吧？"
+      },
+      {
+       "id": "p5-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "是",
+        "在",
+        "要",
+        "有"
+       ],
+       "answer": 3,
+       "prompt_zh": "每年至少___两百名留学生来我校学习。"
+      },
+      {
+       "id": "p5-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我等了你一个小时至少。",
+        "我至少等了你一个小时。",
+        "至少我等了一个小时你。"
+       ],
+       "answer": 1,
+       "explain_vi": "至少 đứng trước động từ / số lượng."
+      },
+      {
+       "id": "p5-1-4",
+       "kind": "judge",
+       "statement_zh": "从我家到公司至少要四十分钟。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p5-1-5",
+       "kind": "judge",
+       "statement_zh": "这本书我看了三遍至少。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "至少 không đặt cuối câu."
+      },
+      {
+       "id": "p5-1-6",
+       "kind": "fill",
+       "sentence": "这个房子旧是旧，不过___很便宜。",
+       "bank": [
+        "至少",
+        "甚至",
+        "于是",
+        "正好"
+       ],
+       "answer": "至少"
+      },
+      {
+       "id": "p5-1-7",
+       "kind": "fill",
+       "sentence": "学好中文，每天___要学一个小时。",
+       "bank": [
+        "至少",
+        "最多",
+        "一下",
+        "偶尔"
+       ],
+       "answer": "至少"
+      },
+      {
+       "id": "p5-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "至少",
+        "要",
+        "准备",
+        "四个菜",
+        "明天"
+       ],
+       "answers": [
+        "明天至少要准备四个菜"
+       ],
+       "vi": "Ngày mai ít nhất phải chuẩn bị bốn món."
+      },
+      {
+       "id": "p5-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "至少",
+        "我们",
+        "在网上",
+        "聊过很多次"
+       ],
+       "answers": [
+        "我们至少在网上聊过很多次"
+       ],
+       "vi": "Ít nhất chúng tôi đã trò chuyện trên mạng nhiều lần."
+      },
+      {
+       "id": "p5-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你来中国",
+         "a": "至少两个月了"
+        },
+        {
+         "q": "从我家到公司",
+         "a": "至少要四十分钟"
+        },
+        {
+         "q": "我们虽然没见过面",
+         "a": "但至少在网上聊过很多次"
+        }
+       ],
+       "explain_vi": "至少 + số lượng / mức độ."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Bạch Gia Nguyệt đến Trung Quốc bao lâu rồi?",
+     "prompt_zh": "白家月来中国多久了？",
+     "options": [
+      "不到两个月",
+      "两个月",
+      "两个多月",
+      "两年多"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Bạch Gia Nguyệt thấy món cá luộc cay thế nào?",
+     "prompt_zh": "白家月觉得水煮鱼怎么样？",
+     "options": [
+      "不好吃",
+      "没做熟",
+      "不太辣",
+      "比较辣"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "熟 có hai cách đọc: khẩu ngữ thường đọc shóu (菜熟了 cài shóu le), văn viết và từ ghép đọc shú (熟悉 shúxī). 水煮鱼 = cá luộc cay kiểu Tứ Xuyên.",
+   "practice": [
+    {
+     "id": "r5-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "半年",
+      "两个月",
+      "两个星期",
+      "一年"
+     ],
+     "answer": 1,
+     "prompt_zh": "白家月来中国至少多长时间了？"
+    },
+    {
+     "id": "r5-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王一雪",
+      "白家月",
+      "李文",
+      "刘明"
+     ],
+     "answer": 0,
+     "prompt_zh": "水煮鱼是谁做的？"
+    },
+    {
+     "id": "r5-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "“水煮肉”",
+      "“甜煮鱼”",
+      "“辣子鸡”",
+      "“油煮鱼”"
+     ],
+     "answer": 3,
+     "prompt_zh": "白家月觉得水煮鱼看起来像什么？"
+    },
+    {
+     "id": "r5-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "先用油煮鱼，再加水",
+      "只用水煮鱼",
+      "先用水煮熟鱼，最后倒上辣椒油",
+      "先吃鱼，再喝汤"
+     ],
+     "answer": 2,
+     "prompt_zh": "水煮鱼是怎么做的？"
+    },
+    {
+     "id": "r5-1-5",
+     "kind": "judge",
+     "statement_zh": "白家月已经习惯吃中餐了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r5-1-6",
+     "kind": "judge",
+     "statement_zh": "水煮鱼里面全是油。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Chỉ có lớp trên cùng là dầu."
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Ở nhà Lưu Minh và Vương Nhất Tuyết, hai vợ chồng cùng Bạch Gia Nguyệt, Lý Văn vừa ăn vừa trò chuyện.",
+   "scene": "🌶️",
+   "audio": "audio/hsk4/5-3.mp3",
+   "lines": [
+    {
+     "speaker": "wangyixue",
+     "zh": "我听李文说，你现在也爱吃辣了？",
+     "vi": "Chị nghe Lý Văn nói giờ em cũng thích ăn cay rồi à?",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "是的，来中国以后，我越来越喜欢吃辣了。",
+     "vi": "Vâng, từ khi đến Trung Quốc em ngày càng thích ăn cay.",
+     "t": 4.67
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "我们以前不太敢吃辣，吃完可能会肚子不舒服，不过现在也慢慢适应了。",
+     "vi": "Trước đây bọn chị không dám ăn cay lắm, ăn xong có khi đau bụng, nhưng giờ cũng dần quen rồi.",
+     "t": 9.76
+    },
+    {
+     "speaker": "liuming",
+     "zh": "对，我们现在都不怕辣了。家月，你是“不怕辣”还是“怕不辣”？",
+     "vi": "Đúng, giờ bọn anh đều không sợ cay nữa. Gia Nguyệt, em là “không sợ cay” hay “sợ không cay”?",
+     "t": 19.77
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "中文真有意思，相同的字，顺序一换，意思就变了。",
+     "vi": "Tiếng Trung thú vị thật, cùng những chữ ấy, đổi thứ tự một cái là nghĩa thay đổi ngay.",
+     "t": 26.81
+    },
+    {
+     "speaker": "liwen",
+     "zh": "你的中文水平够高的，这都听懂了！你说得对，“不怕辣”是说不怕吃辣的菜，“怕不辣”是担心菜还不够辣呢。",
+     "vi": "Trình độ tiếng Trung của cậu cao thật đấy, thế mà cũng nghe hiểu! Cậu nói đúng, “không sợ cay” là không sợ ăn món cay, còn “sợ không cay” là lo món ăn chưa đủ cay.",
+     "t": 33.42
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我还达不到“怕不辣”的水平，甚至也不能算“不怕辣”，只是喜欢吃辣。",
+     "vi": "Mình chưa đạt tới mức “sợ không cay”, thậm chí còn chưa tính là “không sợ cay”, chỉ là thích ăn cay thôi.",
+     "t": 48.17
+    }
+   ],
+   "vocabAudio": "audio/hsk4/5-4.mp3",
+   "vocab": [
+    {
+     "zh": "敢",
+     "pinyin": "gǎn",
+     "pos": "v.",
+     "vi": "dám",
+     "example": {
+      "zh": "晚上我不敢一个人出去。",
+      "vi": "Buổi tối tôi không dám ra ngoài một mình."
+     }
+    },
+    {
+     "zh": "肚子",
+     "pinyin": "dùzi",
+     "pos": "n.",
+     "vi": "bụng",
+     "example": {
+      "zh": "我肚子疼。",
+      "vi": "Tôi đau bụng."
+     }
+    },
+    {
+     "zh": "相同",
+     "pinyin": "xiāngtóng",
+     "pos": "adj.",
+     "vi": "giống nhau",
+     "example": {
+      "zh": "我们的爱好相同。",
+      "vi": "Sở thích của chúng tôi giống nhau."
+     }
+    },
+    {
+     "zh": "顺序",
+     "pinyin": "shùnxù",
+     "pos": "n.",
+     "vi": "thứ tự",
+     "example": {
+      "zh": "请按照顺序进去。",
+      "vi": "Vui lòng vào theo thứ tự."
+     }
+    },
+    {
+     "zh": "够",
+     "pinyin": "gòu",
+     "pos": "adv./v.",
+     "vi": "khá, thật là; đủ",
+     "example": {
+      "zh": "钱够不够？",
+      "vi": "Tiền có đủ không?"
+     }
+    },
+    {
+     "zh": "不够",
+     "pinyin": "búgòu",
+     "pos": "adv./v.",
+     "vi": "không đủ, chưa đủ",
+     "example": {
+      "zh": "时间不够了，我们快点儿吧。",
+      "vi": "Không đủ thời gian rồi, chúng ta nhanh lên."
+     }
+    },
+    {
+     "zh": "达到",
+     "pinyin": "dádào",
+     "pos": "v.",
+     "vi": "đạt tới",
+     "example": {
+      "zh": "他的中文已经达到了四级水平。",
+      "vi": "Tiếng Trung của anh ấy đã đạt trình độ cấp 4."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g5-2",
+     "title_zh": "副词/动词“够”",
+     "title_vi": "够: (phó từ) thật là, khá…; (động từ) đủ",
+     "formula": [
+      [
+       {
+        "zh": "你的中文水平",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "够",
+        "label": "thật là",
+        "role": "ADV"
+       },
+       {
+        "zh": "高",
+        "label": "Tính từ",
+        "role": "V"
+       },
+       {
+        "zh": "的",
+        "label": "Trợ từ",
+        "role": "PART"
+       }
+      ],
+      [
+       {
+        "zh": "四个菜",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "够"
+       },
+       {
+        "zh": "不够",
+        "label": "đủ"
+       },
+       {
+        "zh": "không đủ",
+        "label": "V"
+       }
+      ]
+     ],
+     "explain_vi": "(1) Phó từ: chỉ mức độ cao, hay dùng theo khung “够 + tính từ + 的”, giống “… thật đấy”. (2) Động từ: số lượng hoặc mức độ đạt yêu cầu – “đủ”. Phủ định: 不够.",
+     "examples": [
+      {
+       "zh": "你的中文水平够高的，这都听懂了！",
+       "vi": "Trình độ tiếng Trung của cậu cao thật đấy, thế mà cũng nghe hiểu!"
+      },
+      {
+       "zh": "明天请家月和李文来家里吃饭，四个菜够不够？",
+       "vi": "Mai mời Gia Nguyệt và Lý Văn đến nhà ăn cơm, bốn món có đủ không?"
+      },
+      {
+       "zh": "我尝了一下，还不够辣，再放一点儿辣椒吧。",
+       "vi": "Tôi nếm thử rồi, chưa đủ cay, cho thêm chút ớt nữa."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "你的中文够高。",
+       "right": "你的中文够高的。",
+       "why_vi": "Khi 够 là phó từ chỉ mức độ, cuối câu thường có 的."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 这个箱子___大，能放下这么多东西。",
+       "options": [
+        "不够",
+        "够不",
+        "不能"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p5-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不够",
+        "很够",
+        "够够",
+        "够"
+       ],
+       "answer": 3,
+       "prompt_zh": "你的中文水平___高的，这都听懂了！",
+       "explain_vi": "够 + tính từ + 的: … thật đấy."
+      },
+      {
+       "id": "p5-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "太",
+        "最",
+        "很",
+        "够"
+       ],
+       "answer": 3,
+       "prompt_zh": "明天请四个人吃饭，四个菜___不够？",
+       "explain_vi": "够不够: có đủ không."
+      },
+      {
+       "id": "p5-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "最",
+        "够",
+        "很",
+        "太"
+       ],
+       "answer": 1,
+       "prompt_zh": "我尝了一下，还不___辣，再放一点儿辣椒吧。"
+      },
+      {
+       "id": "p5-2-4",
+       "kind": "judge",
+       "statement_zh": "时间不够了，我们快点儿吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p5-2-5",
+       "kind": "judge",
+       "statement_zh": "你的中文够高。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Khi chỉ mức độ, cuối câu thường có 的: 够高的."
+      },
+      {
+       "id": "p5-2-6",
+       "kind": "fill",
+       "sentence": "这个箱子___大，放不下这么多东西。",
+       "bank": [
+        "不够",
+        "够不",
+        "不能",
+        "没有"
+       ],
+       "answer": "不够"
+      },
+      {
+       "id": "p5-2-7",
+       "kind": "fill",
+       "sentence": "今天天气___冷的，多穿点儿衣服吧。",
+       "bank": [
+        "够",
+        "不够",
+        "够不",
+        "多"
+       ],
+       "answer": "够"
+      },
+      {
+       "id": "p5-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "够",
+        "的",
+        "这道菜",
+        "辣"
+       ],
+       "answers": [
+        "这道菜够辣的"
+       ],
+       "vi": "Món này cay thật đấy."
+      },
+      {
+       "id": "p5-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "不够",
+        "钱",
+        "买电脑",
+        "我的"
+       ],
+       "answers": [
+        "我的钱不够买电脑"
+       ],
+       "vi": "Tiền của tôi không đủ mua máy tính."
+      },
+      {
+       "id": "p5-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你的中文水平够高的",
+         "a": "这都听懂了"
+        },
+        {
+         "q": "四个菜够不够",
+         "a": "够了，我们只有三个人"
+        },
+        {
+         "q": "还不够辣",
+         "a": "再放一点儿辣椒吧"
+        }
+       ],
+       "explain_vi": "够 (đủ) / 够…的 (thật là…)."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Câu nào đúng về gia đình Vương Nhất Tuyết?",
+     "prompt_zh": "关于王一雪一家，可以知道什么？",
+     "options": [
+      "现在不吃辣",
+      "现在能吃辣",
+      "以前敢吃辣",
+      "以前爱吃辣"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Khẩu vị của Bạch Gia Nguyệt bây giờ thế nào?",
+     "prompt_zh": "白家月现在的口味是什么？",
+     "options": [
+      "不吃辣",
+      "爱吃辣",
+      "不怕辣",
+      "怕不辣"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "Đổi trật tự từ, đổi nghĩa: 不怕辣 (không sợ cay) ≠ 怕不辣 (sợ món không cay) – người “怕不辣” mới là người mê cay thật sự!",
+   "practice": [
+    {
+     "id": "r5-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "喜欢吃咸的了",
+      "越来越喜欢吃辣了",
+      "喜欢吃甜的了",
+      "不吃辣了"
+     ],
+     "answer": 1,
+     "prompt_zh": "白家月来中国以后，口味有什么变化？"
+    },
+    {
+     "id": "r5-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "孩子不喜欢",
+      "没有辣椒",
+      "觉得辣的菜不好吃",
+      "吃完可能肚子不舒服"
+     ],
+     "answer": 3,
+     "prompt_zh": "王一雪一家以前为什么不太敢吃辣？"
+    },
+    {
+     "id": "r5-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不喜欢辣的菜",
+      "怕吃辣的菜",
+      "不怕吃辣的菜",
+      "担心菜不够辣"
+     ],
+     "answer": 3,
+     "prompt_zh": "“怕不辣”是什么意思？"
+    },
+    {
+     "id": "r5-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "相同的字，顺序一换，意思就变了",
+      "有很多新词",
+      "汉字很漂亮",
+      "说话很快"
+     ],
+     "answer": 0,
+     "prompt_zh": "白家月觉得中文哪里有意思？"
+    },
+    {
+     "id": "r5-2-5",
+     "kind": "judge",
+     "statement_zh": "王一雪一家现在也不怕辣了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r5-2-6",
+     "kind": "judge",
+     "statement_zh": "白家月已经达到了“怕不辣”的水平。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô nói 我还达不到“怕不辣”的水平."
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "passage": true,
+   "context_vi": "Trong nhà hàng, Bạch Gia Nguyệt, Trần Thiên Trung, Lý Văn và Annie cùng ăn trưa.",
+   "scene": "🍽️",
+   "audio": "audio/hsk4/5-5.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "周末，白家月、陈天中、李文和安妮聚在一起吃午餐。",
+     "vi": "Cuối tuần, Bạch Gia Nguyệt, Trần Thiên Trung, Lý Văn và Annie tụ tập ăn trưa cùng nhau.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "白家月想吃辣的，要了辣子鸡；",
+     "vi": "Bạch Gia Nguyệt muốn ăn cay nên gọi gà xào ớt;",
+     "t": 7.73
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "陈天中爱吃甜的，想尝尝松鼠鳜鱼；",
+     "vi": "Trần Thiên Trung thích đồ ngọt, muốn nếm thử món cá quế sốc chua ngọt hình con sóc;",
+     "t": 11.44
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "李文更喜欢吃咸的，选了红烧羊肉和一道凉菜；",
+     "vi": "Lý Văn thích đồ mặn hơn, chọn thịt cừu kho tàu và một món nguội;",
+     "t": 16.29
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "安妮听说贵州酸汤很有名，点了酸汤米线。",
+     "vi": "Annie nghe nói canh chua Quý Châu rất nổi tiếng nên gọi bún canh chua.",
+     "t": 22.65
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "他们边吃边聊，非常愉快。",
+     "vi": "Họ vừa ăn vừa trò chuyện, vô cùng vui vẻ.",
+     "t": 28.47
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "结账时，李文想请客，但大家觉得还是各付各的更合适。",
+     "vi": "Lúc tính tiền, Lý Văn muốn mời, nhưng mọi người thấy ai trả phần nấy thì hợp hơn.",
+     "t": 32.63
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "于是，李文付完钱后，大家把钱转给了他，还笑着说下次再一起聚餐。",
+     "vi": "Thế là sau khi Lý Văn trả tiền, mọi người chuyển khoản lại cho cậu, còn cười hẹn lần sau lại cùng đi ăn.",
+     "t": 39.61
+    }
+   ],
+   "vocabAudio": "audio/hsk4/5-6.mp3",
+   "vocab": [
+    {
+     "zh": "聚",
+     "pinyin": "jù",
+     "pos": "v.",
+     "vi": "tụ họp",
+     "example": {
+      "zh": "老同学们好久没聚了。",
+      "vi": "Bạn học cũ lâu lắm chưa tụ họp."
+     }
+    },
+    {
+     "zh": "午餐",
+     "pinyin": "wǔcān",
+     "pos": "n.",
+     "vi": "bữa trưa",
+     "example": {
+      "zh": "我们一起吃午餐吧。",
+      "vi": "Chúng ta cùng ăn trưa nhé."
+     }
+    },
+    {
+     "zh": "咸",
+     "pinyin": "xián",
+     "pos": "adj.",
+     "vi": "mặn",
+     "example": {
+      "zh": "这个汤有点儿咸。",
+      "vi": "Canh này hơi mặn."
+     }
+    },
+    {
+     "zh": "凉",
+     "pinyin": "liáng",
+     "pos": "adj.",
+     "vi": "lạnh, mát; nguội",
+     "example": {
+      "zh": "饭凉了，我再热一下。",
+      "vi": "Cơm nguội rồi, tôi hâm lại."
+     }
+    },
+    {
+     "zh": "酸",
+     "pinyin": "suān",
+     "pos": "adj.",
+     "vi": "chua; mỏi",
+     "example": {
+      "zh": "这个苹果有点儿酸。",
+      "vi": "Quả táo này hơi chua."
+     }
+    },
+    {
+     "zh": "汤",
+     "pinyin": "tāng",
+     "pos": "n.",
+     "vi": "canh, súp",
+     "example": {
+      "zh": "妈妈做的汤很好喝。",
+      "vi": "Canh mẹ nấu rất ngon."
+     }
+    },
+    {
+     "zh": "各",
+     "pinyin": "gè",
+     "pos": "adv./pron.",
+     "vi": "mỗi, các",
+     "example": {
+      "zh": "大家各说了自己的想法。",
+      "vi": "Mọi người mỗi người nói suy nghĩ của mình."
+     }
+    },
+    {
+     "zh": "付",
+     "pinyin": "fù",
+     "pos": "v.",
+     "vi": "trả (tiền)",
+     "example": {
+      "zh": "我用手机付钱。",
+      "vi": "Tôi trả tiền bằng điện thoại."
+     }
+    },
+    {
+     "zh": "聚餐",
+     "pinyin": "jùcān",
+     "pos": "v.",
+     "vi": "ăn uống cùng nhau, liên hoan",
+     "example": {
+      "zh": "周五我们公司聚餐。",
+      "vi": "Thứ Sáu công ty chúng tôi liên hoan."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g5-3",
+     "title_zh": "固定格式“各V各的”",
+     "title_vi": "各 V 各的: ai làm phần nấy",
+     "formula": [
+      [
+       {
+        "zh": "大家",
+        "label": "Chủ ngữ (nhiều người)",
+        "role": "S"
+       },
+       {
+        "zh": "各",
+        "label": "mỗi",
+        "role": "ADV"
+       },
+       {
+        "zh": "付",
+        "label": "Động từ",
+        "role": "V"
+       },
+       {
+        "zh": "各的",
+        "label": "phần của mình",
+        "role": "PART"
+       }
+      ]
+     ],
+     "explain_vi": "Chỉ mỗi người tự làm cùng một việc một cách độc lập, không ảnh hưởng nhau. Động từ lặp lại hai lần: 各付各的 (ai trả phần nấy), 各忙各的 (ai bận việc nấy).",
+     "examples": [
+      {
+       "zh": "大家觉得还是各付各的更合适。",
+       "vi": "Mọi người thấy ai trả phần nấy thì hợp hơn."
+      },
+      {
+       "zh": "到了办公室，大家就开始各忙各的了。",
+       "vi": "Đến văn phòng, mọi người bắt đầu ai lo việc nấy."
+      },
+      {
+       "zh": "在图书馆里，大家都很安静，各看各的书。",
+       "vi": "Trong thư viện, mọi người đều yên lặng, ai đọc sách nấy."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我们各付自己的。",
+       "right": "我们各付各的。",
+       "why_vi": "Cấu trúc cố định: 各 + V + 各的, động từ chỉ xuất hiện một lần."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Họ ở cùng nhau nhưng ai ăn phần nấy.”",
+       "options": [
+        "他们住在一起，但是各吃各的。",
+        "他们住在一起，但是各的吃各。",
+        "他们住在一起，但是吃各各的。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p5-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "各付自己",
+        "付各的",
+        "各付各的",
+        "各的付"
+       ],
+       "answer": 2,
+       "prompt_zh": "结账时，大家觉得还是___更合适。"
+      },
+      {
+       "id": "p5-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "各忙各的",
+        "忙各的",
+        "各忙自己",
+        "各的忙"
+       ],
+       "answer": 0,
+       "prompt_zh": "到了办公室，大家就开始___了。"
+      },
+      {
+       "id": "p5-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "在图书馆里，大家看各各的书。",
+        "在图书馆里，大家各看各的书。",
+        "在图书馆里，大家各看自己各的书。"
+       ],
+       "answer": 1
+      },
+      {
+       "id": "p5-3-4",
+       "kind": "judge",
+       "statement_zh": "他们住在一起，但是各吃各的。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p5-3-5",
+       "kind": "judge",
+       "statement_zh": "我们各付自己的吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Cấu trúc đúng: 各付各的."
+      },
+      {
+       "id": "p5-3-6",
+       "kind": "fill",
+       "sentence": "他们两个人想买的东西不一样，到了商场就___了。",
+       "bank": [
+        "各买各的",
+        "各买自己",
+        "买各的",
+        "一起买"
+       ],
+       "answer": "各买各的"
+      },
+      {
+       "id": "p5-3-7",
+       "kind": "fill",
+       "sentence": "他们虽然住在一起，但是口味不同，___。",
+       "bank": [
+        "各吃各的",
+        "一起吃",
+        "吃各的",
+        "各的吃"
+       ],
+       "answer": "各吃各的"
+      },
+      {
+       "id": "p5-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "各",
+        "各的",
+        "大家",
+        "说",
+        "想法"
+       ],
+       "answers": [
+        "大家各说各的想法"
+       ],
+       "vi": "Mọi người ai nói ý kiến nấy."
+      },
+      {
+       "id": "p5-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "吧",
+        "我们",
+        "各付各的",
+        "今天"
+       ],
+       "answers": [
+        "今天我们各付各的吧",
+        "我们今天各付各的吧"
+       ],
+       "vi": "Hôm nay chúng ta ai trả phần nấy nhé."
+      },
+      {
+       "id": "p5-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "结账时大家觉得",
+         "a": "还是各付各的更合适"
+        },
+        {
+         "q": "到了办公室",
+         "a": "大家开始各忙各的了"
+        },
+        {
+         "q": "在图书馆里",
+         "a": "大家各看各的书"
+        }
+       ],
+       "explain_vi": "各 V 各的."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Trần Thiên Trung gọi món gì?",
+     "prompt_zh": "陈天中点了什么菜？",
+     "options": [
+      "辣子鸡",
+      "松鼠鳜鱼",
+      "红烧羊肉",
+      "酸汤米线"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Lý Văn thích món vị gì hơn?",
+     "prompt_zh": "李文更喜欢吃什么口味的菜？",
+     "options": [
+      "辣的",
+      "甜的",
+      "咸的",
+      "酸的"
+     ],
+     "answer": 2
+    }
+   ],
+   "pangdaTip": "转 ở đây là “chuyển (tiền)”: 把钱转给他 = chuyển khoản cho anh ấy. 转 còn chuyển đồ vật, ý kiến cho người khác: 转给他 (chuyển cho anh ấy).",
+   "practice": [
+    {
+     "id": "r5-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮",
+      "李文",
+      "白家月",
+      "陈天中"
+     ],
+     "answer": 2,
+     "prompt_zh": "谁点了辣子鸡？"
+    },
+    {
+     "id": "r5-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "辣的",
+      "甜的",
+      "咸的",
+      "酸的"
+     ],
+     "answer": 1,
+     "prompt_zh": "陈天中爱吃什么口味的菜？"
+    },
+    {
+     "id": "r5-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "松鼠鳜鱼",
+      "红烧羊肉",
+      "酸汤米线",
+      "辣子鸡"
+     ],
+     "answer": 2,
+     "prompt_zh": "安妮点了什么？"
+    },
+    {
+     "id": "r5-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "陈天中付钱",
+      "李文请客",
+      "安妮请客",
+      "各付各的"
+     ],
+     "answer": 3,
+     "prompt_zh": "结账时大家觉得怎么样更合适？"
+    },
+    {
+     "id": "r5-3-5",
+     "kind": "judge",
+     "statement_zh": "李文付完钱以后，大家把钱转给了他。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r5-3-6",
+     "kind": "judge",
+     "statement_zh": "他们吃饭的时候不太愉快。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Họ 边吃边聊，非常愉快."
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "中国餐桌上的座位安排",
+   "passage": true,
+   "context_vi": "Bài đọc: Cách sắp xếp chỗ ngồi trên bàn ăn Trung Quốc.",
+   "scene": "🪑",
+   "audio": "audio/hsk4/5-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "今天吃饭的时候，大家坐得比较随意。",
+     "vi": "Hôm nay lúc ăn, mọi người ngồi khá tự do.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "李文告诉白家月，在中国，正式聚餐和普通聚餐不同，正式聚餐时人们比较重视座位的安排，",
+     "vi": "Lý Văn kể với Bạch Gia Nguyệt rằng ở Trung Quốc, bữa tiệc trang trọng khác bữa ăn bình thường, khi ăn tiệc trang trọng mọi người khá coi trọng việc sắp xếp chỗ ngồi,",
+     "t": 4.35
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "比如可以按照年龄大小来安排，年龄比较大的客人往往会坐在中间或者面对门口的座位。",
+     "vi": "ví dụ có thể xếp theo tuổi tác, khách lớn tuổi thường ngồi ở giữa hoặc ghế đối diện cửa ra vào.",
+     "t": 14.86
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "大家坐下时，主人会请客人先坐。",
+     "vi": "Khi mọi người ngồi xuống, chủ nhà sẽ mời khách ngồi trước.",
+     "t": 24.46
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "如果聚餐时有老人，年轻人要等老人坐下后再坐。",
+     "vi": "Nếu bữa ăn có người già, người trẻ phải đợi người già ngồi xuống rồi mới ngồi.",
+     "t": 28.4
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "白家月听后觉得很有意思，她认为这么做是照顾客人、尊重老人的表现。",
+     "vi": "Bạch Gia Nguyệt nghe xong thấy rất thú vị, cô cho rằng làm như vậy thể hiện sự chu đáo với khách và tôn trọng người già.",
+     "t": 34.44
+    }
+   ],
+   "vocabAudio": "audio/hsk4/5-8.mp3",
+   "vocab": [
+    {
+     "zh": "随意",
+     "pinyin": "suíyì",
+     "pos": "adj.",
+     "vi": "tuỳ ý, thoải mái",
+     "example": {
+      "zh": "今天是家里吃饭，大家随意点儿。",
+      "vi": "Hôm nay ăn ở nhà, mọi người cứ tự nhiên."
+     }
+    },
+    {
+     "zh": "正式",
+     "pinyin": "zhèngshì",
+     "pos": "adj.",
+     "vi": "chính thức, trang trọng",
+     "example": {
+      "zh": "明天的会议很正式。",
+      "vi": "Cuộc họp ngày mai rất trang trọng."
+     }
+    },
+    {
+     "zh": "普通",
+     "pinyin": "pǔtōng",
+     "pos": "adj.",
+     "vi": "bình thường, phổ thông",
+     "example": {
+      "zh": "我只是一个普通的学生。",
+      "vi": "Tôi chỉ là một sinh viên bình thường."
+     }
+    },
+    {
+     "zh": "重视",
+     "pinyin": "zhòngshì",
+     "pos": "v.",
+     "vi": "coi trọng",
+     "example": {
+      "zh": "我们公司很重视新员工。",
+      "vi": "Công ty chúng tôi rất coi trọng nhân viên mới."
+     }
+    },
+    {
+     "zh": "座位",
+     "pinyin": "zuòwèi",
+     "pos": "n.",
+     "vi": "chỗ ngồi",
+     "example": {
+      "zh": "这个座位有人吗？",
+      "vi": "Chỗ này có ai ngồi chưa?"
+     }
+    },
+    {
+     "zh": "安排",
+     "pinyin": "ānpái",
+     "pos": "v.",
+     "vi": "sắp xếp",
+     "example": {
+      "zh": "明天的工作我已经安排好了。",
+      "vi": "Công việc ngày mai tôi đã sắp xếp xong."
+     }
+    },
+    {
+     "zh": "按照",
+     "pinyin": "ànzhào",
+     "pos": "prep.",
+     "vi": "theo, dựa theo",
+     "example": {
+      "zh": "请按照老师说的做。",
+      "vi": "Hãy làm theo lời thầy."
+     }
+    },
+    {
+     "zh": "年龄",
+     "pinyin": "niánlíng",
+     "pos": "n.",
+     "vi": "tuổi tác",
+     "example": {
+      "zh": "你可以告诉我你的年龄吗？",
+      "vi": "Bạn có thể cho tôi biết tuổi của bạn không?"
+     }
+    },
+    {
+     "zh": "面对",
+     "pinyin": "miànduì",
+     "pos": "v.",
+     "vi": "đối diện, đối mặt",
+     "example": {
+      "zh": "我的房间面对着一个公园。",
+      "vi": "Phòng tôi nhìn ra một công viên."
+     }
+    },
+    {
+     "zh": "主人",
+     "pinyin": "zhǔrén",
+     "pos": "n.",
+     "vi": "chủ nhà, chủ",
+     "example": {
+      "zh": "主人热情地请我们进去。",
+      "vi": "Chủ nhà nhiệt tình mời chúng tôi vào."
+     }
+    },
+    {
+     "zh": "等",
+     "pinyin": "děng",
+     "pos": "prep.",
+     "vi": "đợi đến khi",
+     "example": {
+      "zh": "等你写完作业，我们再出去。",
+      "vi": "Đợi con làm xong bài tập rồi chúng ta mới ra ngoài."
+     }
+    },
+    {
+     "zh": "尊重",
+     "pinyin": "zūnzhòng",
+     "pos": "v.",
+     "vi": "tôn trọng",
+     "example": {
+      "zh": "我们要尊重别人的想法。",
+      "vi": "Chúng ta phải tôn trọng suy nghĩ của người khác."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g5-4",
+     "title_zh": "介词“等”",
+     "title_vi": "等: đợi đến khi (giới từ)",
+     "formula": [
+      [
+       {
+        "zh": "年轻人要",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "等",
+        "label": "đợi đến khi",
+        "role": "ADV"
+       },
+       {
+        "zh": "老人坐下后",
+        "label": "Thời điểm"
+       },
+       {
+        "zh": "điều kiện",
+        "label": "X"
+       },
+       {
+        "zh": "再坐",
+        "label": "Hành động",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Trong bài này 等 là giới từ, nghĩa “đợi đến (khi)…”, dẫn ra thời gian hoặc điều kiện. Vế sau hay có 再 / 就 / 才, hoặc nói việc đã xảy ra khi đến thời điểm đó.",
+     "examples": [
+      {
+       "zh": "如果聚餐时有老人，年轻人要等老人坐下后再坐。",
+       "vi": "Nếu bữa ăn có người già, người trẻ phải đợi người già ngồi xuống rồi mới ngồi."
+      },
+      {
+       "zh": "等我写完作业，再跟你出去玩。",
+       "vi": "Đợi tớ làm xong bài tập rồi mới đi chơi với cậu."
+      },
+      {
+       "zh": "等我们到火车站的时候，火车已经开走了。",
+       "vi": "Đến khi chúng tôi tới ga thì tàu đã chạy mất rồi."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我写完作业等，再出去。",
+       "right": "等我写完作业，再出去。",
+       "why_vi": "等 đứng ĐẦU cụm chỉ thời điểm."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: ___我回来，我们一起去吃饭。",
+       "options": [
+        "等",
+        "在",
+        "到了"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p5-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "从",
+        "到了",
+        "在",
+        "等"
+       ],
+       "answer": 3,
+       "prompt_zh": "___我写完作业，再跟你出去玩。",
+       "explain_vi": "等: đợi đến khi."
+      },
+      {
+       "id": "p5-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "再",
+        "才是",
+        "就",
+        "还"
+       ],
+       "answer": 0,
+       "prompt_zh": "年轻人要等老人坐下后___坐。"
+      },
+      {
+       "id": "p5-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "你回来等，我们一起吃饭。",
+        "等你回来，我们一起吃饭。",
+        "我们等一起吃饭你回来。"
+       ],
+       "answer": 1,
+       "explain_vi": "等 đứng đầu cụm chỉ thời điểm."
+      },
+      {
+       "id": "p5-4-4",
+       "kind": "judge",
+       "statement_zh": "等我们到火车站的时候，火车已经开走了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p5-4-5",
+       "kind": "judge",
+       "statement_zh": "我写完作业等，再出去。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đúng là: 等我写完作业，再出去."
+      },
+      {
+       "id": "p5-4-6",
+       "kind": "fill",
+       "sentence": "___天气暖和了，我们去郊区玩。",
+       "bank": [
+        "等",
+        "在",
+        "从",
+        "对"
+       ],
+       "answer": "等"
+      },
+      {
+       "id": "p5-4-7",
+       "kind": "fill",
+       "sentence": "别着急，等他到了我们___开始。",
+       "bank": [
+        "再",
+        "又",
+        "还",
+        "都"
+       ],
+       "answer": "再"
+      },
+      {
+       "id": "p5-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "等",
+        "再",
+        "我",
+        "下班",
+        "给你打电话"
+       ],
+       "answers": [
+        "等我下班再给你打电话"
+       ],
+       "vi": "Đợi tôi tan làm rồi gọi cho bạn."
+      },
+      {
+       "id": "p5-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "等",
+        "我们",
+        "到了",
+        "电影已经开始了"
+       ],
+       "answers": [
+        "等我们到了电影已经开始了"
+       ],
+       "vi": "Đến khi chúng tôi tới, phim đã bắt đầu rồi."
+      },
+      {
+       "id": "p5-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "等我写完作业",
+         "a": "再跟你出去玩"
+        },
+        {
+         "q": "等老人坐下后",
+         "a": "年轻人再坐"
+        },
+        {
+         "q": "等我们到火车站的时候",
+         "a": "火车已经开走了"
+        }
+       ],
+       "explain_vi": "等 + thời điểm, …"
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Thông thường ai sẽ ngồi ghế đối diện cửa?",
+     "prompt_zh": "一般来说，什么人会坐面对门口的座位？",
+     "options": [
+      "主人",
+      "主人的家人",
+      "年龄小的客人",
+      "年龄大的客人"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt_vi": "Thông thường, trong bữa tiệc trang trọng ai ngồi xuống trước?",
+     "prompt_zh": "一般来说，正式聚餐时，谁先坐下？",
+     "options": [
+      "主人",
+      "老人",
+      "小孩子",
+      "年轻人"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "Ghế chủ toạ (主位) thường đối diện cửa ra vào. Khách quý / người lớn tuổi ngồi ghế chủ toạ hoặc bên cạnh chủ nhà.",
+   "practice": [
+    {
+     "id": "r5-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "按照年龄坐",
+      "非常正式",
+      "按照国籍坐",
+      "比较随意"
+     ],
+     "answer": 3,
+     "prompt_zh": "今天吃饭的时候，大家坐得怎么样？"
+    },
+    {
+     "id": "r5-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "吃饭的时间",
+      "菜的价格",
+      "饭馆的位置",
+      "座位的安排"
+     ],
+     "answer": 3,
+     "prompt_zh": "正式聚餐时，人们比较重视什么？"
+    },
+    {
+     "id": "r5-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "最后边",
+      "中间或者面对门口的座位",
+      "厨房旁边",
+      "门口旁边"
+     ],
+     "answer": 1,
+     "prompt_zh": "年龄比较大的客人往往坐在哪儿？"
+    },
+    {
+     "id": "r5-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "请客人先坐",
+      "自己先坐",
+      "请年轻人先坐",
+      "站着等"
+     ],
+     "answer": 0,
+     "prompt_zh": "大家坐下时，主人会怎么做？"
+    },
+    {
+     "id": "r5-4-5",
+     "kind": "judge",
+     "statement_zh": "如果聚餐时有老人，年轻人要等老人坐下后再坐。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r5-4-6",
+     "kind": "judge",
+     "statement_zh": "白家月觉得这种座位安排没有意思。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Cô thấy 很有意思."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "家里没___了，你去超市买一瓶吧。",
+   "bank": [
+    "熟",
+    "敢",
+    "油",
+    "专门",
+    "肚子"
+   ],
+   "answer": "油",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "这道菜看起来太辣了，我不___吃。",
+   "bank": [
+    "熟",
+    "敢",
+    "油",
+    "专门",
+    "肚子"
+   ],
+   "answer": "敢",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "我___有点儿不舒服，想休息一下。",
+   "bank": [
+    "熟",
+    "敢",
+    "油",
+    "专门",
+    "肚子"
+   ],
+   "answer": "肚子",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "已经煮了十多分钟了，饺子___了吧？",
+   "bank": [
+    "熟",
+    "敢",
+    "油",
+    "专门",
+    "肚子"
+   ],
+   "answer": "熟",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "这是我___为你准备的礼物，希望你喜欢。",
+   "bank": [
+    "熟",
+    "敢",
+    "油",
+    "专门",
+    "肚子"
+   ],
+   "answer": "专门",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：请问，这个___有人吗？ B：没有人，您坐吧。",
+   "bank": [
+    "凉",
+    "咸",
+    "付",
+    "重视",
+    "座位"
+   ],
+   "answer": "座位",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：你尝尝，这道菜是不是做得太___了？ B：嗯，是的，我跟服务员说一下。",
+   "bank": [
+    "凉",
+    "咸",
+    "付",
+    "重视",
+    "座位"
+   ],
+   "answer": "咸",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "sentence": "A：你们怎么还不吃？一会儿菜都___了。 B：我们在等你呢，一起吃更热闹。",
+   "bank": [
+    "凉",
+    "咸",
+    "付",
+    "重视",
+    "座位"
+   ],
+   "answer": "凉",
+   "kind": "fill"
+  },
+  {
+   "id": "e9",
+   "sentence": "A：我发现早上出来跑步的人变多了。 B：是啊，因为人们越来越___身体健康了。",
+   "bank": [
+    "凉",
+    "咸",
+    "付",
+    "重视",
+    "座位"
+   ],
+   "answer": "重视",
+   "kind": "fill"
+  },
+  {
+   "id": "e10",
+   "sentence": "A：这是我去超市帮你带的东西。 B：谢谢！多少钱？我把钱___给你。",
+   "bank": [
+    "凉",
+    "咸",
+    "付",
+    "重视",
+    "座位"
+   ],
+   "answer": "付",
+   "kind": "fill"
+  },
+  {
+   "id": "e11",
+   "kind": "reorder",
+   "tiles": [
+    "各付各的",
+    "我们",
+    "吧",
+    "今天"
+   ],
+   "answers": [
+    "今天我们各付各的吧",
+    "我们今天各付各的吧"
+   ],
+   "vi": "Hôm nay chúng ta ai trả phần nấy nhé.",
+   "explain_vi": "各 + V + 各的."
+  },
+  {
+   "id": "e12",
+   "kind": "reorder",
+   "tiles": [
+    "至少",
+    "了",
+    "三年",
+    "他在北京住了"
+   ],
+   "answers": [
+    "他在北京住了至少三年了"
+   ],
+   "vi": "Anh ấy đã sống ở Bắc Kinh ít nhất ba năm rồi.",
+   "explain_vi": "至少 đứng trước số lượng."
+  },
+  {
+   "id": "e13",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你能吃辣的吗？",
+     "a": "能，我越来越喜欢吃辣了。"
+    },
+    {
+     "q": "四个菜够不够？",
+     "a": "够了，我们只有三个人。"
+    },
+    {
+     "q": "今天谁请客？",
+     "a": "大家各付各的吧。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Khẩu vị của tôi",
+  "steps_vi": [
+   "Thảo luận cặp: em thích vị gì (chua, ngọt, đắng, cay, mặn)? Món nào của Việt Nam em muốn giới thiệu với bạn Trung Quốc?",
+   "Đóng vai: một nhóm bạn đi ăn – mỗi người gọi món theo khẩu vị, cuối bữa bàn chuyện ai trả tiền.",
+   "Viết: kể một bữa ăn đáng nhớ (khoảng 100 chữ). Dùng 至少, 够……的, 各V各的, 等……再……"
+  ],
+  "patterns": [
+   {
+    "zh": "你想吃什么？我请客。",
+    "vi": "Bạn muốn ăn gì? Tôi mời."
+   },
+   {
+    "zh": "我不太敢吃辣的，来一道不辣的菜吧。",
+    "vi": "Tôi không dám ăn cay lắm, gọi một món không cay đi."
+   },
+   {
+    "zh": "这道菜够辣的！",
+    "vi": "Món này cay thật đấy!"
+   },
+   {
+    "zh": "今天我们各付各的吧。",
+    "vi": "Hôm nay chúng ta ai trả phần nấy nhé."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Ẩm thực Trung Quốc và phép tắc bàn tiệc",
+  "body_vi": [
+   "Trung Quốc có “tám đại hệ ẩm thực” (八大菜系): Lỗ (Sơn Đông), Xuyên (Tứ Xuyên), Việt (Quảng Đông), Tô (Giang Tô), Mân (Phúc Kiến), Chiết (Chiết Giang), Tương (Hồ Nam), Huy (An Huy). Món cay nổi tiếng nhất thuộc hệ Xuyên và Tương.",
+   "Câu đùa vui về khả năng ăn cay: “四川人不怕辣，贵州人辣不怕，湖南人怕不辣” – người Tứ Xuyên không sợ cay, người Quý Châu cay cũng chẳng sợ, người Hồ Nam thì sợ món không cay!",
+   "Bàn tiệc tròn: ghế chủ toạ (主位) thường đối diện cửa; khách quan trọng nhất ngồi bên phải chủ nhà. Lưu ý: chủ nhà nhìn ra cửa nên “bên phải chủ nhà” là bên TRÁI của người đứng ở cửa nhìn vào. Món cá thường đặt hướng đầu cá về phía khách quý.",
+   "Ngày nay giới trẻ hay “AA制” – chia đều hoặc ai trả phần nấy (各付各的), thường một người trả trước rồi các bạn chuyển khoản lại qua WeChat."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Ghế chủ toạ",
+     "主位",
+     "zhǔwèi"
+    ],
+    [
+     "Mời khách",
+     "请客",
+     "qǐngkè"
+    ],
+    [
+     "Chia tiền (AA)",
+     "AA制",
+     "AA zhì"
+    ],
+    [
+     "Gọi món",
+     "点菜",
+     "diǎncài"
+    ],
+    [
+     "Món nguội",
+     "凉菜",
+     "liángcài"
+    ]
+   ]
+  }
+ }
+}

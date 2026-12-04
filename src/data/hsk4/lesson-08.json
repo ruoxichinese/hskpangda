@@ -1,0 +1,2083 @@
+{
+ "id": 8,
+ "level": "hsk4",
+ "status": "ready",
+ "title": {
+  "zh": "该放松时就放松",
+  "pinyin": "Gāi fàngsōng shí jiù fàngsōng",
+  "vi": "Lúc cần thư giãn thì hãy thư giãn"
+ },
+ "grammarTopics_vi": [
+  "Câu điều kiện 不管……，都 / 也……",
+  "Câu giả thiết ……，否则……",
+  "Câu so sánh 跟……相比",
+  "Cụm cố định 有A有B"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Nghe hiểu và trao đổi về cách giảm áp lực",
+   "doneWhen": [
+    "text-1",
+    "text-2"
+   ]
+  },
+  {
+   "id": "o2",
+   "vi": "Nói và viết quan điểm của mình về giảm áp lực và thư giãn",
+   "doneWhen": [
+    "text-3"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Hiểu người Trung Quốc thường đi đâu thư giãn cuối tuần",
+   "doneWhen": [
+    "text-4"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "🏛️",
+   "word": "参观",
+   "pinyin": "cānguān",
+   "vi": "tham quan"
+  },
+  {
+   "emoji": "💻",
+   "word": "加班",
+   "pinyin": "jiābān",
+   "vi": "tăng ca"
+  },
+  {
+   "emoji": "📉",
+   "word": "下降",
+   "pinyin": "xiàjiàng",
+   "vi": "giảm xuống"
+  },
+  {
+   "emoji": "🏞️",
+   "word": "风景",
+   "pinyin": "fēngjǐng",
+   "vi": "phong cảnh"
+  },
+  {
+   "emoji": "🚌",
+   "word": "乘坐",
+   "pinyin": "chéngzuò",
+   "vi": "đi (tàu, xe)"
+  },
+  {
+   "emoji": "👒",
+   "word": "帽子",
+   "pinyin": "màozi",
+   "vi": "cái mũ"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Tối thứ Sáu, Annie gọi điện cho Bạch Gia Nguyệt.",
+   "scene": "📞",
+   "audio": "audio/hsk4/8-1.mp3",
+   "lines": [
+    {
+     "speaker": "anni",
+     "zh": "家月，最近学习太紧张了，咱们明天出去放松放松吧。",
+     "vi": "Gia Nguyệt, dạo này học căng thẳng quá, mai tụi mình ra ngoài thư giãn chút đi.",
+     "t": 0
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "呀，正好我也想出去呢。咱们去哪儿好呢？",
+     "vi": "Ồ, vừa hay mình cũng muốn ra ngoài. Mình đi đâu thì hay nhỉ?",
+     "t": 6.26
+    },
+    {
+     "speaker": "anni",
+     "zh": "不管去哪儿，能放松的地方都行。",
+     "vi": "Đi đâu cũng được, miễn là chỗ thư giãn được.",
+     "t": 11.32
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "郊区怎么样？",
+     "vi": "Ngoại ô thì sao?",
+     "t": 14.69
+    },
+    {
+     "speaker": "anni",
+     "zh": "天中说，下周王老师要带咱们去郊区游玩呢。",
+     "vi": "Thiên Trung bảo tuần sau thầy Vương sẽ dẫn tụi mình đi chơi ngoại ô đấy.",
+     "t": 16.61
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "是吗？那咱们明天去爬长城吧，不是说“不到长城非好汉”吗？",
+     "vi": "Thật à? Vậy mai mình đi leo Vạn Lý Trường Thành đi, chẳng phải người ta nói “chưa đến Trường Thành chưa phải hảo hán” sao?",
+     "t": 21.1
+    },
+    {
+     "speaker": "anni",
+     "zh": "好主意！不过明天是个大晴天，外出记得戴帽子。",
+     "vi": "Ý hay! Có điều mai trời nắng to, ra ngoài nhớ đội mũ nhé.",
+     "t": 27.98
+    }
+   ],
+   "vocabAudio": "audio/hsk4/8-2.mp3",
+   "vocab": [
+    {
+     "zh": "紧张",
+     "pinyin": "jǐnzhāng",
+     "pos": "adj.",
+     "vi": "căng thẳng; khan hiếm",
+     "example": {
+      "zh": "考试前我很紧张。",
+      "vi": "Trước kỳ thi tôi rất căng thẳng."
+     }
+    },
+    {
+     "zh": "放松",
+     "pinyin": "fàngsōng",
+     "pos": "v.",
+     "vi": "thư giãn, thả lỏng",
+     "example": {
+      "zh": "周末好好放松一下吧。",
+      "vi": "Cuối tuần thư giãn thật tốt đi."
+     }
+    },
+    {
+     "zh": "呀",
+     "pinyin": "yā",
+     "pos": "int.",
+     "vi": "ồ, á (ngạc nhiên)",
+     "example": {
+      "zh": "呀，下雪了！",
+      "vi": "Ồ, tuyết rơi rồi!"
+     }
+    },
+    {
+     "zh": "不管",
+     "pinyin": "bùguǎn",
+     "pos": "conj.",
+     "vi": "bất kể, dù",
+     "example": {
+      "zh": "不管多忙，他都每天锻炼。",
+      "vi": "Dù bận đến đâu ngày nào anh ấy cũng tập thể dục."
+     }
+    },
+    {
+     "zh": "郊区",
+     "pinyin": "jiāoqū",
+     "pos": "n.",
+     "vi": "ngoại ô",
+     "example": {
+      "zh": "他家住在郊区。",
+      "vi": "Nhà anh ấy ở ngoại ô."
+     }
+    },
+    {
+     "zh": "游玩",
+     "pinyin": "yóuwán",
+     "pos": "v.",
+     "vi": "đi chơi, du ngoạn",
+     "example": {
+      "zh": "周末很多人去公园游玩。",
+      "vi": "Cuối tuần nhiều người đi chơi công viên."
+     }
+    },
+    {
+     "zh": "主意",
+     "pinyin": "zhǔyi",
+     "pos": "n.",
+     "vi": "ý kiến, chủ ý",
+     "example": {
+      "zh": "这是个好主意！",
+      "vi": "Đây là ý hay!"
+     }
+    },
+    {
+     "zh": "外出",
+     "pinyin": "wàichū",
+     "pos": "v.",
+     "vi": "ra ngoài, đi ra ngoài",
+     "example": {
+      "zh": "外出的时候要带好手机。",
+      "vi": "Lúc ra ngoài nhớ mang điện thoại."
+     }
+    },
+    {
+     "zh": "戴",
+     "pinyin": "dài",
+     "pos": "v.",
+     "vi": "đội, đeo",
+     "example": {
+      "zh": "他今天戴着一个新帽子。",
+      "vi": "Hôm nay anh ấy đội một chiếc mũ mới."
+     }
+    },
+    {
+     "zh": "帽子",
+     "pinyin": "màozi",
+     "pos": "n.",
+     "vi": "cái mũ",
+     "example": {
+      "zh": "这个帽子很好看。",
+      "vi": "Chiếc mũ này rất đẹp."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g8-1",
+     "title_zh": "条件复句“不管……，都/也……”",
+     "title_vi": "不管……，都 / 也……: bất kể…, đều / cũng…",
+     "formula": [
+      [
+       {
+        "zh": "不管",
+        "label": "bất kể",
+        "role": "ADV"
+       },
+       {
+        "zh": "去哪儿",
+        "label": "Điều kiện (có từ để hỏi"
+       },
+       {
+        "zh": "A还是B)",
+        "label": "X"
+       },
+       {
+        "zh": "，(主语) 都"
+       },
+       {
+        "zh": "也",
+        "label": "đều"
+       },
+       {
+        "zh": "cũng",
+        "label": "ADV"
+       },
+       {
+        "zh": "行",
+        "label": "Kết quả không đổi",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Vế trước nêu mọi điều kiện / tình huống có thể xảy ra, vế sau nói kết quả không thay đổi. Sau 不管 thường có từ để hỏi (什么, 哪儿, 多…), dạng A还是B, hoặc dạng khẳng định – phủ định (去不去).",
+     "examples": [
+      {
+       "zh": "不管去哪儿，能放松的地方都行。",
+       "vi": "Đi đâu cũng được, miễn là chỗ thư giãn được."
+      },
+      {
+       "zh": "不管有什么想法，你都要说出来，让我们知道。",
+       "vi": "Bất kể có suy nghĩ gì bạn cũng phải nói ra cho chúng tôi biết."
+      },
+      {
+       "zh": "不管遇到多大困难，我们也要坚持，最后一定能完成任务。",
+       "vi": "Dù gặp khó khăn lớn đến đâu chúng ta cũng phải kiên trì, cuối cùng nhất định sẽ hoàn thành nhiệm vụ."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "不管天气很好，我都去。",
+       "right": "不管天气好不好，我都去。",
+       "why_vi": "Sau 不管 phải là điều kiện “mở” (có từ để hỏi, A还是B, hoặc 好不好), không dùng câu trần thuật."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Dù trời có mưa hay không, tôi cũng đi.”",
+       "options": [
+        "不管下不下雨，我都去。",
+        "不管下雨，我都去。",
+        "下雨不管，我都去。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p8-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "虽然",
+        "尽管",
+        "既然",
+        "不管"
+       ],
+       "answer": 3,
+       "prompt_zh": "___去哪儿，能放松的地方都行。"
+      },
+      {
+       "id": "p8-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "都",
+        "又",
+        "才",
+        "就"
+       ],
+       "answer": 0,
+       "prompt_zh": "不管有什么想法，你___要说出来。"
+      },
+      {
+       "id": "p8-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "不管下雨，我都去。",
+        "不管下不下雨，我都去。",
+        "不管下雨，我就去。"
+       ],
+       "answer": 1,
+       "explain_vi": "Sau 不管 là điều kiện “mở”."
+      },
+      {
+       "id": "p8-1-4",
+       "kind": "judge",
+       "statement_zh": "不管遇到多大困难，我们也要坚持。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p8-1-5",
+       "kind": "judge",
+       "statement_zh": "不管天气很好，我都去爬山。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sau 不管 cần dạng hỏi: 天气好不好."
+      },
+      {
+       "id": "p8-1-6",
+       "kind": "fill",
+       "sentence": "不管多___，他每天都锻炼身体。",
+       "bank": [
+        "忙",
+        "很忙",
+        "太忙了",
+        "忙了"
+       ],
+       "answer": "忙"
+      },
+      {
+       "id": "p8-1-7",
+       "kind": "fill",
+       "sentence": "不管你去___，都要注意安全。",
+       "bank": [
+        "哪儿",
+        "这儿",
+        "那儿",
+        "学校"
+       ],
+       "answer": "哪儿"
+      },
+      {
+       "id": "p8-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "不管",
+        "都",
+        "谁",
+        "可以参加"
+       ],
+       "answers": [
+        "不管谁都可以参加"
+       ],
+       "vi": "Bất kể ai cũng có thể tham gia."
+      },
+      {
+       "id": "p8-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "不管",
+        "明天",
+        "我",
+        "都会来",
+        "忙不忙"
+       ],
+       "answers": [
+        "不管明天忙不忙我都会来",
+        "不管忙不忙明天我都会来"
+       ],
+       "vi": "Dù mai bận hay không tôi cũng sẽ đến."
+      },
+      {
+       "id": "p8-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "不管去哪儿",
+         "a": "能放松的地方都行"
+        },
+        {
+         "q": "不管有什么想法",
+         "a": "你都要说出来"
+        },
+        {
+         "q": "不管遇到多大困难",
+         "a": "我们也要坚持"
+        }
+       ],
+       "explain_vi": "不管 …, 都/也 …."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Annie muốn ra ngoài thư giãn, còn Bạch Gia Nguyệt thì sao?",
+     "prompt_zh": "安妮想出去放松一下，白家月呢？",
+     "options": [
+      "没时间出去",
+      "想在家复习",
+      "有别的计划",
+      "正好也想出去"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt_vi": "Cuối cùng Annie và Bạch Gia Nguyệt quyết định đi đâu?",
+     "prompt_zh": "安妮和白家月最后决定去哪里？",
+     "options": [
+      "郊区",
+      "长城",
+      "世界公园",
+      "首都机场"
+     ],
+     "answer": 1
+    }
+   ],
+   "pangdaTip": "“不到长城非好汉” = chưa leo Vạn Lý Trường Thành thì chưa phải người hùng – câu nổi tiếng trong một bài thơ của Mao Trạch Đông, nay hay dùng đùa khi rủ nhau đi Trường Thành. 长城 = Vạn Lý Trường Thành.",
+   "practice": [
+    {
+     "id": "r8-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "天气很好",
+      "最近学习太紧张了",
+      "今天是周末",
+      "有朋友来了"
+     ],
+     "answer": 1,
+     "prompt_zh": "安妮为什么想出去放松？"
+    },
+    {
+     "id": "r8-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不想出去",
+      "一定要去郊区",
+      "能放松的地方都行",
+      "一定要去长城"
+     ],
+     "answer": 2,
+     "prompt_zh": "安妮觉得去哪儿玩好？"
+    },
+    {
+     "id": "r8-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "李文",
+      "杨同乐",
+      "陈天中",
+      "王老师"
+     ],
+     "answer": 3,
+     "prompt_zh": "下周谁要带他们去郊区游玩？"
+    },
+    {
+     "id": "r8-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "郊区",
+      "商场",
+      "公园",
+      "长城"
+     ],
+     "answer": 3,
+     "prompt_zh": "她们明天去哪儿？"
+    },
+    {
+     "id": "r8-1-5",
+     "kind": "judge",
+     "statement_zh": "白家月也正好想出去。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r8-1-6",
+     "kind": "judge",
+     "statement_zh": "安妮提醒白家月明天出门要戴帽子。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Cuối tuần, Lý Văn, Dương Đồng Lạc và mọi người đi chơi ngoại ô.",
+   "scene": "⛰️",
+   "audio": "audio/hsk4/8-3.mp3",
+   "lines": [
+    {
+     "speaker": "liwen",
+     "zh": "同乐哥，你们平时工作忙吗？",
+     "vi": "Anh Đồng Lạc, bình thường công việc của các anh có bận không?",
+     "t": 0
+    },
+    {
+     "speaker": "yangtongle",
+     "zh": "挺忙的。以前我总觉得年轻时要多学多干，所以参加了公司里的很多项目，经常加班、熬夜，身体也亮起了红灯。",
+     "vi": "Khá bận. Trước đây anh luôn nghĩ lúc trẻ phải học nhiều làm nhiều, nên tham gia rất nhiều dự án của công ty, thường xuyên tăng ca, thức khuya, sức khoẻ cũng báo động đỏ.",
+     "t": 4.6
+    },
+    {
+     "speaker": "liwen",
+     "zh": "还是别给自己太大压力，否则，失去健康就不值得了。",
+     "vi": "Anh đừng tự tạo áp lực quá lớn cho mình, nếu không mất sức khoẻ thì không đáng đâu.",
+     "t": 19.53
+    },
+    {
+     "speaker": "yangtongle",
+     "zh": "是啊，后来我就不接那么多项目了。我发现暂停下来、好好休息之后，我能把工作做得更快更好。",
+     "vi": "Đúng thế, sau đó anh không nhận nhiều dự án như vậy nữa. Anh phát hiện ra tạm dừng lại, nghỉ ngơi cho tốt rồi thì anh làm việc nhanh hơn, tốt hơn.",
+     "t": 26.06
+    },
+    {
+     "speaker": "liwen",
+     "zh": "对，该工作时就工作，该放松时就要放松。",
+     "vi": "Đúng, lúc cần làm thì làm, lúc cần thư giãn thì phải thư giãn.",
+     "t": 39.35
+    },
+    {
+     "speaker": "yangtongle",
+     "zh": "是的，现在我周末常来郊区，在好山好水好风景中放松自己。",
+     "vi": "Phải, giờ cuối tuần anh hay ra ngoại ô, thư giãn giữa non xanh nước biếc cảnh đẹp.",
+     "t": 43.86
+    }
+   ],
+   "vocabAudio": "audio/hsk4/8-4.mp3",
+   "vocab": [
+    {
+     "zh": "项目",
+     "pinyin": "xiàngmù",
+     "pos": "n.",
+     "vi": "dự án, hạng mục",
+     "example": {
+      "zh": "这个项目下个月完成。",
+      "vi": "Dự án này tháng sau hoàn thành."
+     }
+    },
+    {
+     "zh": "加班",
+     "pinyin": "jiābān",
+     "pos": "v.",
+     "vi": "tăng ca",
+     "example": {
+      "zh": "他这周每天都加班。",
+      "vi": "Tuần này ngày nào anh ấy cũng tăng ca."
+     }
+    },
+    {
+     "zh": "熬夜",
+     "pinyin": "áoyè",
+     "pos": "v.",
+     "vi": "thức khuya",
+     "example": {
+      "zh": "经常熬夜对身体不好。",
+      "vi": "Thường xuyên thức khuya không tốt cho sức khoẻ."
+     }
+    },
+    {
+     "zh": "否则",
+     "pinyin": "fǒuzé",
+     "pos": "conj.",
+     "vi": "nếu không thì",
+     "example": {
+      "zh": "快走吧，否则要迟到了。",
+      "vi": "Đi nhanh lên, nếu không sẽ muộn đấy."
+     }
+    },
+    {
+     "zh": "失去",
+     "pinyin": "shīqù",
+     "pos": "v.",
+     "vi": "mất, đánh mất",
+     "example": {
+      "zh": "他失去了这次机会。",
+      "vi": "Anh ấy đã mất cơ hội lần này."
+     }
+    },
+    {
+     "zh": "值得",
+     "pinyin": "zhídé",
+     "pos": "v.",
+     "vi": "đáng, đáng giá",
+     "example": {
+      "zh": "这本书值得一看。",
+      "vi": "Cuốn sách này đáng đọc."
+     }
+    },
+    {
+     "zh": "暂停",
+     "pinyin": "zàntíng",
+     "pos": "v.",
+     "vi": "tạm dừng",
+     "example": {
+      "zh": "比赛暂停了十分钟。",
+      "vi": "Trận đấu tạm dừng mười phút."
+     }
+    },
+    {
+     "zh": "之后",
+     "pinyin": "zhīhòu",
+     "pos": "n.",
+     "vi": "sau, sau khi",
+     "example": {
+      "zh": "下课之后我们去吃饭。",
+      "vi": "Tan học xong chúng ta đi ăn."
+     }
+    },
+    {
+     "zh": "风景",
+     "pinyin": "fēngjǐng",
+     "pos": "n.",
+     "vi": "phong cảnh",
+     "example": {
+      "zh": "这里的风景真美！",
+      "vi": "Phong cảnh ở đây đẹp quá!"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g8-2",
+     "title_zh": "假设复句“……，否则……”",
+     "title_vi": "……，否则……: …, nếu không thì…",
+     "formula": [
+      [
+       {
+        "zh": "还是别给自己太大压力",
+        "label": "Yêu cầu"
+       },
+       {
+        "zh": "lời khuyên",
+        "label": "X"
+       },
+       {
+        "zh": "，否则",
+        "label": "nếu không",
+        "role": "ADV"
+       },
+       {
+        "zh": "失去健康就不值得了",
+        "label": "Hậu quả",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "Vế trước nêu yêu cầu, lời khuyên hoặc điều kiện; vế sau bắt đầu bằng 否则 nói hậu quả nếu không làm như vế trước. Vế sau hay có 就, 会, 要.",
+     "examples": [
+      {
+       "zh": "还是别给自己太大压力，否则，失去健康就不值得了。",
+       "vi": "Đừng tự tạo áp lực quá lớn, nếu không mất sức khoẻ thì không đáng."
+      },
+      {
+       "zh": "今晚早点儿睡吧，否则明天早上起不来，又该迟到了。",
+       "vi": "Tối nay ngủ sớm đi, nếu không sáng mai không dậy nổi, lại muộn nữa đấy."
+      },
+      {
+       "zh": "吃不完的菜要放进冰箱，否则很容易坏。",
+       "vi": "Đồ ăn thừa phải cho vào tủ lạnh, nếu không rất dễ hỏng."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "否则你快点儿，我们要迟到了。",
+       "right": "你快点儿，否则我们要迟到了。",
+       "why_vi": "否则 đứng đầu vế SAU, nói hậu quả."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 出门要带伞，___下雨就不好了。",
+       "options": [
+        "否则",
+        "不管",
+        "因此"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p8-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "因此",
+        "而且",
+        "不管",
+        "否则"
+       ],
+       "answer": 3,
+       "prompt_zh": "快点儿吧，___要迟到了。"
+      },
+      {
+       "id": "p8-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "又",
+        "才",
+        "再",
+        "还是"
+       ],
+       "answer": 0,
+       "prompt_zh": "今晚早点儿睡吧，否则明天早上___起不来了。",
+       "explain_vi": "否则 + hậu quả."
+      },
+      {
+       "id": "p8-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "否则吃不完的菜要放进冰箱，很容易坏。",
+        "吃不完的菜要放进冰箱，否则很容易坏。",
+        "吃不完的菜否则要放进冰箱。"
+       ],
+       "answer": 1,
+       "explain_vi": "否则 đứng đầu vế sau."
+      },
+      {
+       "id": "p8-2-4",
+       "kind": "judge",
+       "statement_zh": "别给自己太大压力，否则失去健康就不值得了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p8-2-5",
+       "kind": "judge",
+       "statement_zh": "否则你快点儿，我们要迟到了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đúng là: 你快点儿，否则我们要迟到了."
+      },
+      {
+       "id": "p8-2-6",
+       "kind": "fill",
+       "sentence": "出门要带伞，___下雨就不好了。",
+       "bank": [
+        "否则",
+        "不管",
+        "因此",
+        "与"
+       ],
+       "answer": "否则"
+      },
+      {
+       "id": "p8-2-7",
+       "kind": "fill",
+       "sentence": "你要按时吃药，否则病___好不了。",
+       "bank": [
+        "就",
+        "才",
+        "还是",
+        "再"
+       ],
+       "answer": "就"
+      },
+      {
+       "id": "p8-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "否则",
+        "多穿点儿衣服",
+        "会感冒的"
+       ],
+       "answers": [
+        "多穿点儿衣服否则会感冒的"
+       ],
+       "vi": "Mặc thêm áo vào, nếu không sẽ bị cảm."
+      },
+      {
+       "id": "p8-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "否则",
+        "提前订票",
+        "没有座位了",
+        "就"
+       ],
+       "answers": [
+        "提前订票否则就没有座位了"
+       ],
+       "vi": "Đặt vé trước đi, nếu không sẽ hết chỗ."
+      },
+      {
+       "id": "p8-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "别熬夜了",
+         "a": "否则身体会受不了"
+        },
+        {
+         "q": "今晚早点儿睡",
+         "a": "否则明天起不来"
+        },
+        {
+         "q": "吃不完的菜要放进冰箱",
+         "a": "否则很容易坏"
+        }
+       ],
+       "explain_vi": "Yêu cầu, 否则 + hậu quả."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Trước đây Dương Đồng Lạc làm việc thế nào?",
+     "prompt_zh": "杨同乐以前工作怎么样？",
+     "options": [
+      "经常加班",
+      "经常出差",
+      "总是迟到",
+      "压力不大"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Cuối tuần Dương Đồng Lạc ra ngoại ô để làm gì?",
+     "prompt_zh": "杨同乐周末来郊区是为了什么？",
+     "options": [
+      "种树",
+      "做调查",
+      "放松自己",
+      "参加活动"
+     ],
+     "answer": 2
+    }
+   ],
+   "pangdaTip": "“亮红灯” = bật đèn đỏ: cách nói ví von nghĩa là xuất hiện vấn đề nghiêm trọng. 身体亮起了红灯 = sức khoẻ báo động đỏ.",
+   "practice": [
+    {
+     "id": "r8-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "经理让他参加",
+      "工作不忙",
+      "觉得年轻时要多学多干",
+      "想要更高的工资"
+     ],
+     "answer": 2,
+     "prompt_zh": "杨同乐以前为什么参加了公司的很多项目？"
+    },
+    {
+     "id": "r8-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "身体亮起了红灯",
+      "朋友更多了",
+      "工资更高了",
+      "工作效率更高了"
+     ],
+     "answer": 0,
+     "prompt_zh": "以前经常加班熬夜，结果怎么样？"
+    },
+    {
+     "id": "r8-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "每天都加班",
+      "不去公司了",
+      "换了工作",
+      "不接那么多项目了"
+     ],
+     "answer": 3,
+     "prompt_zh": "后来杨同乐怎么做了？"
+    },
+    {
+     "id": "r8-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去商场购物",
+      "在家睡觉",
+      "在公司加班",
+      "去郊区放松自己"
+     ],
+     "answer": 3,
+     "prompt_zh": "杨同乐现在周末常常做什么？"
+    },
+    {
+     "id": "r8-2-5",
+     "kind": "judge",
+     "statement_zh": "杨同乐发现好好休息后，工作做得更快更好了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r8-2-6",
+     "kind": "judge",
+     "statement_zh": "李文觉得年轻人应该给自己很大的压力。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Lý Văn nói 别给自己太大压力."
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "title": "学会放松",
+   "passage": true,
+   "context_vi": "Bài đọc: Học cách thư giãn.",
+   "scene": "🧘",
+   "audio": "audio/hsk4/8-5.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "以前杨同乐总觉得自己年轻，就应该多学多干、积累经验。",
+     "vi": "Trước đây Dương Đồng Lạc luôn nghĩ mình còn trẻ thì nên học nhiều làm nhiều, tích luỹ kinh nghiệm.",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "很多年轻人和他想法一样。",
+     "vi": "Nhiều người trẻ cũng nghĩ giống anh.",
+     "t": 7.79
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "但是，由于工作紧张，他们经常加班、熬夜，休息不够，结果工作效率下降，健康也受到了影响。",
+     "vi": "Nhưng vì công việc căng thẳng, họ thường tăng ca, thức khuya, nghỉ ngơi không đủ, kết quả là hiệu suất công việc giảm, sức khoẻ cũng bị ảnh hưởng.",
+     "t": 13.58
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。",
+     "vi": "Bây giờ ngày càng nhiều người nhận ra rằng so với tăng ca liên tục, nghỉ ngơi tốt rồi mới làm thì hiệu suất cao hơn.",
+     "t": 25.29
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "因此，很多人开始做出改变，提醒自己减轻压力、多多放松。",
+     "vi": "Vì vậy nhiều người bắt đầu thay đổi, nhắc nhở bản thân giảm áp lực, thư giãn nhiều hơn.",
+     "t": 34.19
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "比如，杨同乐周末时或者与朋友们去郊区游玩，在大自然美丽的景色中好好放松自己；或者就在家里安安静静地看看书。",
+     "vi": "Ví dụ, cuối tuần Dương Đồng Lạc hoặc cùng bạn bè ra ngoại ô chơi, thư giãn giữa cảnh đẹp thiên nhiên; hoặc ở nhà yên tĩnh đọc sách.",
+     "t": 39.76
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "休息好了，再回去上班时，心情愉快，工作效率也更高。",
+     "vi": "Nghỉ ngơi tốt rồi, khi quay lại làm việc tâm trạng vui vẻ, hiệu suất cũng cao hơn.",
+     "t": 53.26
+    }
+   ],
+   "vocabAudio": "audio/hsk4/8-6.mp3",
+   "vocab": [
+    {
+     "zh": "效率",
+     "pinyin": "xiàolǜ",
+     "pos": "n.",
+     "vi": "hiệu suất, năng suất",
+     "example": {
+      "zh": "这个方法能提高学习效率。",
+      "vi": "Cách này có thể nâng cao hiệu quả học tập."
+     }
+    },
+    {
+     "zh": "下降",
+     "pinyin": "xiàjiàng",
+     "pos": "v.",
+     "vi": "giảm xuống",
+     "example": {
+      "zh": "最近他的成绩下降了。",
+      "vi": "Dạo này thành tích của cậu ấy giảm."
+     }
+    },
+    {
+     "zh": "相比",
+     "pinyin": "xiāngbǐ",
+     "pos": "v.",
+     "vi": "so sánh, so với",
+     "example": {
+      "zh": "跟去年相比，今年冷多了。",
+      "vi": "So với năm ngoái, năm nay lạnh hơn nhiều."
+     }
+    },
+    {
+     "zh": "因此",
+     "pinyin": "yīncǐ",
+     "pos": "conj.",
+     "vi": "vì vậy, do đó",
+     "example": {
+      "zh": "他每天锻炼，因此身体很好。",
+      "vi": "Anh ấy tập thể dục hằng ngày, vì vậy sức khoẻ rất tốt."
+     }
+    },
+    {
+     "zh": "提醒",
+     "pinyin": "tíxǐng",
+     "pos": "v.",
+     "vi": "nhắc nhở",
+     "example": {
+      "zh": "请提醒我明天带护照。",
+      "vi": "Nhắc tôi mai mang hộ chiếu nhé."
+     }
+    },
+    {
+     "zh": "与",
+     "pinyin": "yǔ",
+     "pos": "prep./conj.",
+     "vi": "với, và",
+     "example": {
+      "zh": "我与朋友一起去旅游。",
+      "vi": "Tôi đi du lịch cùng bạn bè."
+     }
+    },
+    {
+     "zh": "大自然",
+     "pinyin": "dàzìrán",
+     "pos": "n.",
+     "vi": "thiên nhiên, tự nhiên",
+     "example": {
+      "zh": "我喜欢去大自然中走走。",
+      "vi": "Tôi thích đi dạo giữa thiên nhiên."
+     }
+    },
+    {
+     "zh": "美丽",
+     "pinyin": "měilì",
+     "pos": "adj.",
+     "vi": "đẹp",
+     "example": {
+      "zh": "这里的风景很美丽。",
+      "vi": "Phong cảnh ở đây rất đẹp."
+     }
+    },
+    {
+     "zh": "景色",
+     "pinyin": "jǐngsè",
+     "pos": "n.",
+     "vi": "cảnh sắc, phong cảnh",
+     "example": {
+      "zh": "山上的景色特别好。",
+      "vi": "Cảnh sắc trên núi đặc biệt đẹp."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g8-3",
+     "title_zh": "比较句“跟……相比”",
+     "title_vi": "跟 / 与……相比: so với…",
+     "formula": [
+      [
+       {
+        "zh": "跟"
+       },
+       {
+        "zh": "与",
+        "label": "so với",
+        "role": "ADV"
+       },
+       {
+        "zh": "一直加班",
+        "label": "Đối tượng so sánh",
+        "role": "X"
+       },
+       {
+        "zh": "相比",
+        "label": "so sánh",
+        "role": "V"
+       },
+       {
+        "zh": "，休息好了再工作效率更高",
+        "label": "Kết luận",
+        "role": "X"
+       }
+      ]
+     ],
+     "explain_vi": "Dùng để so sánh hai sự vật / tình huống. 跟 dùng nhiều trong khẩu ngữ, không trang trọng; văn viết và dịp trang trọng hay dùng 与. Vế sau thường có 更, 比较….",
+     "examples": [
+      {
+       "zh": "跟一直加班相比，休息好了再工作，效率更高。",
+       "vi": "So với tăng ca liên tục, nghỉ ngơi tốt rồi mới làm thì hiệu suất cao hơn."
+      },
+      {
+       "zh": "跟读研究生相比，我更想直接工作。",
+       "vi": "So với học cao học, tôi muốn đi làm luôn hơn."
+      },
+      {
+       "zh": "跟用现金相比，手机支付更方便。",
+       "vi": "So với dùng tiền mặt, thanh toán bằng điện thoại tiện hơn."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "跟去年相比，今年很冷。",
+       "right": "跟去年相比，今年冷多了。",
+       "why_vi": "Sau 跟……相比 nên nói rõ mức độ so sánh (更, 多了…), không dùng 很."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“So với ở nhà xem TV, tôi thích ra ngoài đi dạo hơn.”",
+       "options": [
+        "跟在家看电视相比，我更喜欢出去走走。",
+        "跟相比在家看电视，我更喜欢出去走走。",
+        "我更喜欢出去走走跟在家看电视相比很。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p8-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "比较",
+        "相比",
+        "一样",
+        "不同"
+       ],
+       "answer": 1,
+       "prompt_zh": "跟一直加班___，休息好了再工作效率更高。"
+      },
+      {
+       "id": "p8-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "很",
+        "真",
+        "更",
+        "太"
+       ],
+       "answer": 2,
+       "prompt_zh": "跟用现金相比，手机支付___方便。"
+      },
+      {
+       "id": "p8-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "跟去年相比，今年很冷。",
+        "跟去年相比，今年冷多了。",
+        "跟相比去年，今年冷多了。"
+       ],
+       "answer": 1,
+       "explain_vi": "So sánh cần nói rõ mức độ (更, 多了…)."
+      },
+      {
+       "id": "p8-3-4",
+       "kind": "judge",
+       "statement_zh": "与读研究生相比，我更想直接工作。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p8-3-5",
+       "kind": "judge",
+       "statement_zh": "跟坐地铁相比，坐公交车很慢。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Không dùng 很; nên nói 更慢 / 慢多了."
+      },
+      {
+       "id": "p8-3-6",
+       "kind": "fill",
+       "sentence": "___在家里看电视相比，我更喜欢去大自然中走走。",
+       "bank": [
+        "跟",
+        "对",
+        "从",
+        "在"
+       ],
+       "answer": "跟"
+      },
+      {
+       "id": "p8-3-7",
+       "kind": "fill",
+       "sentence": "跟第一份工作的工资相比，更重要的是积累___。",
+       "bank": [
+        "经验",
+        "天气",
+        "价格",
+        "风景"
+       ],
+       "answer": "经验"
+      },
+      {
+       "id": "p8-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "跟",
+        "相比",
+        "骑自行车",
+        "坐地铁更快"
+       ],
+       "answers": [
+        "跟骑自行车相比坐地铁更快"
+       ],
+       "vi": "So với đi xe đạp, tàu điện ngầm nhanh hơn."
+      },
+      {
+       "id": "p8-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "相比",
+        "跟",
+        "我更喜欢郊区",
+        "市区"
+       ],
+       "answers": [
+        "跟市区相比我更喜欢郊区"
+       ],
+       "vi": "So với nội thành, tôi thích ngoại ô hơn."
+      },
+      {
+       "id": "p8-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "跟一直加班相比",
+         "a": "休息好了再工作效率更高"
+        },
+        {
+         "q": "跟用现金相比",
+         "a": "手机支付更方便"
+        },
+        {
+         "q": "跟读研究生相比",
+         "a": "我更想直接工作"
+        }
+       ],
+       "explain_vi": "跟……相比, … 更 …."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Theo bài, thường xuyên tăng ca, thức khuya sẽ thế nào?",
+     "prompt_zh": "根据课文，经常加班、熬夜会怎么样？",
+     "options": [
+      "工作效率更高",
+      "学习成绩提高",
+      "心情变得很差",
+      "健康受到影响"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt_vi": "Cuối tuần nghỉ ngơi tốt mang lại thay đổi gì cho Dương Đồng Lạc?",
+     "prompt_zh": "周末好好休息，给杨同乐带来了什么变化？",
+     "options": [
+      "工作少了",
+      "朋友多了",
+      "心情更差",
+      "工作效率更高"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "Tính từ hai âm tiết lặp lại kiểu AABB để miêu tả sinh động hơn: 安静 → 安安静静, 高兴 → 高高兴兴, 干净 → 干干净净.",
+   "practice": [
+    {
+     "id": "r8-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "多旅游",
+      "多休息",
+      "多学多干、积累经验",
+      "少工作"
+     ],
+     "answer": 2,
+     "prompt_zh": "很多年轻人以前觉得年轻时应该怎么样？"
+    },
+    {
+     "id": "r8-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "工作效率下降，健康受到影响",
+      "工资更高",
+      "心情更好",
+      "工作效率更高"
+     ],
+     "answer": 0,
+     "prompt_zh": "经常加班、熬夜会怎么样？"
+    },
+    {
+     "id": "r8-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "休息好了再工作，效率更高",
+      "一直加班效率更高",
+      "不工作最好",
+      "工作比休息重要"
+     ],
+     "answer": 0,
+     "prompt_zh": "现在越来越多的人认识到了什么？"
+    },
+    {
+     "id": "r8-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去医院",
+      "去公司加班",
+      "去郊区游玩或在家看书",
+      "去商场"
+     ],
+     "answer": 2,
+     "prompt_zh": "杨同乐周末怎么放松自己？"
+    },
+    {
+     "id": "r8-3-5",
+     "kind": "judge",
+     "statement_zh": "休息好了再去上班，心情愉快，效率也更高。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    },
+    {
+     "id": "r8-3-6",
+     "kind": "judge",
+     "statement_zh": "现在很多人都不想改变自己的工作习惯。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Nhiều người 开始做出改变."
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "title": "去哪儿放松好",
+   "passage": true,
+   "context_vi": "Bài đọc: Đi đâu thư giãn thì tốt.",
+   "scene": "🏯",
+   "audio": "audio/hsk4/8-7.mp3",
+   "lines": [
+    {
+     "speaker": "xiaoyu",
+     "zh": "一到周末，很多人都喜欢外出游玩。你一般去哪里呢？",
+     "vi": "Cứ đến cuối tuần là nhiều người thích ra ngoài đi chơi. Bạn thường đi đâu?",
+     "t": 0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "我生活在中国的首都——北京。",
+     "vi": "Tôi sống ở thủ đô Trung Quốc – Bắc Kinh.",
+     "t": 7.12
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "在北京，周末的时候，有人会在市区公园走走，看看眼前的美景；",
+     "vi": "Ở Bắc Kinh, vào cuối tuần, có người đi dạo công viên trong nội thành, ngắm cảnh đẹp trước mắt;",
+     "t": 10.35
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "有人喜欢去参观长城、故宫等有名的景点，放松心情的同时，也能了解历史文化。",
+     "vi": "có người thích đi tham quan Vạn Lý Trường Thành, Cố Cung và các danh thắng nổi tiếng, vừa thư giãn tinh thần vừa tìm hiểu lịch sử văn hoá.",
+     "t": 17.1
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "北京交通很方便，所以我和家人更爱乘坐公交车去郊区，偶尔也会自己开车。",
+     "vi": "Giao thông Bắc Kinh rất thuận tiện nên tôi và gia đình thích đi xe buýt ra ngoại ô hơn, thỉnh thoảng cũng tự lái xe.",
+     "t": 26.02
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "郊区有山有水，还有很多农家乐，吃、玩、住都十分方便。",
+     "vi": "Ngoại ô có núi có sông, lại có nhiều nhà vườn du lịch, ăn, chơi, ở đều rất tiện.",
+     "t": 35.05
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "在我看来，不管去哪里玩，实际上都是为了放松。",
+     "vi": "Theo tôi, đi chơi ở đâu thì thực ra cũng đều là để thư giãn.",
+     "t": 42.0
+    },
+    {
+     "speaker": "xiaoyu",
+     "zh": "也可以说，只要能放松，去哪儿都合适。",
+     "vi": "Cũng có thể nói, chỉ cần thư giãn được thì đi đâu cũng hợp.",
+     "t": 47.27
+    }
+   ],
+   "vocabAudio": "audio/hsk4/8-8.mp3",
+   "vocab": [
+    {
+     "zh": "首都",
+     "pinyin": "shǒudū",
+     "pos": "n.",
+     "vi": "thủ đô",
+     "example": {
+      "zh": "河内是越南的首都。",
+      "vi": "Hà Nội là thủ đô của Việt Nam."
+     }
+    },
+    {
+     "zh": "市区",
+     "pinyin": "shìqū",
+     "pos": "n.",
+     "vi": "nội thành, khu trung tâm",
+     "example": {
+      "zh": "市区的房子比较贵。",
+      "vi": "Nhà ở nội thành khá đắt."
+     }
+    },
+    {
+     "zh": "眼前",
+     "pinyin": "yǎnqián",
+     "pos": "n.",
+     "vi": "trước mắt",
+     "example": {
+      "zh": "眼前是美丽的大海。",
+      "vi": "Trước mắt là biển xanh tươi đẹp."
+     }
+    },
+    {
+     "zh": "美景",
+     "pinyin": "měijǐng",
+     "pos": "n.",
+     "vi": "cảnh đẹp",
+     "example": {
+      "zh": "山上有很多美景。",
+      "vi": "Trên núi có nhiều cảnh đẹp."
+     }
+    },
+    {
+     "zh": "参观",
+     "pinyin": "cānguān",
+     "pos": "v.",
+     "vi": "tham quan",
+     "example": {
+      "zh": "我们去参观了长城。",
+      "vi": "Chúng tôi đã đi tham quan Vạn Lý Trường Thành."
+     }
+    },
+    {
+     "zh": "景点",
+     "pinyin": "jǐngdiǎn",
+     "pos": "n.",
+     "vi": "điểm tham quan, danh thắng",
+     "example": {
+      "zh": "这个城市有很多有名的景点。",
+      "vi": "Thành phố này có nhiều danh thắng nổi tiếng."
+     }
+    },
+    {
+     "zh": "交通",
+     "pinyin": "jiāotōng",
+     "pos": "n.",
+     "vi": "giao thông",
+     "example": {
+      "zh": "这里的交通很方便。",
+      "vi": "Giao thông ở đây rất tiện."
+     }
+    },
+    {
+     "zh": "乘坐",
+     "pinyin": "chéngzuò",
+     "pos": "v.",
+     "vi": "đi (phương tiện)",
+     "example": {
+      "zh": "我们乘坐飞机去上海。",
+      "vi": "Chúng tôi đi máy bay tới Thượng Hải."
+     }
+    },
+    {
+     "zh": "十分",
+     "pinyin": "shífēn",
+     "pos": "adv.",
+     "vi": "rất, vô cùng",
+     "example": {
+      "zh": "我十分喜欢这个地方。",
+      "vi": "Tôi vô cùng thích nơi này."
+     }
+    },
+    {
+     "zh": "实际上",
+     "pinyin": "shíjìshang",
+     "pos": "adv.",
+     "vi": "thực ra, trên thực tế",
+     "example": {
+      "zh": "他看起来很年轻，实际上已经五十岁了。",
+      "vi": "Trông ông ấy rất trẻ, thực ra đã năm mươi tuổi rồi."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h4-g8-4",
+     "title_zh": "固定短语“有A有B”",
+     "title_vi": "有A有B: có A có B",
+     "formula": [
+      [
+       {
+        "zh": "郊区",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "有",
+        "label": "có",
+        "role": "V"
+       },
+       {
+        "zh": "山",
+        "label": "A",
+        "role": "N"
+       },
+       {
+        "zh": "有",
+        "label": "có",
+        "role": "V"
+       },
+       {
+        "zh": "水",
+        "label": "B",
+        "role": "N"
+       }
+      ]
+     ],
+     "explain_vi": "A và B thường là từ đơn âm tiết (ít khi hai âm tiết), có nghĩa liên quan, gần nhau hoặc đối nhau. Cụm này nói sự phong phú, đầy đủ nhiều mặt: 有山有水, 有说有笑, 有大有小.",
+     "examples": [
+      {
+       "zh": "郊区有山有水，还有很多农家乐。",
+       "vi": "Ngoại ô có núi có sông, lại có nhiều nhà vườn du lịch."
+      },
+      {
+       "zh": "超市里的苹果有大有小，有红有绿，看起来都非常好吃。",
+       "vi": "Táo trong siêu thị có to có nhỏ, có đỏ có xanh, trông đều rất ngon."
+      },
+      {
+       "zh": "春天，公园里到处都是人，有男有女，有大人有孩子，特别热闹。",
+       "vi": "Mùa xuân, công viên đâu đâu cũng là người, có nam có nữ, có người lớn có trẻ con, vô cùng náo nhiệt."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "这里有很多山有很多水。",
+       "right": "这里有山有水。",
+       "why_vi": "有A有B là cụm cố định ngắn gọn, A và B thường là từ đơn, không thêm 很多."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Điền vào: 他们一边吃饭一边聊天，有说___，特别开心。",
+       "options": [
+        "有笑",
+        "有哭",
+        "有吃"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "p8-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "又",
+        "也",
+        "和",
+        "有"
+       ],
+       "answer": 3,
+       "prompt_zh": "郊区有山___水，风景很美。"
+      },
+      {
+       "id": "p8-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "少",
+        "小",
+        "红",
+        "多"
+       ],
+       "answer": 1,
+       "prompt_zh": "超市里的苹果有大有___，看起来都很好吃。",
+       "explain_vi": "A, B thường đối nhau hoặc gần nghĩa."
+      },
+      {
+       "id": "p8-4-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "走",
+        "吃",
+        "笑",
+        "哭"
+       ],
+       "answer": 2,
+       "prompt_zh": "他们边吃边聊，有说有___，特别开心。"
+      },
+      {
+       "id": "p8-4-4",
+       "kind": "judge",
+       "statement_zh": "公园里有男有女，有大人有孩子，特别热闹。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true
+      },
+      {
+       "id": "p8-4-5",
+       "kind": "judge",
+       "statement_zh": "这里有很多山有很多水。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "有A有B ngắn gọn, A và B là từ đơn: 有山有水."
+      },
+      {
+       "id": "p8-4-6",
+       "kind": "fill",
+       "sentence": "我们班的同学有高有___，有胖有瘦。",
+       "bank": [
+        "矮",
+        "大",
+        "多",
+        "长"
+       ],
+       "answer": "矮"
+      },
+      {
+       "id": "p8-4-7",
+       "kind": "fill",
+       "sentence": "这家饭馆的菜有甜有___，口味很多。",
+       "bank": [
+        "辣",
+        "好",
+        "多",
+        "贵"
+       ],
+       "answer": "辣"
+      },
+      {
+       "id": "p8-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "有",
+        "有",
+        "这里",
+        "山",
+        "水"
+       ],
+       "answers": [
+        "这里有山有水"
+       ],
+       "vi": "Ở đây có núi có sông."
+      },
+      {
+       "id": "p8-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "有大有小",
+        "的",
+        "超市里",
+        "西瓜"
+       ],
+       "answers": [
+        "超市里的西瓜有大有小"
+       ],
+       "vi": "Dưa hấu trong siêu thị có to có nhỏ."
+      },
+      {
+       "id": "p8-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "郊区有山有水",
+         "a": "还有很多农家乐"
+        },
+        {
+         "q": "他们一边吃饭一边聊天",
+         "a": "有说有笑"
+        },
+        {
+         "q": "春天公园里有男有女",
+         "a": "特别热闹"
+        }
+       ],
+       "explain_vi": "有A有B."
+      }
+     ]
+    }
+   ],
+   "listenQuiz": [
+    {
+     "prompt_vi": "Theo bài, cuối tuần nhiều người thích làm gì?",
+     "prompt_zh": "根据课文，周末的时候，很多人喜欢做什么？",
+     "options": [
+      "外出游玩",
+      "在家看书",
+      "去商场购物",
+      "去公司加班"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Vì sao tác giả và gia đình thích đi xe buýt ra ngoại ô?",
+     "prompt_zh": "他和家人为什么喜欢坐公交车去郊区？",
+     "options": [
+      "公交车快",
+      "公交车人少",
+      "可以看风景",
+      "北京交通方便"
+     ],
+     "answer": 3
+    }
+   ],
+   "pangdaTip": "农家乐 (nóngjiālè) là kiểu du lịch nhà vườn ở ngoại ô: nông dân mở nhà cho khách đến ăn uống, nghỉ lại, trải nghiệm làm nông. Cuối tuần người thành phố hay đi 农家乐. 故宫 = Cố Cung (Tử Cấm Thành).",
+   "practice": [
+    {
+     "id": "r8-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "上海",
+      "哈尔滨",
+      "北京",
+      "广州"
+     ],
+     "answer": 2,
+     "prompt_zh": "他生活在哪个城市？"
+    },
+    {
+     "id": "r8-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "那里很近",
+      "那里人少",
+      "放松心情的同时也能了解历史文化",
+      "那里很便宜"
+     ],
+     "answer": 2,
+     "prompt_zh": "有人喜欢去参观长城、故宫，为什么？"
+    },
+    {
+     "id": "r8-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "开车",
+      "坐公交车",
+      "骑自行车",
+      "坐高铁"
+     ],
+     "answer": 1,
+     "prompt_zh": "他和家人一般怎么去郊区？"
+    },
+    {
+     "id": "r8-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "有山有水，还有很多农家乐",
+      "有很多大商场",
+      "有很多大学",
+      "有很多公司"
+     ],
+     "answer": 0,
+     "prompt_zh": "郊区有什么？"
+    },
+    {
+     "id": "r8-4-5",
+     "kind": "judge",
+     "statement_zh": "他一次也没有自己开车去郊区。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "Thỉnh thoảng 也会自己开车."
+    },
+    {
+     "id": "r8-4-6",
+     "kind": "judge",
+     "statement_zh": "他认为，只要能放松，去哪儿都合适。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "sentence": "从北京___高铁去上海，四五个小时就能到，特别快。",
+   "bank": [
+    "戴",
+    "主意",
+    "乘坐",
+    "提醒",
+    "紧张"
+   ],
+   "answer": "乘坐",
+   "kind": "fill"
+  },
+  {
+   "id": "e2",
+   "sentence": "下雨天妈妈总是___我，出门时别忘了带雨伞。",
+   "bank": [
+    "戴",
+    "主意",
+    "乘坐",
+    "提醒",
+    "紧张"
+   ],
+   "answer": "提醒",
+   "kind": "fill"
+  },
+  {
+   "id": "e3",
+   "sentence": "夏天比较热，出汗多，所以我一般不___手表。",
+   "bank": [
+    "戴",
+    "主意",
+    "乘坐",
+    "提醒",
+    "紧张"
+   ],
+   "answer": "戴",
+   "kind": "fill"
+  },
+  {
+   "id": "e4",
+   "sentence": "他今天是第一次参加比赛，所以十分___。",
+   "bank": [
+    "戴",
+    "主意",
+    "乘坐",
+    "提醒",
+    "紧张"
+   ],
+   "answer": "紧张",
+   "kind": "fill"
+  },
+  {
+   "id": "e5",
+   "sentence": "大家正不知道怎么办时，小文想出了一个好___，问题马上就解决了。",
+   "bank": [
+    "戴",
+    "主意",
+    "乘坐",
+    "提醒",
+    "紧张"
+   ],
+   "answer": "主意",
+   "kind": "fill"
+  },
+  {
+   "id": "e6",
+   "sentence": "A：明天有什么安排？ B：明天就安排了一个___——长城。因为有些远，需要坐高铁去。",
+   "bank": [
+    "风景",
+    "下降",
+    "否则",
+    "景点",
+    "实际上"
+   ],
+   "answer": "景点",
+   "kind": "fill"
+  },
+  {
+   "id": "e7",
+   "sentence": "A：长城的___太美了，我很喜欢。你以前来过吗？ B：来过，这是我第三次来了。",
+   "bank": [
+    "风景",
+    "下降",
+    "否则",
+    "景点",
+    "实际上"
+   ],
+   "answer": "风景",
+   "kind": "fill"
+  },
+  {
+   "id": "e8",
+   "sentence": "A：你怎么了？感觉这段时间你的工作效率___了。 B：可能是因为最近晚上睡不着，休息不好。",
+   "bank": [
+    "风景",
+    "下降",
+    "否则",
+    "景点",
+    "实际上"
+   ],
+   "answer": "下降",
+   "kind": "fill"
+  },
+  {
+   "id": "e9",
+   "sentence": "A：这道菜看着不太好吃，我不想吃。 B：___挺好吃的，你尝尝。",
+   "bank": [
+    "风景",
+    "下降",
+    "否则",
+    "景点",
+    "实际上"
+   ],
+   "answer": "实际上",
+   "kind": "fill"
+  },
+  {
+   "id": "e10",
+   "sentence": "A：我刚收到通知，今天下午要停水。 B：那咱们赶快多接点儿水，___做不了饭了。",
+   "bank": [
+    "风景",
+    "下降",
+    "否则",
+    "景点",
+    "实际上"
+   ],
+   "answer": "否则",
+   "kind": "fill"
+  },
+  {
+   "id": "e11",
+   "kind": "reorder",
+   "tiles": [
+    "都",
+    "不管",
+    "我",
+    "去哪儿",
+    "愿意"
+   ],
+   "answers": [
+    "不管去哪儿我都愿意"
+   ],
+   "vi": "Dù đi đâu tôi cũng sẵn lòng.",
+   "explain_vi": "不管 + điều kiện，(chủ ngữ) + 都 + kết quả."
+  },
+  {
+   "id": "e12",
+   "kind": "reorder",
+   "tiles": [
+    "相比",
+    "跟",
+    "骑车",
+    "坐地铁",
+    "更快"
+   ],
+   "answers": [
+    "跟骑车相比坐地铁更快",
+    "跟坐地铁相比骑车更快"
+   ],
+   "vi": "So với đi xe đạp, đi tàu điện ngầm nhanh hơn.",
+   "explain_vi": "跟 + A + 相比，B + 更……"
+  },
+  {
+   "id": "e13",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "咱们明天去哪儿放松放松？",
+     "a": "不管去哪儿都行。"
+    },
+    {
+     "q": "你以前工作忙吗？",
+     "a": "挺忙的，经常加班、熬夜。"
+    },
+    {
+     "q": "郊区怎么样？",
+     "a": "有山有水，风景很美。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Có nên có áp lực không?",
+  "steps_vi": [
+   "Thảo luận nhóm 3–5 người: “Con người có nên có áp lực không?” Sau đó một người đại diện nói quan điểm của nhóm.",
+   "Viết: khi áp lực lớn, em thường làm gì để thư giãn? Giới thiệu một nơi em thích đến vào cuối tuần (khoảng 100 chữ).",
+   "Dùng 不管……都……, 否则, 跟……相比, 有A有B"
+  ],
+  "patterns": [
+   {
+    "zh": "最近压力太大了，我想出去放松放松。",
+    "vi": "Dạo này áp lực lớn quá, tôi muốn ra ngoài thư giãn."
+   },
+   {
+    "zh": "不管多忙，都要注意休息。",
+    "vi": "Dù bận thế nào cũng phải chú ý nghỉ ngơi."
+   },
+   {
+    "zh": "别熬夜了，否则身体会受不了的。",
+    "vi": "Đừng thức khuya nữa, nếu không cơ thể sẽ không chịu nổi."
+   },
+   {
+    "zh": "跟在家里相比，我更喜欢去郊区。",
+    "vi": "So với ở nhà, tôi thích ra ngoại ô hơn."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Người Trung Quốc thư giãn cuối tuần",
+  "body_vi": [
+   "Du lịch ngắn quanh thành phố (周边游) rất phổ biến: đi 农家乐, leo núi, cắm trại (露营), thăm các thị trấn cổ gần thành phố.",
+   "Ở Bắc Kinh, đoạn Trường Thành Bát Đạt Lĩnh (八达岭) và Mộ Điền Dụ (慕田峪) là hai điểm được khách tham quan nhiều nhất; Cố Cung cần đặt vé trước trên mạng.",
+   "Hai kỳ nghỉ dài nhất trong năm là Tết Nguyên đán (春节) và Quốc khánh 1/10 (国庆节) – thường được gọi là “tuần lễ vàng” (黄金周), các điểm du lịch rất đông.",
+   "Người già hay tập thái cực quyền, nhảy múa ở quảng trường (广场舞) vào buổi sáng và tối – một cách thư giãn rất đặc trưng ở các thành phố Trung Quốc."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Du lịch quanh vùng",
+     "周边游",
+     "zhōubiānyóu"
+    ],
+    [
+     "Cắm trại",
+     "露营",
+     "lùyíng"
+    ],
+    [
+     "Tuần lễ vàng",
+     "黄金周",
+     "huángjīnzhōu"
+    ],
+    [
+     "Nhảy quảng trường",
+     "广场舞",
+     "guǎngchǎngwǔ"
+    ],
+    [
+     "Cố Cung",
+     "故宫",
+     "Gùgōng"
+    ]
+   ]
+  }
+ }
+}
