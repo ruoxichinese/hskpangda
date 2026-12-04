@@ -28,6 +28,7 @@ const NotFound = lazy(() => withReload(import('./pages/NotFound')));
 const AccountPage = lazy(() => withReload(import('./pages/AccountPage')));
 const TeacherPage = lazy(() => withReload(import('./pages/TeacherPage')));
 const ExamPage = lazy(() => withReload(import('./pages/ExamPage')));
+const RoomPage = lazy(() => withReload(import('./room/RoomPage')));
 
 function Loading() {
   return (
@@ -79,6 +80,7 @@ export default function App() {
                 <Route path="cai-dat" element={<SettingsPage />} />
                 <Route path="tai-khoan" element={<AccountPage />} />
                 <Route path="giao-vien" element={<TeacherPage />} />
+                <Route path="phong" element={<RoomPage />} />
                 <Route path="*" element={<NotFound />} />
               </Route>
             </Routes>

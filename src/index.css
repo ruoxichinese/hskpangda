@@ -140,3 +140,10 @@ rt { font-family: 'Nunito', system-ui, sans-serif; font-size: 0.46em; white-spac
   .print-page-break { break-before: page; }
   .write-line { border-bottom: 1px solid #555; height: 2.2em; }
 }
+
+/* ===== Phòng Của Pàngdá: hiệu ứng măng bay vào ví ===== */
+@keyframes bb-fly { 0% { transform: translate(var(--x), 70px) scale(1.3); opacity: 0 } 20% { opacity: 1 } 100% { transform: translate(-8px, -26px) scale(.6); opacity: 0 } }
+@keyframes bb-plus { 0% { transform: translateY(6px); opacity: 0 } 25%,80% { transform: translateY(0); opacity: 1 } 100% { opacity: 0 } }
+.bb-fly { right: 0; top: 0; animation: bb-fly .9s ease-in both; }
+.bb-plus { animation: bb-plus 1.5s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .bb-fly { display: none; } .bb-plus { animation: none !important; } }

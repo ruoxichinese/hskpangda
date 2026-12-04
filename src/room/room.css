@@ -1,0 +1,6 @@
+/* Chỉ tải cùng trang Phòng */
+@keyframes room-sway { 0%,100% { transform: rotate(0) } 25% { transform: rotate(-3deg) } 75% { transform: rotate(3deg) } }
+.room-sway { animation: room-sway 1.2s ease-in-out 2; transform-box: fill-box; transform-origin: 50% 100%; }
+.room-hit { cursor: pointer; outline: none; }
+.room-hit:focus-visible { filter: drop-shadow(0 0 3px rgb(var(--c-primary))); }
+.room-drawer { transition: transform .28s ease-out; }
