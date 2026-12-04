@@ -1,1027 +1,1724 @@
 {
-  "id": 1,
-  "level": "hsk3",
-  "status": "ready",
-  "title": {
-    "zh": "我们去机场接你们",
-    "pinyin": "Wǒmen qù jīchǎng jiē nǐmen",
-    "vi": "Chúng tôi ra sân bay đón các bạn"
+ "id": 1,
+ "level": "hsk3",
+ "status": "ready",
+ "title": {
+  "zh": "我们去机场接你们",
+  "pinyin": "Wǒmen qù jīchǎng jiē nǐmen",
+  "vi": "Chúng tôi ra sân bay đón các bạn"
+ },
+ "grammarTopics_vi": [
+  "Cụm cố định 看上去 / 看起来",
+  "Đại từ nghi vấn không dùng để hỏi (1): chỉ điều không xác định",
+  "Nhiều định ngữ cùng bổ nghĩa cho một danh từ"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Dùng nhiều định ngữ để miêu tả đặc điểm của người hoặc đồ vật",
+   "doneWhen": [
+    "text-3"
+   ]
   },
-  "grammarTopics_vi": [
-    "Cụm cố định 看上去 / 看起来",
-    "Đại từ nghi vấn không dùng để hỏi (1): chỉ điều không xác định",
-    "Nhiều định ngữ cùng bổ nghĩa cho một danh từ"
-  ],
-  "objectives": [
-    {
-      "id": "o1",
-      "vi": "Dùng nhiều định ngữ để miêu tả đặc điểm của người hoặc đồ vật",
-      "doneWhen": [
-        "text-3"
-      ]
-    },
-    {
-      "id": "o2",
-      "vi": "Xử lý tình huống thất lạc đồ ở sân bay",
-      "doneWhen": [
-        "text-2",
-        "text-4"
-      ]
-    },
-    {
-      "id": "o3",
-      "vi": "Dùng đại từ nghi vấn để nói về người, vật, nơi chốn không xác định",
-      "doneWhen": [
-        "text-2"
-      ]
-    },
-    {
-      "id": "o4",
-      "vi": "Nói về vẻ bề ngoài bằng 看上去 / 看起来",
-      "doneWhen": [
-        "text-1"
-      ]
-    }
-  ],
-  "warmup": [
-    {
-      "emoji": "🖼️",
-      "word": "照片",
-      "pinyin": "zhàopiàn",
-      "vi": "ảnh"
-    },
-    {
-      "emoji": "🧳",
-      "word": "行李",
-      "pinyin": "xíngli",
-      "vi": "hành lý"
-    },
-    {
-      "emoji": "💇",
-      "word": "头发",
-      "pinyin": "tóufa",
-      "vi": "tóc"
-    },
-    {
-      "emoji": "📏",
-      "word": "身高",
-      "pinyin": "shēngāo",
-      "vi": "chiều cao"
-    },
-    {
-      "emoji": "🛂",
-      "word": "护照",
-      "pinyin": "hùzhào",
-      "vi": "hộ chiếu"
-    }
-  ],
-  "texts": [
-    {
-      "id": "text-1",
-      "context_vi": "Ở nhà, anh Lưu Minh và chị Nhất Tuyết ngồi trên sofa xem ảnh trên điện thoại.",
-      "scene": "🛋️",
-      "audio": "audio/hsk3/1-1.mp3",
-      "vocabAudio": "audio/hsk3/1-2.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Anh Lưu Minh và chị Nhất Tuyết đang làm gì?",
-          "options": [
-            "看电视",
-            "看手机",
-            "去机场"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Anh Lưu Minh cùng chị Nhất Tuyết ra sân bay làm gì?",
-          "options": [
-            "坐飞机",
-            "找朋友",
-            "接白家月"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "liuming",
-          "zh": "这是杨同乐吗？他怎么跟白家月在一起？",
-          "vi": "Đây có phải Dương Đồng Lạc không? Sao anh ấy lại đi cùng Bạch Gia Nguyệt?",
-          "t": 0
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "他不是杨同乐，他叫李文，是白家月的好朋友。",
-          "vi": "Không phải Dương Đồng Lạc đâu, cậu ấy tên Lý Văn, là bạn thân của Bạch Gia Nguyệt.",
-          "t": 4.39
-        },
-        {
-          "speaker": "liuming",
-          "zh": "我还以为是同乐呢，他们看上去有点儿像。",
-          "vi": "Anh còn tưởng là Đồng Lạc chứ, trông họ hơi giống nhau.",
-          "t": 9.5
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "是长得有点儿像，但是他比同乐高，身高有一米八。",
-          "vi": "Đúng là trông hơi giống, nhưng cậu ấy cao hơn Đồng Lạc, cao tới một mét tám.",
-          "t": 14.33
-        },
-        {
-          "speaker": "liuming",
-          "zh": "看起来也比同乐瘦一点儿。",
-          "vi": "Trông cũng gầy hơn Đồng Lạc một chút.",
-          "t": 20.01
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "下个星期家月和李文要来北京，我去机场接他们。",
-          "vi": "Tuần sau Gia Nguyệt và Lý Văn sẽ đến Bắc Kinh, em ra sân bay đón họ.",
-          "t": 23.13
-        },
-        {
-          "speaker": "liuming",
-          "zh": "他们哪天到北京？我跟你一起去机场接他们吧。",
-          "vi": "Hôm nào họ đến Bắc Kinh? Anh đi cùng em ra sân bay đón họ nhé.",
-          "t": 28.81
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "以为",
-          "pinyin": "yǐwéi",
-          "pos": "v.",
-          "vi": "tưởng (là) – thường là tưởng sai",
-          "example": {
-            "zh": "我以为你是老师。",
-            "vi": "Tôi cứ tưởng bạn là giáo viên."
-          }
-        },
-        {
-          "zh": "像",
-          "pinyin": "xiàng",
-          "pos": "v.",
-          "vi": "giống",
-          "example": {
-            "zh": "你长得很像你妈妈。",
-            "vi": "Bạn trông rất giống mẹ."
-          }
-        },
-        {
-          "zh": "长",
-          "pinyin": "zhǎng",
-          "pos": "v.",
-          "vi": "mọc, lớn; trông (ngoại hình)",
-          "example": {
-            "zh": "她长得很漂亮。",
-            "vi": "Cô ấy rất xinh."
-          },
-          "note_vi": "Đọc cháng khi nghĩa là “dài”."
-        },
-        {
-          "zh": "身高",
-          "pinyin": "shēngāo",
-          "pos": "n.",
-          "vi": "chiều cao",
-          "example": {
-            "zh": "他身高一米八。",
-            "vi": "Anh ấy cao một mét tám."
-          }
-        },
-        {
-          "zh": "米",
-          "pinyin": "mǐ",
-          "pos": "m.",
-          "vi": "mét",
-          "example": {
-            "zh": "一米八",
-            "vi": "1 m 80"
-          }
-        },
-        {
-          "zh": "瘦",
-          "pinyin": "shòu",
-          "pos": "adj.",
-          "vi": "gầy",
-          "example": {
-            "zh": "他比我瘦。",
-            "vi": "Anh ấy gầy hơn tôi."
-          }
-        },
-        {
-          "zh": "接",
-          "pinyin": "jiē",
-          "pos": "v.",
-          "vi": "đón",
-          "example": {
-            "zh": "我们去机场接你们。",
-            "vi": "Chúng tôi ra sân bay đón các bạn."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h3-g1-1",
-          "title_zh": "固定短语“看上去/看起来”",
-          "title_vi": "看上去 / 看起来: trông, có vẻ",
-          "formula": [
-            [
-              {
-                "zh": "他们",
-                "label": "Người / vật",
-                "role": "S"
-              },
-              {
-                "zh": "看上去 / 看起来",
-                "label": "trông có vẻ",
-                "role": "ADV"
-              },
-              {
-                "zh": "有点儿像",
-                "label": "Nhận xét",
-                "role": "V"
-              }
-            ]
-          ],
-          "explain_vi": "Dùng để nhận xét theo vẻ bề ngoài, cảm nhận ban đầu – giống “trông”, “có vẻ” trong tiếng Việt. 看起来 còn dùng được cho mùi vị, cảm giác nói chung (这些菜看起来很好吃); 看上去 thiên về hình dáng nhìn thấy.",
-          "examples": [
-            {
-              "zh": "他们看上去有点儿像。",
-              "vi": "Trông họ hơi giống nhau."
-            },
-            {
-              "zh": "这些菜看起来都很好吃。",
-              "vi": "Mấy món này trông đều rất ngon."
-            },
-            {
-              "zh": "那个新来的老师看上去很年轻。",
-              "vi": "Thầy giáo mới đến trông rất trẻ."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "他看上去是很累。",
-              "right": "他看上去很累。",
-              "why_vi": "Sau 看上去 là tính từ, không cần 是 – giống lỗi “我是很忙” đã học ở HSK 1."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Trông bạn hôm nay hơi mệt.”",
-              "options": [
-                "你今天看起来有点儿累。",
-                "你今天看起来是累。",
-                "你看起来今天累有点儿。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "以为 thường dùng khi bạn đã nghĩ SAI: 我以为是同乐 = tưởng là Đồng Lạc (nhưng không phải). Nghĩ bình thường thì dùng 觉得 hoặc 想."
-    },
-    {
-      "id": "text-2",
-      "context_vi": "Ở sân bay, Lý Văn và Gia Nguyệt chờ lấy hành lý.",
-      "scene": "🧳",
-      "audio": "audio/hsk3/1-3.mp3",
-      "vocabAudio": "audio/hsk3/1-4.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Lý Văn và Gia Nguyệt đang làm gì ở sân bay?",
-          "options": [
-            "等箱子",
-            "等同学",
-            "等王一雪"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Vì sao Gia Nguyệt rất sốt ruột?",
-          "options": [
-            "护照丢了",
-            "行李箱丢了",
-            "拿错行李箱了"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "baijiayue",
-          "zh": "我的行李怎么还没出来？是不是丢了？",
-          "vi": "Hành lý của mình sao vẫn chưa ra? Có phải bị mất rồi không?",
-          "t": 0.51
-        },
-        {
-          "speaker": "liwen",
-          "zh": "你的行李箱是什么样的？",
-          "vi": "Vali của cậu trông thế nào?",
-          "t": 4.99
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "是一个黑色的箱子，上面写着我的名字和电话号码。",
-          "vi": "Là một cái vali màu đen, trên đó có ghi tên và số điện thoại của mình.",
-          "t": 7.82
-        },
-        {
-          "speaker": "liwen",
-          "zh": "我好像在哪儿看到过这个箱子，是不是有人拿错了？",
-          "vi": "Hình như mình đã thấy cái vali này ở đâu đó, có phải ai cầm nhầm rồi không?",
-          "t": 14.73
-        },
-        {
-          "speaker": "baijiayue",
-          "zh": "我们快找谁问一下吧，箱子里有不少重要的东西。",
-          "vi": "Mình mau tìm ai đó hỏi đi, trong vali có nhiều đồ quan trọng lắm.",
-          "t": 19.89
-        },
-        {
-          "speaker": "liwen",
-          "zh": "别着急，我们拿着护照和机票，去服务台问问吧。",
-          "vi": "Đừng lo, mình cầm hộ chiếu và vé máy bay ra quầy dịch vụ hỏi xem.",
-          "t": 25.53
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "行李",
-          "pinyin": "xíngli",
-          "pos": "n.",
-          "vi": "hành lý",
-          "example": {
-            "zh": "我的行李丢了。",
-            "vi": "Hành lý của tôi bị mất rồi."
-          }
-        },
-        {
-          "zh": "丢",
-          "pinyin": "diū",
-          "pos": "v.",
-          "vi": "mất, đánh rơi",
-          "example": {
-            "zh": "我的手机丢了。",
-            "vi": "Điện thoại tôi bị mất rồi."
-          }
-        },
-        {
-          "zh": "箱子",
-          "pinyin": "xiāngzi",
-          "pos": "n.",
-          "vi": "va li, cái hòm",
-          "example": {
-            "zh": "这个箱子很大。",
-            "vi": "Cái vali này rất to."
-          }
-        },
-        {
-          "zh": "号码",
-          "pinyin": "hàomǎ",
-          "pos": "n.",
-          "vi": "số (điện thoại, phòng…)",
-          "example": {
-            "zh": "你的电话号码是多少？",
-            "vi": "Số điện thoại của bạn là bao nhiêu?"
-          }
-        },
-        {
-          "zh": "好像",
-          "pinyin": "hǎoxiàng",
-          "pos": "adv.",
-          "vi": "hình như",
-          "example": {
-            "zh": "他好像不在家。",
-            "vi": "Hình như anh ấy không ở nhà."
-          }
-        },
-        {
-          "zh": "重要",
-          "pinyin": "zhòngyào",
-          "pos": "adj.",
-          "vi": "quan trọng",
-          "example": {
-            "zh": "这件事很重要。",
-            "vi": "Việc này rất quan trọng."
-          }
-        },
-        {
-          "zh": "着急",
-          "pinyin": "zháojí",
-          "pos": "adj.",
-          "vi": "sốt ruột, lo lắng",
-          "example": {
-            "zh": "别着急，慢慢说。",
-            "vi": "Đừng vội, nói từ từ thôi."
-          }
-        },
-        {
-          "zh": "护照",
-          "pinyin": "hùzhào",
-          "pos": "n.",
-          "vi": "hộ chiếu",
-          "example": {
-            "zh": "我的护照不见了。",
-            "vi": "Hộ chiếu của tôi không thấy đâu."
-          }
-        },
-        {
-          "zh": "服务台",
-          "pinyin": "fúwùtái",
-          "pos": "n.",
-          "vi": "quầy dịch vụ, quầy lễ tân",
-          "example": {
-            "zh": "服务台在前面。",
-            "vi": "Quầy dịch vụ ở phía trước."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h3-g1-2",
-          "title_zh": "疑问代词的非疑问用法（1）",
-          "title_vi": "Đại từ nghi vấn không dùng để hỏi (1): “đâu đó, gì đó, ai đó”",
-          "formula": [
-            [
-              {
-                "zh": "我",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "好像在",
-                "label": "",
-                "role": "ADV"
-              },
-              {
-                "zh": "哪儿",
-                "label": "= ở đâu đó",
-                "role": "Q"
-              },
-              {
-                "zh": "看到过这个箱子",
-                "label": "",
-                "role": "V"
-              }
-            ]
-          ],
-          "explain_vi": "哪儿, 什么, 谁, 哪 có thể đứng trong câu trần thuật (không có dấu hỏi) để chỉ nơi chốn, sự vật, người mà ta không biết rõ hoặc không cần nói rõ: 哪儿 = đâu đó, 什么 = cái gì đó, 谁 = ai đó, 哪天 = hôm nào đó. Tiếng Việt cũng làm y hệt: “ăn gì đó”, “hôm nào đó”.",
-          "examples": [
-            {
-              "zh": "我好像在哪儿看到过这个箱子。",
-              "vi": "Hình như tôi đã thấy cái vali này ở đâu đó."
-            },
-            {
-              "zh": "你吃点儿什么再走吧。",
-              "vi": "Bạn ăn chút gì rồi hẵng đi."
-            },
-            {
-              "zh": "我们哪天一起去踢足球吧。",
-              "vi": "Hôm nào mình cùng đi đá bóng nhé."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "你吃点儿什么再走吧？",
-              "right": "你吃点儿什么再走吧。",
-              "why_vi": "Ở đây 什么 không dùng để hỏi, nên câu kết thúc bằng dấu chấm, không phải dấu hỏi."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "Câu nào có 谁 nghĩa là “ai đó” (không phải hỏi)?",
-              "options": [
-                "是不是谁拿错了？",
-                "这是谁的箱子？",
-                "谁是李文？"
-              ],
-              "answer": 0,
-              "explain_vi": "Câu hỏi ở đây dùng 是不是; 谁 chỉ “ai đó” không xác định."
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "写着 = có viết. 着 diễn tả trạng thái còn đang tồn tại. Bạn đã gặp ở HSK 2 bài 11, giờ dùng tự nhiên hơn rồi!"
-    },
-    {
-      "id": "text-3",
-      "context_vi": "Ở sảnh đến của sân bay, anh Lưu Minh và chị Nhất Tuyết chờ đón khách.",
-      "scene": "🛬",
-      "audio": "audio/hsk3/1-5.mp3",
-      "vocabAudio": "audio/hsk3/1-6.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Anh Lưu Minh và chị Nhất Tuyết đang làm gì ở sân bay?",
-          "options": [
-            "接人",
-            "坐飞机",
-            "找行李箱"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Vì sao anh Lưu Minh muốn ra đứng ở giữa?",
-          "options": [
-            "旁边人太多了",
-            "他看见白家月了",
-            "白家月好找他们"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "liuming",
-          "zh": "飞机早就到了，你看见白家月他们了吗？",
-          "vi": "Máy bay đến lâu rồi, em có thấy Gia Nguyệt và mọi người chưa?",
-          "t": 0
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "没有，他们应该快出来了。",
-          "vi": "Chưa, chắc họ sắp ra rồi.",
-          "t": 6.23
-        },
-        {
-          "speaker": "liuming",
-          "zh": "我们站到中间去吧，这样他们好找一些。",
-          "vi": "Mình ra đứng ở giữa đi, như vậy họ dễ tìm hơn.",
-          "t": 10.54
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "你看那个高个子的人是李文吗？",
-          "vi": "Anh xem người cao cao kia có phải Lý Văn không?",
-          "t": 16.45
-        },
-        {
-          "speaker": "liuming",
-          "zh": "你说的是哪个？那个穿着黑衣服的短头发的年轻人？",
-          "vi": "Em nói người nào? Cậu thanh niên tóc ngắn mặc áo đen kia à?",
-          "t": 20.55
-        },
-        {
-          "speaker": "wangyixue",
-          "zh": "对，那个人就是李文！你看，家月在他后面呢。",
-          "vi": "Đúng, người đó chính là Lý Văn! Anh xem, Gia Nguyệt ở phía sau cậu ấy kìa.",
-          "t": 28.57
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "应该",
-          "pinyin": "yīnggāi",
-          "pos": "mod.",
-          "vi": "nên; chắc là",
-          "example": {
-            "zh": "他们应该快到了。",
-            "vi": "Chắc họ sắp đến rồi."
-          }
-        },
-        {
-          "zh": "站",
-          "pinyin": "zhàn",
-          "pos": "v.",
-          "vi": "đứng",
-          "example": {
-            "zh": "我们站在这儿等吧。",
-            "vi": "Mình đứng đây đợi nhé."
-          }
-        },
-        {
-          "zh": "中间",
-          "pinyin": "zhōngjiān",
-          "pos": "n.",
-          "vi": "ở giữa",
-          "example": {
-            "zh": "我坐在他们中间。",
-            "vi": "Tôi ngồi giữa họ."
-          }
-        },
-        {
-          "zh": "短",
-          "pinyin": "duǎn",
-          "pos": "adj.",
-          "vi": "ngắn",
-          "example": {
-            "zh": "她的头发很短。",
-            "vi": "Tóc cô ấy rất ngắn."
-          }
-        },
-        {
-          "zh": "头发",
-          "pinyin": "tóufa",
-          "pos": "n.",
-          "vi": "tóc",
-          "example": {
-            "zh": "他是短头发。",
-            "vi": "Anh ấy tóc ngắn."
-          }
-        },
-        {
-          "zh": "年轻",
-          "pinyin": "niánqīng",
-          "pos": "adj.",
-          "vi": "trẻ",
-          "example": {
-            "zh": "那个年轻人是谁？",
-            "vi": "Người thanh niên kia là ai?"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h3-g1-3",
-          "title_zh": "多项定语",
-          "title_vi": "Nhiều định ngữ cho một danh từ",
-          "formula": [
-            [
-              {
-                "zh": "那个",
-                "label": "Chỉ định + lượng từ",
-                "role": "X"
-              },
-              {
-                "zh": "穿着黑衣服的",
-                "label": "Hành động / trạng thái",
-                "role": "ATTR"
-              },
-              {
-                "zh": "短头发的",
-                "label": "Đặc điểm",
-                "role": "ATTR"
-              },
-              {
-                "zh": "年轻人",
-                "label": "Danh từ chính",
-                "role": "N"
-              }
-            ]
-          ],
-          "explain_vi": "Khi nhiều định ngữ cùng đứng trước một danh từ, thứ tự thường là: thời gian/nơi chốn → hành động/trạng thái → đặc điểm. Cụm chỉ định hoặc số lượng (那个, 两个) khá linh hoạt, có thể đứng đầu hoặc đứng sau định ngữ hành động. Ngược với tiếng Việt: tiếng Việt đặt hết sau danh từ (“người thanh niên tóc ngắn mặc áo đen kia”), tiếng Trung đặt hết TRƯỚC.",
-          "examples": [
-            {
-              "zh": "李文是那个穿着黑衣服的短头发的年轻人。",
-              "vi": "Lý Văn là cậu thanh niên tóc ngắn mặc áo đen kia."
-            },
-            {
-              "zh": "昨天和家月一起看电影的两个人是我的朋友。",
-              "vi": "Hai người hôm qua đi xem phim với Gia Nguyệt là bạn tôi."
-            },
-            {
-              "zh": "我那件新买的白色的衣服在哪儿？",
-              "vi": "Cái áo trắng mới mua của tôi đâu rồi?"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "年轻人那个穿黑衣服的",
-              "right": "那个穿黑衣服的年轻人",
-              "why_vi": "Mọi định ngữ đều đứng trước danh từ chính 年轻人."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“cái áo đỏ mới mua của tôi”",
-              "options": [
-                "我新买的红色的衣服",
-                "衣服我新买的红色的",
-                "红色的衣服我新买的"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "应该 có hai nghĩa: “nên” (你应该休息) và “chắc là” (他们应该快出来了). Nhìn ngữ cảnh để phân biệt nhé!"
-    },
-    {
-      "id": "text-4",
-      "passage": true,
-      "context_vi": "Trong phòng khách sạn, Lý Văn viết nhật ký.",
-      "scene": "📓",
-      "audio": "audio/hsk3/1-7.mp3",
-      "vocabAudio": "audio/hsk3/1-8.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Trên đường về Bắc Kinh, Lý Văn mất bao lâu?",
-          "options": [
-            "几个小时",
-            "十几个小时",
-            "几十个小时"
-          ],
-          "answer": 1
-        },
-        {
-          "prompt_vi": "Lý Văn thấy chị gái cô Vương trông thế nào?",
-          "options": [
-            "很累",
-            "很年轻",
-            "很像王老师"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "liwen",
-          "zh": "昨天我到北京了。",
-          "vi": "Hôm qua mình đến Bắc Kinh rồi.",
-          "t": 0
-        },
-        {
-          "speaker": "liwen",
-          "zh": "虽然路上花了十几个小时，但是跟家月坐在一起，我觉得时间过得很快。",
-          "vi": "Tuy đi đường mất hơn mười tiếng, nhưng ngồi cạnh Gia Nguyệt nên mình thấy thời gian trôi rất nhanh.",
-          "t": 2.05
-        },
-        {
-          "speaker": "liwen",
-          "zh": "到机场的时候，家月发现行李箱不见了，我带她去服务台，帮助她找到了行李箱。",
-          "vi": "Đến sân bay thì Gia Nguyệt phát hiện mất vali, mình đưa cậu ấy ra quầy dịch vụ, giúp cậu ấy tìm lại được vali.",
-          "t": 11.15
-        },
-        {
-          "speaker": "liwen",
-          "zh": "走出机场的时候，已经八点多了，我们一出来就看见了王老师的姐姐，她看起来比照片上年轻。",
-          "vi": "Lúc ra khỏi sân bay đã hơn tám giờ, vừa ra là bọn mình thấy chị gái cô Vương, trông chị trẻ hơn trong ảnh.",
-          "t": 21.77
-        },
-        {
-          "speaker": "liwen",
-          "zh": "晚上，一雪姐带我们去吃了一家很好吃的中国菜。",
-          "vi": "Buổi tối, chị Nhất Tuyết dẫn bọn mình đi ăn ở một quán món Trung Quốc rất ngon.",
-          "t": 32.22
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "发现",
-          "pinyin": "fāxiàn",
-          "pos": "v.",
-          "vi": "phát hiện",
-          "example": {
-            "zh": "我发现手机不见了。",
-            "vi": "Tôi phát hiện điện thoại không thấy đâu."
-          }
-        },
-        {
-          "zh": "不见",
-          "pinyin": "bújiàn",
-          "pos": "v.",
-          "vi": "không thấy đâu, mất",
-          "example": {
-            "zh": "我的护照不见了。",
-            "vi": "Hộ chiếu của tôi không thấy đâu."
-          }
-        },
-        {
-          "zh": "带",
-          "pinyin": "dài",
-          "pos": "v.",
-          "vi": "dẫn, đưa; mang theo",
-          "example": {
-            "zh": "我带你去服务台。",
-            "vi": "Tôi dẫn bạn ra quầy dịch vụ."
-          }
-        },
-        {
-          "zh": "帮助",
-          "pinyin": "bāngzhù",
-          "pos": "v.",
-          "vi": "giúp đỡ",
-          "example": {
-            "zh": "谢谢你的帮助！",
-            "vi": "Cảm ơn sự giúp đỡ của bạn!"
-          }
-        },
-        {
-          "zh": "照片",
-          "pinyin": "zhàopiàn",
-          "pos": "n.",
-          "vi": "ảnh",
-          "example": {
-            "zh": "这是我家人的照片。",
-            "vi": "Đây là ảnh gia đình tôi."
-          }
-        }
-      ],
-      "pangdaTip": "帮助 và 帮忙 đều là “giúp”, nhưng 帮助 + người (帮助我们) còn 帮忙 không mang tân ngữ trực tiếp (帮我一个忙). Nhớ kỹ nhé!"
-    }
-  ],
-  "exercises": [
-    {
-      "id": "e1",
-      "kind": "fill",
-      "sentence": "服务台___在前面，我们过去问问吧。",
-      "bank": [
-        "应该",
-        "带",
-        "丢"
-      ],
-      "answer": "应该"
-    },
-    {
-      "id": "e2",
-      "kind": "fill",
-      "sentence": "我的护照不见了，是不是在机场___了？",
-      "bank": [
-        "丢",
-        "接",
-        "带"
-      ],
-      "answer": "丢"
-    },
-    {
-      "id": "e3",
-      "kind": "fill",
-      "sentence": "我___这个人是你哥哥，你们长得太像了。",
-      "bank": [
-        "以为",
-        "发现",
-        "帮助"
-      ],
-      "answer": "以为"
-    },
-    {
-      "id": "e4",
-      "kind": "fill",
-      "sentence": "他已经到了，我们快出去___他吧。",
-      "bank": [
-        "接",
-        "丢",
-        "站"
-      ],
-      "answer": "接"
-    },
-    {
-      "id": "e5",
-      "kind": "fill",
-      "sentence": "别___，箱子一会儿就出来了。",
-      "bank": [
-        "着急",
-        "重要",
-        "年轻"
-      ],
-      "answer": "着急"
-    },
-    {
-      "id": "e6",
-      "kind": "reorder",
-      "tiles": [
-        "看上去",
-        "很",
-        "那个老师",
-        "年轻"
-      ],
-      "answers": [
-        "那个老师看上去很年轻"
-      ],
-      "vi": "Thầy giáo kia trông rất trẻ.",
-      "explain_vi": "Chủ ngữ + 看上去 + tính từ."
-    },
-    {
-      "id": "e7",
-      "kind": "reorder",
-      "tiles": [
-        "的",
-        "穿着黑衣服",
-        "是",
-        "李文",
-        "那个人"
-      ],
-      "answers": [
-        "李文是那个穿着黑衣服的人",
-        "那个穿着黑衣服的人是李文"
-      ],
-      "vi": "Lý Văn là người mặc áo đen kia.",
-      "explain_vi": "Định ngữ đứng trước danh từ chính."
-    },
-    {
-      "id": "e8",
-      "kind": "listenPick",
-      "audioText": "我的护照不见了。",
-      "options": [
-        {
-          "emoji": "🛂",
-          "label": "Mất hộ chiếu"
-        },
-        {
-          "emoji": "🧳",
-          "label": "Mất vali"
-        },
-        {
-          "emoji": "📱",
-          "label": "Mất điện thoại"
-        }
-      ],
-      "answer": 0
-    },
-    {
-      "id": "e9",
-      "kind": "listenTF",
-      "audioText": "他身高有一米八多，看起来很瘦。",
-      "emoji": "🧍",
-      "statement_vi": "Người được nói đến cao trên 1 m 80 và gầy.",
-      "answer": true
-    },
-    {
-      "id": "e10",
-      "kind": "pictureComplete",
-      "emoji": "🧑‍🦱💇‍♂️✂️",
-      "sentence": "他是___头发。",
-      "options": [
-        "短",
-        "瘦",
-        "重要"
-      ],
-      "answer": 0
-    },
-    {
-      "id": "e11",
-      "kind": "matchQA",
-      "pairs": [
-        {
-          "q": "你的箱子是什么样的？",
-          "a": "一个黑色的大箱子。"
-        },
-        {
-          "q": "照片上这个人是你男朋友吗？",
-          "a": "不是，他是我同学。"
-        },
-        {
-          "q": "他们怎么还没出来？",
-          "a": "别着急，应该快出来了。"
-        }
-      ]
-    }
-  ],
-  "activity": {
-    "title_vi": "Hai tình huống ở sân bay",
-    "steps_vi": [
-      "Tình huống 1: A ra sân bay đón B nhưng không biết B trông thế nào. B gọi điện miêu tả mình và chỗ mình đang đứng.",
-      "Tình huống 2: A vừa xuống máy bay thì phát hiện mất hộ chiếu, rất sốt ruột. B là bạn của A, giúp A đi tìm.",
-      "Dùng nhiều định ngữ khi miêu tả người và đồ vật, dùng 看起来 và 好像."
-    ],
-    "patterns": [
-      {
-        "zh": "我是那个穿着白衣服的{长|cháng}头发的女孩儿。",
-        "vi": "Tôi là cô gái tóc dài mặc áo trắng."
-      },
-      {
-        "zh": "你的箱子是什么样的？",
-        "vi": "Vali của bạn trông thế nào?"
-      },
-      {
-        "zh": "别着急，我们去服务台问一下。",
-        "vi": "Đừng sốt ruột, mình ra quầy dịch vụ hỏi xem."
-      },
-      {
-        "zh": "我好像在哪儿看到过。",
-        "vi": "Hình như tôi đã thấy ở đâu đó."
-      }
-    ]
+  {
+   "id": "o2",
+   "vi": "Xử lý tình huống thất lạc đồ ở sân bay",
+   "doneWhen": [
+    "text-2",
+    "text-4"
+   ]
   },
-  "culture": {
-    "title_vi": "Hai sân bay lớn của Bắc Kinh",
-    "body_vi": [
-      "Bắc Kinh có hai sân bay quốc tế: Thủ đô (首都国际机场) ở phía đông bắc và Đại Hưng (大兴国际机场) ở phía nam, khai trương năm 2019. Đại Hưng nổi tiếng với nhà ga hình “sao biển” do kiến trúc sư Zaha Hadid thiết kế.",
-      "Khi hành lý thất lạc, hãy giữ thẻ hành lý (行李牌) dán sau vé máy bay và đến quầy hành lý thất lạc (行李查询) ngay ở khu nhận hành lý, trước khi ra khỏi khu vực cách ly.",
-      "Câu cần nhớ khi đi máy bay: 我的行李丢了 (hành lý của tôi bị mất), 请问服务台在哪儿？ (xin hỏi quầy dịch vụ ở đâu?)."
-    ],
-    "table": {
-      "head": [
-        "Tiếng Việt",
-        "Chữ Hán",
-        "Pinyin"
-      ],
-      "rows": [
-        [
-          "Sân bay Thủ đô Bắc Kinh",
-          "首都国际机场",
-          "Shǒudū Guójì Jīchǎng"
-        ],
-        [
-          "Sân bay Đại Hưng",
-          "大兴国际机场",
-          "Dàxīng Guójì Jīchǎng"
-        ],
-        [
-          "Thẻ lên máy bay",
-          "登机牌",
-          "dēngjīpái"
-        ],
-        [
-          "Khu nhận hành lý",
-          "行李提取处",
-          "xíngli tíqǔchù"
-        ],
-        [
-          "Hộ chiếu",
-          "护照",
-          "hùzhào"
-        ]
-      ]
-    }
+  {
+   "id": "o3",
+   "vi": "Dùng đại từ nghi vấn để nói về người, vật, nơi chốn không xác định",
+   "doneWhen": [
+    "text-2"
+   ]
+  },
+  {
+   "id": "o4",
+   "vi": "Nói về vẻ bề ngoài bằng 看上去 / 看起来",
+   "doneWhen": [
+    "text-1"
+   ]
   }
+ ],
+ "warmup": [
+  {
+   "emoji": "🖼️",
+   "word": "照片",
+   "pinyin": "zhàopiàn",
+   "vi": "ảnh"
+  },
+  {
+   "emoji": "🧳",
+   "word": "行李",
+   "pinyin": "xíngli",
+   "vi": "hành lý"
+  },
+  {
+   "emoji": "💇",
+   "word": "头发",
+   "pinyin": "tóufa",
+   "vi": "tóc"
+  },
+  {
+   "emoji": "📏",
+   "word": "身高",
+   "pinyin": "shēngāo",
+   "vi": "chiều cao"
+  },
+  {
+   "emoji": "🛂",
+   "word": "护照",
+   "pinyin": "hùzhào",
+   "vi": "hộ chiếu"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở nhà, anh Lưu Minh và chị Nhất Tuyết ngồi trên sofa xem ảnh trên điện thoại.",
+   "scene": "🛋️",
+   "audio": "audio/hsk3/1-1.mp3",
+   "vocabAudio": "audio/hsk3/1-2.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Anh Lưu Minh và chị Nhất Tuyết đang làm gì?",
+     "options": [
+      "看电视",
+      "看手机",
+      "去机场"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Anh Lưu Minh cùng chị Nhất Tuyết ra sân bay làm gì?",
+     "options": [
+      "坐飞机",
+      "找朋友",
+      "接白家月"
+     ],
+     "answer": 2
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "liuming",
+     "zh": "这是杨同乐吗？他怎么跟白家月在一起？",
+     "vi": "Đây có phải Dương Đồng Lạc không? Sao anh ấy lại đi cùng Bạch Gia Nguyệt?",
+     "t": 0
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "他不是杨同乐，他叫李文，是白家月的好朋友。",
+     "vi": "Không phải Dương Đồng Lạc đâu, cậu ấy tên Lý Văn, là bạn thân của Bạch Gia Nguyệt.",
+     "t": 4.39
+    },
+    {
+     "speaker": "liuming",
+     "zh": "我还以为是同乐呢，他们看上去有点儿像。",
+     "vi": "Anh còn tưởng là Đồng Lạc chứ, trông họ hơi giống nhau.",
+     "t": 9.5
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "是长得有点儿像，但是他比同乐高，身高有一米八。",
+     "vi": "Đúng là trông hơi giống, nhưng cậu ấy cao hơn Đồng Lạc, cao tới một mét tám.",
+     "t": 14.33
+    },
+    {
+     "speaker": "liuming",
+     "zh": "看起来也比同乐瘦一点儿。",
+     "vi": "Trông cũng gầy hơn Đồng Lạc một chút.",
+     "t": 20.01
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "下个星期家月和李文要来北京，我去机场接他们。",
+     "vi": "Tuần sau Gia Nguyệt và Lý Văn sẽ đến Bắc Kinh, em ra sân bay đón họ.",
+     "t": 23.13
+    },
+    {
+     "speaker": "liuming",
+     "zh": "他们哪天到北京？我跟你一起去机场接他们吧。",
+     "vi": "Hôm nào họ đến Bắc Kinh? Anh đi cùng em ra sân bay đón họ nhé.",
+     "t": 28.81
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "以为",
+     "pinyin": "yǐwéi",
+     "pos": "v.",
+     "vi": "tưởng (là) – thường là tưởng sai",
+     "example": {
+      "zh": "我以为你是老师。",
+      "vi": "Tôi cứ tưởng bạn là giáo viên."
+     }
+    },
+    {
+     "zh": "像",
+     "pinyin": "xiàng",
+     "pos": "v.",
+     "vi": "giống",
+     "example": {
+      "zh": "你长得很像你妈妈。",
+      "vi": "Bạn trông rất giống mẹ."
+     }
+    },
+    {
+     "zh": "长",
+     "pinyin": "zhǎng",
+     "pos": "v.",
+     "vi": "mọc, lớn; trông (ngoại hình)",
+     "example": {
+      "zh": "她长得很漂亮。",
+      "vi": "Cô ấy rất xinh."
+     },
+     "note_vi": "Đọc cháng khi nghĩa là “dài”."
+    },
+    {
+     "zh": "身高",
+     "pinyin": "shēngāo",
+     "pos": "n.",
+     "vi": "chiều cao",
+     "example": {
+      "zh": "他身高一米八。",
+      "vi": "Anh ấy cao một mét tám."
+     }
+    },
+    {
+     "zh": "米",
+     "pinyin": "mǐ",
+     "pos": "m.",
+     "vi": "mét",
+     "example": {
+      "zh": "一米八",
+      "vi": "1 m 80"
+     }
+    },
+    {
+     "zh": "瘦",
+     "pinyin": "shòu",
+     "pos": "adj.",
+     "vi": "gầy",
+     "example": {
+      "zh": "他比我瘦。",
+      "vi": "Anh ấy gầy hơn tôi."
+     }
+    },
+    {
+     "zh": "接",
+     "pinyin": "jiē",
+     "pos": "v.",
+     "vi": "đón",
+     "example": {
+      "zh": "我们去机场接你们。",
+      "vi": "Chúng tôi ra sân bay đón các bạn."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h3-g1-1",
+     "title_zh": "固定短语“看上去/看起来”",
+     "title_vi": "看上去 / 看起来: trông, có vẻ",
+     "formula": [
+      [
+       {
+        "zh": "他们",
+        "label": "Người / vật",
+        "role": "S"
+       },
+       {
+        "zh": "看上去 / 看起来",
+        "label": "trông có vẻ",
+        "role": "ADV"
+       },
+       {
+        "zh": "有点儿像",
+        "label": "Nhận xét",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Dùng để nhận xét theo vẻ bề ngoài, cảm nhận ban đầu – giống “trông”, “có vẻ” trong tiếng Việt. 看起来 còn dùng được cho mùi vị, cảm giác nói chung (这些菜看起来很好吃); 看上去 thiên về hình dáng nhìn thấy.",
+     "examples": [
+      {
+       "zh": "他们看上去有点儿像。",
+       "vi": "Trông họ hơi giống nhau."
+      },
+      {
+       "zh": "这些菜看起来都很好吃。",
+       "vi": "Mấy món này trông đều rất ngon."
+      },
+      {
+       "zh": "那个新来的老师看上去很年轻。",
+       "vi": "Thầy giáo mới đến trông rất trẻ."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "他看上去是很累。",
+       "right": "他看上去很累。",
+       "why_vi": "Sau 看上去 là tính từ, không cần 是 – giống lỗi “我是很忙” đã học ở HSK 1."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Trông bạn hôm nay hơi mệt.”",
+       "options": [
+        "你今天看起来有点儿累。",
+        "你今天看起来是累。",
+        "你看起来今天累有点儿。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk3p1-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "看起来",
+        "看见",
+        "看完",
+        "看过"
+       ],
+       "answer": 0,
+       "prompt_zh": "你今天___有点儿累，昨天没睡好吗？",
+       "explain_vi": "看起来 + tính từ: trông có vẻ."
+      },
+      {
+       "id": "hsk3p1-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "他看上去是很累。",
+        "他看上去很累。",
+        "他很看上去累。"
+       ],
+       "answer": 1,
+       "explain_vi": "Sau 看上去 dùng thẳng tính từ, không thêm 是."
+      },
+      {
+       "id": "hsk3p1-1-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "那个老师喜欢年轻人",
+        "那个老师比我年轻",
+        "那个老师好像很年轻",
+        "那个老师已经不年轻了"
+       ],
+       "answer": 2,
+       "prompt_zh": "“那个新来的老师看上去很年轻。”意思是：",
+       "explain_vi": "看上去 = nhìn bề ngoài thấy (chưa chắc)."
+      },
+      {
+       "id": "hsk3p1-1-4",
+       "kind": "judge",
+       "statement_zh": "这些菜看起来都很好吃。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng cấu trúc 看起来 + tính từ."
+      },
+      {
+       "id": "hsk3p1-1-5",
+       "kind": "judge",
+       "statement_zh": "他看上去是很累。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 是: 他看上去很累。"
+      },
+      {
+       "id": "hsk3p1-1-6",
+       "kind": "fill",
+       "sentence": "这个箱子___很重，你别拿了。",
+       "bank": [
+        "看起来",
+        "看见",
+        "看到",
+        "看完"
+       ],
+       "answer": "看起来",
+       "explain_vi": "Nhìn có vẻ nặng → 看起来."
+      },
+      {
+       "id": "hsk3p1-1-7",
+       "kind": "fill",
+       "sentence": "李文___比同乐瘦一点儿。",
+       "bank": [
+        "看起来",
+        "看看",
+        "看过",
+        "看着"
+       ],
+       "answer": "看起来",
+       "explain_vi": "看起来 + so sánh."
+      },
+      {
+       "id": "hsk3p1-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "他们",
+        "看上去",
+        "有点儿",
+        "像"
+       ],
+       "answers": [
+        "他们看上去有点儿像"
+       ],
+       "vi": "Trông họ hơi giống nhau.",
+       "explain_vi": "看上去 đứng sau chủ ngữ, trước phần miêu tả."
+      },
+      {
+       "id": "hsk3p1-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "这些",
+        "苹果",
+        "看起来",
+        "很好吃"
+       ],
+       "answers": [
+        "这些苹果看起来很好吃"
+       ],
+       "vi": "Những quả táo này trông rất ngon.",
+       "explain_vi": "Chủ ngữ + 看起来 + tính từ."
+      },
+      {
+       "id": "hsk3p1-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你妈妈看上去",
+         "a": "很年轻"
+        },
+        {
+         "q": "这些菜看起来",
+         "a": "都很好吃"
+        },
+        {
+         "q": "李文看起来",
+         "a": "比同乐瘦一点儿"
+        }
+       ],
+       "explain_vi": "Ghép chủ ngữ với phần miêu tả hợp nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "以为 thường dùng khi bạn đã nghĩ SAI: 我以为是同乐 = tưởng là Đồng Lạc (nhưng không phải). Nghĩ bình thường thì dùng 觉得 hoặc 想.",
+   "practice": [
+    {
+     "id": "hsk3r1-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王一雪的老师",
+      "白家月的好朋友",
+      "刘明的同学",
+      "杨同乐的哥哥"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文是谁？",
+     "explain_vi": "一雪说：他叫李文，是白家月的好朋友。"
+    },
+    {
+     "id": "hsk3r1-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "高一点儿，但是胖一点儿",
+      "跟同乐一样高",
+      "高一点儿，也瘦一点儿",
+      "没有同乐高"
+     ],
+     "answer": 2,
+     "prompt_zh": "李文跟杨同乐比，怎么样？",
+     "explain_vi": "他比同乐高……看起来也比同乐瘦一点儿。"
+    },
+    {
+     "id": "hsk3r1-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一米七",
+      "一米八",
+      "一米九",
+      "一米六"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文身高多少？",
+     "explain_vi": "身高有一米八。"
+    },
+    {
+     "id": "hsk3r1-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "下个星期",
+      "明天",
+      "下个月",
+      "今天晚上"
+     ],
+     "answer": 0,
+     "prompt_zh": "家月和李文什么时候来北京？",
+     "explain_vi": "下个星期家月和李文要来北京。"
+    },
+    {
+     "id": "hsk3r1-1-5",
+     "kind": "judge",
+     "statement_zh": "刘明以为照片上的人是杨同乐。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "刘明：我还以为是同乐呢。"
+    },
+    {
+     "id": "hsk3r1-1-6",
+     "kind": "judge",
+     "statement_zh": "一雪一个人去机场接他们。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "刘明说：我跟你一起去机场接他们吧。"
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Ở sân bay, Lý Văn và Gia Nguyệt chờ lấy hành lý.",
+   "scene": "🧳",
+   "audio": "audio/hsk3/1-3.mp3",
+   "vocabAudio": "audio/hsk3/1-4.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Lý Văn và Gia Nguyệt đang làm gì ở sân bay?",
+     "options": [
+      "等箱子",
+      "等同学",
+      "等王一雪"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Vì sao Gia Nguyệt rất sốt ruột?",
+     "options": [
+      "护照丢了",
+      "行李箱丢了",
+      "拿错行李箱了"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "baijiayue",
+     "zh": "我的行李怎么还没出来？是不是丢了？",
+     "vi": "Hành lý của mình sao vẫn chưa ra? Có phải bị mất rồi không?",
+     "t": 0.51
+    },
+    {
+     "speaker": "liwen",
+     "zh": "你的行李箱是什么样的？",
+     "vi": "Vali của cậu trông thế nào?",
+     "t": 4.99
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "是一个黑色的箱子，上面写着我的名字和电话号码。",
+     "vi": "Là một cái vali màu đen, trên đó có ghi tên và số điện thoại của mình.",
+     "t": 7.82
+    },
+    {
+     "speaker": "liwen",
+     "zh": "我好像在哪儿看到过这个箱子，是不是有人拿错了？",
+     "vi": "Hình như mình đã thấy cái vali này ở đâu đó, có phải ai cầm nhầm rồi không?",
+     "t": 14.73
+    },
+    {
+     "speaker": "baijiayue",
+     "zh": "我们快找谁问一下吧，箱子里有不少重要的东西。",
+     "vi": "Mình mau tìm ai đó hỏi đi, trong vali có nhiều đồ quan trọng lắm.",
+     "t": 19.89
+    },
+    {
+     "speaker": "liwen",
+     "zh": "别着急，我们拿着护照和机票，去服务台问问吧。",
+     "vi": "Đừng lo, mình cầm hộ chiếu và vé máy bay ra quầy dịch vụ hỏi xem.",
+     "t": 25.53
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "行李",
+     "pinyin": "xíngli",
+     "pos": "n.",
+     "vi": "hành lý",
+     "example": {
+      "zh": "我的行李丢了。",
+      "vi": "Hành lý của tôi bị mất rồi."
+     }
+    },
+    {
+     "zh": "丢",
+     "pinyin": "diū",
+     "pos": "v.",
+     "vi": "mất, đánh rơi",
+     "example": {
+      "zh": "我的手机丢了。",
+      "vi": "Điện thoại tôi bị mất rồi."
+     }
+    },
+    {
+     "zh": "箱子",
+     "pinyin": "xiāngzi",
+     "pos": "n.",
+     "vi": "va li, cái hòm",
+     "example": {
+      "zh": "这个箱子很大。",
+      "vi": "Cái vali này rất to."
+     }
+    },
+    {
+     "zh": "号码",
+     "pinyin": "hàomǎ",
+     "pos": "n.",
+     "vi": "số (điện thoại, phòng…)",
+     "example": {
+      "zh": "你的电话号码是多少？",
+      "vi": "Số điện thoại của bạn là bao nhiêu?"
+     }
+    },
+    {
+     "zh": "好像",
+     "pinyin": "hǎoxiàng",
+     "pos": "adv.",
+     "vi": "hình như",
+     "example": {
+      "zh": "他好像不在家。",
+      "vi": "Hình như anh ấy không ở nhà."
+     }
+    },
+    {
+     "zh": "重要",
+     "pinyin": "zhòngyào",
+     "pos": "adj.",
+     "vi": "quan trọng",
+     "example": {
+      "zh": "这件事很重要。",
+      "vi": "Việc này rất quan trọng."
+     }
+    },
+    {
+     "zh": "着急",
+     "pinyin": "zháojí",
+     "pos": "adj.",
+     "vi": "sốt ruột, lo lắng",
+     "example": {
+      "zh": "别着急，慢慢说。",
+      "vi": "Đừng vội, nói từ từ thôi."
+     }
+    },
+    {
+     "zh": "护照",
+     "pinyin": "hùzhào",
+     "pos": "n.",
+     "vi": "hộ chiếu",
+     "example": {
+      "zh": "我的护照不见了。",
+      "vi": "Hộ chiếu của tôi không thấy đâu."
+     }
+    },
+    {
+     "zh": "服务台",
+     "pinyin": "fúwùtái",
+     "pos": "n.",
+     "vi": "quầy dịch vụ, quầy lễ tân",
+     "example": {
+      "zh": "服务台在前面。",
+      "vi": "Quầy dịch vụ ở phía trước."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h3-g1-2",
+     "title_zh": "疑问代词的非疑问用法（1）",
+     "title_vi": "Đại từ nghi vấn không dùng để hỏi (1): “đâu đó, gì đó, ai đó”",
+     "formula": [
+      [
+       {
+        "zh": "我",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "好像在",
+        "label": "",
+        "role": "ADV"
+       },
+       {
+        "zh": "哪儿",
+        "label": "= ở đâu đó",
+        "role": "Q"
+       },
+       {
+        "zh": "看到过这个箱子",
+        "label": "",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "哪儿, 什么, 谁, 哪 có thể đứng trong câu trần thuật (không có dấu hỏi) để chỉ nơi chốn, sự vật, người mà ta không biết rõ hoặc không cần nói rõ: 哪儿 = đâu đó, 什么 = cái gì đó, 谁 = ai đó, 哪天 = hôm nào đó. Tiếng Việt cũng làm y hệt: “ăn gì đó”, “hôm nào đó”.",
+     "examples": [
+      {
+       "zh": "我好像在哪儿看到过这个箱子。",
+       "vi": "Hình như tôi đã thấy cái vali này ở đâu đó."
+      },
+      {
+       "zh": "你吃点儿什么再走吧。",
+       "vi": "Bạn ăn chút gì rồi hẵng đi."
+      },
+      {
+       "zh": "我们哪天一起去踢足球吧。",
+       "vi": "Hôm nào mình cùng đi đá bóng nhé."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "你吃点儿什么再走吧？",
+       "right": "你吃点儿什么再走吧。",
+       "why_vi": "Ở đây 什么 không dùng để hỏi, nên câu kết thúc bằng dấu chấm, không phải dấu hỏi."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "Câu nào có 谁 nghĩa là “ai đó” (không phải hỏi)?",
+       "options": [
+        "是不是谁拿错了？",
+        "这是谁的箱子？",
+        "谁是李文？"
+       ],
+       "answer": 0,
+       "explain_vi": "Câu hỏi ở đây dùng 是不是; 谁 chỉ “ai đó” không xác định."
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk3p1-2-1",
+       "kind": "choice",
+       "prompt_vi": "“我好像在哪儿看到过这个箱子。”Chữ 哪儿 ở đây nghĩa là:",
+       "options": [
+        "ở bất kỳ đâu",
+        "ở đâu đó (không nhớ rõ)",
+        "ở đâu? (đang hỏi)"
+       ],
+       "answer": 1,
+       "explain_vi": "哪儿 không dùng để hỏi = “đâu đó”."
+      },
+      {
+       "id": "hsk3p1-2-2",
+       "kind": "choice",
+       "prompt_vi": "Câu nào là câu hỏi thật sự?",
+       "options": [
+        "你吃点儿什么再走吧。",
+        "我们哪天一起去踢足球吧。",
+        "你想吃什么？"
+       ],
+       "answer": 2,
+       "explain_vi": "Hai câu sau là lời đề nghị, 什么, 哪天 = “gì đó, hôm nào đó”."
+      },
+      {
+       "id": "hsk3p1-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "什么",
+        "怎么",
+        "谁",
+        "哪儿"
+       ],
+       "answer": 0,
+       "prompt_zh": "你饿了吧？吃点儿___再去上课吧。",
+       "explain_vi": "吃点儿什么 = ăn chút gì đó."
+      },
+      {
+       "id": "hsk3p1-2-4",
+       "kind": "judge",
+       "statement_zh": "你吃点儿什么再走吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Câu đề nghị, 什么 = “gì đó”, cuối câu dấu chấm."
+      },
+      {
+       "id": "hsk3p1-2-5",
+       "kind": "judge",
+       "statement_zh": "你吃点儿什么再走吧？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Đây là lời mời, không phải câu hỏi → dùng dấu chấm."
+      },
+      {
+       "id": "hsk3p1-2-6",
+       "kind": "fill",
+       "sentence": "我们___一起去看电影吧。",
+       "bank": [
+        "哪天",
+        "哪个",
+        "怎么",
+        "几"
+       ],
+       "answer": "哪天",
+       "explain_vi": "哪天 = hôm nào đó."
+      },
+      {
+       "id": "hsk3p1-2-7",
+       "kind": "fill",
+       "sentence": "外面好像有___在叫你。",
+       "bank": [
+        "谁",
+        "什么",
+        "哪儿",
+        "怎么"
+       ],
+       "answer": "谁",
+       "explain_vi": "谁 = ai đó."
+      },
+      {
+       "id": "hsk3p1-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "好像",
+        "在哪儿",
+        "见过",
+        "他"
+       ],
+       "answers": [
+        "我好像在哪儿见过他"
+       ],
+       "vi": "Hình như tôi đã gặp anh ấy ở đâu đó.",
+       "explain_vi": "好像 + 在哪儿 + động từ."
+      },
+      {
+       "id": "hsk3p1-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "喝点儿",
+        "什么",
+        "再走",
+        "吧"
+       ],
+       "answers": [
+        "你喝点儿什么再走吧"
+       ],
+       "vi": "Bạn uống chút gì rồi hãy đi.",
+       "explain_vi": "喝点儿什么 = uống chút gì đó."
+      },
+      {
+       "id": "hsk3p1-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我好像在哪儿",
+         "a": "见过这个人"
+        },
+        {
+         "q": "你吃点儿什么",
+         "a": "再走吧"
+        },
+        {
+         "q": "我们哪天",
+         "a": "一起去爬山吧"
+        }
+       ],
+       "explain_vi": "哪儿, 什么, 哪天 đều không dùng để hỏi."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "写着 = có viết. 着 diễn tả trạng thái còn đang tồn tại. Bạn đã gặp ở HSK 2 bài 11, giờ dùng tự nhiên hơn rồi!",
+   "practice": [
+    {
+     "id": "hsk3r1-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "飞机晚点了",
+      "她找不到李文",
+      "她的护照丢了",
+      "她的行李还没出来"
+     ],
+     "answer": 3,
+     "prompt_zh": "家月为什么着急？",
+     "explain_vi": "我的行李怎么还没出来？是不是丢了？"
+    },
+    {
+     "id": "hsk3r1-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "白色的，上面写着她的名字",
+      "黑色的，上面写着她的名字和电话号码",
+      "黑色的，上面什么也没写",
+      "红色的，很大"
+     ],
+     "answer": 1,
+     "prompt_zh": "家月的箱子是什么样的？",
+     "explain_vi": "是一个黑色的箱子，上面写着我的名字和电话号码。"
+    },
+    {
+     "id": "hsk3r1-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在宾馆里",
+      "还在飞机上",
+      "有人拿错了",
+      "坏了"
+     ],
+     "answer": 2,
+     "prompt_zh": "李文觉得箱子可能怎么了？",
+     "explain_vi": "是不是有人拿错了？"
+    },
+    {
+     "id": "hsk3r1-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "宾馆",
+      "服务台",
+      "出租车上",
+      "飞机上"
+     ],
+     "answer": 1,
+     "prompt_zh": "他们打算去哪儿问？",
+     "explain_vi": "去服务台问问吧。"
+    },
+    {
+     "id": "hsk3r1-2-5",
+     "kind": "judge",
+     "statement_zh": "箱子里有不少重要的东西。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "家月：箱子里有不少重要的东西。"
+    },
+    {
+     "id": "hsk3r1-2-6",
+     "kind": "judge",
+     "statement_zh": "李文让家月拿着行李去服务台。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "李文说拿着护照和机票去服务台，行李还没找到。"
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "context_vi": "Ở sảnh đến của sân bay, anh Lưu Minh và chị Nhất Tuyết chờ đón khách.",
+   "scene": "🛬",
+   "audio": "audio/hsk3/1-5.mp3",
+   "vocabAudio": "audio/hsk3/1-6.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Anh Lưu Minh và chị Nhất Tuyết đang làm gì ở sân bay?",
+     "options": [
+      "接人",
+      "坐飞机",
+      "找行李箱"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Vì sao anh Lưu Minh muốn ra đứng ở giữa?",
+     "options": [
+      "旁边人太多了",
+      "他看见白家月了",
+      "白家月好找他们"
+     ],
+     "answer": 2
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "liuming",
+     "zh": "飞机早就到了，你看见白家月他们了吗？",
+     "vi": "Máy bay đến lâu rồi, em có thấy Gia Nguyệt và mọi người chưa?",
+     "t": 0
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "没有，他们应该快出来了。",
+     "vi": "Chưa, chắc họ sắp ra rồi.",
+     "t": 6.23
+    },
+    {
+     "speaker": "liuming",
+     "zh": "我们站到中间去吧，这样他们好找一些。",
+     "vi": "Mình ra đứng ở giữa đi, như vậy họ dễ tìm hơn.",
+     "t": 10.54
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "你看那个高个子的人是李文吗？",
+     "vi": "Anh xem người cao cao kia có phải Lý Văn không?",
+     "t": 16.45
+    },
+    {
+     "speaker": "liuming",
+     "zh": "你说的是哪个？那个穿着黑衣服的短头发的年轻人？",
+     "vi": "Em nói người nào? Cậu thanh niên tóc ngắn mặc áo đen kia à?",
+     "t": 20.55
+    },
+    {
+     "speaker": "wangyixue",
+     "zh": "对，那个人就是李文！你看，家月在他后面呢。",
+     "vi": "Đúng, người đó chính là Lý Văn! Anh xem, Gia Nguyệt ở phía sau cậu ấy kìa.",
+     "t": 28.57
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "应该",
+     "pinyin": "yīnggāi",
+     "pos": "mod.",
+     "vi": "nên; chắc là",
+     "example": {
+      "zh": "他们应该快到了。",
+      "vi": "Chắc họ sắp đến rồi."
+     }
+    },
+    {
+     "zh": "站",
+     "pinyin": "zhàn",
+     "pos": "v.",
+     "vi": "đứng",
+     "example": {
+      "zh": "我们站在这儿等吧。",
+      "vi": "Mình đứng đây đợi nhé."
+     }
+    },
+    {
+     "zh": "中间",
+     "pinyin": "zhōngjiān",
+     "pos": "n.",
+     "vi": "ở giữa",
+     "example": {
+      "zh": "我坐在他们中间。",
+      "vi": "Tôi ngồi giữa họ."
+     }
+    },
+    {
+     "zh": "短",
+     "pinyin": "duǎn",
+     "pos": "adj.",
+     "vi": "ngắn",
+     "example": {
+      "zh": "她的头发很短。",
+      "vi": "Tóc cô ấy rất ngắn."
+     }
+    },
+    {
+     "zh": "头发",
+     "pinyin": "tóufa",
+     "pos": "n.",
+     "vi": "tóc",
+     "example": {
+      "zh": "他是短头发。",
+      "vi": "Anh ấy tóc ngắn."
+     }
+    },
+    {
+     "zh": "年轻",
+     "pinyin": "niánqīng",
+     "pos": "adj.",
+     "vi": "trẻ",
+     "example": {
+      "zh": "那个年轻人是谁？",
+      "vi": "Người thanh niên kia là ai?"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h3-g1-3",
+     "title_zh": "多项定语",
+     "title_vi": "Nhiều định ngữ cho một danh từ",
+     "formula": [
+      [
+       {
+        "zh": "那个",
+        "label": "Chỉ định + lượng từ",
+        "role": "X"
+       },
+       {
+        "zh": "穿着黑衣服的",
+        "label": "Hành động / trạng thái",
+        "role": "ATTR"
+       },
+       {
+        "zh": "短头发的",
+        "label": "Đặc điểm",
+        "role": "ATTR"
+       },
+       {
+        "zh": "年轻人",
+        "label": "Danh từ chính",
+        "role": "N"
+       }
+      ]
+     ],
+     "explain_vi": "Khi nhiều định ngữ cùng đứng trước một danh từ, thứ tự thường là: thời gian/nơi chốn → hành động/trạng thái → đặc điểm. Cụm chỉ định hoặc số lượng (那个, 两个) khá linh hoạt, có thể đứng đầu hoặc đứng sau định ngữ hành động. Ngược với tiếng Việt: tiếng Việt đặt hết sau danh từ (“người thanh niên tóc ngắn mặc áo đen kia”), tiếng Trung đặt hết TRƯỚC.",
+     "examples": [
+      {
+       "zh": "李文是那个穿着黑衣服的短头发的年轻人。",
+       "vi": "Lý Văn là cậu thanh niên tóc ngắn mặc áo đen kia."
+      },
+      {
+       "zh": "昨天和家月一起看电影的两个人是我的朋友。",
+       "vi": "Hai người hôm qua đi xem phim với Gia Nguyệt là bạn tôi."
+      },
+      {
+       "zh": "我那件新买的白色的衣服在哪儿？",
+       "vi": "Cái áo trắng mới mua của tôi đâu rồi?"
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "年轻人那个穿黑衣服的",
+       "right": "那个穿黑衣服的年轻人",
+       "why_vi": "Mọi định ngữ đều đứng trước danh từ chính 年轻人."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“cái áo đỏ mới mua của tôi”",
+       "options": [
+        "我新买的红色的衣服",
+        "衣服我新买的红色的",
+        "红色的衣服我新买的"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk3p1-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "年轻人那个穿黑衣服的是李文。",
+        "那个穿着黑衣服的年轻人是李文。",
+        "那个年轻人穿着黑衣服的是李文。"
+       ],
+       "answer": 1,
+       "explain_vi": "Định ngữ luôn đứng trước danh từ trung tâm."
+      },
+      {
+       "id": "hsk3p1-3-2",
+       "kind": "choice",
+       "prompt_vi": "Trong cụm “我那件新买的白色的衣服”, các định ngữ bổ nghĩa cho từ nào?",
+       "options": [
+        "白色",
+        "衣服",
+        "那件",
+        "我"
+       ],
+       "answer": 1,
+       "explain_vi": "Các định ngữ đều bổ nghĩa cho 衣服."
+      },
+      {
+       "id": "hsk3p1-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "和家月两个人一起看电影的昨天",
+        "昨天和家月一起看电影的两个人",
+        "昨天两个人和家月一起看电影的",
+        "两个人昨天和家月一起看电影的"
+       ],
+       "answer": 1,
+       "prompt_zh": "___是我的朋友。",
+       "explain_vi": "Cụm định ngữ + 的 + số lượng + danh từ."
+      },
+      {
+       "id": "hsk3p1-3-4",
+       "kind": "judge",
+       "statement_zh": "李文是那个穿着黑衣服的短头发的年轻人。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Nhiều định ngữ đứng trước 年轻人."
+      },
+      {
+       "id": "hsk3p1-3-5",
+       "kind": "judge",
+       "statement_zh": "年轻人那个穿黑衣服的是我哥哥。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 那个穿黑衣服的年轻人是我哥哥。"
+      },
+      {
+       "id": "hsk3p1-3-6",
+       "kind": "fill",
+       "sentence": "那个穿着白衣服___女孩儿是我妹妹。",
+       "bank": [
+        "的",
+        "地",
+        "得",
+        "了"
+       ],
+       "answer": "的",
+       "explain_vi": "Định ngữ + 的 + danh từ."
+      },
+      {
+       "id": "hsk3p1-3-7",
+       "kind": "fill",
+       "sentence": "我___本新买的书在哪儿？",
+       "bank": [
+        "那",
+        "哪",
+        "个",
+        "张"
+       ],
+       "answer": "那",
+       "explain_vi": "那本 + 新买的 + 书."
+      },
+      {
+       "id": "hsk3p1-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "那个",
+        "穿着黑衣服的",
+        "年轻人",
+        "是李文"
+       ],
+       "answers": [
+        "那个穿着黑衣服的年轻人是李文",
+        "穿着黑衣服的那个年轻人是李文"
+       ],
+       "vi": "Người thanh niên mặc áo đen kia là Lý Văn.",
+       "explain_vi": "Định ngữ đứng trước 年轻人."
+      },
+      {
+       "id": "hsk3p1-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "那件",
+        "新买的",
+        "白衣服",
+        "在哪儿"
+       ],
+       "answers": [
+        "我那件新买的白衣服在哪儿",
+        "那件我新买的白衣服在哪儿"
+       ],
+       "vi": "Cái áo trắng mới mua của tôi đâu rồi?",
+       "explain_vi": "我 + 那件 + 新买的 + 白衣服."
+      },
+      {
+       "id": "hsk3p1-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "那个高个子的",
+         "a": "年轻人"
+        },
+        {
+         "q": "一个黑色的",
+         "a": "箱子"
+        },
+        {
+         "q": "一家很好吃的",
+         "a": "中国饭馆"
+        }
+       ],
+       "explain_vi": "Lượng từ và định ngữ phải hợp với danh từ."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "应该 có hai nghĩa: “nên” (你应该休息) và “chắc là” (他们应该快出来了). Nhìn ngữ cảnh để phân biệt nhé!",
+   "practice": [
+    {
+     "id": "hsk3r1-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "早就到了",
+      "刚起飞",
+      "晚点了",
+      "还没起飞"
+     ],
+     "answer": 0,
+     "prompt_zh": "刘明和一雪到机场的时候，飞机怎么样？",
+     "explain_vi": "飞机早就到了。"
+    },
+    {
+     "id": "hsk3r1-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "中间有椅子",
+      "中间人少",
+      "中间能看见飞机",
+      "这样家月他们好找一些"
+     ],
+     "answer": 3,
+     "prompt_zh": "刘明为什么想站到中间去？",
+     "explain_vi": "这样他们好找一些。"
+    },
+    {
+     "id": "hsk3r1-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "绿衣服",
+      "红衣服",
+      "黑衣服",
+      "白衣服"
+     ],
+     "answer": 2,
+     "prompt_zh": "李文穿着什么衣服？",
+     "explain_vi": "那个穿着黑衣服的短头发的年轻人。"
+    },
+    {
+     "id": "hsk3r1-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在李文后面",
+      "在服务台",
+      "在李文前面",
+      "还在飞机上"
+     ],
+     "answer": 0,
+     "prompt_zh": "家月在哪儿？",
+     "explain_vi": "家月在他后面呢。"
+    },
+    {
+     "id": "hsk3r1-3-5",
+     "kind": "judge",
+     "statement_zh": "李文是短头发。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "那个穿着黑衣服的短头发的年轻人就是李文。"
+    },
+    {
+     "id": "hsk3r1-3-6",
+     "kind": "judge",
+     "statement_zh": "刘明先看见了李文。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "是一雪先看见：你看那个高个子的人是李文吗？"
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "passage": true,
+   "context_vi": "Trong phòng khách sạn, Lý Văn viết nhật ký.",
+   "scene": "📓",
+   "audio": "audio/hsk3/1-7.mp3",
+   "vocabAudio": "audio/hsk3/1-8.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Trên đường về Bắc Kinh, Lý Văn mất bao lâu?",
+     "options": [
+      "几个小时",
+      "十几个小时",
+      "几十个小时"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt_vi": "Lý Văn thấy chị gái cô Vương trông thế nào?",
+     "options": [
+      "很累",
+      "很年轻",
+      "很像王老师"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "liwen",
+     "zh": "昨天我到北京了。",
+     "vi": "Hôm qua mình đến Bắc Kinh rồi.",
+     "t": 0
+    },
+    {
+     "speaker": "liwen",
+     "zh": "虽然路上花了十几个小时，但是跟家月坐在一起，我觉得时间过得很快。",
+     "vi": "Tuy đi đường mất hơn mười tiếng, nhưng ngồi cạnh Gia Nguyệt nên mình thấy thời gian trôi rất nhanh.",
+     "t": 2.05
+    },
+    {
+     "speaker": "liwen",
+     "zh": "到机场的时候，家月发现行李箱不见了，我带她去服务台，帮助她找到了行李箱。",
+     "vi": "Đến sân bay thì Gia Nguyệt phát hiện mất vali, mình đưa cậu ấy ra quầy dịch vụ, giúp cậu ấy tìm lại được vali.",
+     "t": 11.15
+    },
+    {
+     "speaker": "liwen",
+     "zh": "走出机场的时候，已经八点多了，我们一出来就看见了王老师的姐姐，她看起来比照片上年轻。",
+     "vi": "Lúc ra khỏi sân bay đã hơn tám giờ, vừa ra là bọn mình thấy chị gái cô Vương, trông chị trẻ hơn trong ảnh.",
+     "t": 21.77
+    },
+    {
+     "speaker": "liwen",
+     "zh": "晚上，一雪姐带我们去吃了一家很好吃的中国菜。",
+     "vi": "Buổi tối, chị Nhất Tuyết dẫn bọn mình đi ăn ở một quán món Trung Quốc rất ngon.",
+     "t": 32.22
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "发现",
+     "pinyin": "fāxiàn",
+     "pos": "v.",
+     "vi": "phát hiện",
+     "example": {
+      "zh": "我发现手机不见了。",
+      "vi": "Tôi phát hiện điện thoại không thấy đâu."
+     }
+    },
+    {
+     "zh": "不见",
+     "pinyin": "bújiàn",
+     "pos": "v.",
+     "vi": "không thấy đâu, mất",
+     "example": {
+      "zh": "我的护照不见了。",
+      "vi": "Hộ chiếu của tôi không thấy đâu."
+     }
+    },
+    {
+     "zh": "带",
+     "pinyin": "dài",
+     "pos": "v.",
+     "vi": "dẫn, đưa; mang theo",
+     "example": {
+      "zh": "我带你去服务台。",
+      "vi": "Tôi dẫn bạn ra quầy dịch vụ."
+     }
+    },
+    {
+     "zh": "帮助",
+     "pinyin": "bāngzhù",
+     "pos": "v.",
+     "vi": "giúp đỡ",
+     "example": {
+      "zh": "谢谢你的帮助！",
+      "vi": "Cảm ơn sự giúp đỡ của bạn!"
+     }
+    },
+    {
+     "zh": "照片",
+     "pinyin": "zhàopiàn",
+     "pos": "n.",
+     "vi": "ảnh",
+     "example": {
+      "zh": "这是我家人的照片。",
+      "vi": "Đây là ảnh gia đình tôi."
+     }
+    }
+   ],
+   "pangdaTip": "帮助 và 帮忙 đều là “giúp”, nhưng 帮助 + người (帮助我们) còn 帮忙 không mang tân ngữ trực tiếp (帮我一个忙). Nhớ kỹ nhé!",
+   "practice": [
+    {
+     "id": "hsk3r1-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "几个小时",
+      "一天",
+      "两个小时",
+      "十几个小时"
+     ],
+     "answer": 3,
+     "prompt_zh": "李文路上花了多长时间？",
+     "explain_vi": "路上花了十几个小时。"
+    },
+    {
+     "id": "hsk3r1-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "他在看电影",
+      "他跟家月坐在一起",
+      "飞机很快",
+      "他一直在睡觉"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文为什么觉得时间过得很快？",
+     "explain_vi": "跟家月坐在一起，我觉得时间过得很快。"
+    },
+    {
+     "id": "hsk3r1-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "八点多",
+      "十点",
+      "九点多",
+      "七点"
+     ],
+     "answer": 0,
+     "prompt_zh": "他们走出机场的时候几点了？",
+     "explain_vi": "已经八点多了。"
+    },
+    {
+     "id": "hsk3r1-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师",
+      "家月的妈妈",
+      "一雪姐",
+      "刘明"
+     ],
+     "answer": 2,
+     "prompt_zh": "晚上谁带他们去吃中国菜？",
+     "explain_vi": "晚上，一雪姐带我们去吃了一家很好吃的中国菜。"
+    },
+    {
+     "id": "hsk3r1-4-5",
+     "kind": "judge",
+     "statement_zh": "王老师的姐姐看起来比照片上年轻。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "她看起来比照片上年轻。"
+    },
+    {
+     "id": "hsk3r1-4-6",
+     "kind": "judge",
+     "statement_zh": "是李文的行李箱不见了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "是家月发现她的行李箱不见了，李文帮她找到了。"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "kind": "fill",
+   "sentence": "服务台___在前面，我们过去问问吧。",
+   "bank": [
+    "应该",
+    "带",
+    "丢"
+   ],
+   "answer": "应该"
+  },
+  {
+   "id": "e2",
+   "kind": "fill",
+   "sentence": "我的护照不见了，是不是在机场___了？",
+   "bank": [
+    "丢",
+    "接",
+    "带"
+   ],
+   "answer": "丢"
+  },
+  {
+   "id": "e3",
+   "kind": "fill",
+   "sentence": "我___这个人是你哥哥，你们长得太像了。",
+   "bank": [
+    "以为",
+    "发现",
+    "帮助"
+   ],
+   "answer": "以为"
+  },
+  {
+   "id": "e4",
+   "kind": "fill",
+   "sentence": "他已经到了，我们快出去___他吧。",
+   "bank": [
+    "接",
+    "丢",
+    "站"
+   ],
+   "answer": "接"
+  },
+  {
+   "id": "e5",
+   "kind": "fill",
+   "sentence": "别___，箱子一会儿就出来了。",
+   "bank": [
+    "着急",
+    "重要",
+    "年轻"
+   ],
+   "answer": "着急"
+  },
+  {
+   "id": "e6",
+   "kind": "reorder",
+   "tiles": [
+    "看上去",
+    "很",
+    "那个老师",
+    "年轻"
+   ],
+   "answers": [
+    "那个老师看上去很年轻"
+   ],
+   "vi": "Thầy giáo kia trông rất trẻ.",
+   "explain_vi": "Chủ ngữ + 看上去 + tính từ."
+  },
+  {
+   "id": "e7",
+   "kind": "reorder",
+   "tiles": [
+    "的",
+    "穿着黑衣服",
+    "是",
+    "李文",
+    "那个人"
+   ],
+   "answers": [
+    "李文是那个穿着黑衣服的人",
+    "那个穿着黑衣服的人是李文"
+   ],
+   "vi": "Lý Văn là người mặc áo đen kia.",
+   "explain_vi": "Định ngữ đứng trước danh từ chính."
+  },
+  {
+   "id": "e8",
+   "kind": "listenPick",
+   "audioText": "我的护照不见了。",
+   "options": [
+    {
+     "emoji": "🛂",
+     "label": "Mất hộ chiếu"
+    },
+    {
+     "emoji": "🧳",
+     "label": "Mất vali"
+    },
+    {
+     "emoji": "📱",
+     "label": "Mất điện thoại"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e9",
+   "kind": "listenTF",
+   "audioText": "他身高有一米八多，看起来很瘦。",
+   "emoji": "🧍",
+   "statement_vi": "Người được nói đến cao trên 1 m 80 và gầy.",
+   "answer": true
+  },
+  {
+   "id": "e10",
+   "kind": "pictureComplete",
+   "emoji": "🧑‍🦱💇‍♂️✂️",
+   "sentence": "他是___头发。",
+   "options": [
+    "短",
+    "瘦",
+    "重要"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e11",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你的箱子是什么样的？",
+     "a": "一个黑色的大箱子。"
+    },
+    {
+     "q": "照片上这个人是你男朋友吗？",
+     "a": "不是，他是我同学。"
+    },
+    {
+     "q": "他们怎么还没出来？",
+     "a": "别着急，应该快出来了。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Hai tình huống ở sân bay",
+  "steps_vi": [
+   "Tình huống 1: A ra sân bay đón B nhưng không biết B trông thế nào. B gọi điện miêu tả mình và chỗ mình đang đứng.",
+   "Tình huống 2: A vừa xuống máy bay thì phát hiện mất hộ chiếu, rất sốt ruột. B là bạn của A, giúp A đi tìm.",
+   "Dùng nhiều định ngữ khi miêu tả người và đồ vật, dùng 看起来 và 好像."
+  ],
+  "patterns": [
+   {
+    "zh": "我是那个穿着白衣服的{长|cháng}头发的女孩儿。",
+    "vi": "Tôi là cô gái tóc dài mặc áo trắng."
+   },
+   {
+    "zh": "你的箱子是什么样的？",
+    "vi": "Vali của bạn trông thế nào?"
+   },
+   {
+    "zh": "别着急，我们去服务台问一下。",
+    "vi": "Đừng sốt ruột, mình ra quầy dịch vụ hỏi xem."
+   },
+   {
+    "zh": "我好像在哪儿看到过。",
+    "vi": "Hình như tôi đã thấy ở đâu đó."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Hai sân bay lớn của Bắc Kinh",
+  "body_vi": [
+   "Bắc Kinh có hai sân bay quốc tế: Thủ đô (首都国际机场) ở phía đông bắc và Đại Hưng (大兴国际机场) ở phía nam, khai trương năm 2019. Đại Hưng nổi tiếng với nhà ga hình “sao biển” do kiến trúc sư Zaha Hadid thiết kế.",
+   "Khi hành lý thất lạc, hãy giữ thẻ hành lý (行李牌) dán sau vé máy bay và đến quầy hành lý thất lạc (行李查询) ngay ở khu nhận hành lý, trước khi ra khỏi khu vực cách ly.",
+   "Câu cần nhớ khi đi máy bay: 我的行李丢了 (hành lý của tôi bị mất), 请问服务台在哪儿？ (xin hỏi quầy dịch vụ ở đâu?)."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Sân bay Thủ đô Bắc Kinh",
+     "首都国际机场",
+     "Shǒudū Guójì Jīchǎng"
+    ],
+    [
+     "Sân bay Đại Hưng",
+     "大兴国际机场",
+     "Dàxīng Guójì Jīchǎng"
+    ],
+    [
+     "Thẻ lên máy bay",
+     "登机牌",
+     "dēngjīpái"
+    ],
+    [
+     "Khu nhận hành lý",
+     "行李提取处",
+     "xíngli tíqǔchù"
+    ],
+    [
+     "Hộ chiếu",
+     "护照",
+     "hùzhào"
+    ]
+   ]
+  }
+ }
 }

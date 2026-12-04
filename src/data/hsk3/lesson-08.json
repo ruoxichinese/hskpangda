@@ -1,1166 +1,1993 @@
 {
-  "id": 8,
-  "level": "hsk3",
-  "status": "ready",
-  "title": {
-    "zh": "今天我出院了",
-    "pinyin": "Jīntiān wǒ chūyuàn le",
-    "vi": "Hôm nay tôi ra viện rồi"
+ "id": 8,
+ "level": "hsk3",
+ "status": "ready",
+ "title": {
+  "zh": "今天我出院了",
+  "pinyin": "Jīntiān wǒ chūyuàn le",
+  "vi": "Hôm nay tôi ra viện rồi"
+ },
+ "grammarTopics_vi": [
+  "Nghĩa mở rộng của bổ ngữ xu hướng (1): 下去 = tiếp tục",
+  "Từ ly hợp (2): bổ ngữ đặt giữa",
+  "Bổ ngữ thời lượng (2): đã được bao lâu",
+  "Cấu trúc “……以前/以后/前/后”"
+ ],
+ "objectives": [
+  {
+   "id": "o1",
+   "vi": "Kể chuyện đi khám bệnh và cách dùng thuốc",
+   "doneWhen": [
+    "text-2",
+    "text-4"
+   ]
   },
-  "grammarTopics_vi": [
-    "Nghĩa mở rộng của bổ ngữ xu hướng (1): 下去 = tiếp tục",
-    "Từ ly hợp (2): bổ ngữ đặt giữa",
-    "Bổ ngữ thời lượng (2): đã được bao lâu",
-    "Cấu trúc “……以前/以后/前/后”"
-  ],
-  "objectives": [
+  {
+   "id": "o2",
+   "vi": "Nói về sức khoẻ và thói quen lành mạnh",
+   "doneWhen": [
+    "text-1",
+    "text-3"
+   ]
+  },
+  {
+   "id": "o3",
+   "vi": "Nói một việc đã xảy ra được bao lâu: 过去差不多两年了",
+   "doneWhen": [
+    "text-3"
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "emoji": "👂",
+   "word": "耳朵",
+   "pinyin": "ěrduo",
+   "vi": "tai"
+  },
+  {
+   "emoji": "🦵",
+   "word": "腿",
+   "pinyin": "tuǐ",
+   "vi": "chân"
+  },
+  {
+   "emoji": "🤒",
+   "word": "发烧",
+   "pinyin": "fāshāo",
+   "vi": "sốt"
+  },
+  {
+   "emoji": "🛌",
+   "word": "病人",
+   "pinyin": "bìngrén",
+   "vi": "bệnh nhân"
+  },
+  {
+   "emoji": "🤧",
+   "word": "感冒",
+   "pinyin": "gǎnmào",
+   "vi": "cảm"
+  },
+  {
+   "emoji": "🍔",
+   "word": "胖",
+   "pinyin": "pàng",
+   "vi": "béo"
+  }
+ ],
+ "texts": [
+  {
+   "id": "text-1",
+   "context_vi": "Ở nhà thi đấu của trường, Lý Văn gặp Trần Thiên Trung.",
+   "scene": "🏸",
+   "audio": "audio/hsk3/8-1.mp3",
+   "vocabAudio": "audio/hsk3/8-2.mp3",
+   "listenQuiz": [
     {
-      "id": "o1",
-      "vi": "Kể chuyện đi khám bệnh và cách dùng thuốc",
-      "doneWhen": [
-        "text-2",
-        "text-4"
-      ]
+     "prompt_vi": "Vì sao ngày nào Thiên Trung cũng tập thể thao?",
+     "options": [
+      "他喜欢跑步",
+      "他要学打羽毛球",
+      "他不想再胖下去了"
+     ],
+     "answer": 2
     },
     {
-      "id": "o2",
-      "vi": "Nói về sức khoẻ và thói quen lành mạnh",
-      "doneWhen": [
-        "text-1",
-        "text-3"
-      ]
-    },
-    {
-      "id": "o3",
-      "vi": "Nói một việc đã xảy ra được bao lâu: 过去差不多两年了",
-      "doneWhen": [
-        "text-3"
-      ]
+     "prompt_vi": "Lý Văn định dạy Thiên Trung gì?",
+     "options": [
+      "跑步",
+      "打篮球",
+      "打羽毛球"
+     ],
+     "answer": 2
     }
-  ],
-  "warmup": [
+   ],
+   "lines": [
     {
-      "emoji": "👂",
-      "word": "耳朵",
-      "pinyin": "ěrduo",
-      "vi": "tai"
+     "speaker": "liwen",
+     "zh": "天中，最近常看见你来体育馆。",
+     "vi": "Thiên Trung, dạo này hay thấy cậu đến nhà thi đấu.",
+     "t": 0.47
     },
     {
-      "emoji": "🦵",
-      "word": "腿",
-      "pinyin": "tuǐ",
-      "vi": "chân"
+     "speaker": "chentianzhong",
+     "zh": "我每天下午都来跑一个小时步。",
+     "vi": "Chiều nào mình cũng đến chạy bộ một tiếng.",
+     "t": 4.15
     },
     {
-      "emoji": "🤒",
-      "word": "发烧",
-      "pinyin": "fāshāo",
-      "vi": "sốt"
+     "speaker": "liwen",
+     "zh": "你的运动习惯真不错。",
+     "vi": "Thói quen tập thể thao của cậu tốt thật.",
+     "t": 9.08
     },
     {
-      "emoji": "🛌",
-      "word": "病人",
-      "pinyin": "bìngrén",
-      "vi": "bệnh nhân"
+     "speaker": "chentianzhong",
+     "zh": "因为我今年胖了十多斤，不能再胖下去了，有点儿不健康。",
+     "vi": "Vì năm nay mình béo thêm hơn năm cân, không thể béo thêm nữa, hơi không khoẻ.",
+     "t": 11.38
     },
     {
-      "emoji": "🤧",
-      "word": "感冒",
-      "pinyin": "gǎnmào",
-      "vi": "cảm"
+     "speaker": "liwen",
+     "zh": "我下课以后常去打羽毛球，你也来玩吧。",
+     "vi": "Tan học mình hay đi đánh cầu lông, cậu cũng đến chơi đi.",
+     "t": 18.97
     },
     {
-      "emoji": "🍔",
-      "word": "胖",
-      "pinyin": "pàng",
-      "vi": "béo"
+     "speaker": "chentianzhong",
+     "zh": "我知道，但是你们的水平太高了，我打得不怎么样。",
+     "vi": "Mình biết, nhưng các cậu chơi giỏi quá, mình đánh chẳng ra sao.",
+     "t": 24.56
+    },
+    {
+     "speaker": "liwen",
+     "zh": "没关系，我可以教你。",
+     "vi": "Không sao, mình dạy cậu.",
+     "t": 30.51
     }
-  ],
-  "texts": [
+   ],
+   "vocab": [
     {
-      "id": "text-1",
-      "context_vi": "Ở nhà thi đấu của trường, Lý Văn gặp Trần Thiên Trung.",
-      "scene": "🏸",
-      "audio": "audio/hsk3/8-1.mp3",
-      "vocabAudio": "audio/hsk3/8-2.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Vì sao ngày nào Thiên Trung cũng tập thể thao?",
-          "options": [
-            "他喜欢跑步",
-            "他要学打羽毛球",
-            "他不想再胖下去了"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt_vi": "Lý Văn định dạy Thiên Trung gì?",
-          "options": [
-            "跑步",
-            "打篮球",
-            "打羽毛球"
-          ],
-          "answer": 2
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "liwen",
-          "zh": "天中，最近常看见你来体育馆。",
-          "vi": "Thiên Trung, dạo này hay thấy cậu đến nhà thi đấu.",
-          "t": 0.47
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我每天下午都来跑一个小时步。",
-          "vi": "Chiều nào mình cũng đến chạy bộ một tiếng.",
-          "t": 4.15
-        },
-        {
-          "speaker": "liwen",
-          "zh": "你的运动习惯真不错。",
-          "vi": "Thói quen tập thể thao của cậu tốt thật.",
-          "t": 9.08
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "因为我今年胖了十多斤，不能再胖下去了，有点儿不健康。",
-          "vi": "Vì năm nay mình béo thêm hơn năm cân, không thể béo thêm nữa, hơi không khoẻ.",
-          "t": 11.38
-        },
-        {
-          "speaker": "liwen",
-          "zh": "我下课以后常去打羽毛球，你也来玩吧。",
-          "vi": "Tan học mình hay đi đánh cầu lông, cậu cũng đến chơi đi.",
-          "t": 18.97
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我知道，但是你们的水平太高了，我打得不怎么样。",
-          "vi": "Mình biết, nhưng các cậu chơi giỏi quá, mình đánh chẳng ra sao.",
-          "t": 24.56
-        },
-        {
-          "speaker": "liwen",
-          "zh": "没关系，我可以教你。",
-          "vi": "Không sao, mình dạy cậu.",
-          "t": 30.51
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "最近",
-          "pinyin": "zuìjìn",
-          "pos": "n.",
-          "vi": "gần đây, dạo này",
-          "example": {
-            "zh": "你最近忙吗？",
-            "vi": "Dạo này bạn có bận không?"
-          }
-        },
-        {
-          "zh": "常",
-          "pinyin": "cháng",
-          "pos": "adv.",
-          "vi": "thường, hay",
-          "example": {
-            "zh": "我常去那家饭馆。",
-            "vi": "Tôi hay đến quán đó."
-          }
-        },
-        {
-          "zh": "体育馆",
-          "pinyin": "tǐyùguǎn",
-          "pos": "n.",
-          "vi": "nhà thi đấu",
-          "example": {
-            "zh": "我们在体育馆打球。",
-            "vi": "Chúng tôi chơi bóng ở nhà thi đấu."
-          }
-        },
-        {
-          "zh": "习惯",
-          "pinyin": "xíguàn",
-          "pos": "n./v.",
-          "vi": "thói quen; quen",
-          "example": {
-            "zh": "早睡早起是好习惯。",
-            "vi": "Ngủ sớm dậy sớm là thói quen tốt."
-          }
-        },
-        {
-          "zh": "胖",
-          "pinyin": "pàng",
-          "pos": "adj.",
-          "vi": "béo",
-          "example": {
-            "zh": "我最近胖了。",
-            "vi": "Dạo này tôi béo lên."
-          }
-        },
-        {
-          "zh": "健康",
-          "pinyin": "jiànkāng",
-          "pos": "adj.",
-          "vi": "khoẻ mạnh",
-          "example": {
-            "zh": "祝你身体健康！",
-            "vi": "Chúc bạn mạnh khoẻ!"
-          }
-        },
-        {
-          "zh": "以后",
-          "pinyin": "yǐhòu",
-          "pos": "n.",
-          "vi": "sau khi; sau này",
-          "example": {
-            "zh": "下课以后我去打球。",
-            "vi": "Tan học xong tôi đi chơi bóng."
-          }
-        },
-        {
-          "zh": "羽毛球",
-          "pinyin": "yǔmáoqiú",
-          "pos": "n.",
-          "vi": "cầu lông",
-          "example": {
-            "zh": "你会打羽毛球吗？",
-            "vi": "Bạn biết đánh cầu lông không?"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h3-g8-1",
-          "title_zh": "趋向补语的引申用法（1）",
-          "title_vi": "Nghĩa mở rộng của bổ ngữ xu hướng (1): 下去 = tiếp tục",
-          "formula": [
-            [
-              {
-                "zh": "不能再",
-                "label": "",
-                "role": "ADV"
-              },
-              {
-                "zh": "胖",
-                "label": "Động từ / tính từ",
-                "role": "V"
-              },
-              {
-                "zh": "下去",
-                "label": "tiếp tục",
-                "role": "ADV"
-              },
-              {
-                "zh": "了",
-                "label": "",
-                "role": "PART"
-              }
-            ]
-          ],
-          "explain_vi": "下去 đặt sau động từ hoặc tính từ không còn nghĩa “đi xuống” nữa, mà nghĩa là một hành động hay trạng thái đã bắt đầu sẽ TIẾP TỤC: 胖下去 = cứ tiếp tục béo lên, 读下去 = đọc tiếp. Tiếng Việt hay nói “… tiếp”, “… mãi”.",
-          "examples": [
-            {
-              "zh": "我今年胖了十多斤，不能再胖下去了。",
-              "vi": "Năm nay tôi béo thêm hơn năm cân, không thể béo thêm nữa."
-            },
-            {
-              "zh": "她读完了第一个问题，后面的你读下去。",
-              "vi": "Cô ấy đọc xong câu đầu rồi, phần sau bạn đọc tiếp đi."
-            },
-            {
-              "zh": "这几天太热了，如果再热下去就不能出门了。",
-              "vi": "Mấy hôm nay nóng quá, nếu cứ nóng mãi thế này thì không ra đường được."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "你下去读吧。（muốn nói: bạn đọc tiếp đi）",
-              "right": "你读下去吧。",
-              "why_vi": "下去 nghĩa “tiếp tục” đặt SAU động từ."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Cuốn sách này hay quá, tôi muốn đọc tiếp.”",
-              "options": [
-                "这本书太有意思了，我想看下去。",
-                "这本书太有意思了，我想下去看。",
-                "这本书太有意思了，我下去想看。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "不怎么样 = chẳng ra sao, bình thường thôi – cách nói khiêm tốn khi được khen hoặc tự đánh giá."
+     "zh": "最近",
+     "pinyin": "zuìjìn",
+     "pos": "n.",
+     "vi": "gần đây, dạo này",
+     "example": {
+      "zh": "你最近忙吗？",
+      "vi": "Dạo này bạn có bận không?"
+     }
     },
     {
-      "id": "text-2",
-      "context_vi": "Trong lớp học, Annie hỏi thăm Trần Thiên Trung.",
-      "scene": "🤒",
-      "audio": "audio/hsk3/8-3.mp3",
-      "vocabAudio": "audio/hsk3/8-4.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Thiên Trung bị làm sao?",
-          "options": [
-            "头疼",
-            "发高烧",
-            "耳朵不舒服"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt_vi": "Nếu chiều vẫn còn sốt thì phải làm gì?",
-          "options": [
-            "去看医生",
-            "吃点儿药",
-            "回家休息"
-          ],
-          "answer": 0
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "anni",
-          "zh": "你怎么了？看上去有点儿不舒服。",
-          "vi": "Cậu sao thế? Trông có vẻ không được khoẻ.",
-          "t": 0.26
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "昨天游完泳以后，耳朵一直有点儿疼。",
-          "vi": "Hôm qua bơi xong, tai cứ hơi đau suốt.",
-          "t": 4.74
-        },
-        {
-          "speaker": "anni",
-          "zh": "是不是感冒了？发烧吗？",
-          "vi": "Có phải bị cảm không? Có sốt không?",
-          "t": 9.64
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "好像发低烧了。",
-          "vi": "Hình như sốt nhẹ.",
-          "t": 12.81
-        },
-        {
-          "speaker": "anni",
-          "zh": "我送你去医院，让医生检查一下吧。",
-          "vi": "Mình đưa cậu đi bệnh viện, để bác sĩ khám cho.",
-          "t": 15.42
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我先回去睡一觉，可能休息休息就好了。",
-          "vi": "Mình về ngủ một giấc trước đã, có khi nghỉ ngơi là khỏi.",
-          "t": 20.42
-        },
-        {
-          "speaker": "anni",
-          "zh": "好吧，如果下午还发烧，就一定要去看医生。",
-          "vi": "Thôi được, nếu chiều vẫn sốt thì nhất định phải đi khám.",
-          "t": 25.33
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "谢谢关心，我会注意的。",
-          "vi": "Cảm ơn cậu quan tâm, mình sẽ chú ý.",
-          "t": 31.32
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "耳朵",
-          "pinyin": "ěrduo",
-          "pos": "n.",
-          "vi": "tai",
-          "example": {
-            "zh": "我的耳朵有点儿疼。",
-            "vi": "Tai tôi hơi đau."
-          }
-        },
-        {
-          "zh": "感冒",
-          "pinyin": "gǎnmào",
-          "pos": "v./n.",
-          "vi": "bị cảm; cảm cúm",
-          "example": {
-            "zh": "我感冒了。",
-            "vi": "Tôi bị cảm rồi."
-          }
-        },
-        {
-          "zh": "发烧",
-          "pinyin": "fāshāo",
-          "pos": "v.",
-          "vi": "sốt",
-          "example": {
-            "zh": "孩子发烧了。",
-            "vi": "Đứa bé bị sốt."
-          }
-        },
-        {
-          "zh": "低",
-          "pinyin": "dī",
-          "pos": "adj.",
-          "vi": "thấp",
-          "example": {
-            "zh": "今天气温很低。",
-            "vi": "Hôm nay nhiệt độ rất thấp."
-          }
-        },
-        {
-          "zh": "关心",
-          "pinyin": "guānxīn",
-          "pos": "v.",
-          "vi": "quan tâm",
-          "example": {
-            "zh": "谢谢你的关心。",
-            "vi": "Cảm ơn sự quan tâm của bạn."
-          }
-        },
-        {
-          "zh": "注意",
-          "pinyin": "zhùyì",
-          "pos": "v.",
-          "vi": "chú ý",
-          "example": {
-            "zh": "注意身体！",
-            "vi": "Giữ gìn sức khoẻ nhé!"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h3-g8-2",
-          "title_zh": "离合词（2）",
-          "title_vi": "Từ ly hợp (2): bổ ngữ đặt vào giữa",
-          "formula": [
-            [
-              {
-                "zh": "游",
-                "label": "Phần động từ",
-                "role": "V"
-              },
-              {
-                "zh": "完",
-                "label": "Bổ ngữ",
-                "role": "ADV"
-              },
-              {
-                "zh": "泳",
-                "label": "Phần tân ngữ",
-                "role": "O"
-              }
-            ],
-            [
-              {
-                "zh": "跑",
-                "label": "Phần động từ",
-                "role": "V"
-              },
-              {
-                "zh": "一个小时",
-                "label": "Thời lượng",
-                "role": "N"
-              },
-              {
-                "zh": "步",
-                "label": "Phần tân ngữ",
-                "role": "O"
-              }
-            ]
-          ],
-          "explain_vi": "Từ ly hợp (游泳, 跑步, 下雨, 结婚, 睡觉…) gồm “động từ + tân ngữ”, không mang thêm tân ngữ trực tiếp. Bổ ngữ (完, 了, số lần, thời lượng) đặt VÀO GIỮA hai phần: 游完泳, 跑一个小时步, 下了两次雨. Muốn nói với ai thì dùng 跟: 跟他结婚, không nói 结婚他.",
-          "examples": [
-            {
-              "zh": "昨天游完泳以后，我的耳朵一直有点儿疼。",
-              "vi": "Hôm qua bơi xong, tai tôi cứ hơi đau suốt."
-            },
-            {
-              "zh": "今年夏天只下了两次雨。",
-              "vi": "Mùa hè năm nay chỉ mưa có hai trận."
-            },
-            {
-              "zh": "小张下个月跟他女朋友结婚。",
-              "vi": "Tháng sau Tiểu Trương cưới bạn gái."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "我游泳完了。",
-              "right": "我游完泳了。",
-              "why_vi": "Bổ ngữ 完 đặt giữa 游 và 泳."
-            },
-            {
-              "wrong": "他结婚她了。",
-              "right": "他跟她结婚了。",
-              "why_vi": "结婚 không mang tân ngữ trực tiếp, dùng 跟 + người."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Tôi ngủ ba tiếng.”",
-              "options": [
-                "我睡了三个小时觉。",
-                "我睡觉了三个小时。",
-                "我三个小时睡觉了。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "发低烧 = sốt nhẹ, 发高烧 = sốt cao. Đến bệnh viện có thể nói: 医生，我发烧了。"
+     "zh": "常",
+     "pinyin": "cháng",
+     "pos": "adv.",
+     "vi": "thường, hay",
+     "example": {
+      "zh": "我常去那家饭馆。",
+      "vi": "Tôi hay đến quán đó."
+     }
     },
     {
-      "id": "text-3",
-      "context_vi": "Ở phòng bệnh, Annie đến thăm Trần Thiên Trung.",
-      "scene": "🏥",
-      "audio": "audio/hsk3/8-5.mp3",
-      "vocabAudio": "audio/hsk3/8-6.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Lần trước Thiên Trung đến bệnh viện là khi nào?",
-          "options": [
-            "几个星期前",
-            "一个月前",
-            "两年前"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt_vi": "Vì sao Thiên Trung thấy vui hơn nhiều?",
-          "options": [
-            "有人来看他",
-            "他的腿不疼了",
-            "马上就能回家了"
-          ],
-          "answer": 0
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "anni",
-          "zh": "你怎么突然住院了？大家都很担心你。",
-          "vi": "Sao tự nhiên cậu lại nằm viện? Mọi người đều rất lo cho cậu.",
-          "t": 0.52
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我的腿疼了几个星期了，医生说需要住院做检查。",
-          "vi": "Chân mình đau mấy tuần rồi, bác sĩ bảo phải nằm viện để kiểm tra.",
-          "t": 5.18
-        },
-        {
-          "speaker": "anni",
-          "zh": "你看起来一点儿也不像病人。",
-          "vi": "Trông cậu chẳng giống người bệnh chút nào.",
-          "t": 11.36
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "是啊，我很少生病。我上次来医院已经过去差不多两年了。",
-          "vi": "Đúng vậy, mình ít khi ốm. Lần trước mình vào viện đã gần hai năm rồi.",
-          "t": 14.96
-        },
-        {
-          "speaker": "anni",
-          "zh": "你每天跑步，有时候还去游泳，是不是运动太多了？",
-          "vi": "Ngày nào cậu cũng chạy bộ, có khi còn đi bơi, có phải tập nhiều quá không?",
-          "t": 21.71
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "医生也这么说，但是还得做完检查才能知道。",
-          "vi": "Bác sĩ cũng nói vậy, nhưng phải kiểm tra xong mới biết được.",
-          "t": 28.35
-        },
-        {
-          "speaker": "anni",
-          "zh": "别担心！听医生的话，好好休息，你的腿一定能好。",
-          "vi": "Đừng lo! Nghe lời bác sĩ, nghỉ ngơi cho tốt, chân cậu nhất định sẽ khỏi.",
-          "t": 33.89
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "谢谢。有人来看我，我就开心多了。",
-          "vi": "Cảm ơn cậu. Có người đến thăm, mình vui hơn nhiều.",
-          "t": 40.5
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "突然",
-          "pinyin": "tūrán",
-          "pos": "adj.",
-          "vi": "đột nhiên, bất ngờ",
-          "example": {
-            "zh": "外面突然下雨了。",
-            "vi": "Bên ngoài đột nhiên mưa."
-          }
-        },
-        {
-          "zh": "住院",
-          "pinyin": "zhùyuàn",
-          "pos": "v.",
-          "vi": "nằm viện",
-          "example": {
-            "zh": "他住院一个星期了。",
-            "vi": "Anh ấy nằm viện một tuần rồi."
-          }
-        },
-        {
-          "zh": "担心",
-          "pinyin": "dānxīn",
-          "pos": "v.",
-          "vi": "lo lắng",
-          "example": {
-            "zh": "别担心，我很好。",
-            "vi": "Đừng lo, tôi rất khoẻ."
-          }
-        },
-        {
-          "zh": "腿",
-          "pinyin": "tuǐ",
-          "pos": "n.",
-          "vi": "chân",
-          "example": {
-            "zh": "我的腿有点儿疼。",
-            "vi": "Chân tôi hơi đau."
-          }
-        },
-        {
-          "zh": "病人",
-          "pinyin": "bìngrén",
-          "pos": "n.",
-          "vi": "bệnh nhân",
-          "example": {
-            "zh": "医生在给病人检查。",
-            "vi": "Bác sĩ đang khám cho bệnh nhân."
-          }
-        },
-        {
-          "zh": "差不多",
-          "pinyin": "chàbuduō",
-          "pos": "adv./adj.",
-          "vi": "gần như, xấp xỉ; na ná",
-          "example": {
-            "zh": "我们差不多高。",
-            "vi": "Chúng tôi cao xấp xỉ nhau."
-          }
-        },
-        {
-          "zh": "得",
-          "pinyin": "děi",
-          "pos": "mod.",
-          "vi": "phải, cần",
-          "example": {
-            "zh": "我得走了。",
-            "vi": "Tôi phải đi rồi."
-          }
-        },
-        {
-          "zh": "开心",
-          "pinyin": "kāixīn",
-          "pos": "adj.",
-          "vi": "vui vẻ",
-          "example": {
-            "zh": "今天我很开心。",
-            "vi": "Hôm nay tôi rất vui."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h3-g8-3",
-          "title_zh": "时量补语（2）",
-          "title_vi": "Bổ ngữ thời lượng (2): (từ khi… đến nay) đã bao lâu",
-          "formula": [
-            [
-              {
-                "zh": "她",
-                "label": "Chủ ngữ",
-                "role": "S"
-              },
-              {
-                "zh": "回家",
-                "label": "Động từ không kéo dài",
-                "role": "V"
-              },
-              {
-                "zh": "两个月",
-                "label": "Khoảng thời gian",
-                "role": "N"
-              },
-              {
-                "zh": "了",
-                "label": "",
-                "role": "PART"
-              }
-            ]
-          ],
-          "explain_vi": "Ở HSK 2 bạn đã học bổ ngữ thời lượng cho hành động KÉO DÀI (学了两年). Với những động từ không kéo dài được (来, 回家, 开学, 结婚, 毕业…), thời lượng phía sau cho biết từ lúc hành động xảy ra đến giờ đã bao lâu: 她回家两个月了 = cô ấy về nhà được hai tháng rồi (không phải đi đường hai tháng).",
-          "examples": [
-            {
-              "zh": "我上次来医院已经过去差不多两年了。",
-              "vi": "Lần trước tôi vào viện đã gần hai năm rồi."
-            },
-            {
-              "zh": "她回家两个月了。",
-              "vi": "Cô ấy về nhà được hai tháng rồi."
-            },
-            {
-              "zh": "开学已经三个多星期了。",
-              "vi": "Khai giảng đã hơn ba tuần rồi."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "我来中国了一年。（muốn nói: đến Trung Quốc được một năm rồi）",
-              "right": "我来中国一年了。",
-              "why_vi": "Thời lượng đứng sau tân ngữ, 了 ở cuối câu."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Họ cưới nhau được năm năm rồi.”",
-              "options": [
-                "他们结婚五年了。",
-                "他们五年结婚了。",
-                "他们结婚了五年过。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "得 có ba cách đọc: de (跑得快), dé (得到), děi (phải): 还得做完检查 = còn phải kiểm tra xong."
+     "zh": "体育馆",
+     "pinyin": "tǐyùguǎn",
+     "pos": "n.",
+     "vi": "nhà thi đấu",
+     "example": {
+      "zh": "我们在体育馆打球。",
+      "vi": "Chúng tôi chơi bóng ở nhà thi đấu."
+     }
     },
     {
-      "id": "text-4",
-      "passage": true,
-      "context_vi": "Ở nhà, Trần Thiên Trung uống thuốc và nghỉ ngơi.",
-      "scene": "💊",
-      "audio": "audio/hsk3/8-7.mp3",
-      "vocabAudio": "audio/hsk3/8-8.mp3",
-      "listenQuiz": [
-        {
-          "prompt_vi": "Thiên Trung bây giờ thế nào?",
-          "options": [
-            "出院了",
-            "病都好了",
-            "还不能回家"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt_vi": "Bác sĩ nói điều gì quan trọng nhất?",
-          "options": [
-            "多走路",
-            "多休息",
-            "吃药的方法"
-          ],
-          "answer": 1
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "chentianzhong",
-          "zh": "今天我出院了。",
-          "vi": "Hôm nay mình ra viện rồi.",
-          "t": 1.45
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "出院前，医生给我开了几种药，而且告诉了我吃药的方法。",
-          "vi": "Trước khi ra viện, bác sĩ kê cho mình mấy loại thuốc, còn dặn cách uống.",
-          "t": 3.56
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。",
-          "vi": "Có một loại mỗi ngày uống một lần trước khi ngủ, mấy loại khác mỗi ngày uống ba lần sau bữa ăn.",
-          "t": 9.95
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "除了吃药，医生还说最重要的是多休息。",
-          "vi": "Ngoài uống thuốc, bác sĩ còn nói quan trọng nhất là nghỉ ngơi nhiều.",
-          "t": 18.69
-        },
-        {
-          "speaker": "chentianzhong",
-          "zh": "我都记在心里了，回家以后一定会多注意。希望我的腿能快一点儿好。",
-          "vi": "Mình ghi nhớ hết rồi, về nhà nhất định sẽ chú ý. Mong chân mình mau khỏi.",
-          "t": 23.72
-        }
-      ],
-      "vocab": [
-        {
-          "zh": "出院",
-          "pinyin": "chūyuàn",
-          "pos": "v.",
-          "vi": "ra viện",
-          "example": {
-            "zh": "他明天就能出院了。",
-            "vi": "Mai anh ấy ra viện được rồi."
-          }
-        },
-        {
-          "zh": "开",
-          "pinyin": "kāi",
-          "pos": "v.",
-          "vi": "kê (đơn thuốc)",
-          "example": {
-            "zh": "医生给我开了药。",
-            "vi": "Bác sĩ kê thuốc cho tôi."
-          }
-        },
-        {
-          "zh": "种",
-          "pinyin": "zhǒng",
-          "pos": "m.",
-          "vi": "loại, kiểu",
-          "example": {
-            "zh": "这种水果很甜。",
-            "vi": "Loại quả này rất ngọt."
-          }
-        },
-        {
-          "zh": "方法",
-          "pinyin": "fāngfǎ",
-          "pos": "n.",
-          "vi": "phương pháp, cách",
-          "example": {
-            "zh": "你有什么好方法？",
-            "vi": "Bạn có cách gì hay không?"
-          }
-        },
-        {
-          "zh": "其他",
-          "pinyin": "qítā",
-          "pos": "pron.",
-          "vi": "khác",
-          "example": {
-            "zh": "其他人都走了。",
-            "vi": "Những người khác đi hết rồi."
-          }
-        },
-        {
-          "zh": "心里",
-          "pinyin": "xīnlǐ",
-          "pos": "n.",
-          "vi": "trong lòng",
-          "example": {
-            "zh": "我心里很高兴。",
-            "vi": "Trong lòng tôi rất vui."
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "id": "h3-g8-4",
-          "title_zh": "固定格式“……以前/以后/前/后”",
-          "title_vi": "“……以前/以后/前/后”: trước khi… / sau khi…",
-          "formula": [
-            [
-              {
-                "zh": "睡",
-                "label": "Thời gian / sự việc",
-                "role": "V"
-              },
-              {
-                "zh": "前",
-                "label": "以前 / 前: trước",
-                "role": "N"
-              },
-              {
-                "zh": "吃一次",
-                "label": "",
-                "role": "V"
-              }
-            ],
-            [
-              {
-                "zh": "考完试",
-                "label": "Thời gian / sự việc",
-                "role": "V"
-              },
-              {
-                "zh": "以后",
-                "label": "以后 / 后: sau",
-                "role": "N"
-              },
-              {
-                "zh": "，咱们一起去旅游吧",
-                "label": "",
-                "role": "V"
-              }
-            ]
-          ],
-          "explain_vi": "Đặt 以前/前 hoặc 以后/后 SAU một mốc thời gian hay một sự việc để nói “trước khi…”, “sau khi…”: 睡前 = trước khi ngủ, 饭后 = sau bữa ăn. Khác tiếng Việt: tiếng Việt đặt “trước/sau” lên trước (“sau khi thi”), tiếng Trung đặt ra sau (考完试以后).",
-          "examples": [
-            {
-              "zh": "这种药需要每天睡前吃一次。",
-              "vi": "Loại thuốc này mỗi ngày uống một lần trước khi ngủ."
-            },
-            {
-              "zh": "我们决定下班后一起去看个电影。",
-              "vi": "Chúng tôi quyết định tan làm xong cùng đi xem phim."
-            },
-            {
-              "zh": "考完试以后，咱们一起去旅游吧。",
-              "vi": "Thi xong, mình cùng đi du lịch nhé."
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "以后考完试，我们去旅游。",
-              "right": "考完试以后，我们去旅游。",
-              "why_vi": "以后 đặt SAU sự việc, không đặt trước như tiếng Việt."
-            }
-          ],
-          "quiz": [
-            {
-              "prompt_vi": "“Trước khi ăn cơm phải rửa tay.”",
-              "options": [
-                "吃饭前要洗手。",
-                "前吃饭要洗手。",
-                "吃前饭要洗手。"
-              ],
-              "answer": 0
-            }
-          ]
-        }
-      ],
-      "pangdaTip": "记在心里 = ghi nhớ trong lòng, tức là nhớ kỹ lời dặn."
+     "zh": "习惯",
+     "pinyin": "xíguàn",
+     "pos": "n./v.",
+     "vi": "thói quen; quen",
+     "example": {
+      "zh": "早睡早起是好习惯。",
+      "vi": "Ngủ sớm dậy sớm là thói quen tốt."
+     }
+    },
+    {
+     "zh": "胖",
+     "pinyin": "pàng",
+     "pos": "adj.",
+     "vi": "béo",
+     "example": {
+      "zh": "我最近胖了。",
+      "vi": "Dạo này tôi béo lên."
+     }
+    },
+    {
+     "zh": "健康",
+     "pinyin": "jiànkāng",
+     "pos": "adj.",
+     "vi": "khoẻ mạnh",
+     "example": {
+      "zh": "祝你身体健康！",
+      "vi": "Chúc bạn mạnh khoẻ!"
+     }
+    },
+    {
+     "zh": "以后",
+     "pinyin": "yǐhòu",
+     "pos": "n.",
+     "vi": "sau khi; sau này",
+     "example": {
+      "zh": "下课以后我去打球。",
+      "vi": "Tan học xong tôi đi chơi bóng."
+     }
+    },
+    {
+     "zh": "羽毛球",
+     "pinyin": "yǔmáoqiú",
+     "pos": "n.",
+     "vi": "cầu lông",
+     "example": {
+      "zh": "你会打羽毛球吗？",
+      "vi": "Bạn biết đánh cầu lông không?"
+     }
     }
-  ],
-  "exercises": [
+   ],
+   "grammar": [
     {
-      "id": "e1",
-      "kind": "fill",
-      "sentence": "李医生特别___病人。",
-      "bank": [
-        "关心",
-        "开",
-        "种"
-      ],
-      "answer": "关心"
-    },
-    {
-      "id": "e2",
-      "kind": "fill",
-      "sentence": "医生说你下个星期___回来检查一下。",
-      "bank": [
-        "得",
-        "种",
-        "方法"
-      ],
-      "answer": "得"
-    },
-    {
-      "id": "e3",
-      "kind": "fill",
-      "sentence": "您一直很健康，有什么好的锻炼___吗？",
-      "bank": [
-        "方法",
-        "关心",
-        "得"
-      ],
-      "answer": "方法"
-    },
-    {
-      "id": "e4",
-      "kind": "fill",
-      "sentence": "如果你的病好了，医生就不会给你___药了。",
-      "bank": [
-        "开",
-        "种",
-        "关心"
-      ],
-      "answer": "开"
-    },
-    {
-      "id": "e5",
-      "kind": "fill",
-      "sentence": "感冒的时候能吃这___药吗？你再问一下医生。",
-      "bank": [
-        "种",
-        "开",
-        "方法"
-      ],
-      "answer": "种"
-    },
-    {
-      "id": "e6",
-      "kind": "reorder",
-      "tiles": [
+     "id": "h3-g8-1",
+     "title_zh": "趋向补语的引申用法（1）",
+     "title_vi": "Nghĩa mở rộng của bổ ngữ xu hướng (1): 下去 = tiếp tục",
+     "formula": [
+      [
+       {
+        "zh": "不能再",
+        "label": "",
+        "role": "ADV"
+       },
+       {
+        "zh": "胖",
+        "label": "Động từ / tính từ",
+        "role": "V"
+       },
+       {
+        "zh": "下去",
+        "label": "tiếp tục",
+        "role": "ADV"
+       },
+       {
+        "zh": "了",
+        "label": "",
+        "role": "PART"
+       }
+      ]
+     ],
+     "explain_vi": "下去 đặt sau động từ hoặc tính từ không còn nghĩa “đi xuống” nữa, mà nghĩa là một hành động hay trạng thái đã bắt đầu sẽ TIẾP TỤC: 胖下去 = cứ tiếp tục béo lên, 读下去 = đọc tiếp. Tiếng Việt hay nói “… tiếp”, “… mãi”.",
+     "examples": [
+      {
+       "zh": "我今年胖了十多斤，不能再胖下去了。",
+       "vi": "Năm nay tôi béo thêm hơn năm cân, không thể béo thêm nữa."
+      },
+      {
+       "zh": "她读完了第一个问题，后面的你读下去。",
+       "vi": "Cô ấy đọc xong câu đầu rồi, phần sau bạn đọc tiếp đi."
+      },
+      {
+       "zh": "这几天太热了，如果再热下去就不能出门了。",
+       "vi": "Mấy hôm nay nóng quá, nếu cứ nóng mãi thế này thì không ra đường được."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "你下去读吧。（muốn nói: bạn đọc tiếp đi）",
+       "right": "你读下去吧。",
+       "why_vi": "下去 nghĩa “tiếp tục” đặt SAU động từ."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Cuốn sách này hay quá, tôi muốn đọc tiếp.”",
+       "options": [
+        "这本书太有意思了，我想看下去。",
+        "这本书太有意思了，我想下去看。",
+        "这本书太有意思了，我下去想看。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk3p8-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "上去",
+        "起来",
         "下去",
+        "下来"
+       ],
+       "answer": 2,
+       "prompt_zh": "我今年胖了十多斤，不能再胖___了。",
+       "explain_vi": "下去 = tiếp tục (như thế)."
+      },
+      {
+       "id": "hsk3p8-1-2",
+       "kind": "choice",
+       "prompt_vi": "Muốn nói “Bạn đọc tiếp đi”, chọn câu đúng:",
+       "options": [
+        "你下去读吧。",
+        "你读下来吧。",
+        "你读下去吧。"
+       ],
+       "answer": 2,
+       "explain_vi": "Động từ + 下去 = tiếp tục làm."
+      },
+      {
+       "id": "hsk3p8-1-3",
+       "kind": "choice",
+       "prompt_vi": "“这几天太热了，如果再热下去就不能出门了。”Chữ 下去 ở đây nghĩa là:",
+       "options": [
+        "đi xuống dưới",
+        "bắt đầu nóng",
+        "tiếp tục (nóng mãi như thế)"
+       ],
+       "answer": 2,
+       "explain_vi": "Nghĩa mở rộng của 下去 = tiếp tục."
+      },
+      {
+       "id": "hsk3p8-1-4",
+       "kind": "judge",
+       "statement_zh": "她读完了第一个问题，后面的你读下去。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng: 读下去 = đọc tiếp."
+      },
+      {
+       "id": "hsk3p8-1-5",
+       "kind": "judge",
+       "statement_zh": "你下去读吧。（意思是：你继续读吧）",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 你读下去吧。"
+      },
+      {
+       "id": "hsk3p8-1-6",
+       "kind": "fill",
+       "sentence": "这本书很有意思，我想看___。",
+       "bank": [
+        "下去",
+        "下来",
+        "上去",
+        "出来"
+       ],
+       "answer": "下去",
+       "explain_vi": "Muốn đọc tiếp → 看下去."
+      },
+      {
+       "id": "hsk3p8-1-7",
+       "kind": "fill",
+       "sentence": "雨再这样下___，我们就不能去爬山了。",
+       "bank": [
+        "去",
+        "来",
+        "起",
+        "出"
+       ],
+       "answer": "去",
+       "explain_vi": "下下去 = mưa tiếp."
+      },
+      {
+       "id": "hsk3p8-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
         "不能",
         "再胖",
-        "了",
-        "我"
-      ],
-      "answers": [
+        "下去了"
+       ],
+       "answers": [
         "我不能再胖下去了"
-      ],
-      "vi": "Tôi không thể béo thêm nữa.",
-      "explain_vi": "Tính từ + 下去 = tiếp tục."
-    },
-    {
-      "id": "e7",
-      "kind": "reorder",
-      "tiles": [
-        "完",
-        "我",
-        "泳",
-        "游",
-        "了"
-      ],
-      "answers": [
-        "我游完泳了"
-      ],
-      "vi": "Tôi bơi xong rồi.",
-      "explain_vi": "Từ ly hợp: 游 + 完 + 泳."
-    },
-    {
-      "id": "e8",
-      "kind": "listenPick",
-      "audioText": "发烧",
-      "options": [
+       ],
+       "vi": "Tôi không thể béo thêm nữa.",
+       "explain_vi": "Tính từ + 下去."
+      },
+      {
+       "id": "hsk3p8-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "读",
+        "下去",
+        "吧"
+       ],
+       "answers": [
+        "你读下去吧"
+       ],
+       "vi": "Bạn đọc tiếp đi.",
+       "explain_vi": "Động từ + 下去."
+      },
+      {
+       "id": "hsk3p8-1-10",
+       "kind": "matchQA",
+       "pairs": [
         {
-          "emoji": "🤒",
-          "label": "Sốt"
+         "q": "我今年胖了十多斤",
+         "a": "不能再胖下去了"
         },
         {
-          "emoji": "👂",
-          "label": "Tai"
+         "q": "第一个问题读完了",
+         "a": "后面的你读下去"
         },
         {
-          "emoji": "🏸",
-          "label": "Cầu lông"
+         "q": "这几天太热了",
+         "a": "如果再热下去就不能出门了"
         }
-      ],
-      "answer": 0
-    },
-    {
-      "id": "e9",
-      "kind": "listenTF",
-      "audioText": "我上次来医院已经过去差不多两年了。",
-      "emoji": "🏥",
-      "statement_vi": "Người nói tháng trước vừa đến bệnh viện.",
-      "answer": false,
-      "explain_vi": "差不多两年了 = đã gần hai năm."
-    },
-    {
-      "id": "e10",
-      "kind": "pictureComplete",
-      "emoji": "💊🌙",
-      "sentence": "这种药每天睡___吃一次。",
-      "options": [
-        "前",
-        "里",
-        "上"
-      ],
-      "answer": 0,
-      "explain_vi": "睡前 = trước khi ngủ."
-    },
-    {
-      "id": "e11",
-      "kind": "matchQA",
-      "pairs": [
-        {
-          "q": "你怎么了？",
-          "a": "我耳朵有点儿疼。"
-        },
-        {
-          "q": "你什么时候能出院？",
-          "a": "可能后天，还要做几个检查。"
-        },
-        {
-          "q": "这些药怎么吃？",
-          "a": "每天吃三次，饭后吃。"
-        }
-      ]
-    }
-  ],
-  "activity": {
-    "title_vi": "Đóng vai: Khám bệnh và dặn dò",
-    "steps_vi": [
-      "Làm theo cặp: một người là bác sĩ, một người là bệnh nhân.",
-      "Bệnh nhân kể triệu chứng và đã bị bao lâu: 我的腿疼了一个星期了.",
-      "Bác sĩ khám, kê thuốc và dặn cách uống bằng “饭前/饭后/睡前”.",
-      "Cuối cùng bác sĩ khuyên một thói quen tốt cho sức khoẻ."
-    ],
-    "patterns": [
-      {
-        "zh": "医生，我耳朵疼了好几天了。",
-        "vi": "Bác sĩ ơi, tai tôi đau mấy hôm rồi."
-      },
-      {
-        "zh": "我给你检查一下。",
-        "vi": "Để tôi khám cho anh."
-      },
-      {
-        "zh": "这种药每天吃三次，饭后吃。",
-        "vi": "Thuốc này mỗi ngày uống ba lần, sau bữa ăn."
-      },
-      {
-        "zh": "注意休息，别太累了。",
-        "vi": "Chú ý nghỉ ngơi, đừng làm việc quá sức."
+       ],
+       "explain_vi": "Ghép theo nghĩa."
       }
-    ]
-  },
-  "culture": {
-    "title_vi": "Đi khám bệnh ở Trung Quốc",
-    "body_vi": [
-      "Ở bệnh viện Trung Quốc, việc đầu tiên là 挂号 (đăng ký khám, lấy số), sau đó chờ gọi tên vào phòng khám. Ngày nay hầu hết bệnh viện cho đặt lịch và thanh toán qua điện thoại.",
-      "Bác sĩ thường kê đơn rồi bệnh nhân ra quầy thuốc trong bệnh viện để lấy thuốc. Trên hộp thuốc ghi rõ 饭前 (trước bữa ăn), 饭后 (sau bữa ăn), 一日三次 (ngày ba lần).",
-      "Người Trung Quốc rất chú trọng 养生 (dưỡng sinh): ngủ sớm, uống nước ấm, tập thể dục buổi sáng ở công viên – khá giống thói quen của nhiều người lớn tuổi ở Việt Nam."
-    ],
-    "table": {
-      "head": [
-        "Tiếng Việt",
-        "Chữ Hán",
-        "Pinyin"
-      ],
-      "rows": [
-        [
-          "Đăng ký khám",
-          "挂号",
-          "guàhào"
-        ],
-        [
-          "Trước bữa ăn",
-          "饭前",
-          "fàn qián"
-        ],
-        [
-          "Sau bữa ăn",
-          "饭后",
-          "fàn hòu"
-        ],
-        [
-          "Nằm viện",
-          "住院",
-          "zhùyuàn"
-        ],
-        [
-          "Ra viện",
-          "出院",
-          "chūyuàn"
-        ],
-        [
-          "Dưỡng sinh",
-          "养生",
-          "yǎngshēng"
-        ]
-      ]
+     ]
     }
+   ],
+   "pangdaTip": "不怎么样 = chẳng ra sao, bình thường thôi – cách nói khiêm tốn khi được khen hoặc tự đánh giá.",
+   "practice": [
+    {
+     "id": "hsk3r8-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "打羽毛球",
+      "游泳",
+      "打篮球",
+      "跑一个小时步"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中每天下午来体育馆做什么？",
+     "explain_vi": "我每天下午都来跑一个小时步。"
+    },
+    {
+     "id": "hsk3r8-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "他生病了",
+      "他要参加比赛",
+      "他今年胖了十多斤",
+      "他喜欢体育馆"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中为什么每天来运动？",
+     "explain_vi": "因为我今年胖了十多斤，不能再胖下去了。"
+    },
+    {
+     "id": "hsk3r8-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "跑步",
+      "打羽毛球",
+      "游泳",
+      "踢足球"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文下课以后常做什么？",
+     "explain_vi": "我下课以后常去打羽毛球。"
+    },
+    {
+     "id": "hsk3r8-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "他不喜欢羽毛球",
+      "他们的水平太高了",
+      "他没有时间",
+      "他的腿疼"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中为什么不太想跟李文他们打羽毛球？",
+     "explain_vi": "你们的水平太高了，我打得不怎么样。"
+    },
+    {
+     "id": "hsk3r8-1-5",
+     "kind": "judge",
+     "statement_zh": "李文说可以教天中打羽毛球。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "没关系，我可以教你。"
+    },
+    {
+     "id": "hsk3r8-1-6",
+     "kind": "judge",
+     "statement_zh": "天中觉得自己羽毛球打得很好。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "天中说：我打得不怎么样。"
+    }
+   ]
+  },
+  {
+   "id": "text-2",
+   "context_vi": "Trong lớp học, Annie hỏi thăm Trần Thiên Trung.",
+   "scene": "🤒",
+   "audio": "audio/hsk3/8-3.mp3",
+   "vocabAudio": "audio/hsk3/8-4.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Thiên Trung bị làm sao?",
+     "options": [
+      "头疼",
+      "发高烧",
+      "耳朵不舒服"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Nếu chiều vẫn còn sốt thì phải làm gì?",
+     "options": [
+      "去看医生",
+      "吃点儿药",
+      "回家休息"
+     ],
+     "answer": 0
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "anni",
+     "zh": "你怎么了？看上去有点儿不舒服。",
+     "vi": "Cậu sao thế? Trông có vẻ không được khoẻ.",
+     "t": 0.26
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "昨天游完泳以后，耳朵一直有点儿疼。",
+     "vi": "Hôm qua bơi xong, tai cứ hơi đau suốt.",
+     "t": 4.74
+    },
+    {
+     "speaker": "anni",
+     "zh": "是不是感冒了？发烧吗？",
+     "vi": "Có phải bị cảm không? Có sốt không?",
+     "t": 9.64
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "好像发低烧了。",
+     "vi": "Hình như sốt nhẹ.",
+     "t": 12.81
+    },
+    {
+     "speaker": "anni",
+     "zh": "我送你去医院，让医生检查一下吧。",
+     "vi": "Mình đưa cậu đi bệnh viện, để bác sĩ khám cho.",
+     "t": 15.42
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我先回去睡一觉，可能休息休息就好了。",
+     "vi": "Mình về ngủ một giấc trước đã, có khi nghỉ ngơi là khỏi.",
+     "t": 20.42
+    },
+    {
+     "speaker": "anni",
+     "zh": "好吧，如果下午还发烧，就一定要去看医生。",
+     "vi": "Thôi được, nếu chiều vẫn sốt thì nhất định phải đi khám.",
+     "t": 25.33
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "谢谢关心，我会注意的。",
+     "vi": "Cảm ơn cậu quan tâm, mình sẽ chú ý.",
+     "t": 31.32
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "耳朵",
+     "pinyin": "ěrduo",
+     "pos": "n.",
+     "vi": "tai",
+     "example": {
+      "zh": "我的耳朵有点儿疼。",
+      "vi": "Tai tôi hơi đau."
+     }
+    },
+    {
+     "zh": "感冒",
+     "pinyin": "gǎnmào",
+     "pos": "v./n.",
+     "vi": "bị cảm; cảm cúm",
+     "example": {
+      "zh": "我感冒了。",
+      "vi": "Tôi bị cảm rồi."
+     }
+    },
+    {
+     "zh": "发烧",
+     "pinyin": "fāshāo",
+     "pos": "v.",
+     "vi": "sốt",
+     "example": {
+      "zh": "孩子发烧了。",
+      "vi": "Đứa bé bị sốt."
+     }
+    },
+    {
+     "zh": "低",
+     "pinyin": "dī",
+     "pos": "adj.",
+     "vi": "thấp",
+     "example": {
+      "zh": "今天气温很低。",
+      "vi": "Hôm nay nhiệt độ rất thấp."
+     }
+    },
+    {
+     "zh": "关心",
+     "pinyin": "guānxīn",
+     "pos": "v.",
+     "vi": "quan tâm",
+     "example": {
+      "zh": "谢谢你的关心。",
+      "vi": "Cảm ơn sự quan tâm của bạn."
+     }
+    },
+    {
+     "zh": "注意",
+     "pinyin": "zhùyì",
+     "pos": "v.",
+     "vi": "chú ý",
+     "example": {
+      "zh": "注意身体！",
+      "vi": "Giữ gìn sức khoẻ nhé!"
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h3-g8-2",
+     "title_zh": "离合词（2）",
+     "title_vi": "Từ ly hợp (2): bổ ngữ đặt vào giữa",
+     "formula": [
+      [
+       {
+        "zh": "游",
+        "label": "Phần động từ",
+        "role": "V"
+       },
+       {
+        "zh": "完",
+        "label": "Bổ ngữ",
+        "role": "ADV"
+       },
+       {
+        "zh": "泳",
+        "label": "Phần tân ngữ",
+        "role": "O"
+       }
+      ],
+      [
+       {
+        "zh": "跑",
+        "label": "Phần động từ",
+        "role": "V"
+       },
+       {
+        "zh": "一个小时",
+        "label": "Thời lượng",
+        "role": "N"
+       },
+       {
+        "zh": "步",
+        "label": "Phần tân ngữ",
+        "role": "O"
+       }
+      ]
+     ],
+     "explain_vi": "Từ ly hợp (游泳, 跑步, 下雨, 结婚, 睡觉…) gồm “động từ + tân ngữ”, không mang thêm tân ngữ trực tiếp. Bổ ngữ (完, 了, số lần, thời lượng) đặt VÀO GIỮA hai phần: 游完泳, 跑一个小时步, 下了两次雨. Muốn nói với ai thì dùng 跟: 跟他结婚, không nói 结婚他.",
+     "examples": [
+      {
+       "zh": "昨天游完泳以后，我的耳朵一直有点儿疼。",
+       "vi": "Hôm qua bơi xong, tai tôi cứ hơi đau suốt."
+      },
+      {
+       "zh": "今年夏天只下了两次雨。",
+       "vi": "Mùa hè năm nay chỉ mưa có hai trận."
+      },
+      {
+       "zh": "小张下个月跟他女朋友结婚。",
+       "vi": "Tháng sau Tiểu Trương cưới bạn gái."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我游泳完了。",
+       "right": "我游完泳了。",
+       "why_vi": "Bổ ngữ 完 đặt giữa 游 và 泳."
+      },
+      {
+       "wrong": "他结婚她了。",
+       "right": "他跟她结婚了。",
+       "why_vi": "结婚 không mang tân ngữ trực tiếp, dùng 跟 + người."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Tôi ngủ ba tiếng.”",
+       "options": [
+        "我睡了三个小时觉。",
+        "我睡觉了三个小时。",
+        "我三个小时睡觉了。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk3p8-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我游泳完了。",
+        "我游完泳了。",
+        "我完游泳了。"
+       ],
+       "answer": 1,
+       "explain_vi": "Từ ly hợp: bổ ngữ đặt giữa 游 và 泳."
+      },
+      {
+       "id": "hsk3p8-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "两个",
+        "二次",
+        "两次",
+        "次两"
+       ],
+       "answer": 2,
+       "prompt_zh": "今年夏天只下了___雨。",
+       "explain_vi": "下 + 两次 + 雨."
+      },
+      {
+       "id": "hsk3p8-2-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "游泳以前",
+        "游完泳以后",
+        "今天早上",
+        "睡觉以前"
+       ],
+       "answer": 1,
+       "prompt_zh": "“昨天游完泳以后，我的耳朵一直有点儿疼。”什么时候耳朵开始疼？",
+       "explain_vi": "游完泳 = bơi xong."
+      },
+      {
+       "id": "hsk3p8-2-4",
+       "kind": "judge",
+       "statement_zh": "小张下个月跟他女朋友结婚。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "跟 + người + 结婚."
+      },
+      {
+       "id": "hsk3p8-2-5",
+       "kind": "judge",
+       "statement_zh": "他结婚她了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "结婚 không mang tân ngữ: 他跟她结婚了。"
+      },
+      {
+       "id": "hsk3p8-2-6",
+       "kind": "fill",
+       "sentence": "我们昨天见了一___面。",
+       "bank": [
+        "次",
+        "个",
+        "天",
+        "本"
+       ],
+       "answer": "次",
+       "explain_vi": "见了一次面."
+      },
+      {
+       "id": "hsk3p8-2-7",
+       "kind": "fill",
+       "sentence": "我睡了一个小时___，现在不累了。",
+       "bank": [
+        "觉",
+        "天",
+        "次",
+        "床"
+       ],
+       "answer": "觉",
+       "explain_vi": "睡了一个小时觉."
+      },
+      {
+       "id": "hsk3p8-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "游完泳",
+        "以后",
+        "耳朵疼"
+       ],
+       "answers": [
+        "我游完泳以后耳朵疼"
+       ],
+       "vi": "Tôi bơi xong thì tai bị đau.",
+       "explain_vi": "游完泳."
+      },
+      {
+       "id": "hsk3p8-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "他",
+        "跟",
+        "女朋友",
+        "结婚了"
+       ],
+       "answers": [
+        "他跟女朋友结婚了"
+       ],
+       "vi": "Anh ấy kết hôn với bạn gái rồi.",
+       "explain_vi": "跟 + người + 结婚."
+      },
+      {
+       "id": "hsk3p8-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "游完",
+         "a": "泳"
+        },
+        {
+         "q": "下了两次",
+         "a": "雨"
+        },
+        {
+         "q": "睡了一个小时",
+         "a": "觉"
+        }
+       ],
+       "explain_vi": "Từ ly hợp tách ra hai phần."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "发低烧 = sốt nhẹ, 发高烧 = sốt cao. Đến bệnh viện có thể nói: 医生，我发烧了。",
+   "practice": [
+    {
+     "id": "hsk3r8-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "头疼",
+      "耳朵疼",
+      "腿疼",
+      "眼睛疼"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中哪儿不舒服？",
+     "explain_vi": "耳朵一直有点儿疼。"
+    },
+    {
+     "id": "hsk3r8-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "上个星期",
+      "今天早上",
+      "昨天游完泳以后",
+      "跑完步以后"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中什么时候开始不舒服？",
+     "explain_vi": "昨天游完泳以后，耳朵一直有点儿疼。"
+    },
+    {
+     "id": "hsk3r8-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "送天中去医院",
+      "让天中回家",
+      "给天中买药",
+      "给医生打电话"
+     ],
+     "answer": 0,
+     "prompt_zh": "安妮想做什么？",
+     "explain_vi": "我送你去医院，让医生检查一下吧。"
+    },
+    {
+     "id": "hsk3r8-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去医院",
+      "去上课",
+      "去游泳",
+      "回去睡一觉"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中想先做什么？",
+     "explain_vi": "我先回去睡一觉。"
+    },
+    {
+     "id": "hsk3r8-2-5",
+     "kind": "judge",
+     "statement_zh": "天中好像发低烧了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "好像发低烧了。"
+    },
+    {
+     "id": "hsk3r8-2-6",
+     "kind": "judge",
+     "statement_zh": "安妮说下午不发烧也一定要去看医生。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "安妮说：如果下午还发烧，就一定要去看医生。"
+    }
+   ]
+  },
+  {
+   "id": "text-3",
+   "context_vi": "Ở phòng bệnh, Annie đến thăm Trần Thiên Trung.",
+   "scene": "🏥",
+   "audio": "audio/hsk3/8-5.mp3",
+   "vocabAudio": "audio/hsk3/8-6.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Lần trước Thiên Trung đến bệnh viện là khi nào?",
+     "options": [
+      "几个星期前",
+      "一个月前",
+      "两年前"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt_vi": "Vì sao Thiên Trung thấy vui hơn nhiều?",
+     "options": [
+      "有人来看他",
+      "他的腿不疼了",
+      "马上就能回家了"
+     ],
+     "answer": 0
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "anni",
+     "zh": "你怎么突然住院了？大家都很担心你。",
+     "vi": "Sao tự nhiên cậu lại nằm viện? Mọi người đều rất lo cho cậu.",
+     "t": 0.52
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我的腿疼了几个星期了，医生说需要住院做检查。",
+     "vi": "Chân mình đau mấy tuần rồi, bác sĩ bảo phải nằm viện để kiểm tra.",
+     "t": 5.18
+    },
+    {
+     "speaker": "anni",
+     "zh": "你看起来一点儿也不像病人。",
+     "vi": "Trông cậu chẳng giống người bệnh chút nào.",
+     "t": 11.36
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "是啊，我很少生病。我上次来医院已经过去差不多两年了。",
+     "vi": "Đúng vậy, mình ít khi ốm. Lần trước mình vào viện đã gần hai năm rồi.",
+     "t": 14.96
+    },
+    {
+     "speaker": "anni",
+     "zh": "你每天跑步，有时候还去游泳，是不是运动太多了？",
+     "vi": "Ngày nào cậu cũng chạy bộ, có khi còn đi bơi, có phải tập nhiều quá không?",
+     "t": 21.71
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "医生也这么说，但是还得做完检查才能知道。",
+     "vi": "Bác sĩ cũng nói vậy, nhưng phải kiểm tra xong mới biết được.",
+     "t": 28.35
+    },
+    {
+     "speaker": "anni",
+     "zh": "别担心！听医生的话，好好休息，你的腿一定能好。",
+     "vi": "Đừng lo! Nghe lời bác sĩ, nghỉ ngơi cho tốt, chân cậu nhất định sẽ khỏi.",
+     "t": 33.89
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "谢谢。有人来看我，我就开心多了。",
+     "vi": "Cảm ơn cậu. Có người đến thăm, mình vui hơn nhiều.",
+     "t": 40.5
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "突然",
+     "pinyin": "tūrán",
+     "pos": "adj.",
+     "vi": "đột nhiên, bất ngờ",
+     "example": {
+      "zh": "外面突然下雨了。",
+      "vi": "Bên ngoài đột nhiên mưa."
+     }
+    },
+    {
+     "zh": "住院",
+     "pinyin": "zhùyuàn",
+     "pos": "v.",
+     "vi": "nằm viện",
+     "example": {
+      "zh": "他住院一个星期了。",
+      "vi": "Anh ấy nằm viện một tuần rồi."
+     }
+    },
+    {
+     "zh": "担心",
+     "pinyin": "dānxīn",
+     "pos": "v.",
+     "vi": "lo lắng",
+     "example": {
+      "zh": "别担心，我很好。",
+      "vi": "Đừng lo, tôi rất khoẻ."
+     }
+    },
+    {
+     "zh": "腿",
+     "pinyin": "tuǐ",
+     "pos": "n.",
+     "vi": "chân",
+     "example": {
+      "zh": "我的腿有点儿疼。",
+      "vi": "Chân tôi hơi đau."
+     }
+    },
+    {
+     "zh": "病人",
+     "pinyin": "bìngrén",
+     "pos": "n.",
+     "vi": "bệnh nhân",
+     "example": {
+      "zh": "医生在给病人检查。",
+      "vi": "Bác sĩ đang khám cho bệnh nhân."
+     }
+    },
+    {
+     "zh": "差不多",
+     "pinyin": "chàbuduō",
+     "pos": "adv./adj.",
+     "vi": "gần như, xấp xỉ; na ná",
+     "example": {
+      "zh": "我们差不多高。",
+      "vi": "Chúng tôi cao xấp xỉ nhau."
+     }
+    },
+    {
+     "zh": "得",
+     "pinyin": "děi",
+     "pos": "mod.",
+     "vi": "phải, cần",
+     "example": {
+      "zh": "我得走了。",
+      "vi": "Tôi phải đi rồi."
+     }
+    },
+    {
+     "zh": "开心",
+     "pinyin": "kāixīn",
+     "pos": "adj.",
+     "vi": "vui vẻ",
+     "example": {
+      "zh": "今天我很开心。",
+      "vi": "Hôm nay tôi rất vui."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h3-g8-3",
+     "title_zh": "时量补语（2）",
+     "title_vi": "Bổ ngữ thời lượng (2): (từ khi… đến nay) đã bao lâu",
+     "formula": [
+      [
+       {
+        "zh": "她",
+        "label": "Chủ ngữ",
+        "role": "S"
+       },
+       {
+        "zh": "回家",
+        "label": "Động từ không kéo dài",
+        "role": "V"
+       },
+       {
+        "zh": "两个月",
+        "label": "Khoảng thời gian",
+        "role": "N"
+       },
+       {
+        "zh": "了",
+        "label": "",
+        "role": "PART"
+       }
+      ]
+     ],
+     "explain_vi": "Ở HSK 2 bạn đã học bổ ngữ thời lượng cho hành động KÉO DÀI (学了两年). Với những động từ không kéo dài được (来, 回家, 开学, 结婚, 毕业…), thời lượng phía sau cho biết từ lúc hành động xảy ra đến giờ đã bao lâu: 她回家两个月了 = cô ấy về nhà được hai tháng rồi (không phải đi đường hai tháng).",
+     "examples": [
+      {
+       "zh": "我上次来医院已经过去差不多两年了。",
+       "vi": "Lần trước tôi vào viện đã gần hai năm rồi."
+      },
+      {
+       "zh": "她回家两个月了。",
+       "vi": "Cô ấy về nhà được hai tháng rồi."
+      },
+      {
+       "zh": "开学已经三个多星期了。",
+       "vi": "Khai giảng đã hơn ba tuần rồi."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "我来中国了一年。（muốn nói: đến Trung Quốc được một năm rồi）",
+       "right": "我来中国一年了。",
+       "why_vi": "Thời lượng đứng sau tân ngữ, 了 ở cuối câu."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Họ cưới nhau được năm năm rồi.”",
+       "options": [
+        "他们结婚五年了。",
+        "他们五年结婚了。",
+        "他们结婚了五年过。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk3p8-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "两个月以前",
+        "两次",
+        "两个月",
+        "第二个月"
+       ],
+       "answer": 2,
+       "prompt_zh": "她回家___了。",
+       "explain_vi": "Động từ + tân ngữ + thời lượng + 了."
+      },
+      {
+       "id": "hsk3p8-3-2",
+       "kind": "choice",
+       "prompt_vi": "Muốn nói “Tôi đến Trung Quốc được một năm rồi”, chọn câu đúng:",
+       "options": [
+        "我来中国了一年。",
+        "我来中国一年了。",
+        "我一年来中国了。"
+       ],
+       "answer": 1,
+       "explain_vi": "Thời lượng đứng sau tân ngữ, 了 cuối câu."
+      },
+      {
+       "id": "hsk3p8-3-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "学了三个星期就不学了",
+        "从开学到现在，三个多星期了",
+        "每三个星期开一次学",
+        "还有三个星期开学"
+       ],
+       "answer": 1,
+       "prompt_zh": "“开学已经三个多星期了。”意思是：",
+       "explain_vi": "Từ khi khai giảng đến nay."
+      },
+      {
+       "id": "hsk3p8-3-4",
+       "kind": "judge",
+       "statement_zh": "我上次来医院已经过去差不多两年了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk3p8-3-5",
+       "kind": "judge",
+       "statement_zh": "我来中国了一年。（意思是：到现在一年了）",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我来中国一年了。"
+      },
+      {
+       "id": "hsk3p8-3-6",
+       "kind": "fill",
+       "sentence": "我们认识十年___。",
+       "bank": [
+        "了",
+        "过",
+        "着",
+        "的"
+       ],
+       "answer": "了",
+       "explain_vi": "Thời lượng + 了."
+      },
+      {
+       "id": "hsk3p8-3-7",
+       "kind": "fill",
+       "sentence": "他到北京已经三___了。",
+       "bank": [
+        "天",
+        "次",
+        "个",
+        "本"
+       ],
+       "answer": "天",
+       "explain_vi": "三天了."
+      },
+      {
+       "id": "hsk3p8-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "回家",
+        "两个月",
+        "了"
+       ],
+       "answers": [
+        "她回家两个月了"
+       ],
+       "vi": "Cô ấy về nhà được hai tháng rồi.",
+       "explain_vi": "Động từ + tân ngữ + thời lượng + 了."
+      },
+      {
+       "id": "hsk3p8-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "来中国",
+        "一年",
+        "了"
+       ],
+       "answers": [
+        "我来中国一年了"
+       ],
+       "vi": "Tôi đến Trung Quốc được một năm rồi.",
+       "explain_vi": "Thời lượng sau tân ngữ."
+      },
+      {
+       "id": "hsk3p8-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我来中国",
+         "a": "一年了"
+        },
+        {
+         "q": "她回家",
+         "a": "两个月了"
+        },
+        {
+         "q": "开学已经",
+         "a": "三个多星期了"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "得 có ba cách đọc: de (跑得快), dé (得到), děi (phải): 还得做完检查 = còn phải kiểm tra xong.",
+   "practice": [
+    {
+     "id": "hsk3r8-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "感冒发烧",
+      "耳朵疼",
+      "吃错了药",
+      "腿疼了几个星期，要做检查"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中为什么住院？",
+     "explain_vi": "我的腿疼了几个星期了，医生说需要住院做检查。"
+    },
+    {
+     "id": "hsk3r8-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很瘦",
+      "很累",
+      "很不高兴",
+      "一点儿也不像病人"
+     ],
+     "answer": 3,
+     "prompt_zh": "安妮觉得天中看起来怎么样？",
+     "explain_vi": "你看起来一点儿也不像病人。"
+    },
+    {
+     "id": "hsk3r8-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去年",
+      "两个月以前",
+      "差不多两年以前",
+      "两个星期以前"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中上次来医院是什么时候？",
+     "explain_vi": "我上次来医院已经过去差不多两年了。"
+    },
+    {
+     "id": "hsk3r8-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "休息太多",
+      "没有运动",
+      "运动太多了",
+      "吃得太少"
+     ],
+     "answer": 2,
+     "prompt_zh": "医生觉得天中的腿疼可能是因为什么？",
+     "explain_vi": "安妮问是不是运动太多了，天中说：医生也这么说。"
+    },
+    {
+     "id": "hsk3r8-3-5",
+     "kind": "judge",
+     "statement_zh": "有人来看天中，他就开心多了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "有人来看我，我就开心多了。"
+    },
+    {
+     "id": "hsk3r8-3-6",
+     "kind": "judge",
+     "statement_zh": "医生已经知道天中的腿为什么疼了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "还得做完检查才能知道。"
+    }
+   ]
+  },
+  {
+   "id": "text-4",
+   "passage": true,
+   "context_vi": "Ở nhà, Trần Thiên Trung uống thuốc và nghỉ ngơi.",
+   "scene": "💊",
+   "audio": "audio/hsk3/8-7.mp3",
+   "vocabAudio": "audio/hsk3/8-8.mp3",
+   "listenQuiz": [
+    {
+     "prompt_vi": "Thiên Trung bây giờ thế nào?",
+     "options": [
+      "出院了",
+      "病都好了",
+      "还不能回家"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt_vi": "Bác sĩ nói điều gì quan trọng nhất?",
+     "options": [
+      "多走路",
+      "多休息",
+      "吃药的方法"
+     ],
+     "answer": 1
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "chentianzhong",
+     "zh": "今天我出院了。",
+     "vi": "Hôm nay mình ra viện rồi.",
+     "t": 1.45
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "出院前，医生给我开了几种药，而且告诉了我吃药的方法。",
+     "vi": "Trước khi ra viện, bác sĩ kê cho mình mấy loại thuốc, còn dặn cách uống.",
+     "t": 3.56
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。",
+     "vi": "Có một loại mỗi ngày uống một lần trước khi ngủ, mấy loại khác mỗi ngày uống ba lần sau bữa ăn.",
+     "t": 9.95
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "除了吃药，医生还说最重要的是多休息。",
+     "vi": "Ngoài uống thuốc, bác sĩ còn nói quan trọng nhất là nghỉ ngơi nhiều.",
+     "t": 18.69
+    },
+    {
+     "speaker": "chentianzhong",
+     "zh": "我都记在心里了，回家以后一定会多注意。希望我的腿能快一点儿好。",
+     "vi": "Mình ghi nhớ hết rồi, về nhà nhất định sẽ chú ý. Mong chân mình mau khỏi.",
+     "t": 23.72
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "出院",
+     "pinyin": "chūyuàn",
+     "pos": "v.",
+     "vi": "ra viện",
+     "example": {
+      "zh": "他明天就能出院了。",
+      "vi": "Mai anh ấy ra viện được rồi."
+     }
+    },
+    {
+     "zh": "开",
+     "pinyin": "kāi",
+     "pos": "v.",
+     "vi": "kê (đơn thuốc)",
+     "example": {
+      "zh": "医生给我开了药。",
+      "vi": "Bác sĩ kê thuốc cho tôi."
+     }
+    },
+    {
+     "zh": "种",
+     "pinyin": "zhǒng",
+     "pos": "m.",
+     "vi": "loại, kiểu",
+     "example": {
+      "zh": "这种水果很甜。",
+      "vi": "Loại quả này rất ngọt."
+     }
+    },
+    {
+     "zh": "方法",
+     "pinyin": "fāngfǎ",
+     "pos": "n.",
+     "vi": "phương pháp, cách",
+     "example": {
+      "zh": "你有什么好方法？",
+      "vi": "Bạn có cách gì hay không?"
+     }
+    },
+    {
+     "zh": "其他",
+     "pinyin": "qítā",
+     "pos": "pron.",
+     "vi": "khác",
+     "example": {
+      "zh": "其他人都走了。",
+      "vi": "Những người khác đi hết rồi."
+     }
+    },
+    {
+     "zh": "心里",
+     "pinyin": "xīnlǐ",
+     "pos": "n.",
+     "vi": "trong lòng",
+     "example": {
+      "zh": "我心里很高兴。",
+      "vi": "Trong lòng tôi rất vui."
+     }
+    }
+   ],
+   "grammar": [
+    {
+     "id": "h3-g8-4",
+     "title_zh": "固定格式“……以前/以后/前/后”",
+     "title_vi": "“……以前/以后/前/后”: trước khi… / sau khi…",
+     "formula": [
+      [
+       {
+        "zh": "睡",
+        "label": "Thời gian / sự việc",
+        "role": "V"
+       },
+       {
+        "zh": "前",
+        "label": "以前 / 前: trước",
+        "role": "N"
+       },
+       {
+        "zh": "吃一次",
+        "label": "",
+        "role": "V"
+       }
+      ],
+      [
+       {
+        "zh": "考完试",
+        "label": "Thời gian / sự việc",
+        "role": "V"
+       },
+       {
+        "zh": "以后",
+        "label": "以后 / 后: sau",
+        "role": "N"
+       },
+       {
+        "zh": "，咱们一起去旅游吧",
+        "label": "",
+        "role": "V"
+       }
+      ]
+     ],
+     "explain_vi": "Đặt 以前/前 hoặc 以后/后 SAU một mốc thời gian hay một sự việc để nói “trước khi…”, “sau khi…”: 睡前 = trước khi ngủ, 饭后 = sau bữa ăn. Khác tiếng Việt: tiếng Việt đặt “trước/sau” lên trước (“sau khi thi”), tiếng Trung đặt ra sau (考完试以后).",
+     "examples": [
+      {
+       "zh": "这种药需要每天睡前吃一次。",
+       "vi": "Loại thuốc này mỗi ngày uống một lần trước khi ngủ."
+      },
+      {
+       "zh": "我们决定下班后一起去看个电影。",
+       "vi": "Chúng tôi quyết định tan làm xong cùng đi xem phim."
+      },
+      {
+       "zh": "考完试以后，咱们一起去旅游吧。",
+       "vi": "Thi xong, mình cùng đi du lịch nhé."
+      }
+     ],
+     "mistakes": [
+      {
+       "wrong": "以后考完试，我们去旅游。",
+       "right": "考完试以后，我们去旅游。",
+       "why_vi": "以后 đặt SAU sự việc, không đặt trước như tiếng Việt."
+      }
+     ],
+     "quiz": [
+      {
+       "prompt_vi": "“Trước khi ăn cơm phải rửa tay.”",
+       "options": [
+        "吃饭前要洗手。",
+        "前吃饭要洗手。",
+        "吃前饭要洗手。"
+       ],
+       "answer": 0
+      }
+     ],
+     "practice": [
+      {
+       "id": "hsk3p8-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "里",
+        "中",
+        "上",
+        "前"
+       ],
+       "answer": 3,
+       "prompt_zh": "这种药需要每天睡___吃一次。",
+       "explain_vi": "睡前 = trước khi ngủ."
+      },
+      {
+       "id": "hsk3p8-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "以后考完试，我们去旅游。",
+        "考完试以后，我们去旅游。",
+        "考完试以后去旅游我们。"
+       ],
+       "answer": 1,
+       "explain_vi": "Sự việc + 以后 (không đặt 以后 lên đầu)."
+      },
+      {
+       "id": "hsk3p8-4-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "上班以前",
+        "下班以前",
+        "上班的时候",
+        "下班以后"
+       ],
+       "answer": 3,
+       "prompt_zh": "“我们决定下班后一起去看个电影。”他们什么时候看电影？",
+       "explain_vi": "下班后 = sau khi tan làm."
+      },
+      {
+       "id": "hsk3p8-4-4",
+       "kind": "judge",
+       "statement_zh": "出院前，医生给我开了几种药。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Sự việc + 前."
+      },
+      {
+       "id": "hsk3p8-4-5",
+       "kind": "judge",
+       "statement_zh": "以后考完试，咱们一起去旅游吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 考完试以后，咱们一起去旅游吧。"
+      },
+      {
+       "id": "hsk3p8-4-6",
+       "kind": "fill",
+       "sentence": "下了课___，我们去打球吧。",
+       "bank": [
+        "以后",
+        "以前",
+        "中间",
+        "旁边"
+       ],
+       "answer": "以后",
+       "explain_vi": "下了课以后."
+      },
+      {
+       "id": "hsk3p8-4-7",
+       "kind": "fill",
+       "sentence": "这种药饭___吃，不要在吃饭前吃。",
+       "bank": [
+        "后",
+        "前",
+        "上",
+        "里"
+       ],
+       "answer": "后",
+       "explain_vi": "饭后 = sau bữa ăn."
+      },
+      {
+       "id": "hsk3p8-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "考完试",
+        "以后",
+        "咱们",
+        "一起去旅游吧"
+       ],
+       "answers": [
+        "考完试以后咱们一起去旅游吧",
+        "咱们考完试以后一起去旅游吧"
+       ],
+       "vi": "Thi xong chúng ta cùng đi du lịch nhé.",
+       "explain_vi": "Sự việc + 以后."
+      },
+      {
+       "id": "hsk3p8-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "这种药",
+        "每天",
+        "睡前",
+        "吃一次"
+       ],
+       "answers": [
+        "这种药每天睡前吃一次"
+       ],
+       "vi": "Thuốc này mỗi ngày uống một lần trước khi ngủ.",
+       "explain_vi": "睡前."
+      },
+      {
+       "id": "hsk3p8-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "这种药",
+         "a": "每天睡前吃一次"
+        },
+        {
+         "q": "下班后",
+         "a": "我们一起去看电影"
+        },
+        {
+         "q": "考完试以后",
+         "a": "咱们去旅游吧"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
+     ]
+    }
+   ],
+   "pangdaTip": "记在心里 = ghi nhớ trong lòng, tức là nhớ kỹ lời dặn.",
+   "practice": [
+    {
+     "id": "hsk3r8-4-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一个本子",
+      "一本书",
+      "几种药和吃药的方法",
+      "一张门票"
+     ],
+     "answer": 2,
+     "prompt_zh": "出院前医生给了天中什么？",
+     "explain_vi": "医生给我开了几种药，而且告诉了我吃药的方法。"
+    },
+    {
+     "id": "hsk3r8-4-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "每天吃两次",
+      "每天饭前吃三次",
+      "每天早上吃一次",
+      "每天睡前吃一次"
+     ],
+     "answer": 3,
+     "prompt_zh": "有一种药什么时候吃？",
+     "explain_vi": "有一种药需要每天睡前吃一次。"
+    },
+    {
+     "id": "hsk3r8-4-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "每天两次，饭前吃",
+      "想吃就吃",
+      "每天一次，睡前吃",
+      "每天三次，饭后吃"
+     ],
+     "answer": 3,
+     "prompt_zh": "其他几种药怎么吃？",
+     "explain_vi": "其他几种每天吃三次，饭后吃。"
+    },
+    {
+     "id": "hsk3r8-4-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "多运动",
+      "多喝水",
+      "多吃药",
+      "多休息"
+     ],
+     "answer": 3,
+     "prompt_zh": "医生说最重要的是什么？",
+     "explain_vi": "最重要的是多休息。"
+    },
+    {
+     "id": "hsk3r8-4-5",
+     "kind": "judge",
+     "statement_zh": "天中今天出院了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "今天我出院了。"
+    },
+    {
+     "id": "hsk3r8-4-6",
+     "kind": "judge",
+     "statement_zh": "医生说除了吃药，还要多去跑步。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "医生说最重要的是多休息。"
+    }
+   ]
   }
+ ],
+ "exercises": [
+  {
+   "id": "e1",
+   "kind": "fill",
+   "sentence": "李医生特别___病人。",
+   "bank": [
+    "关心",
+    "开",
+    "种"
+   ],
+   "answer": "关心"
+  },
+  {
+   "id": "e2",
+   "kind": "fill",
+   "sentence": "医生说你下个星期___回来检查一下。",
+   "bank": [
+    "得",
+    "种",
+    "方法"
+   ],
+   "answer": "得"
+  },
+  {
+   "id": "e3",
+   "kind": "fill",
+   "sentence": "您一直很健康，有什么好的锻炼___吗？",
+   "bank": [
+    "方法",
+    "关心",
+    "得"
+   ],
+   "answer": "方法"
+  },
+  {
+   "id": "e4",
+   "kind": "fill",
+   "sentence": "如果你的病好了，医生就不会给你___药了。",
+   "bank": [
+    "开",
+    "种",
+    "关心"
+   ],
+   "answer": "开"
+  },
+  {
+   "id": "e5",
+   "kind": "fill",
+   "sentence": "感冒的时候能吃这___药吗？你再问一下医生。",
+   "bank": [
+    "种",
+    "开",
+    "方法"
+   ],
+   "answer": "种"
+  },
+  {
+   "id": "e6",
+   "kind": "reorder",
+   "tiles": [
+    "下去",
+    "不能",
+    "再胖",
+    "了",
+    "我"
+   ],
+   "answers": [
+    "我不能再胖下去了"
+   ],
+   "vi": "Tôi không thể béo thêm nữa.",
+   "explain_vi": "Tính từ + 下去 = tiếp tục."
+  },
+  {
+   "id": "e7",
+   "kind": "reorder",
+   "tiles": [
+    "完",
+    "我",
+    "泳",
+    "游",
+    "了"
+   ],
+   "answers": [
+    "我游完泳了"
+   ],
+   "vi": "Tôi bơi xong rồi.",
+   "explain_vi": "Từ ly hợp: 游 + 完 + 泳."
+  },
+  {
+   "id": "e8",
+   "kind": "listenPick",
+   "audioText": "发烧",
+   "options": [
+    {
+     "emoji": "🤒",
+     "label": "Sốt"
+    },
+    {
+     "emoji": "👂",
+     "label": "Tai"
+    },
+    {
+     "emoji": "🏸",
+     "label": "Cầu lông"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "id": "e9",
+   "kind": "listenTF",
+   "audioText": "我上次来医院已经过去差不多两年了。",
+   "emoji": "🏥",
+   "statement_vi": "Người nói tháng trước vừa đến bệnh viện.",
+   "answer": false,
+   "explain_vi": "差不多两年了 = đã gần hai năm."
+  },
+  {
+   "id": "e10",
+   "kind": "pictureComplete",
+   "emoji": "💊🌙",
+   "sentence": "这种药每天睡___吃一次。",
+   "options": [
+    "前",
+    "里",
+    "上"
+   ],
+   "answer": 0,
+   "explain_vi": "睡前 = trước khi ngủ."
+  },
+  {
+   "id": "e11",
+   "kind": "matchQA",
+   "pairs": [
+    {
+     "q": "你怎么了？",
+     "a": "我耳朵有点儿疼。"
+    },
+    {
+     "q": "你什么时候能出院？",
+     "a": "可能后天，还要做几个检查。"
+    },
+    {
+     "q": "这些药怎么吃？",
+     "a": "每天吃三次，饭后吃。"
+    }
+   ]
+  }
+ ],
+ "activity": {
+  "title_vi": "Đóng vai: Khám bệnh và dặn dò",
+  "steps_vi": [
+   "Làm theo cặp: một người là bác sĩ, một người là bệnh nhân.",
+   "Bệnh nhân kể triệu chứng và đã bị bao lâu: 我的腿疼了一个星期了.",
+   "Bác sĩ khám, kê thuốc và dặn cách uống bằng “饭前/饭后/睡前”.",
+   "Cuối cùng bác sĩ khuyên một thói quen tốt cho sức khoẻ."
+  ],
+  "patterns": [
+   {
+    "zh": "医生，我耳朵疼了好几天了。",
+    "vi": "Bác sĩ ơi, tai tôi đau mấy hôm rồi."
+   },
+   {
+    "zh": "我给你检查一下。",
+    "vi": "Để tôi khám cho anh."
+   },
+   {
+    "zh": "这种药每天吃三次，饭后吃。",
+    "vi": "Thuốc này mỗi ngày uống ba lần, sau bữa ăn."
+   },
+   {
+    "zh": "注意休息，别太累了。",
+    "vi": "Chú ý nghỉ ngơi, đừng làm việc quá sức."
+   }
+  ]
+ },
+ "culture": {
+  "title_vi": "Đi khám bệnh ở Trung Quốc",
+  "body_vi": [
+   "Ở bệnh viện Trung Quốc, việc đầu tiên là 挂号 (đăng ký khám, lấy số), sau đó chờ gọi tên vào phòng khám. Ngày nay hầu hết bệnh viện cho đặt lịch và thanh toán qua điện thoại.",
+   "Bác sĩ thường kê đơn rồi bệnh nhân ra quầy thuốc trong bệnh viện để lấy thuốc. Trên hộp thuốc ghi rõ 饭前 (trước bữa ăn), 饭后 (sau bữa ăn), 一日三次 (ngày ba lần).",
+   "Người Trung Quốc rất chú trọng 养生 (dưỡng sinh): ngủ sớm, uống nước ấm, tập thể dục buổi sáng ở công viên – khá giống thói quen của nhiều người lớn tuổi ở Việt Nam."
+  ],
+  "table": {
+   "head": [
+    "Tiếng Việt",
+    "Chữ Hán",
+    "Pinyin"
+   ],
+   "rows": [
+    [
+     "Đăng ký khám",
+     "挂号",
+     "guàhào"
+    ],
+    [
+     "Trước bữa ăn",
+     "饭前",
+     "fàn qián"
+    ],
+    [
+     "Sau bữa ăn",
+     "饭后",
+     "fàn hòu"
+    ],
+    [
+     "Nằm viện",
+     "住院",
+     "zhùyuàn"
+    ],
+    [
+     "Ra viện",
+     "出院",
+     "chūyuàn"
+    ],
+    [
+     "Dưỡng sinh",
+     "养生",
+     "yǎngshēng"
+    ]
+   ]
+  }
+ }
 }
