@@ -101,8 +101,7 @@
      "vi": "Hôm nay ngày mấy?",
      "highlight": [
       "几号"
-     ],
-     "t": 0.44
+     ]
     },
     {
      "speaker": "liuming",
@@ -111,8 +110,7 @@
      "highlight": [
       "9月8号"
      ],
-     "tipRef": 0,
-     "t": 2.16
+     "tipRef": 0
     },
     {
      "speaker": "wangyixue",
@@ -120,8 +118,7 @@
      "vi": "Thứ mấy?",
      "highlight": [
       "星期几"
-     ],
-     "t": 4.51
+     ]
     },
     {
      "speaker": "liuming",
@@ -131,8 +128,7 @@
       "星期日",
       "休息"
      ],
-     "tipRef": 1,
-     "t": 6.33
+     "tipRef": 1
     }
    ],
    "tips": [
@@ -319,6 +315,136 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p5-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "8号",
+        "8月",
+        "8年",
+        "星期8"
+       ],
+       "answer": 0,
+       "prompt_zh": "今天9月___。",
+       "explain_vi": "Tháng + ngày (号)."
+      },
+      {
+       "id": "hsk1p5-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn cách viết đúng:",
+       "options": [
+        "9月8号，星期一",
+        "8号9月，星期一",
+        "星期一，9月8号"
+       ],
+       "answer": 0,
+       "explain_vi": "Thứ tự: năm → tháng → ngày → thứ."
+      },
+      {
+       "id": "hsk1p5-1-3",
+       "kind": "choice",
+       "prompt_vi": "“星期二” là thứ mấy?",
+       "options": [
+        "thứ Ba",
+        "thứ Tư",
+        "thứ Hai"
+       ],
+       "answer": 0,
+       "explain_vi": "星期一 là thứ Hai, 星期二 là thứ Ba."
+      },
+      {
+       "id": "hsk1p5-1-4",
+       "kind": "judge",
+       "statement_zh": "今天是2025年5月22号。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p5-1-5",
+       "kind": "judge",
+       "statement_zh": "8号9月。（Muốn nói: ngày 8 tháng 9）",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 9月8号。"
+      },
+      {
+       "id": "hsk1p5-1-6",
+       "kind": "fill",
+       "sentence": "今天星期___？",
+       "bank": [
+        "几",
+        "什么",
+        "多少",
+        "哪"
+       ],
+       "answer": "几",
+       "explain_vi": "星期几?"
+      },
+      {
+       "id": "hsk1p5-1-7",
+       "kind": "fill",
+       "sentence": "2024___10月22号",
+       "bank": [
+        "年",
+        "月",
+        "号",
+        "日"
+       ],
+       "answer": "年",
+       "explain_vi": "Năm → tháng → ngày."
+      },
+      {
+       "id": "hsk1p5-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "今天",
+        "9月",
+        "8号",
+        "星期日"
+       ],
+       "answers": [
+        "今天9月8号星期日"
+       ],
+       "vi": "Hôm nay Chủ nhật, ngày 8 tháng 9.",
+       "explain_vi": "Tháng → ngày → thứ."
+      },
+      {
+       "id": "hsk1p5-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "1992年",
+        "5月",
+        "16号"
+       ],
+       "answers": [
+        "1992年5月16号"
+       ],
+       "vi": "Ngày 16 tháng 5 năm 1992.",
+       "explain_vi": "Năm → tháng → ngày."
+      },
+      {
+       "id": "hsk1p5-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "星期一",
+         "a": "thứ Hai"
+        },
+        {
+         "q": "星期二",
+         "a": "thứ Ba"
+        },
+        {
+         "q": "星期日",
+         "a": "Chủ nhật"
+        }
+       ],
+       "explain_vi": "Ghép thứ với nghĩa."
+      }
      ]
     },
     {
@@ -415,10 +541,200 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p5-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不是",
+        "没",
+        "没有",
+        "不"
+       ],
+       "answer": 0,
+       "prompt_zh": "今天___星期一。",
+       "explain_vi": "Phủ định câu vị ngữ danh từ: 不是."
+      },
+      {
+       "id": "hsk1p5-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "今天不星期日。",
+        "今天不是星期日。",
+        "今天没星期日。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định phải thêm 是."
+      },
+      {
+       "id": "hsk1p5-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "他五岁今年。",
+        "他今年五岁。",
+        "他是今年五岁。"
+       ],
+       "answer": 1,
+       "explain_vi": "Thời gian đứng trước vị ngữ."
+      },
+      {
+       "id": "hsk1p5-2-4",
+       "kind": "judge",
+       "statement_zh": "我妹妹12岁。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Không cần 是."
+      },
+      {
+       "id": "hsk1p5-2-5",
+       "kind": "judge",
+       "statement_zh": "今天不星期日。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 今天不是星期日。"
+      },
+      {
+       "id": "hsk1p5-2-6",
+       "kind": "fill",
+       "sentence": "今天5月1___。",
+       "bank": [
+        "号",
+        "年",
+        "岁",
+        "个"
+       ],
+       "answer": "号",
+       "explain_vi": "5月1号."
+      },
+      {
+       "id": "hsk1p5-2-7",
+       "kind": "fill",
+       "sentence": "我妹妹十二___。",
+       "bank": [
+        "岁",
+        "年",
+        "号",
+        "个"
+       ],
+       "answer": "岁",
+       "explain_vi": "十二岁."
+      },
+      {
+       "id": "hsk1p5-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "今天",
+        "5月",
+        "1号"
+       ],
+       "answers": [
+        "今天5月1号"
+       ],
+       "vi": "Hôm nay ngày 1 tháng 5.",
+       "explain_vi": "Câu vị ngữ danh từ."
+      },
+      {
+       "id": "hsk1p5-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "他",
+        "今年",
+        "五岁"
+       ],
+       "answers": [
+        "他今年五岁",
+        "今年他五岁"
+       ],
+       "vi": "Năm nay cậu bé năm tuổi.",
+       "explain_vi": "Câu vị ngữ danh từ."
+      },
+      {
+       "id": "hsk1p5-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "今天",
+         "a": "9月8号"
+        },
+        {
+         "q": "我妹妹",
+         "a": "12岁"
+        },
+        {
+         "q": "今天不是",
+         "a": "星期一"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
-   "pangdaTip": "Mẹo nhớ thứ: lấy “thứ” tiếng Việt trừ đi 1 là ra số sau 星期. Thứ Hai → 星期一, thứ Bảy → 星期六. Riêng Chủ nhật là 星期日 / 星期天."
+   "pangdaTip": "Mẹo nhớ thứ: lấy “thứ” tiếng Việt trừ đi 1 là ra số sau 星期. Thứ Hai → 星期一, thứ Bảy → 星期六. Riêng Chủ nhật là 星期日 / 星期天.",
+   "practice": [
+    {
+     "id": "hsk1r5-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "8月8号",
+      "9月9号",
+      "9月8号",
+      "8月9号"
+     ],
+     "answer": 2,
+     "prompt_zh": "今天几号？",
+     "explain_vi": "今天9月8号。"
+    },
+    {
+     "id": "hsk1r5-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "星期二",
+      "星期六",
+      "星期一",
+      "星期日"
+     ],
+     "answer": 3,
+     "prompt_zh": "今天星期几？",
+     "explain_vi": "星期日。"
+    },
+    {
+     "id": "hsk1r5-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一雪",
+      "刘明",
+      "同乐",
+      "孩子"
+     ],
+     "answer": 1,
+     "prompt_zh": "今天谁休息？",
+     "explain_vi": "刘明：今天我休息。"
+    },
+    {
+     "id": "hsk1r5-1-4",
+     "kind": "judge",
+     "statement_zh": "今天是星期日。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "星期日。"
+    },
+    {
+     "id": "hsk1r5-1-5",
+     "kind": "judge",
+     "statement_zh": "今天是8月9号。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "今天9月8号。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -457,8 +773,7 @@
      "vi": "Cậu biết nấu ăn không?",
      "highlight": [
       "会"
-     ],
-     "t": 0.25
+     ]
     },
     {
      "speaker": "yangtongle",
@@ -466,14 +781,12 @@
      "vi": "Mình biết.",
      "highlight": [
       "会"
-     ],
-     "t": 2.42
+     ]
     },
     {
      "speaker": "wangyixue",
      "zh": "你会做什么？",
-     "vi": "Cậu biết nấu món gì?",
-     "t": 4.03
+     "vi": "Cậu biết nấu món gì?"
     },
     {
      "speaker": "yangtongle",
@@ -481,8 +794,7 @@
      "vi": "Mình biết làm mì, sủi cảo, cũng biết nấu vài món. Chủ nhật mình cũng nấu ăn.",
      "highlight": [
       "一些"
-     ],
-     "t": 6.08
+     ]
     }
    ],
    "vocab": [
@@ -658,10 +970,200 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p5-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "会",
+        "有",
+        "叫",
+        "是"
+       ],
+       "answer": 0,
+       "prompt_zh": "你___做饭吗？",
+       "explain_vi": "会 + động từ = biết làm."
+      },
+      {
+       "id": "hsk1p5-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我没会做饭。",
+        "我不会做饭。",
+        "我会不做饭。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định: 不会."
+      },
+      {
+       "id": "hsk1p5-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我会饺子。",
+        "我会做饺子。",
+        "我饺子会。"
+       ],
+       "answer": 1,
+       "explain_vi": "会 + động từ + tân ngữ."
+      },
+      {
+       "id": "hsk1p5-3-4",
+       "kind": "judge",
+       "statement_zh": "我会做面条儿。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p5-3-5",
+       "kind": "judge",
+       "statement_zh": "我没会做饭。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我不会做饭。"
+      },
+      {
+       "id": "hsk1p5-3-6",
+       "kind": "fill",
+       "sentence": "我___会做菜。",
+       "bank": [
+        "不",
+        "没",
+        "很",
+        "吗"
+       ],
+       "answer": "不",
+       "explain_vi": "不会."
+      },
+      {
+       "id": "hsk1p5-3-7",
+       "kind": "fill",
+       "sentence": "你会做___？",
+       "bank": [
+        "什么",
+        "谁",
+        "几",
+        "哪"
+       ],
+       "answer": "什么",
+       "explain_vi": "会做什么?"
+      },
+      {
+       "id": "hsk1p5-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "会",
+        "做饭",
+        "吗"
+       ],
+       "answers": [
+        "你会做饭吗"
+       ],
+       "vi": "Bạn biết nấu cơm không?",
+       "explain_vi": "会 + động từ."
+      },
+      {
+       "id": "hsk1p5-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "不会",
+        "做菜"
+       ],
+       "answers": [
+        "我不会做菜"
+       ],
+       "vi": "Tôi không biết nấu món ăn.",
+       "explain_vi": "不会."
+      },
+      {
+       "id": "hsk1p5-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你会做饭吗",
+         "a": "我会做"
+        },
+        {
+         "q": "你会做什么",
+         "a": "我会做面条儿"
+        },
+        {
+         "q": "你会做饺子吗",
+         "a": "我不会"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
-   "pangdaTip": "做饭 nghĩa rộng là “nấu ăn” nói chung, không chỉ nấu cơm. Muốn hỏi món cụ thể: 你会做什么？"
+   "pangdaTip": "做饭 nghĩa rộng là “nấu ăn” nói chung, không chỉ nấu cơm. Muốn hỏi món cụ thể: 你会做什么？",
+   "practice": [
+    {
+     "id": "hsk1r5-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "你几岁",
+      "你会说中文吗",
+      "你忙吗",
+      "你会做饭吗"
+     ],
+     "answer": 3,
+     "prompt_zh": "一雪问同乐什么？",
+     "explain_vi": "你会做饭吗？"
+    },
+    {
+     "id": "hsk1r5-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "只会做面条儿",
+      "只会做饺子",
+      "面条儿、饺子和一些菜",
+      "不会做饭"
+     ],
+     "answer": 2,
+     "prompt_zh": "同乐会做什么？",
+     "explain_vi": "我会做面条儿、饺子，也会做一些菜。"
+    },
+    {
+     "id": "hsk1r5-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "做饭",
+      "看书",
+      "工作",
+      "上班"
+     ],
+     "answer": 0,
+     "prompt_zh": "同乐星期天做什么？",
+     "explain_vi": "星期天我也做饭。"
+    },
+    {
+     "id": "hsk1r5-2-4",
+     "kind": "judge",
+     "statement_zh": "同乐会做饭。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我会做。"
+    },
+    {
+     "id": "hsk1r5-2-5",
+     "kind": "judge",
+     "statement_zh": "同乐不会做饺子。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他会做饺子。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -700,14 +1202,12 @@
      "vi": "Đồng Lạc, về chưa?",
      "highlight": [
       "下班"
-     ],
-     "t": 0.62
+     ]
     },
     {
      "speaker": "yangtongle",
      "zh": "下班。",
-     "vi": "Về đây.",
-     "t": 2.66
+     "vi": "Về đây."
     },
     {
      "speaker": "wangyixue",
@@ -715,14 +1215,12 @@
      "vi": "Đây là máy tính mới của cậu à?",
      "highlight": [
       "新电脑"
-     ],
-     "t": 4.22
+     ]
     },
     {
      "speaker": "yangtongle",
      "zh": "是的，是我的新电脑。",
-     "vi": "Đúng rồi, máy tính mới của mình.",
-     "t": 6.23
+     "vi": "Đúng rồi, máy tính mới của mình."
     },
     {
      "speaker": "wangyixue",
@@ -731,8 +1229,7 @@
      "highlight": [
       "真",
       "好看"
-     ],
-     "t": 9.21
+     ]
     },
     {
      "speaker": "yangtongle",
@@ -741,8 +1238,7 @@
      "highlight": [
       "喜欢",
       "它"
-     ],
-     "t": 10.44
+     ]
     }
    ],
    "vocab": [
@@ -817,7 +1313,67 @@
      }
     }
    ],
-   "pangdaTip": "他 (anh ấy), 她 (cô ấy), 它 (nó – đồ vật, con vật) đều đọc là tā! Chỉ khác nhau khi viết."
+   "pangdaTip": "他 (anh ấy), 她 (cô ấy), 它 (nó – đồ vật, con vật) đều đọc là tā! Chỉ khác nhau khi viết.",
+   "practice": [
+    {
+     "id": "hsk1r5-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "几岁",
+      "会做饭吗",
+      "是哪国人",
+      "下班吗"
+     ],
+     "answer": 3,
+     "prompt_zh": "一雪问同乐什么？",
+     "explain_vi": "同乐，下班吗？"
+    },
+    {
+     "id": "hsk1r5-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师的",
+      "同乐的",
+      "一雪的",
+      "刘明的"
+     ],
+     "answer": 1,
+     "prompt_zh": "这是谁的新电脑？",
+     "explain_vi": "是我的新电脑。"
+    },
+    {
+     "id": "hsk1r5-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不好看",
+      "很小",
+      "很大",
+      "真好看"
+     ],
+     "answer": 3,
+     "prompt_zh": "一雪说新电脑怎么样？",
+     "explain_vi": "真好看！"
+    },
+    {
+     "id": "hsk1r5-3-4",
+     "kind": "judge",
+     "statement_zh": "同乐也很喜欢他的新电脑。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我也很喜欢它。"
+    },
+    {
+     "id": "hsk1r5-3-5",
+     "kind": "judge",
+     "statement_zh": "这是一雪的新电脑。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "是同乐的新电脑。"
+    }
+   ]
   }
  ],
  "exercises": [

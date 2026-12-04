@@ -54,19 +54,22 @@
    "lines": [
     {
      "speaker": "wangyifei",
-     "zh": "请问，你叫什么名字？",
-     "vi": "Xin hỏi, em tên là gì?",
+     "zh": "你好！请问，你叫什么名字？",
+     "vi": "Chào em! Cho cô hỏi, em tên là gì?",
      "highlight": [
       "请问"
      ],
-     "tipRef": 0,
-     "t": 0.3
+     "tipRef": 0
     },
     {
-     "speaker": "chentianzhong",
-     "zh": "我叫陈天中。",
-     "vi": "Em tên là Trần Thiên Trung.",
-     "t": 3.55
+     "speaker": "anni",
+     "zh": "王老师好！我叫安妮。",
+     "vi": "Em chào cô Vương! Em tên là Annie."
+    },
+    {
+     "speaker": "wangyifei",
+     "zh": "你好，安妮！",
+     "vi": "Chào Annie!"
     }
    ],
    "tips": [
@@ -136,7 +139,67 @@
      }
     }
    ],
-   "pangdaTip": "Câu hỏi tên lịch sự nhất là 请问，你叫什么名字？ Với người lớn tuổi, đổi 你 thành 您 là chuẩn bài!"
+   "pangdaTip": "Câu hỏi tên lịch sự nhất là 请问，你叫什么名字？ Với người lớn tuổi, đổi 你 thành 您 là chuẩn bài!",
+   "practice": [
+    {
+     "id": "hsk1r2-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "是不是学生",
+      "叫什么名字",
+      "是哪国人",
+      "几岁"
+     ],
+     "answer": 1,
+     "prompt_zh": "王老师问安妮什么？",
+     "explain_vi": "请问，你叫什么名字？"
+    },
+    {
+     "id": "hsk1r2-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "白家月",
+      "安妮",
+      "王老师",
+      "小语"
+     ],
+     "answer": 1,
+     "prompt_zh": "她叫什么名字？",
+     "explain_vi": "我叫安妮。"
+    },
+    {
+     "id": "hsk1r2-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师好",
+      "再见",
+      "对不起",
+      "谢谢"
+     ],
+     "answer": 0,
+     "prompt_zh": "安妮先说什么？",
+     "explain_vi": "王老师好！我叫安妮。"
+    },
+    {
+     "id": "hsk1r2-1-4",
+     "kind": "judge",
+     "statement_zh": "王老师说“你好，安妮！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "你好，安妮！"
+    },
+    {
+     "id": "hsk1r2-1-5",
+     "kind": "judge",
+     "statement_zh": "安妮问王老师叫什么名字。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "是王老师问安妮。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -147,31 +210,27 @@
    "lines": [
     {
      "speaker": "chentianzhong",
-     "zh": "你好，安妮！",
-     "vi": "Chào Annie!",
-     "t": 0.49
+     "zh": "安妮，你好！",
+     "vi": "Chào Annie!"
     },
     {
      "speaker": "baijiayue",
      "zh": "你好，陈天中！我不是安妮，我是白家月。",
-     "vi": "Chào Thiên Trung! Mình không phải Annie, mình là Bạch Gia Nguyệt.",
-     "t": 3.09
+     "vi": "Chào Thiên Trung! Mình không phải Annie, mình là Gia Nguyệt."
     },
     {
      "speaker": "chentianzhong",
-     "zh": "对不起！",
-     "vi": "Xin lỗi!",
-     "t": 9.78
+     "zh": "对不起，对不起！",
+     "vi": "Xin lỗi, xin lỗi nhé!"
     },
     {
      "speaker": "baijiayue",
      "zh": "没关系！",
-     "vi": "Không sao!",
+     "vi": "Không sao đâu!",
      "highlight": [
       "没关系"
      ],
-     "tipRef": 0,
-     "t": 11.88
+     "tipRef": 0
     }
    ],
    "tips": [
@@ -323,6 +382,136 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p2-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "什么",
+        "哪",
+        "吗",
+        "谁"
+       ],
+       "answer": 0,
+       "prompt_zh": "你叫___名字？",
+       "explain_vi": "你叫什么名字？"
+      },
+      {
+       "id": "hsk1p2-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "什么名字你叫？",
+        "你叫什么名字？",
+        "你什么名字叫？"
+       ],
+       "answer": 1,
+       "explain_vi": "Chủ ngữ + động từ + tân ngữ."
+      },
+      {
+       "id": "hsk1p2-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我叫是李文。",
+        "我叫李文。",
+        "李文我叫。"
+       ],
+       "answer": 1,
+       "explain_vi": "叫 không đi cùng 是."
+      },
+      {
+       "id": "hsk1p2-1-4",
+       "kind": "judge",
+       "statement_zh": "我是学生。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p2-1-5",
+       "kind": "judge",
+       "statement_zh": "我叫是李文。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我叫李文 / 我是李文."
+      },
+      {
+       "id": "hsk1p2-1-6",
+       "kind": "fill",
+       "sentence": "我___白家月。",
+       "bank": [
+        "叫",
+        "名字",
+        "什么",
+        "吗"
+       ],
+       "answer": "叫",
+       "explain_vi": "我叫……"
+      },
+      {
+       "id": "hsk1p2-1-7",
+       "kind": "fill",
+       "sentence": "你叫什么___？",
+       "bank": [
+        "名字",
+        "叫",
+        "是",
+        "我"
+       ],
+       "answer": "名字",
+       "explain_vi": "什么名字."
+      },
+      {
+       "id": "hsk1p2-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "叫",
+        "什么",
+        "名字"
+       ],
+       "answers": [
+        "你叫什么名字"
+       ],
+       "vi": "Bạn tên là gì?",
+       "explain_vi": "Chủ ngữ + động từ + tân ngữ."
+      },
+      {
+       "id": "hsk1p2-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "叫",
+        "白家月"
+       ],
+       "answers": [
+        "我叫白家月"
+       ],
+       "vi": "Tôi tên là Bạch Gia Nguyệt.",
+       "explain_vi": "Chủ ngữ + 叫 + tên."
+      },
+      {
+       "id": "hsk1p2-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我",
+         "a": "叫李文"
+        },
+        {
+         "q": "你叫",
+         "a": "什么名字"
+        },
+        {
+         "q": "我是",
+         "a": "学生"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     },
     {
@@ -385,10 +574,201 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p2-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "没",
+        "不",
+        "很",
+        "吗"
+       ],
+       "answer": 1,
+       "prompt_zh": "我___是安妮。",
+       "explain_vi": "不 + 是."
+      },
+      {
+       "id": "hsk1p2-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我是不安妮。",
+        "我不是安妮。",
+        "不我是安妮。"
+       ],
+       "answer": 1,
+       "explain_vi": "不 đứng trước động từ."
+      },
+      {
+       "id": "hsk1p2-2-3",
+       "kind": "choice",
+       "prompt_vi": "Câu “我不是老师。” nghĩa là gì?",
+       "options": [
+        "我是学生，不是老师",
+        "我叫老师",
+        "我很好",
+        "我是老师"
+       ],
+       "answer": 0,
+       "explain_vi": "不是 = không phải."
+      },
+      {
+       "id": "hsk1p2-2-4",
+       "kind": "judge",
+       "statement_zh": "我不叫李文。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p2-2-5",
+       "kind": "judge",
+       "statement_zh": "我是不安妮。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我不是安妮。"
+      },
+      {
+       "id": "hsk1p2-2-6",
+       "kind": "fill",
+       "sentence": "我___叫李文，我叫陈天中。",
+       "bank": [
+        "不",
+        "很",
+        "也",
+        "吗"
+       ],
+       "answer": "不",
+       "explain_vi": "不 + 叫."
+      },
+      {
+       "id": "hsk1p2-2-7",
+       "kind": "fill",
+       "sentence": "她不___安妮，她是白家月。",
+       "bank": [
+        "是",
+        "很",
+        "也",
+        "吗"
+       ],
+       "answer": "是",
+       "explain_vi": "不是."
+      },
+      {
+       "id": "hsk1p2-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "不是",
+        "安妮"
+       ],
+       "answers": [
+        "我不是安妮"
+       ],
+       "vi": "Tôi không phải Annie.",
+       "explain_vi": "不 + động từ."
+      },
+      {
+       "id": "hsk1p2-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "不",
+        "是",
+        "老师"
+       ],
+       "answers": [
+        "我不是老师"
+       ],
+       "vi": "Tôi không phải giáo viên.",
+       "explain_vi": "不 + 是."
+      },
+      {
+       "id": "hsk1p2-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我不是安妮",
+         "a": "我是白家月"
+        },
+        {
+         "q": "我不叫李文",
+         "a": "我叫陈天中"
+        },
+        {
+         "q": "我不是老师",
+         "a": "我是学生"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
-   "pangdaTip": "Nhận nhầm người thì cứ 对不起 thật tươi. Người kia sẽ đáp 没关系 hoặc 没事 – xong chuyện!"
+   "pangdaTip": "Nhận nhầm người thì cứ 对不起 thật tươi. Người kia sẽ đáp 没关系 hoặc 没事 – xong chuyện!",
+   "practice": [
+    {
+     "id": "hsk1r2-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "小语",
+      "白家月",
+      "王老师",
+      "安妮"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中先说她是谁？",
+     "explain_vi": "安妮，你好！"
+    },
+    {
+     "id": "hsk1r2-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮",
+      "白家月",
+      "王老师",
+      "小语"
+     ],
+     "answer": 1,
+     "prompt_zh": "她是谁？",
+     "explain_vi": "我不是安妮，我是白家月。"
+    },
+    {
+     "id": "hsk1r2-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "谢谢",
+      "对不起",
+      "没关系",
+      "再见"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中说什么？",
+     "explain_vi": "对不起，对不起！"
+    },
+    {
+     "id": "hsk1r2-2-4",
+     "kind": "judge",
+     "statement_zh": "家月说“没关系！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "没关系！"
+    },
+    {
+     "id": "hsk1r2-2-5",
+     "kind": "judge",
+     "statement_zh": "她是安妮。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她说：我不是安妮，我是白家月。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -399,31 +779,27 @@
    "lines": [
     {
      "speaker": "liwen",
-     "zh": "你好！我叫李文。",
-     "vi": "Chào bạn! Mình tên là Lý Văn.",
+     "zh": "你好！我叫李文。你叫什么名字？",
+     "vi": "Chào bạn! Mình tên là Lý Văn. Bạn tên là gì?",
      "highlight": [
       "李文"
      ],
-     "tipRef": 0,
-     "t": 0.26
+     "tipRef": 0
     },
     {
      "speaker": "baijiayue",
      "zh": "你好！我叫白家月。",
-     "vi": "Chào bạn! Mình tên là Bạch Gia Nguyệt.",
-     "t": 3.1
+     "vi": "Chào bạn! Mình tên là Bạch Gia Nguyệt."
     },
     {
      "speaker": "liwen",
-     "zh": "很高兴认识你。",
-     "vi": "Rất vui được làm quen với bạn.",
-     "t": 6.67
+     "zh": "白家月，很高兴认识你！",
+     "vi": "Gia Nguyệt, rất vui được làm quen với bạn!"
     },
     {
      "speaker": "baijiayue",
-     "zh": "认识你我也很高兴。",
-     "vi": "Làm quen với bạn mình cũng rất vui.",
-     "t": 8.9
+     "zh": "我也很高兴认识你！",
+     "vi": "Mình cũng rất vui được làm quen với bạn!"
     }
    ],
    "tips": [
@@ -539,10 +915,201 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p2-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "呢",
+        "也",
+        "很",
+        "吗"
+       ],
+       "answer": 1,
+       "prompt_zh": "我___很高兴认识你。",
+       "explain_vi": "也 đứng trước 很."
+      },
+      {
+       "id": "hsk1p2-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "也我很高兴。",
+        "我也很高兴。",
+        "我很也高兴。"
+       ],
+       "answer": 1,
+       "explain_vi": "Chủ ngữ + 也 + 很 + tính từ."
+      },
+      {
+       "id": "hsk1p2-3-3",
+       "kind": "choice",
+       "prompt_vi": "Câu “我也是学生。” nghĩa là gì?",
+       "options": [
+        "你不是学生",
+        "你是学生，我也是学生",
+        "我是老师",
+        "我不是学生"
+       ],
+       "answer": 1,
+       "explain_vi": "也 = cũng."
+      },
+      {
+       "id": "hsk1p2-3-4",
+       "kind": "judge",
+       "statement_zh": "很高兴认识你。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p2-3-5",
+       "kind": "judge",
+       "statement_zh": "也我很高兴。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我也很高兴。"
+      },
+      {
+       "id": "hsk1p2-3-6",
+       "kind": "fill",
+       "sentence": "我___是学生。",
+       "bank": [
+        "也",
+        "很",
+        "吗",
+        "呢"
+       ],
+       "answer": "也",
+       "explain_vi": "我也是……."
+      },
+      {
+       "id": "hsk1p2-3-7",
+       "kind": "fill",
+       "sentence": "我也___高兴。",
+       "bank": [
+        "很",
+        "吗",
+        "呢",
+        "是"
+       ],
+       "answer": "很",
+       "explain_vi": "也很高兴."
+      },
+      {
+       "id": "hsk1p2-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "也",
+        "很",
+        "高兴"
+       ],
+       "answers": [
+        "我也很高兴"
+       ],
+       "vi": "Tôi cũng rất vui.",
+       "explain_vi": "也 + 很 + tính từ."
+      },
+      {
+       "id": "hsk1p2-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "也是",
+        "学生"
+       ],
+       "answers": [
+        "我也是学生"
+       ],
+       "vi": "Tôi cũng là học sinh.",
+       "explain_vi": "也 + 是."
+      },
+      {
+       "id": "hsk1p2-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "很高兴",
+         "a": "认识你"
+        },
+        {
+         "q": "我也",
+         "a": "很高兴"
+        },
+        {
+         "q": "你是学生，我",
+         "a": "也是学生"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
-   "pangdaTip": "很高兴认识你 và 认识你很高兴 đều đúng, đều có nghĩa “Rất vui được làm quen với bạn”. Chọn câu nào cũng được!"
+   "pangdaTip": "很高兴认识你 và 认识你很高兴 đều đúng, đều có nghĩa “Rất vui được làm quen với bạn”. Chọn câu nào cũng được!",
+   "practice": [
+    {
+     "id": "hsk1r2-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮",
+      "李文",
+      "陈天中",
+      "白家月"
+     ],
+     "answer": 1,
+     "prompt_zh": "谁先说“你好！我叫李文。”？",
+     "explain_vi": "李文：你好！我叫李文。"
+    },
+    {
+     "id": "hsk1r2-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "你是老师吗",
+      "你叫什么名字",
+      "你好吗",
+      "你是哪国人"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文问家月什么？",
+     "explain_vi": "你叫什么名字？"
+    },
+    {
+     "id": "hsk1r2-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "我也很高兴认识你",
+      "没关系",
+      "对不起",
+      "再见"
+     ],
+     "answer": 0,
+     "prompt_zh": "家月说什么？",
+     "explain_vi": "我也很高兴认识你！"
+    },
+    {
+     "id": "hsk1r2-3-4",
+     "kind": "judge",
+     "statement_zh": "李文很高兴认识白家月。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "白家月，很高兴认识你！"
+    },
+    {
+     "id": "hsk1r2-3-5",
+     "kind": "judge",
+     "statement_zh": "家月不高兴认识李文。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "我也很高兴认识你！"
+    }
+   ]
   }
  ],
  "exercises": [
@@ -720,9 +1287,8 @@
   ]
  },
  "tongueTwister": {
-  "zh": "七加一，再减一，加完减完等于几？加完减完还是七。",
-  "vi": "Bảy cộng một, lại trừ một, cộng xong trừ xong bằng mấy? Cộng xong trừ xong vẫn là bảy. (Luyện j – q – x)",
-  "audio": "audio/hsk1/2-7.mp3"
+  "zh": "牛郎恋刘娘，刘娘念牛郎。",
+  "vi": "Ngưu Lang yêu cô Lưu, cô Lưu nhớ Ngưu Lang. (Luyện phân biệt n / l – âm người miền Bắc hay lẫn)"
  },
  "culture": {
   "title_vi": "Tên tiếng Trung của bạn",

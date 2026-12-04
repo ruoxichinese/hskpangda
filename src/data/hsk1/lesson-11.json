@@ -103,8 +103,7 @@
      "vi": "Alô, Lý Văn, lúc nào cậu đến nhà hàng được?",
      "highlight": [
       "什么时候"
-     ],
-     "t": 0.93
+     ]
     },
     {
      "speaker": "liwen",
@@ -113,8 +112,7 @@
      "highlight": [
       "正在找呢",
       "是不是"
-     ],
-     "t": 4.96
+     ]
     },
     {
      "speaker": "wangyifei",
@@ -122,14 +120,12 @@
      "vi": "Đúng rồi. Cậu có lái xe không?",
      "highlight": [
       "开车没开车"
-     ],
-     "t": 10.63
+     ]
     },
     {
      "speaker": "liwen",
      "zh": "我没开车，坐车呢。",
-     "vi": "Mình không lái xe, mình đang đi xe (taxi).",
-     "t": 14.04
+     "vi": "Mình không lái xe, mình đang đi xe (taxi)."
     }
    ],
    "vocab": [
@@ -302,10 +298,201 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p11-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "没",
+        "不是",
+        "是不",
+        "不"
+       ],
+       "answer": 1,
+       "prompt_zh": "它是___在超市后边？",
+       "explain_vi": "是不是 = có phải… không?"
+      },
+      {
+       "id": "hsk1p11-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "你去不去吗？",
+        "你去不去？",
+        "你不去去？"
+       ],
+       "answer": 1,
+       "explain_vi": "Câu X不X không thêm 吗."
+      },
+      {
+       "id": "hsk1p11-1-3",
+       "kind": "choice",
+       "prompt_vi": "Hỏi chuyện hôm qua, chọn câu đúng:",
+       "options": [
+        "昨天你去不去书店？",
+        "昨天你去没去书店？",
+        "昨天你去书店没去吗？"
+       ],
+       "answer": 1,
+       "explain_vi": "Việc đã qua: X没X."
+      },
+      {
+       "id": "hsk1p11-1-4",
+       "kind": "judge",
+       "statement_zh": "这件衣服贵不贵？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p11-1-5",
+       "kind": "judge",
+       "statement_zh": "你去不去吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 吗."
+      },
+      {
+       "id": "hsk1p11-1-6",
+       "kind": "fill",
+       "sentence": "你知道___知道？",
+       "bank": [
+        "不",
+        "没",
+        "吗",
+        "很"
+       ],
+       "answer": "不",
+       "explain_vi": "知道不知道."
+      },
+      {
+       "id": "hsk1p11-1-7",
+       "kind": "fill",
+       "sentence": "你开车没___车？",
+       "bank": [
+        "开",
+        "有",
+        "是",
+        "在"
+       ],
+       "answer": "开",
+       "explain_vi": "开车没开车."
+      },
+      {
+       "id": "hsk1p11-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "学习",
+        "忙不忙"
+       ],
+       "answers": [
+        "你学习忙不忙"
+       ],
+       "vi": "Bạn học có bận không?",
+       "explain_vi": "Tính từ + 不 + tính từ."
+      },
+      {
+       "id": "hsk1p11-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "昨天",
+        "你",
+        "去没去",
+        "书店"
+       ],
+       "answers": [
+        "昨天你去没去书店",
+        "你昨天去没去书店"
+       ],
+       "vi": "Hôm qua bạn có đi hiệu sách không?",
+       "explain_vi": "X没X."
+      },
+      {
+       "id": "hsk1p11-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你去不去",
+         "a": "我不去"
+        },
+        {
+         "q": "这件衣服贵不贵",
+         "a": "不贵"
+        },
+        {
+         "q": "昨天你去没去书店",
+         "a": "我没去"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
-   "pangdaTip": "什么时候 = lúc nào, khi nào. Giống từ để hỏi khác, nó đứng trước động từ: 你什么时候能到？"
+   "pangdaTip": "什么时候 = lúc nào, khi nào. Giống từ để hỏi khác, nó đứng trước động từ: 你什么时候能到？",
+   "practice": [
+    {
+     "id": "hsk1r11-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "会不会开车",
+      "想吃什么",
+      "在哪儿读书",
+      "什么时候能到饭店"
+     ],
+     "answer": 3,
+     "prompt_zh": "王老师问李文什么？",
+     "explain_vi": "你什么时候能到饭店？"
+    },
+    {
+     "id": "hsk1r11-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "超市前边",
+      "学校后边",
+      "医院前边",
+      "超市后边"
+     ],
+     "answer": 3,
+     "prompt_zh": "饭店在哪儿？",
+     "explain_vi": "它是不是在超市后边？——是的。"
+    },
+    {
+     "id": "hsk1r11-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "坐车",
+      "开车",
+      "坐飞机",
+      "走路"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文怎么去饭店？",
+     "explain_vi": "我没开车，坐车呢。"
+    },
+    {
+     "id": "hsk1r11-1-4",
+     "kind": "judge",
+     "statement_zh": "李文正在找饭店。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "还不知道，正在找呢。"
+    },
+    {
+     "id": "hsk1r11-1-5",
+     "kind": "judge",
+     "statement_zh": "李文开车去饭店。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "我没开车，坐车呢。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -320,8 +507,7 @@
      "vi": "Cậu vẫn đang học đại học à?",
      "highlight": [
       "在读大学"
-     ],
-     "t": 0.78
+     ]
     },
     {
      "speaker": "liwen",
@@ -329,8 +515,7 @@
      "vi": "Ừ, mình đang học đại học, vẫn là sinh viên.",
      "highlight": [
       "读大学呢"
-     ],
-     "t": 3.96
+     ]
     },
     {
      "speaker": "wangyifei",
@@ -338,14 +523,12 @@
      "vi": "Các cậu học có bận không?",
      "highlight": [
       "忙不忙"
-     ],
-     "t": 9.18
+     ]
     },
     {
      "speaker": "liwen",
      "zh": "非常忙，我学医，我们的课很多。",
-     "vi": "Bận lắm, mình học y, tiết học của bọn mình rất nhiều.",
-     "t": 12.52
+     "vi": "Bận lắm, mình học y, tiết học của bọn mình rất nhiều."
     }
    ],
    "vocab": [
@@ -497,6 +680,139 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p11-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "呢在",
+        "想在",
+        "正在",
+        "了在"
+       ],
+       "answer": 2,
+       "prompt_zh": "我___看电视。",
+       "explain_vi": "正在 + động từ = đang làm."
+      },
+      {
+       "id": "hsk1p11-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我不在看电视。",
+        "我没在看电视。",
+        "我看电视正在。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định: 没在."
+      },
+      {
+       "id": "hsk1p11-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "我学习了",
+        "我会学习",
+        "我在学习呢",
+        "我想学习"
+       ],
+       "answer": 2,
+       "prompt_zh": "你在做什么呢？——___",
+       "explain_vi": "Trả lời việc đang làm."
+      },
+      {
+       "id": "hsk1p11-2-4",
+       "kind": "judge",
+       "statement_zh": "我在学习呢，不想去。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p11-2-5",
+       "kind": "judge",
+       "statement_zh": "我看电视正在。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我正在看电视。"
+      },
+      {
+       "id": "hsk1p11-2-6",
+       "kind": "fill",
+       "sentence": "李文___找饭店呢。",
+       "bank": [
+        "正在",
+        "想在",
+        "呢",
+        "了"
+       ],
+       "answer": "正在",
+       "explain_vi": "正在……呢."
+      },
+      {
+       "id": "hsk1p11-2-7",
+       "kind": "fill",
+       "sentence": "你在做什么___？",
+       "bank": [
+        "呢",
+        "吧",
+        "了",
+        "的"
+       ],
+       "answer": "呢",
+       "explain_vi": "在……呢."
+      },
+      {
+       "id": "hsk1p11-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "正在",
+        "看",
+        "电视"
+       ],
+       "answers": [
+        "我正在看电视"
+       ],
+       "vi": "Tôi đang xem tivi.",
+       "explain_vi": "正在 + động từ."
+      },
+      {
+       "id": "hsk1p11-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "在",
+        "学习",
+        "呢"
+       ],
+       "answers": [
+        "我在学习呢"
+       ],
+       "vi": "Tôi đang học đấy.",
+       "explain_vi": "在……呢."
+      },
+      {
+       "id": "hsk1p11-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你在做什么呢",
+         "a": "我正在看电视"
+        },
+        {
+         "q": "我去看电影，你去不去",
+         "a": "我在学习呢，不想去"
+        },
+        {
+         "q": "你在买菜吗",
+         "a": "我没买菜，买水果呢"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
@@ -524,7 +840,67 @@
      "explain_vi": "我们的课很多。"
     }
    ],
-   "pangdaTip": "读 vừa là “đọc” (读书), vừa là “học” ở một bậc trường: 读大学 = học đại học."
+   "pangdaTip": "读 vừa là “đọc” (读书), vừa là “học” ở một bậc trường: 读大学 = học đại học.",
+   "practice": [
+    {
+     "id": "hsk1r11-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "大学生",
+      "老师",
+      "医生",
+      "中学生"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文现在是什么人？",
+     "explain_vi": "我读大学呢，还是大学生。"
+    },
+    {
+     "id": "hsk1r11-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "中文",
+      "医",
+      "电影",
+      "汉字"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文学什么？",
+     "explain_vi": "我学医。"
+    },
+    {
+     "id": "hsk1r11-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "非常忙",
+      "不忙",
+      "不太忙",
+      "有点儿忙"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文学习忙不忙？",
+     "explain_vi": "非常忙。"
+    },
+    {
+     "id": "hsk1r11-2-4",
+     "kind": "judge",
+     "statement_zh": "李文的课很多。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我们的课很多。"
+    },
+    {
+     "id": "hsk1r11-2-5",
+     "kind": "judge",
+     "statement_zh": "李文不读大学了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "我读大学呢，还是大学生。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -539,8 +915,7 @@
      "vi": "Em trai con dậy chưa?",
      "highlight": [
       "起床没起床"
-     ],
-     "t": 1.64
+     ]
     },
     {
      "speaker": "liuxiaoxue",
@@ -548,26 +923,22 @@
      "vi": "Chưa dậy ạ, vẫn đang ngủ.",
      "highlight": [
       "还在睡觉"
-     ],
-     "t": 4.45
+     ]
     },
     {
      "speaker": "liuming",
      "zh": "还睡呢？他今天不去那里？",
-     "vi": "Vẫn ngủ à? Hôm nay nó không đi chỗ đó à?",
-     "t": 7.0
+     "vi": "Vẫn ngủ à? Hôm nay nó không đi chỗ đó à?"
     },
     {
      "speaker": "liuxiaoxue",
      "zh": "去哪里？",
-     "vi": "Đi đâu ạ?",
-     "t": 11.11
+     "vi": "Đi đâu ạ?"
     },
     {
      "speaker": "liuming",
      "zh": "去超市。",
-     "vi": "Đi siêu thị.",
-     "t": 12.56
+     "vi": "Đi siêu thị."
     },
     {
      "speaker": "liuxiaoxue",
@@ -575,8 +946,7 @@
      "vi": "Hôm qua con hỏi nó rồi, nó bảo con là nó không đi, hôm nay nó định chơi với các bạn.",
      "highlight": [
       "要"
-     ],
-     "t": 13.92
+     ]
     }
    ],
    "vocab": [
@@ -757,6 +1127,138 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p11-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "有",
+        "在",
+        "是",
+        "要"
+       ],
+       "answer": 3,
+       "prompt_zh": "他今天___和小朋友玩。",
+       "explain_vi": "要 + động từ = định làm."
+      },
+      {
+       "id": "hsk1p11-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我去要超市。",
+        "我要去超市。",
+        "要我去超市。"
+       ],
+       "answer": 1,
+       "explain_vi": "要 đứng trước động từ."
+      },
+      {
+       "id": "hsk1p11-3-3",
+       "kind": "choice",
+       "prompt_vi": "Câu “妈妈要去超市。” nghĩa là:",
+       "options": [
+        "Mẹ đi siêu thị về rồi.",
+        "Mẹ định đi siêu thị.",
+        "Mẹ đang ở siêu thị."
+       ],
+       "answer": 1,
+       "explain_vi": "要 = định, sắp làm."
+      },
+      {
+       "id": "hsk1p11-3-4",
+       "kind": "judge",
+       "statement_zh": "白家月要在家里学中文。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p11-3-5",
+       "kind": "judge",
+       "statement_zh": "我去要超市。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我要去超市。"
+      },
+      {
+       "id": "hsk1p11-3-6",
+       "kind": "fill",
+       "sentence": "我___去超市买牛奶。",
+       "bank": [
+        "要",
+        "是",
+        "有",
+        "在"
+       ],
+       "answer": "要",
+       "explain_vi": "要 + động từ."
+      },
+      {
+       "id": "hsk1p11-3-7",
+       "kind": "fill",
+       "sentence": "明天你___做什么？",
+       "bank": [
+        "要",
+        "是",
+        "有",
+        "呢"
+       ],
+       "answer": "要",
+       "explain_vi": "要做什么?"
+      },
+      {
+       "id": "hsk1p11-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "他",
+        "今天",
+        "要",
+        "和小朋友玩"
+       ],
+       "answers": [
+        "他今天要和小朋友玩",
+        "今天他要和小朋友玩"
+       ],
+       "vi": "Hôm nay em định chơi với bạn.",
+       "explain_vi": "要 + động từ."
+      },
+      {
+       "id": "hsk1p11-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "妈妈",
+        "要",
+        "去",
+        "超市"
+       ],
+       "answers": [
+        "妈妈要去超市"
+       ],
+       "vi": "Mẹ định đi siêu thị.",
+       "explain_vi": "要 + động từ."
+      },
+      {
+       "id": "hsk1p11-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "他今天要",
+         "a": "和小朋友玩"
+        },
+        {
+         "q": "妈妈要",
+         "a": "去超市"
+        },
+        {
+         "q": "家月要",
+         "a": "在家里学中文"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -784,7 +1286,73 @@
      "explain_vi": "他今天不去那里？ – bố hỏi em trai có đi siêu thị hay không."
     }
    ],
-   "pangdaTip": "那里 (nàli) = chỗ đó; 哪里 (nǎli) = đâu. Chỉ khác thanh điệu! 那里 cũng nói là 那儿, 哪里 cũng nói là 哪儿."
+   "pangdaTip": "那里 (nàli) = chỗ đó; 哪里 (nǎli) = đâu. Chỉ khác thanh điệu! 那里 cũng nói là 那儿, 哪里 cũng nói là 哪儿.",
+   "practice": [
+    {
+     "id": "hsk1r11-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "起床了",
+      "去超市了",
+      "在玩",
+      "没起床，还在睡觉"
+     ],
+     "answer": 3,
+     "prompt_zh": "弟弟起床了吗？",
+     "explain_vi": "没起床呢，还在睡觉。"
+    },
+    {
+     "id": "hsk1r11-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "学校",
+      "医院",
+      "饭店",
+      "超市"
+     ],
+     "answer": 3,
+     "prompt_zh": "刘明说弟弟今天去哪里？",
+     "explain_vi": "去超市。"
+    },
+    {
+     "id": "hsk1r11-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "睡觉",
+      "和小朋友玩",
+      "去学校",
+      "去超市"
+     ],
+     "answer": 1,
+     "prompt_zh": "弟弟今天要做什么？",
+     "explain_vi": "他今天要和小朋友玩。"
+    },
+    {
+     "id": "hsk1r11-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "妈妈",
+      "小朋友",
+      "小雪",
+      "刘明"
+     ],
+     "answer": 2,
+     "prompt_zh": "谁昨天问了弟弟？",
+     "explain_vi": "小雪：我昨天问他……"
+    },
+    {
+     "id": "hsk1r11-3-5",
+     "kind": "judge",
+     "statement_zh": "弟弟今天不去超市。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "他对我说，他不去。"
+    }
+   ]
   }
  ],
  "exercises": [

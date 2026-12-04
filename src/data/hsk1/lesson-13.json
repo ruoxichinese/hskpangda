@@ -103,14 +103,12 @@
      "highlight": [
       "可以",
       "再"
-     ],
-     "t": 0.95
+     ]
     },
     {
      "speaker": "wangyifei",
      "zh": "可以。你有什么问题？",
-     "vi": "Được. Em có câu hỏi gì?",
-     "t": 5.86
+     "vi": "Được. Em có câu hỏi gì?"
     },
     {
      "speaker": "baijiayue",
@@ -118,8 +116,7 @@
      "vi": "Cửa hàng nhỏ kia có bán điện thoại không ạ?",
      "highlight": [
       "卖不卖"
-     ],
-     "t": 9.81
+     ]
     },
     {
      "speaker": "wangyifei",
@@ -127,8 +124,7 @@
      "vi": "Cô không biết. Em có thể gọi điện hỏi thử xem.",
      "highlight": [
       "问一下"
-     ],
-     "t": 13.77
+     ]
     }
    ],
    "vocab": [
@@ -254,6 +250,139 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p13-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "是",
+        "会",
+        "可以",
+        "有"
+       ],
+       "answer": 2,
+       "prompt_zh": "我___再问您一个问题吗？",
+       "explain_vi": "可以 = được phép."
+      },
+      {
+       "id": "hsk1p13-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我坐可以吗？",
+        "我可以坐吗？",
+        "可以我坐吗？"
+       ],
+       "answer": 1,
+       "explain_vi": "可以 đứng trước động từ."
+      },
+      {
+       "id": "hsk1p13-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "我坐",
+        "可以，请坐",
+        "可以吗",
+        "不可以吗"
+       ],
+       "answer": 1,
+       "prompt_zh": "我可以坐吗？——___",
+       "explain_vi": "Trả lời: 可以."
+      },
+      {
+       "id": "hsk1p13-1-4",
+       "kind": "judge",
+       "statement_zh": "你们可以看这本书。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p13-1-5",
+       "kind": "judge",
+       "statement_zh": "我坐可以吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我可以坐吗？"
+      },
+      {
+       "id": "hsk1p13-1-6",
+       "kind": "fill",
+       "sentence": "你___打电话问一下。",
+       "bank": [
+        "可以",
+        "是",
+        "有",
+        "在"
+       ],
+       "answer": "可以",
+       "explain_vi": "可以 + động từ."
+      },
+      {
+       "id": "hsk1p13-1-7",
+       "kind": "fill",
+       "sentence": "我可以___吗？——可以，请坐！",
+       "bank": [
+        "坐",
+        "是",
+        "有",
+        "好"
+       ],
+       "answer": "坐",
+       "explain_vi": "可以坐."
+      },
+      {
+       "id": "hsk1p13-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "可以",
+        "再问您",
+        "一个问题吗"
+       ],
+       "answers": [
+        "我可以再问您一个问题吗"
+       ],
+       "vi": "Em có thể hỏi cô thêm một câu được không?",
+       "explain_vi": "可以 + động từ."
+      },
+      {
+       "id": "hsk1p13-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "你们",
+        "可以",
+        "看",
+        "这本书"
+       ],
+       "answers": [
+        "你们可以看这本书"
+       ],
+       "vi": "Các em có thể đọc cuốn sách này.",
+       "explain_vi": "可以 + động từ."
+      },
+      {
+       "id": "hsk1p13-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我可以坐吗",
+         "a": "可以，请坐"
+        },
+        {
+         "q": "我可以问一个问题吗",
+         "a": "可以，你有什么问题"
+        },
+        {
+         "q": "那个小店卖不卖手机",
+         "a": "我不知道"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     },
     {
@@ -316,6 +445,136 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p13-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "一些",
+        "下一",
+        "一下",
+        "一个"
+       ],
+       "answer": 2,
+       "prompt_zh": "你可以打电话问___。",
+       "explain_vi": "Động từ + 一下."
+      },
+      {
+       "id": "hsk1p13-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我一下看。",
+        "我看一下。",
+        "一下我看。"
+       ],
+       "answer": 1,
+       "explain_vi": "一下 đứng sau động từ."
+      },
+      {
+       "id": "hsk1p13-2-3",
+       "kind": "choice",
+       "prompt_vi": "Câu “请休息一下。” nghĩa là:",
+       "options": [
+        "Đừng nghỉ.",
+        "Mời nghỉ cả ngày.",
+        "Mời nghỉ một chút."
+       ],
+       "answer": 2,
+       "explain_vi": "一下 = một chút."
+      },
+      {
+       "id": "hsk1p13-2-4",
+       "kind": "judge",
+       "statement_zh": "你看一下吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p13-2-5",
+       "kind": "judge",
+       "statement_zh": "我一下看。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我看一下。"
+      },
+      {
+       "id": "hsk1p13-2-6",
+       "kind": "fill",
+       "sentence": "请坐___。",
+       "bank": [
+        "一下",
+        "下一",
+        "一个",
+        "一些"
+       ],
+       "answer": "一下",
+       "explain_vi": "坐一下."
+      },
+      {
+       "id": "hsk1p13-2-7",
+       "kind": "fill",
+       "sentence": "你___一下吧，这本书很好看。",
+       "bank": [
+        "看",
+        "是",
+        "有",
+        "在"
+       ],
+       "answer": "看",
+       "explain_vi": "看一下."
+      },
+      {
+       "id": "hsk1p13-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "可以",
+        "打电话",
+        "问一下"
+       ],
+       "answers": [
+        "你可以打电话问一下"
+       ],
+       "vi": "Em có thể gọi điện hỏi thử.",
+       "explain_vi": "Động từ + 一下."
+      },
+      {
+       "id": "hsk1p13-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "请",
+        "休息",
+        "一下"
+       ],
+       "answers": [
+        "请休息一下"
+       ],
+       "vi": "Mời nghỉ một chút.",
+       "explain_vi": "Động từ + 一下."
+      },
+      {
+       "id": "hsk1p13-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你可以打电话",
+         "a": "问一下"
+        },
+        {
+         "q": "您很忙，请",
+         "a": "休息一下"
+        },
+        {
+         "q": "这本书很好看，你",
+         "a": "看一下吧"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -343,7 +602,67 @@
      "explain_vi": "我不知道。"
     }
    ],
-   "pangdaTip": "再 = thêm một lần nữa: 再问一个问题 (hỏi thêm một câu). Đừng nhầm với 在 (ở, đang) – cùng đọc là zài!"
+   "pangdaTip": "再 = thêm một lần nữa: 再问一个问题 (hỏi thêm một câu). Đừng nhầm với 在 (ở, đang) – cùng đọc là zài!",
+   "practice": [
+    {
+     "id": "hsk1r13-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "回家",
+      "再问王老师一个问题",
+      "打电话",
+      "买手机"
+     ],
+     "answer": 1,
+     "prompt_zh": "家月想做什么？",
+     "explain_vi": "我可以再问您一个问题吗？"
+    },
+    {
+     "id": "hsk1r13-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "小店在哪儿",
+      "那个小店卖不卖手机",
+      "王老师几岁",
+      "手机多少钱"
+     ],
+     "answer": 1,
+     "prompt_zh": "家月问什么？",
+     "explain_vi": "那个小店卖不卖手机？"
+    },
+    {
+     "id": "hsk1r13-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不要买",
+      "打电话问一下",
+      "去小店看看",
+      "问李文"
+     ],
+     "answer": 1,
+     "prompt_zh": "王老师说家月可以怎么做？",
+     "explain_vi": "你可以打电话问一下。"
+    },
+    {
+     "id": "hsk1r13-1-4",
+     "kind": "judge",
+     "statement_zh": "王老师不知道小店卖不卖手机。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我不知道。"
+    },
+    {
+     "id": "hsk1r13-1-5",
+     "kind": "judge",
+     "statement_zh": "王老师说家月不可以问问题。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "王老师说：可以。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -355,8 +674,7 @@
     {
      "speaker": "fuwuyuan",
      "zh": "女士，请坐！您喝什么？",
-     "vi": "Mời chị ngồi! Chị uống gì ạ?",
-     "t": 0.9
+     "vi": "Mời chị ngồi! Chị uống gì ạ?"
     },
     {
      "speaker": "wangyixue",
@@ -364,20 +682,17 @@
      "vi": "Để tôi xem đã. Cho tôi một cốc sữa.",
      "highlight": [
       "给我一杯牛奶"
-     ],
-     "t": 5.71
+     ]
     },
     {
      "speaker": "fuwuyuan",
      "zh": "好的。您还要什么？",
-     "vi": "Vâng. Chị còn gọi gì nữa không ạ?",
-     "t": 11.3
+     "vi": "Vâng. Chị còn gọi gì nữa không ạ?"
     },
     {
      "speaker": "wangyixue",
      "zh": "我还没吃早饭，再要这个面包和鸡蛋吧。",
-     "vi": "Tôi chưa ăn sáng, cho tôi thêm bánh mì và trứng này nhé.",
-     "t": 15.62
+     "vi": "Tôi chưa ăn sáng, cho tôi thêm bánh mì và trứng này nhé."
     }
    ],
    "vocab": [
@@ -575,6 +890,139 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p13-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "我的",
+        "我",
+        "在我",
+        "是我"
+       ],
+       "answer": 1,
+       "prompt_zh": "请给___一杯牛奶。",
+       "explain_vi": "给 + người + vật."
+      },
+      {
+       "id": "hsk1p13-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "请给一杯牛奶我。",
+        "请给我一杯牛奶。",
+        "请我给一杯牛奶。"
+       ],
+       "answer": 1,
+       "explain_vi": "Người đứng trước vật."
+      },
+      {
+       "id": "hsk1p13-3-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "安妮",
+        "王老师",
+        "白家月",
+        "没有人"
+       ],
+       "answer": 0,
+       "prompt_zh": "白家月给安妮一个苹果。谁有苹果了？",
+       "explain_vi": "Người nhận là 安妮."
+      },
+      {
+       "id": "hsk1p13-3-4",
+       "kind": "judge",
+       "statement_zh": "我问老师两个问题。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "问 + người + vật."
+      },
+      {
+       "id": "hsk1p13-3-5",
+       "kind": "judge",
+       "statement_zh": "请给一杯牛奶我。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 请给我一杯牛奶。"
+      },
+      {
+       "id": "hsk1p13-3-6",
+       "kind": "fill",
+       "sentence": "请___我一杯茶。",
+       "bank": [
+        "给",
+        "问",
+        "是",
+        "在"
+       ],
+       "answer": "给",
+       "explain_vi": "给 + người + vật."
+      },
+      {
+       "id": "hsk1p13-3-7",
+       "kind": "fill",
+       "sentence": "我___老师一个问题。",
+       "bank": [
+        "问",
+        "是",
+        "在",
+        "有"
+       ],
+       "answer": "问",
+       "explain_vi": "问 + người + vật."
+      },
+      {
+       "id": "hsk1p13-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "请",
+        "给我",
+        "一杯",
+        "牛奶"
+       ],
+       "answers": [
+        "请给我一杯牛奶"
+       ],
+       "vi": "Cho tôi một cốc sữa.",
+       "explain_vi": "给 + người + vật."
+      },
+      {
+       "id": "hsk1p13-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "问老师",
+        "两个",
+        "问题"
+       ],
+       "answers": [
+        "我问老师两个问题"
+       ],
+       "vi": "Tôi hỏi cô giáo hai câu hỏi.",
+       "explain_vi": "问 + người + vật."
+      },
+      {
+       "id": "hsk1p13-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "请给我",
+         "a": "一杯茶"
+        },
+        {
+         "q": "我问老师",
+         "a": "两个问题"
+        },
+        {
+         "q": "家月给安妮",
+         "a": "一个苹果"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -602,7 +1050,67 @@
      "explain_vi": "再要这个面包和鸡蛋吧。"
     }
    ],
-   "pangdaTip": "要 ở bài 11 là “định, muốn (làm)” (要去超市). Ở bài này 要 + danh từ = muốn có, gọi món: 我要一杯茶. Vào quán, chỉ cần nói 我要……！"
+   "pangdaTip": "要 ở bài 11 là “định, muốn (làm)” (要去超市). Ở bài này 要 + danh từ = muốn có, gọi món: 我要一杯茶. Vào quán, chỉ cần nói 我要……！",
+   "practice": [
+    {
+     "id": "hsk1r13-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一杯牛奶",
+      "鸡蛋",
+      "一杯茶",
+      "一个面包"
+     ],
+     "answer": 0,
+     "prompt_zh": "一雪先要了什么？",
+     "explain_vi": "请给我一杯牛奶。"
+    },
+    {
+     "id": "hsk1r13-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "吃了",
+      "不想吃",
+      "还没吃",
+      "不知道"
+     ],
+     "answer": 2,
+     "prompt_zh": "一雪吃早饭了吗？",
+     "explain_vi": "我还没吃早饭。"
+    },
+    {
+     "id": "hsk1r13-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "面包和鸡蛋",
+      "米饭",
+      "饺子",
+      "茶"
+     ],
+     "answer": 0,
+     "prompt_zh": "一雪还要什么？",
+     "explain_vi": "再要这个面包和鸡蛋吧。"
+    },
+    {
+     "id": "hsk1r13-2-4",
+     "kind": "judge",
+     "statement_zh": "服务员说“女士，请坐！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "女士，请坐！"
+    },
+    {
+     "id": "hsk1r13-2-5",
+     "kind": "judge",
+     "statement_zh": "一雪要了一杯茶。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她要了一杯牛奶。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -614,20 +1122,17 @@
     {
      "speaker": "fuwuyuan",
      "zh": "先生，请坐！您要什么？",
-     "vi": "Mời anh ngồi! Anh dùng gì ạ?",
-     "t": 0.54
+     "vi": "Mời anh ngồi! Anh dùng gì ạ?"
     },
     {
      "speaker": "liuming",
      "zh": "我要一斤饺子。",
-     "vi": "Cho tôi một cân sủi cảo.",
-     "t": 5.24
+     "vi": "Cho tôi một cân sủi cảo."
     },
     {
      "speaker": "fuwuyuan",
      "zh": "好的。一斤饺子40个。",
-     "vi": "Vâng. Một cân sủi cảo là 40 cái ạ.",
-     "t": 8.22
+     "vi": "Vâng. Một cân sủi cảo là 40 cái ạ."
     },
     {
      "speaker": "liuming",
@@ -635,20 +1140,17 @@
      "vi": "40 cái nhiều quá, cho tôi một nửa thôi.",
      "highlight": [
       "一半"
-     ],
-     "t": 12.53
+     ]
     },
     {
      "speaker": "fuwuyuan",
      "zh": "半斤20个。您想喝什么？",
-     "vi": "Nửa cân 20 cái. Anh muốn uống gì ạ?",
-     "t": 17.06
+     "vi": "Nửa cân 20 cái. Anh muốn uống gì ạ?"
     },
     {
      "speaker": "liuming",
      "zh": "请给我一杯茶吧。",
-     "vi": "Cho tôi một cốc trà nhé.",
-     "t": 21.23
+     "vi": "Cho tôi một cốc trà nhé."
     }
    ],
    "vocab": [
@@ -707,7 +1209,73 @@
      "explain_vi": "请给我一杯茶吧。"
     }
    ],
-   "pangdaTip": "Ở miền Bắc Trung Quốc, sủi cảo hay được gọi theo cân (斤 – 500 g). Một cân khoảng 40 cái, nên ăn một mình thì gọi 半斤 (nửa cân) là vừa."
+   "pangdaTip": "Ở miền Bắc Trung Quốc, sủi cảo hay được gọi theo cân (斤 – 500 g). Một cân khoảng 40 cái, nên ăn một mình thì gọi 半斤 (nửa cân) là vừa.",
+   "practice": [
+    {
+     "id": "hsk1r13-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "半斤",
+      "四十斤",
+      "一斤",
+      "两斤"
+     ],
+     "answer": 2,
+     "prompt_zh": "刘明先说要多少饺子？",
+     "explain_vi": "我要一斤饺子。"
+    },
+    {
+     "id": "hsk1r13-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "20个",
+      "40个",
+      "50个",
+      "10个"
+     ],
+     "answer": 1,
+     "prompt_zh": "一斤饺子有多少个？",
+     "explain_vi": "一斤饺子40个。"
+    },
+    {
+     "id": "hsk1r13-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "30个",
+      "20个",
+      "40个",
+      "10个"
+     ],
+     "answer": 1,
+     "prompt_zh": "刘明要了一半，是多少个？",
+     "explain_vi": "半斤20个。"
+    },
+    {
+     "id": "hsk1r13-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "茶",
+      "水",
+      "不喝",
+      "牛奶"
+     ],
+     "answer": 0,
+     "prompt_zh": "刘明想喝什么？",
+     "explain_vi": "请给我一杯茶吧。"
+    },
+    {
+     "id": "hsk1r13-3-5",
+     "kind": "judge",
+     "statement_zh": "刘明觉得40个饺子太多了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "40个太多了。"
+    }
+   ]
   }
  ],
  "exercises": [

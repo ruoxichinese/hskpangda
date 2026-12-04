@@ -102,8 +102,7 @@
      "highlight": [
       "爱",
       "哪个"
-     ],
-     "t": 0
+     ]
     },
     {
      "speaker": "baijiayue",
@@ -111,8 +110,7 @@
      "vi": "Mình thích món này, cũng thích món kia.",
      "highlight": [
       "也"
-     ],
-     "t": 2.46
+     ]
     },
     {
      "speaker": "chentianzhong",
@@ -120,8 +118,7 @@
      "vi": "Mấy món này đều ngon, lại còn đẹp mắt nữa.",
      "highlight": [
       "还"
-     ],
-     "t": 6.27
+     ]
     },
     {
      "speaker": "liwen",
@@ -130,8 +127,7 @@
      "highlight": [
       "多吃点儿"
      ],
-     "tipRef": 0,
-     "t": 10.51
+     "tipRef": 0
     }
    ],
    "vocab": [
@@ -235,6 +231,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p15-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "是",
+        "都",
+        "很",
+        "也"
+       ],
+       "answer": 3,
+       "prompt_zh": "我喜欢这个，___喜欢那个。",
+       "explain_vi": "……，也……."
+      },
+      {
+       "id": "hsk1p15-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "王老师是北京人，也李文是北京人。",
+        "王老师是北京人，李文也是北京人。",
+        "王老师是北京人，李文是也北京人。"
+       ],
+       "answer": 1,
+       "explain_vi": "也 đứng sau chủ ngữ, trước động từ."
+      },
+      {
+       "id": "hsk1p15-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我喜欢这个，我喜欢那个也。",
+        "我喜欢这个，也喜欢那个。",
+        "我喜欢这个，也我喜欢那个。"
+       ],
+       "answer": 1,
+       "explain_vi": "也 trước động từ."
+      },
+      {
+       "id": "hsk1p15-1-4",
+       "kind": "judge",
+       "statement_zh": "我喜欢喝中国茶，还喜欢吃中国菜。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p15-1-5",
+       "kind": "judge",
+       "statement_zh": "我喜欢这个，我喜欢那个也。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我喜欢这个，也喜欢那个。"
+      },
+      {
+       "id": "hsk1p15-1-6",
+       "kind": "fill",
+       "sentence": "我喜欢喝中国茶，___喜欢吃中国菜。",
+       "bank": [
+        "还",
+        "都",
+        "很",
+        "是"
+       ],
+       "answer": "还",
+       "explain_vi": "……，还……."
+      },
+      {
+       "id": "hsk1p15-1-7",
+       "kind": "fill",
+       "sentence": "这些菜都好吃，还很___。",
+       "bank": [
+        "好看",
+        "看",
+        "是",
+        "有"
+       ],
+       "answer": "好看",
+       "explain_vi": "还很 + tính từ."
+      },
+      {
+       "id": "hsk1p15-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "我喜欢这个",
+        "也",
+        "喜欢",
+        "那个"
+       ],
+       "answers": [
+        "我喜欢这个也喜欢那个"
+       ],
+       "vi": "Tôi thích món này, cũng thích món kia.",
+       "explain_vi": "……，也……."
+      },
+      {
+       "id": "hsk1p15-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "李文",
+        "也",
+        "是",
+        "北京人"
+       ],
+       "answers": [
+        "李文也是北京人"
+       ],
+       "vi": "Lý Văn cũng là người Bắc Kinh.",
+       "explain_vi": "也 + 是."
+      },
+      {
+       "id": "hsk1p15-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "王老师是北京人",
+         "a": "李文也是北京人"
+        },
+        {
+         "q": "我喜欢这个",
+         "a": "也喜欢那个"
+        },
+        {
+         "q": "我喜欢喝中国茶",
+         "a": "还喜欢吃中国菜"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -267,7 +394,67 @@
      "vi": "Mời khách ăn nhiều (劝饭) là nét văn hoá bàn ăn của người Trung Quốc, thể hiện sự hiếu khách."
     }
    ],
-   "pangdaTip": "爱 mạnh hơn 喜欢: 爱吃 = rất thích ăn, mê ăn. Người Trung Quốc dùng 爱 cho sở thích rất tự nhiên: 我爱喝茶."
+   "pangdaTip": "爱 mạnh hơn 喜欢: 爱吃 = rất thích ăn, mê ăn. Người Trung Quốc dùng 爱 cho sở thích rất tự nhiên: 我爱喝茶.",
+   "practice": [
+    {
+     "id": "hsk1r15-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "爱吃哪个菜",
+      "几点吃饭",
+      "想去哪儿",
+      "会不会做饭"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文问大家什么？",
+     "explain_vi": "你们爱吃哪个菜？"
+    },
+    {
+     "id": "hsk1r15-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "这个，也喜欢那个",
+      "只喜欢这个",
+      "只喜欢那个",
+      "都不喜欢"
+     ],
+     "answer": 0,
+     "prompt_zh": "家月喜欢哪个菜？",
+     "explain_vi": "我喜欢这个，也喜欢那个。"
+    },
+    {
+     "id": "hsk1r15-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "太多了",
+      "很少",
+      "都好吃，还很好看",
+      "不好吃"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中说这些菜怎么样？",
+     "explain_vi": "这些菜都好吃，还很好看。"
+    },
+    {
+     "id": "hsk1r15-1-4",
+     "kind": "judge",
+     "statement_zh": "李文也喜欢做中国菜。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我爱吃中国菜，也喜欢做。"
+    },
+    {
+     "id": "hsk1r15-1-5",
+     "kind": "judge",
+     "statement_zh": "李文不爱吃中国菜。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "我爱吃中国菜。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -279,8 +466,7 @@
     {
      "speaker": "liwen",
      "zh": "你们都想去哪儿？",
-     "vi": "Các cậu đều muốn đi đâu?",
-     "t": 0.29
+     "vi": "Các cậu đều muốn đi đâu?"
     },
     {
      "speaker": "anni",
@@ -289,8 +475,7 @@
      "highlight": [
       "去年",
       "去了西安"
-     ],
-     "t": 2.86
+     ]
     },
     {
      "speaker": "baijiayue",
@@ -299,14 +484,12 @@
      "highlight": [
       "前几年",
       "好玩儿"
-     ],
-     "t": 5.89
+     ]
     },
     {
      "speaker": "liwen",
      "zh": "我和王老师都是北京人，北京非常漂亮。",
-     "vi": "Mình với cô Vương đều là người Bắc Kinh, Bắc Kinh đẹp lắm.",
-     "t": 15.57
+     "vi": "Mình với cô Vương đều là người Bắc Kinh, Bắc Kinh đẹp lắm."
     }
    ],
    "vocab": [
@@ -407,7 +590,73 @@
      "explain_vi": "我和王老师都是北京人。"
     }
    ],
-   "pangdaTip": "几 ở đây không phải để hỏi mà nghĩa là “vài, mấy”: 前几年 = mấy năm trước. Câu hỏi thì có dấu “？”: 你几岁？"
+   "pangdaTip": "几 ở đây không phải để hỏi mà nghĩa là “vài, mấy”: 前几年 = mấy năm trước. Câu hỏi thì có dấu “？”: 你几岁？",
+   "practice": [
+    {
+     "id": "hsk1r15-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "西安",
+      "北京",
+      "泰国",
+      "大兴机场"
+     ],
+     "answer": 0,
+     "prompt_zh": "安妮去年去了哪儿？",
+     "explain_vi": "去年我和男朋友去了西安。"
+    },
+    {
+     "id": "hsk1r15-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "泰国",
+      "西安",
+      "法国",
+      "北京"
+     ],
+     "answer": 3,
+     "prompt_zh": "安妮今年想去哪儿？",
+     "explain_vi": "今年我想去北京。"
+    },
+    {
+     "id": "hsk1r15-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "北京人",
+      "法国人",
+      "西安人",
+      "泰国人"
+     ],
+     "answer": 0,
+     "prompt_zh": "李文和王老师是哪儿人？",
+     "explain_vi": "我和王老师都是北京人。"
+    },
+    {
+     "id": "hsk1r15-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "太冷了",
+      "不好玩儿",
+      "非常好玩儿",
+      "很小"
+     ],
+     "answer": 2,
+     "prompt_zh": "家月说西安怎么样？",
+     "explain_vi": "前几年我去了西安，非常好玩儿。"
+    },
+    {
+     "id": "hsk1r15-2-5",
+     "kind": "judge",
+     "statement_zh": "家月今年也想去北京。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "今年我也想去北京。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -422,14 +671,12 @@
      "vi": "Máy bay của các em đến Bắc Kinh mất mấy tiếng?",
      "highlight": [
       "要几个小时"
-     ],
-     "t": 0.43
+     ]
     },
     {
      "speaker": "baijiayue",
      "zh": "九个小时。",
-     "vi": "Chín tiếng ạ.",
-     "t": 5.23
+     "vi": "Chín tiếng ạ."
     },
     {
      "speaker": "wangyifei",
@@ -438,8 +685,7 @@
      "highlight": [
       "接你们",
       "住我家"
-     ],
-     "t": 8.59
+     ]
     },
     {
      "speaker": "anni",
@@ -447,14 +693,12 @@
      "vi": "Chúng em 8 giờ sáng Chủ nhật đến sân bay Đại Hưng, có sớm quá không ạ?",
      "highlight": [
       "早不早"
-     ],
-     "t": 19.16
+     ]
     },
     {
      "speaker": "wangyifei",
      "zh": "不早。",
-     "vi": "Không sớm đâu.",
-     "t": 24.22
+     "vi": "Không sớm đâu."
     },
     {
      "speaker": "baijiayue",
@@ -462,8 +706,7 @@
      "vi": "Cảm ơn cô! Vậy chúng em gặp chị của cô ở sân bay Đại Hưng nhé!",
      "highlight": [
       "那"
-     ],
-     "t": 25.74
+     ]
     }
    ],
    "vocab": [
@@ -603,7 +846,73 @@
      "explain_vi": "我家人都在北京。"
     }
    ],
-   "pangdaTip": "小时 là khoảng thời gian (九个小时 – chín tiếng), còn 点 là thời điểm (九点 – 9 giờ). Nhớ có 个: 九个小时."
+   "pangdaTip": "小时 là khoảng thời gian (九个小时 – chín tiếng), còn 点 là thời điểm (九点 – 9 giờ). Nhớ có 个: 九个小时.",
+   "practice": [
+    {
+     "id": "hsk1r15-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "八个",
+      "九个",
+      "十个",
+      "七个"
+     ],
+     "answer": 1,
+     "prompt_zh": "她们的飞机到北京要几个小时？",
+     "explain_vi": "九个小时。"
+    },
+    {
+     "id": "hsk1r15-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师的姐姐",
+      "王老师",
+      "李文",
+      "陈天中"
+     ],
+     "answer": 0,
+     "prompt_zh": "谁可以去机场接她们？",
+     "explain_vi": "星期天我姐姐也有时间，她可以去机场接你们。"
+    },
+    {
+     "id": "hsk1r15-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "十点",
+      "九点",
+      "八点",
+      "七点"
+     ],
+     "answer": 2,
+     "prompt_zh": "她们星期日早上几点到大兴机场？",
+     "explain_vi": "我们星期日早上八点到大兴机场。"
+    },
+    {
+     "id": "hsk1r15-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师家",
+      "机场",
+      "饭店",
+      "学校"
+     ],
+     "answer": 0,
+     "prompt_zh": "她们可以住在哪儿？",
+     "explain_vi": "你们也可以住我家。"
+    },
+    {
+     "id": "hsk1r15-3-5",
+     "kind": "judge",
+     "statement_zh": "王老师的家人都在北京。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我家人都在北京。"
+    }
+   ]
   }
  ],
  "exercises": [

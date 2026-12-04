@@ -100,14 +100,12 @@
     {
      "speaker": "wangyixue",
      "zh": "请问，有杯子吗？",
-     "vi": "Cho hỏi có cốc không ạ?",
-     "t": 0.32
+     "vi": "Cho hỏi có cốc không ạ?"
     },
     {
      "speaker": "shouhuoyuan",
      "zh": "有，杯子在这边。",
-     "vi": "Có, cốc ở bên này.",
-     "t": 3.97
+     "vi": "Có, cốc ở bên này."
     },
     {
      "speaker": "wangyixue",
@@ -115,8 +113,7 @@
      "vi": "Bao nhiêu tiền một cái?",
      "highlight": [
       "多少钱"
-     ],
-     "t": 8.47
+     ]
     },
     {
      "speaker": "shouhuoyuan",
@@ -125,14 +122,12 @@
      "highlight": [
       "五块钱",
       "十块钱"
-     ],
-     "t": 11.63
+     ]
     },
     {
      "speaker": "wangyixue",
      "zh": "我买这个吧。",
-     "vi": "Tôi lấy cái này nhé.",
-     "t": 18.24
+     "vi": "Tôi lấy cái này nhé."
     }
    ],
    "vocab": [
@@ -311,10 +306,199 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p10-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "五个",
+        "五",
+        "五号",
+        "五点"
+       ],
+       "answer": 1,
+       "prompt_zh": "苹果三块___一斤。",
+       "explain_vi": "三块五 = 3,5 tệ."
+      },
+      {
+       "id": "hsk1p10-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn cách nói đúng (2 tệ):",
+       "options": [
+        "二块钱",
+        "两个块钱",
+        "两块钱"
+       ],
+       "answer": 2,
+       "explain_vi": "Trước 块 dùng 两."
+      },
+      {
+       "id": "hsk1p10-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn cách nói đúng (6,02 tệ):",
+       "options": [
+        "六块零两分",
+        "六块两分",
+        "六块二"
+       ],
+       "answer": 0,
+       "explain_vi": "Thiếu hàng 毛 thì thêm 零."
+      },
+      {
+       "id": "hsk1p10-1-4",
+       "kind": "judge",
+       "statement_zh": "“3.20元”是三块二。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Có thể bỏ 毛 ở cuối."
+      },
+      {
+       "id": "hsk1p10-1-5",
+       "kind": "judge",
+       "statement_zh": "“2元”是二块钱。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 两块钱."
+      },
+      {
+       "id": "hsk1p10-1-6",
+       "kind": "fill",
+       "sentence": "这些___块钱一个。",
+       "bank": [
+        "五",
+        "五个",
+        "五毛块",
+        "第五"
+       ],
+       "answer": "五",
+       "explain_vi": "Số + 块."
+      },
+      {
+       "id": "hsk1p10-1-7",
+       "kind": "fill",
+       "sentence": "两___（0,2 tệ）",
+       "bank": [
+        "毛",
+        "块",
+        "分",
+        "元"
+       ],
+       "answer": "毛",
+       "explain_vi": "两毛 = 0,2 tệ."
+      },
+      {
+       "id": "hsk1p10-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "苹果",
+        "三块五",
+        "一斤"
+       ],
+       "answers": [
+        "苹果三块五一斤"
+       ],
+       "vi": "Táo 3,5 tệ một cân.",
+       "explain_vi": "Giá + 一斤."
+      },
+      {
+       "id": "hsk1p10-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "这些",
+        "五块钱",
+        "一个"
+       ],
+       "answers": [
+        "这些五块钱一个"
+       ],
+       "vi": "Những cái này 5 tệ một cái.",
+       "explain_vi": "Giá + 一个."
+      },
+      {
+       "id": "hsk1p10-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "2.00",
+         "a": "两块"
+        },
+        {
+         "q": "0.20",
+         "a": "两毛"
+        },
+        {
+         "q": "3.50",
+         "a": "三块五"
+        }
+       ],
+       "explain_vi": "Ghép số tiền với cách đọc."
+      }
      ]
     }
    ],
-   "pangdaTip": "Người Trung Quốc hay hỏi giá kiểu 多少钱一个？ (bao nhiêu tiền MỘT cái?) và trả lời 五块钱一个 – giá đứng trước, số lượng đứng sau."
+   "pangdaTip": "Người Trung Quốc hay hỏi giá kiểu 多少钱一个？ (bao nhiêu tiền MỘT cái?) và trả lời 五块钱一个 – giá đứng trước, số lượng đứng sau.",
+   "practice": [
+    {
+     "id": "hsk1r10-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "苹果",
+      "杯子",
+      "书",
+      "衣服"
+     ],
+     "answer": 1,
+     "prompt_zh": "一雪想买什么？",
+     "explain_vi": "请问，有杯子吗？"
+    },
+    {
+     "id": "hsk1r10-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "五块钱",
+      "七块钱",
+      "十块钱",
+      "三块五"
+     ],
+     "answer": 0,
+     "prompt_zh": "这些杯子多少钱一个？",
+     "explain_vi": "这些五块钱一个。"
+    },
+    {
+     "id": "hsk1r10-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "十块钱",
+      "三块五",
+      "五块钱",
+      "七块钱"
+     ],
+     "answer": 0,
+     "prompt_zh": "那些杯子多少钱一个？",
+     "explain_vi": "那些十块钱一个。"
+    },
+    {
+     "id": "hsk1r10-1-4",
+     "kind": "judge",
+     "statement_zh": "一雪说“我买这个吧”。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我买这个吧。"
+    },
+    {
+     "id": "hsk1r10-1-5",
+     "kind": "judge",
+     "statement_zh": "杯子在那边。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "杯子在这边。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -329,14 +513,12 @@
      "vi": "Ở đây trái cây nhiều thật!",
      "highlight": [
       "真不少"
-     ],
-     "t": 1.01
+     ]
     },
     {
      "speaker": "shouhuoyuan",
      "zh": "您想买什么？",
-     "vi": "Chị muốn mua gì ạ?",
-     "t": 4.95
+     "vi": "Chị muốn mua gì ạ?"
     },
     {
      "speaker": "wangyixue",
@@ -344,8 +526,7 @@
      "vi": "Tôi muốn mua hai cân táo.",
      "highlight": [
       "两斤"
-     ],
-     "t": 8.43
+     ]
     },
     {
      "speaker": "shouhuoyuan",
@@ -354,8 +535,7 @@
      "highlight": [
       "三块五",
       "七块二"
-     ],
-     "t": 12.3
+     ]
     },
     {
      "speaker": "wangyixue",
@@ -363,8 +543,7 @@
      "vi": "Được, táo ở đây rẻ thật!",
      "highlight": [
       "真便宜"
-     ],
-     "t": 18.48
+     ]
     }
    ],
    "vocab": [
@@ -502,6 +681,135 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p10-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "有大",
+        "是大",
+        "很是",
+        "大"
+       ],
+       "answer": 3,
+       "prompt_zh": "我的房间不___。",
+       "explain_vi": "Câu vị ngữ tính từ không dùng 是."
+      },
+      {
+       "id": "hsk1p10-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "苹果是很便宜。",
+        "苹果很便宜。",
+        "苹果是便宜。"
+       ],
+       "answer": 1,
+       "explain_vi": "Chủ ngữ + 很 + tính từ."
+      },
+      {
+       "id": "hsk1p10-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我的房间不是大。",
+        "我的房间不大。",
+        "我的房间没大。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định: 不 + tính từ."
+      },
+      {
+       "id": "hsk1p10-2-4",
+       "kind": "judge",
+       "statement_zh": "那个苹果好吃。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p10-2-5",
+       "kind": "judge",
+       "statement_zh": "苹果是很便宜。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 苹果很便宜。"
+      },
+      {
+       "id": "hsk1p10-2-6",
+       "kind": "fill",
+       "sentence": "这儿的水果真___！",
+       "bank": [
+        "不少",
+        "是少",
+        "有少",
+        "在少"
+       ],
+       "answer": "不少",
+       "explain_vi": "真 + tính từ."
+      },
+      {
+       "id": "hsk1p10-2-7",
+       "kind": "fill",
+       "sentence": "这件衣服___贵。",
+       "bank": [
+        "不",
+        "是",
+        "有",
+        "在"
+       ],
+       "answer": "不",
+       "explain_vi": "不 + tính từ."
+      },
+      {
+       "id": "hsk1p10-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "这儿的苹果",
+        "真",
+        "便宜"
+       ],
+       "answers": [
+        "这儿的苹果真便宜"
+       ],
+       "vi": "Táo ở đây rẻ thật!",
+       "explain_vi": "真 + tính từ."
+      },
+      {
+       "id": "hsk1p10-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我的房间",
+        "不",
+        "大"
+       ],
+       "answers": [
+        "我的房间不大"
+       ],
+       "vi": "Phòng tôi không rộng.",
+       "explain_vi": "不 + tính từ."
+      },
+      {
+       "id": "hsk1p10-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "这儿的水果",
+         "a": "真不少"
+        },
+        {
+         "q": "这儿的苹果",
+         "a": "真便宜"
+        },
+        {
+         "q": "我的房间",
+         "a": "不大"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -529,7 +837,67 @@
      "explain_vi": "苹果三块五一斤。 (七块二 là giá hai cân)"
     }
    ],
-   "pangdaTip": "斤 là đơn vị cân của Trung Quốc, 1 斤 = 500 g (nửa ký). Mua hai cân táo (两斤苹果) là mua 1 ký."
+   "pangdaTip": "斤 là đơn vị cân của Trung Quốc, 1 斤 = 500 g (nửa ký). Mua hai cân táo (两斤苹果) là mua 1 ký.",
+   "practice": [
+    {
+     "id": "hsk1r10-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "两个杯子",
+      "两斤苹果",
+      "米饭",
+      "衣服"
+     ],
+     "answer": 1,
+     "prompt_zh": "一雪想买什么？",
+     "explain_vi": "我想买两斤苹果。"
+    },
+    {
+     "id": "hsk1r10-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "七块",
+      "七块二",
+      "三块五",
+      "五块"
+     ],
+     "answer": 2,
+     "prompt_zh": "苹果多少钱一斤？",
+     "explain_vi": "苹果三块五一斤。"
+    },
+    {
+     "id": "hsk1r10-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "七块",
+      "三块五",
+      "七块二",
+      "十块"
+     ],
+     "answer": 0,
+     "prompt_zh": "两斤苹果，一雪给多少钱？",
+     "explain_vi": "这些七块二，七块钱吧。"
+    },
+    {
+     "id": "hsk1r10-2-4",
+     "kind": "judge",
+     "statement_zh": "这儿的水果真不少。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "这儿的水果真不少！"
+    },
+    {
+     "id": "hsk1r10-2-5",
+     "kind": "judge",
+     "statement_zh": "这儿的苹果很贵。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "这儿的苹果真便宜！"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -544,38 +912,32 @@
      "vi": "Cửa hàng này nhiều quần áo thật! Cái này 100 tệ, anh thấy thế nào?",
      "highlight": [
       "怎么样"
-     ],
-     "t": 1.09
+     ]
     },
     {
      "speaker": "liuming",
      "zh": "好看，也不贵。",
-     "vi": "Đẹp, mà cũng không đắt.",
-     "t": 7.07
+     "vi": "Đẹp, mà cũng không đắt."
     },
     {
      "speaker": "wangyixue",
      "zh": "小雪能穿，买一件吧。",
-     "vi": "Tiểu Tuyết mặc được, mua một cái đi.",
-     "t": 10.53
+     "vi": "Tiểu Tuyết mặc được, mua một cái đi."
     },
     {
      "speaker": "liuming",
      "zh": "好的。小明能穿吗？",
-     "vi": "Được. Tiểu Minh mặc được không?",
-     "t": 14.24
+     "vi": "Được. Tiểu Minh mặc được không?"
     },
     {
      "speaker": "wangyixue",
      "zh": "不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。",
-     "vi": "Không được. Đây là quần áo con gái, quần áo con trai ở đằng kia.",
-     "t": 17.66
+     "vi": "Không được. Đây là quần áo con gái, quần áo con trai ở đằng kia."
     },
     {
      "speaker": "liuming",
      "zh": "好的。",
-     "vi": "Ừ.",
-     "t": 24.78
+     "vi": "Ừ."
     }
    ],
    "vocab": [
@@ -741,6 +1103,135 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p10-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "怎么样",
+        "多少",
+        "怎么",
+        "什么"
+       ],
+       "answer": 0,
+       "prompt_zh": "这件衣服___？——好看，也不贵。",
+       "explain_vi": "……怎么样? = thế nào?"
+      },
+      {
+       "id": "hsk1p10-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "怎么样这件衣服？",
+        "这件衣服怎么样？",
+        "这件衣服怎么样吗？"
+       ],
+       "answer": 1,
+       "explain_vi": "怎么样 cuối câu, không thêm 吗."
+      },
+      {
+       "id": "hsk1p10-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "一本",
+        "是书",
+        "很好看",
+        "在这儿"
+       ],
+       "answer": 2,
+       "prompt_zh": "这本书怎么样？——___",
+       "explain_vi": "Trả lời bằng nhận xét."
+      },
+      {
+       "id": "hsk1p10-3-4",
+       "kind": "judge",
+       "statement_zh": "这个菜怎么样？——这个菜不太好吃。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p10-3-5",
+       "kind": "judge",
+       "statement_zh": "这件衣服怎么样吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 吗."
+      },
+      {
+       "id": "hsk1p10-3-6",
+       "kind": "fill",
+       "sentence": "这本书___？——很好看。",
+       "bank": [
+        "怎么样",
+        "多少",
+        "几",
+        "哪儿"
+       ],
+       "answer": "怎么样",
+       "explain_vi": "Hỏi nhận xét."
+      },
+      {
+       "id": "hsk1p10-3-7",
+       "kind": "fill",
+       "sentence": "这个菜___？——很好吃。",
+       "bank": [
+        "怎么样",
+        "多少",
+        "几",
+        "哪儿"
+       ],
+       "answer": "怎么样",
+       "explain_vi": "Hỏi nhận xét."
+      },
+      {
+       "id": "hsk1p10-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "这个杯子",
+        "怎么样"
+       ],
+       "answers": [
+        "这个杯子怎么样"
+       ],
+       "vi": "Cái cốc này thế nào?",
+       "explain_vi": "……怎么样?"
+      },
+      {
+       "id": "hsk1p10-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "这本书",
+        "怎么样"
+       ],
+       "answers": [
+        "这本书怎么样"
+       ],
+       "vi": "Cuốn sách này thế nào?",
+       "explain_vi": "……怎么样?"
+      },
+      {
+       "id": "hsk1p10-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "这件衣服怎么样",
+         "a": "好看，也不贵"
+        },
+        {
+         "q": "苹果多少钱一斤",
+         "a": "三块五"
+        },
+        {
+         "q": "你想买什么",
+         "a": "我想买杯子"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
@@ -768,7 +1259,73 @@
      "explain_vi": "好看，也不贵。"
     }
    ],
-   "pangdaTip": "一件衣服: 件 là lượng từ cho quần áo (áo, váy). Chữ 件 còn dùng cho sự việc: 一件事 (một việc)."
+   "pangdaTip": "一件衣服: 件 là lượng từ cho quần áo (áo, váy). Chữ 件 còn dùng cho sự việc: 一件事 (một việc).",
+   "practice": [
+    {
+     "id": "hsk1r10-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一百元",
+      "五十元",
+      "两百元",
+      "十元"
+     ],
+     "answer": 0,
+     "prompt_zh": "这件衣服多少钱？",
+     "explain_vi": "这件一百元。"
+    },
+    {
+     "id": "hsk1r10-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很贵",
+      "好看，也不贵",
+      "不好看",
+      "太大"
+     ],
+     "answer": 1,
+     "prompt_zh": "刘明说这件衣服怎么样？",
+     "explain_vi": "好看，也不贵。"
+    },
+    {
+     "id": "hsk1r10-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "刘明",
+      "小雪",
+      "一雪",
+      "小明"
+     ],
+     "answer": 1,
+     "prompt_zh": "这件衣服谁能穿？",
+     "explain_vi": "小雪能穿，买一件吧。"
+    },
+    {
+     "id": "hsk1r10-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "家里",
+      "那儿",
+      "商店外",
+      "这儿"
+     ],
+     "answer": 1,
+     "prompt_zh": "男孩子的衣服在哪儿？",
+     "explain_vi": "男孩子的衣服在那儿。"
+    },
+    {
+     "id": "hsk1r10-3-5",
+     "kind": "judge",
+     "statement_zh": "小明不能穿这件衣服。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "小明能穿吗？——不能。"
+    }
+   ]
   }
  ],
  "exercises": [

@@ -99,8 +99,7 @@
     {
      "speaker": "wangyixue",
      "zh": "今天天气怎么样？",
-     "vi": "Hôm nay thời tiết thế nào?",
-     "t": 0.92
+     "vi": "Hôm nay thời tiết thế nào?"
     },
     {
      "speaker": "wangyifei",
@@ -108,14 +107,12 @@
      "vi": "Trời ở đây không đẹp lắm, mưa rồi.",
      "highlight": [
       "下雨了"
-     ],
-     "t": 3.84
+     ]
     },
     {
      "speaker": "wangyixue",
      "zh": "雨大吗？",
-     "vi": "Mưa có to không?",
-     "t": 7.81
+     "vi": "Mưa có to không?"
     },
     {
      "speaker": "wangyifei",
@@ -124,8 +121,7 @@
      "highlight": [
       "有点儿",
       "觉得"
-     ],
-     "t": 9.9
+     ]
     }
    ],
    "vocab": [
@@ -291,6 +287,134 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p12-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "在",
+        "有",
+        "是",
+        "下"
+       ],
+       "answer": 3,
+       "prompt_zh": "___雨了。",
+       "explain_vi": "下雨了 (câu không chủ ngữ)."
+      },
+      {
+       "id": "hsk1p12-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "有下雨。",
+        "下雨了。",
+        "雨下有了。"
+       ],
+       "answer": 1,
+       "explain_vi": "Hiện tượng thời tiết: 下雨了."
+      },
+      {
+       "id": "hsk1p12-1-3",
+       "kind": "choice",
+       "prompt_vi": "Đến giờ vào học, chọn câu đúng:",
+       "options": [
+        "有上课。",
+        "上课了。",
+        "是上课了。"
+       ],
+       "answer": 1,
+       "explain_vi": "Câu không chủ ngữ."
+      },
+      {
+       "id": "hsk1p12-1-4",
+       "kind": "judge",
+       "statement_zh": "下雪了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p12-1-5",
+       "kind": "judge",
+       "statement_zh": "有下雨。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 下雨了。"
+      },
+      {
+       "id": "hsk1p12-1-6",
+       "kind": "fill",
+       "sentence": "真___！",
+       "bank": [
+        "漂亮",
+        "很",
+        "是",
+        "有"
+       ],
+       "answer": "漂亮",
+       "explain_vi": "真 + tính từ!"
+      },
+      {
+       "id": "hsk1p12-1-7",
+       "kind": "fill",
+       "sentence": "对不起！——没___！",
+       "bank": [
+        "关系",
+        "有",
+        "是",
+        "好"
+       ],
+       "answer": "关系",
+       "explain_vi": "没关系."
+      },
+      {
+       "id": "hsk1p12-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "下",
+        "雨",
+        "了"
+       ],
+       "answers": [
+        "下雨了"
+       ],
+       "vi": "Trời mưa rồi.",
+       "explain_vi": "Câu không chủ ngữ."
+      },
+      {
+       "id": "hsk1p12-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "对不起",
+        "没关系"
+       ],
+       "answers": [
+        "对不起没关系"
+       ],
+       "vi": "Xin lỗi! – Không sao!",
+       "explain_vi": "Câu không chủ ngữ."
+      },
+      {
+       "id": "hsk1p12-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "对不起",
+         "a": "没关系"
+        },
+        {
+         "q": "谢谢",
+         "a": "不客气"
+        },
+        {
+         "q": "再见",
+         "a": "再见"
+        }
+       ],
+       "explain_vi": "Ghép lời nói với lời đáp."
+      }
      ]
     },
     {
@@ -360,6 +484,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p12-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "呢",
+        "的",
+        "吗",
+        "了"
+       ],
+       "answer": 3,
+       "prompt_zh": "十二点___，吃午饭吧。",
+       "explain_vi": "了 = tình hình đã thay đổi."
+      },
+      {
+       "id": "hsk1p12-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我没去医院了。",
+        "我没去医院。",
+        "我不去医院了没。"
+       ],
+       "answer": 1,
+       "explain_vi": "Câu có 没 không thêm 了."
+      },
+      {
+       "id": "hsk1p12-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "没起床了",
+        "起床没了",
+        "没起床呢",
+        "不起床了吗"
+       ],
+       "answer": 2,
+       "prompt_zh": "弟弟起床了吗？——___",
+       "explain_vi": "Phủ định: 没……呢."
+      },
+      {
+       "id": "hsk1p12-2-4",
+       "kind": "judge",
+       "statement_zh": "下雨了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p12-2-5",
+       "kind": "judge",
+       "statement_zh": "我没去医院了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 了: 我没去医院。"
+      },
+      {
+       "id": "hsk1p12-2-6",
+       "kind": "fill",
+       "sentence": "下雪___，我们回家吧。",
+       "bank": [
+        "了",
+        "的",
+        "吗",
+        "很"
+       ],
+       "answer": "了",
+       "explain_vi": "Tình hình thay đổi."
+      },
+      {
+       "id": "hsk1p12-2-7",
+       "kind": "fill",
+       "sentence": "弟弟起床了___？",
+       "bank": [
+        "吗",
+        "了",
+        "的",
+        "很"
+       ],
+       "answer": "吗",
+       "explain_vi": "……了吗?"
+      },
+      {
+       "id": "hsk1p12-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "十二点了",
+        "吃午饭",
+        "吧"
+       ],
+       "answers": [
+        "十二点了吃午饭吧"
+       ],
+       "vi": "12 giờ rồi, ăn trưa thôi.",
+       "explain_vi": "了 cuối câu."
+      },
+      {
+       "id": "hsk1p12-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "弟弟",
+        "起床了",
+        "吗"
+       ],
+       "answers": [
+        "弟弟起床了吗"
+       ],
+       "vi": "Em trai dậy chưa?",
+       "explain_vi": "了吗?"
+      },
+      {
+       "id": "hsk1p12-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "弟弟起床了吗",
+         "a": "没起床呢"
+        },
+        {
+         "q": "外边下雨了吗",
+         "a": "下雨了"
+        },
+        {
+         "q": "十二点了",
+         "a": "吃午饭吧"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -387,7 +642,67 @@
      "explain_vi": "有点儿大，我觉得很冷。 – bẫy: 有点儿 nói về cơn mưa."
     }
    ],
-   "pangdaTip": "不太 + tính từ = không … lắm: 不太好 (không đẹp lắm), 不太冷 (không lạnh lắm). Nói giảm nhẹ, lịch sự hơn 不好."
+   "pangdaTip": "不太 + tính từ = không … lắm: 不太好 (không đẹp lắm), 不太冷 (không lạnh lắm). Nói giảm nhẹ, lịch sự hơn 不好.",
+   "practice": [
+    {
+     "id": "hsk1r12-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很热",
+      "下雪了",
+      "不太好，下雨了",
+      "很好"
+     ],
+     "answer": 2,
+     "prompt_zh": "一飞那里的天气怎么样？",
+     "explain_vi": "这里的天不太好，下雨了。"
+    },
+    {
+     "id": "hsk1r12-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不大",
+      "没下雨",
+      "有点儿大",
+      "很小"
+     ],
+     "answer": 2,
+     "prompt_zh": "雨大吗？",
+     "explain_vi": "有点儿大。"
+    },
+    {
+     "id": "hsk1r12-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很高兴",
+      "很冷",
+      "很热",
+      "很忙"
+     ],
+     "answer": 1,
+     "prompt_zh": "一飞觉得怎么样？",
+     "explain_vi": "我觉得很冷。"
+    },
+    {
+     "id": "hsk1r12-1-4",
+     "kind": "judge",
+     "statement_zh": "一飞那里下雨了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "下雨了。"
+    },
+    {
+     "id": "hsk1r12-1-5",
+     "kind": "judge",
+     "statement_zh": "一飞那里的天很好。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "这里的天不太好。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -399,8 +714,7 @@
     {
      "speaker": "wangyixue",
      "zh": "昨天下雪了。",
-     "vi": "Hôm qua tuyết rơi đấy.",
-     "t": 0.41
+     "vi": "Hôm qua tuyết rơi đấy."
     },
     {
      "speaker": "yangtongle",
@@ -408,8 +722,7 @@
      "vi": "Vâng, lạnh quá.",
      "highlight": [
       "太冷了"
-     ],
-     "t": 2.59
+     ]
     },
     {
      "speaker": "wangyixue",
@@ -417,8 +730,7 @@
      "vi": "Hôm qua cậu không đến công ty, bị ốm à?",
      "highlight": [
       "没来公司"
-     ],
-     "t": 5.44
+     ]
     },
     {
      "speaker": "yangtongle",
@@ -426,8 +738,7 @@
      "vi": "Vâng, hôm qua em đi bệnh viện khám.",
      "highlight": [
       "看病了"
-     ],
-     "t": 9.09
+     ]
     }
    ],
    "vocab": [
@@ -553,6 +864,138 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p12-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "了",
+        "很",
+        "吗",
+        "的"
+       ],
+       "answer": 0,
+       "prompt_zh": "太冷___！",
+       "explain_vi": "太 + tính từ + 了."
+      },
+      {
+       "id": "hsk1p12-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "太冷！",
+        "太冷了！",
+        "很太冷了！"
+       ],
+       "answer": 1,
+       "explain_vi": "太……了 phải có 了."
+      },
+      {
+       "id": "hsk1p12-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "不太好了。",
+        "不太好。",
+        "太不好。"
+       ],
+       "answer": 1,
+       "explain_vi": "不太 + tính từ không thêm 了."
+      },
+      {
+       "id": "hsk1p12-3-4",
+       "kind": "judge",
+       "statement_zh": "这个杯子太小了。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p12-3-5",
+       "kind": "judge",
+       "statement_zh": "太冷！",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 太冷了！"
+      },
+      {
+       "id": "hsk1p12-3-6",
+       "kind": "fill",
+       "sentence": "我们今天___高兴了！",
+       "bank": [
+        "太",
+        "很",
+        "不",
+        "是"
+       ],
+       "answer": "太",
+       "explain_vi": "太……了."
+      },
+      {
+       "id": "hsk1p12-3-7",
+       "kind": "fill",
+       "sentence": "四十个饺子太多___。",
+       "bank": [
+        "了",
+        "的",
+        "吗",
+        "呢"
+       ],
+       "answer": "了",
+       "explain_vi": "太……了."
+      },
+      {
+       "id": "hsk1p12-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "这个杯子",
+        "太",
+        "小",
+        "了"
+       ],
+       "answers": [
+        "这个杯子太小了"
+       ],
+       "vi": "Cái cốc này nhỏ quá.",
+       "explain_vi": "太 + tính từ + 了."
+      },
+      {
+       "id": "hsk1p12-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "今天",
+        "太高兴",
+        "了"
+       ],
+       "answers": [
+        "我们今天太高兴了",
+        "今天我们太高兴了"
+       ],
+       "vi": "Hôm nay chúng tôi vui quá!",
+       "explain_vi": "太……了."
+      },
+      {
+       "id": "hsk1p12-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "昨天下雪了",
+         "a": "太冷了"
+        },
+        {
+         "q": "四十个饺子",
+         "a": "太多了"
+        },
+        {
+         "q": "这个杯子",
+         "a": "太小了"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -580,7 +1023,67 @@
      "explain_vi": "Hai người đang nói chuyện trong thang máy công ty → hôm nay đã đến công ty."
     }
    ],
-   "pangdaTip": "下 bây giờ còn là động từ “rơi”: 下雨 (mưa), 下雪 (tuyết rơi). Tiếng Trung không nói “trời mưa” mà nói “rơi mưa”."
+   "pangdaTip": "下 bây giờ còn là động từ “rơi”: 下雨 (mưa), 下雪 (tuyết rơi). Tiếng Trung không nói “trời mưa” mà nói “rơi mưa”.",
+   "practice": [
+    {
+     "id": "hsk1r12-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很好",
+      "下雪了",
+      "下雨了",
+      "很热"
+     ],
+     "answer": 1,
+     "prompt_zh": "昨天天气怎么样？",
+     "explain_vi": "昨天下雪了。"
+    },
+    {
+     "id": "hsk1r12-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去学校了",
+      "生病了",
+      "太忙了",
+      "下雪了"
+     ],
+     "answer": 1,
+     "prompt_zh": "同乐昨天怎么没来公司？",
+     "explain_vi": "生病了？——对。"
+    },
+    {
+     "id": "hsk1r12-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "医院",
+      "公司",
+      "学校",
+      "超市"
+     ],
+     "answer": 0,
+     "prompt_zh": "同乐昨天去哪儿了？",
+     "explain_vi": "我昨天去医院看病了。"
+    },
+    {
+     "id": "hsk1r12-2-4",
+     "kind": "judge",
+     "statement_zh": "昨天太冷了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "是的，太冷了。"
+    },
+    {
+     "id": "hsk1r12-2-5",
+     "kind": "judge",
+     "statement_zh": "同乐昨天来公司了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "你昨天没来公司。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -592,8 +1095,7 @@
     {
      "speaker": "yangtongle",
      "zh": "医生，我病了。",
-     "vi": "Bác sĩ ơi, tôi bị ốm.",
-     "t": 0.55
+     "vi": "Bác sĩ ơi, tôi bị ốm."
     },
     {
      "speaker": "huyisheng",
@@ -602,14 +1104,12 @@
      "highlight": [
       "看看"
      ],
-     "tipRef": 0,
-     "t": 3.59
+     "tipRef": 0
     },
     {
      "speaker": "yangtongle",
      "zh": "我很冷。",
-     "vi": "Tôi thấy rất lạnh.",
-     "t": 7.22
+     "vi": "Tôi thấy rất lạnh."
     },
     {
      "speaker": "huyisheng",
@@ -618,14 +1118,12 @@
      "highlight": [
       "一点儿药",
       "半天"
-     ],
-     "t": 9.44
+     ]
     },
     {
      "speaker": "yangtongle",
      "zh": "好的。",
-     "vi": "Vâng.",
-     "t": 14.76
+     "vi": "Vâng."
     },
     {
      "speaker": "huyisheng",
@@ -634,8 +1132,7 @@
      "highlight": [
       "喝些热水"
      ],
-     "tipRef": 1,
-     "t": 16.58
+     "tipRef": 1
     }
    ],
    "vocab": [
@@ -763,7 +1260,73 @@
      "vi": "Người Trung Quốc rất thích uống nước ấm và tin là uống nước ấm tốt cho sức khoẻ."
     }
    ],
-   "pangdaTip": "Thuốc thì 吃 (吃药), nước thì 喝 (喝水). Người Việt hay nói “uống thuốc” nên dễ dịch nhầm thành 喝药!"
+   "pangdaTip": "Thuốc thì 吃 (吃药), nước thì 喝 (喝水). Người Việt hay nói “uống thuốc” nên dễ dịch nhầm thành 喝药!",
+   "practice": [
+    {
+     "id": "hsk1r12-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很热",
+      "很冷",
+      "很好",
+      "很忙"
+     ],
+     "answer": 1,
+     "prompt_zh": "同乐觉得怎么样？",
+     "explain_vi": "我很冷。"
+    },
+    {
+     "id": "hsk1r12-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一点儿药",
+      "面条儿",
+      "苹果",
+      "米饭"
+     ],
+     "answer": 0,
+     "prompt_zh": "医生说同乐要吃什么？",
+     "explain_vi": "吃一点儿药。"
+    },
+    {
+     "id": "hsk1r12-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "两天",
+      "一天",
+      "半天",
+      "一个小时"
+     ],
+     "answer": 2,
+     "prompt_zh": "医生说同乐今天休息多少时间？",
+     "explain_vi": "今天休息半天吧。"
+    },
+    {
+     "id": "hsk1r12-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "热水",
+      "牛奶",
+      "冷水",
+      "茶"
+     ],
+     "answer": 0,
+     "prompt_zh": "回家后同乐要喝什么？",
+     "explain_vi": "回家后再喝些热水。"
+    },
+    {
+     "id": "hsk1r12-3-5",
+     "kind": "judge",
+     "statement_zh": "胡医生说“我看看”。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我看看。"
+    }
+   ]
   }
  ],
  "exercises": [

@@ -111,8 +111,7 @@
      "vi": "Bây giờ mấy giờ rồi?",
      "highlight": [
       "几点"
-     ],
-     "t": 0.69
+     ]
     },
     {
      "speaker": "anni",
@@ -120,8 +119,7 @@
      "vi": "8 giờ 40 sáng.",
      "highlight": [
       "八点四十"
-     ],
-     "t": 3.53
+     ]
     },
     {
      "speaker": "baijiayue",
@@ -129,8 +127,7 @@
      "vi": "10 giờ 10 sáng mình có tiết học.",
      "highlight": [
       "十点十分"
-     ],
-     "t": 6.42
+     ]
     },
     {
      "speaker": "anni",
@@ -138,8 +135,7 @@
      "vi": "Được, vậy 2 giờ chiều mình gặp nhau nhé.",
      "highlight": [
       "吧"
-     ],
-     "t": 10.44
+     ]
     }
    ],
    "vocab": [
@@ -335,6 +331,136 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p7-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "四十",
+        "四十点",
+        "四十分钟",
+        "四十号"
+       ],
+       "answer": 0,
+       "prompt_zh": "现在早上八点___。",
+       "explain_vi": "点 + phút."
+      },
+      {
+       "id": "hsk1p7-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn cách nói đúng (2:00):",
+       "options": [
+        "两点",
+        "二点",
+        "两个点"
+       ],
+       "answer": 0,
+       "explain_vi": "2 giờ: 两点."
+      },
+      {
+       "id": "hsk1p7-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn cách nói đúng (8:40 sáng):",
+       "options": [
+        "八点四十早上",
+        "早上八点四十",
+        "四十八点早上"
+       ],
+       "answer": 1,
+       "explain_vi": "Buổi trước, giờ sau."
+      },
+      {
+       "id": "hsk1p7-1-4",
+       "kind": "judge",
+       "statement_zh": "“21:10”是晚上九点十分。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p7-1-5",
+       "kind": "judge",
+       "statement_zh": "“10:10”是十点十。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Phút dưới 10 đọc 零, phút chẵn chục nên nói đủ: 十点十分."
+      },
+      {
+       "id": "hsk1p7-1-6",
+       "kind": "fill",
+       "sentence": "下午两点___。（2:30）",
+       "bank": [
+        "半",
+        "十",
+        "三十分钟",
+        "点"
+       ],
+       "answer": "半",
+       "explain_vi": "半 = rưỡi."
+      },
+      {
+       "id": "hsk1p7-1-7",
+       "kind": "fill",
+       "sentence": "晚上九点十___。（21:10）",
+       "bank": [
+        "分",
+        "点",
+        "半",
+        "号"
+       ],
+       "answer": "分",
+       "explain_vi": "十分."
+      },
+      {
+       "id": "hsk1p7-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "现在",
+        "早上",
+        "八点四十"
+       ],
+       "answers": [
+        "现在早上八点四十"
+       ],
+       "vi": "Bây giờ là 8 giờ 40 sáng.",
+       "explain_vi": "Buổi + giờ."
+      },
+      {
+       "id": "hsk1p7-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "上午",
+        "十点半",
+        "上课"
+       ],
+       "answers": [
+        "她上午十点半上课"
+       ],
+       "vi": "Cô ấy vào học lúc 10 rưỡi sáng.",
+       "explain_vi": "Thời gian trước động từ."
+      },
+      {
+       "id": "hsk1p7-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "8:40",
+         "a": "八点四十"
+        },
+        {
+         "q": "2:30",
+         "a": "两点半"
+        },
+        {
+         "q": "10:10",
+         "a": "十点十分"
+        }
+       ],
+       "explain_vi": "Ghép giờ với cách đọc."
+      }
      ]
     },
     {
@@ -397,10 +523,201 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p7-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "的",
+        "吧",
+        "吗",
+        "呢"
+       ],
+       "answer": 1,
+       "prompt_zh": "我们下午三点见___。",
+       "explain_vi": "吧 = rủ rê, đề nghị."
+      },
+      {
+       "id": "hsk1p7-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我们吧去超市。",
+        "我们去超市吧。",
+        "吧我们去超市。"
+       ],
+       "answer": 1,
+       "explain_vi": "吧 đặt cuối câu."
+      },
+      {
+       "id": "hsk1p7-2-3",
+       "kind": "choice",
+       "prompt_vi": "Câu nào là lời rủ?",
+       "options": [
+        "我在西安饭店。",
+        "你去西安饭店吗？",
+        "我们去西安饭店吃晚饭吧。"
+       ],
+       "answer": 2,
+       "explain_vi": "Lời rủ dùng 吧."
+      },
+      {
+       "id": "hsk1p7-2-4",
+       "kind": "judge",
+       "statement_zh": "你去超市买吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p7-2-5",
+       "kind": "judge",
+       "statement_zh": "我们吧去超市。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我们去超市吧。"
+      },
+      {
+       "id": "hsk1p7-2-6",
+       "kind": "fill",
+       "sentence": "我们一起去看电影___！",
+       "bank": [
+        "吧",
+        "吗",
+        "呢",
+        "的"
+       ],
+       "answer": "吧",
+       "explain_vi": "Rủ rê."
+      },
+      {
+       "id": "hsk1p7-2-7",
+       "kind": "fill",
+       "sentence": "你想吃包子？我们去西安饭店___。",
+       "bank": [
+        "吧",
+        "吗",
+        "的",
+        "呢"
+       ],
+       "answer": "吧",
+       "explain_vi": "Đề nghị."
+      },
+      {
+       "id": "hsk1p7-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "下午三点",
+        "见",
+        "吧"
+       ],
+       "answers": [
+        "我们下午三点见吧",
+        "下午三点我们见吧"
+       ],
+       "vi": "3 giờ chiều chúng ta gặp nhé.",
+       "explain_vi": "吧 cuối câu."
+      },
+      {
+       "id": "hsk1p7-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "去超市",
+        "吧"
+       ],
+       "answers": [
+        "我们去超市吧"
+       ],
+       "vi": "Chúng ta đi siêu thị nhé.",
+       "explain_vi": "吧 cuối câu."
+      },
+      {
+       "id": "hsk1p7-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我们下午两点",
+         "a": "见吧"
+        },
+        {
+         "q": "你去超市",
+         "a": "买吧"
+        },
+        {
+         "q": "我们去饭店",
+         "a": "吃晚饭吧"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
-   "pangdaTip": "Gọi điện hẹn gặp, người Trung Quốc rất hay kết thúc bằng ……见吧: 明天见吧, 下午两点见吧."
+   "pangdaTip": "Gọi điện hẹn gặp, người Trung Quốc rất hay kết thúc bằng ……见吧: 明天见吧, 下午两点见吧.",
+   "practice": [
+    {
+     "id": "hsk1r7-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "早上八点十四",
+      "上午十点十分",
+      "下午两点",
+      "早上八点四十"
+     ],
+     "answer": 3,
+     "prompt_zh": "现在几点？",
+     "explain_vi": "早上八点四十。"
+    },
+    {
+     "id": "hsk1r7-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "下午两点",
+      "上午十点十分",
+      "早上八点四十",
+      "下午四点半"
+     ],
+     "answer": 1,
+     "prompt_zh": "家月几点有课？",
+     "explain_vi": "我上午十点十分有课。"
+    },
+    {
+     "id": "hsk1r7-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "十点",
+      "两点",
+      "八点",
+      "四点半"
+     ],
+     "answer": 1,
+     "prompt_zh": "她们下午几点见？",
+     "explain_vi": "我们下午两点见吧。"
+    },
+    {
+     "id": "hsk1r7-1-4",
+     "kind": "judge",
+     "statement_zh": "家月上午有课。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我上午十点十分有课。"
+    },
+    {
+     "id": "hsk1r7-1-5",
+     "kind": "judge",
+     "statement_zh": "她们早上八点四十见。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她们下午两点见。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -412,8 +729,7 @@
     {
      "speaker": "liwen",
      "zh": "下午我想去电影院看电影，你去吗？",
-     "vi": "Chiều nay mình muốn đi rạp xem phim, cậu đi không?",
-     "t": 0.66
+     "vi": "Chiều nay mình muốn đi rạp xem phim, cậu đi không?"
     },
     {
      "speaker": "baijiayue",
@@ -421,14 +737,12 @@
      "vi": "Mình không muốn đi, chiều nay mình còn có việc.",
      "highlight": [
       "还"
-     ],
-     "t": 6.32
+     ]
     },
     {
      "speaker": "liwen",
      "zh": "好的。明天呢？",
-     "vi": "Ừ. Thế mai thì sao?",
-     "t": 10.55
+     "vi": "Ừ. Thế mai thì sao?"
     },
     {
      "speaker": "baijiayue",
@@ -437,8 +751,7 @@
      "highlight": [
       "呢",
       "四点半"
-     ],
-     "t": 13.45
+     ]
     }
    ],
    "vocab": [
@@ -605,6 +918,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p7-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "她上课上午十点半。",
+        "她上午十点半上课。",
+        "上课她上午十点半。"
+       ],
+       "answer": 1,
+       "explain_vi": "Thời gian đứng trước động từ."
+      },
+      {
+       "id": "hsk1p7-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我想不去。",
+        "我不想去。",
+        "我去不想。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phó từ 不 đứng trước 想."
+      },
+      {
+       "id": "hsk1p7-3-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "在",
+        "想",
+        "有",
+        "看"
+       ],
+       "answer": 3,
+       "prompt_zh": "下午我想去电影院___电影。",
+       "explain_vi": "看电影."
+      },
+      {
+       "id": "hsk1p7-3-4",
+       "kind": "judge",
+       "statement_zh": "妹妹很高兴。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Phó từ 很 trước tính từ."
+      },
+      {
+       "id": "hsk1p7-3-5",
+       "kind": "judge",
+       "statement_zh": "她上课上午十点半。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 她上午十点半上课。"
+      },
+      {
+       "id": "hsk1p7-3-6",
+       "kind": "fill",
+       "sentence": "我___十点有课。",
+       "bank": [
+        "上午",
+        "上课",
+        "下课",
+        "课"
+       ],
+       "answer": "上午",
+       "explain_vi": "Thời gian trước động từ."
+      },
+      {
+       "id": "hsk1p7-3-7",
+       "kind": "fill",
+       "sentence": "妹妹___高兴。",
+       "bank": [
+        "很",
+        "是",
+        "有",
+        "吗"
+       ],
+       "answer": "很",
+       "explain_vi": "很 + tính từ."
+      },
+      {
+       "id": "hsk1p7-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "下午",
+        "我",
+        "想去电影院",
+        "看电影"
+       ],
+       "answers": [
+        "下午我想去电影院看电影",
+        "我下午想去电影院看电影"
+       ],
+       "vi": "Chiều nay tôi muốn đi rạp xem phim.",
+       "explain_vi": "Thời gian trước động từ."
+      },
+      {
+       "id": "hsk1p7-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "上午十点半",
+        "上课"
+       ],
+       "answers": [
+        "她上午十点半上课"
+       ],
+       "vi": "Cô ấy vào học lúc 10 rưỡi sáng.",
+       "explain_vi": "Thời gian trước động từ."
+      },
+      {
+       "id": "hsk1p7-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "她上午十点半",
+         "a": "上课"
+        },
+        {
+         "q": "我晚上六点半",
+         "a": "下班"
+        },
+        {
+         "q": "我八点",
+         "a": "去医院上班"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     },
     {
@@ -667,6 +1111,139 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p7-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "吧",
+        "呢",
+        "的",
+        "吗"
+       ],
+       "answer": 1,
+       "prompt_zh": "我明天下午两点还上课___。",
+       "explain_vi": "呢 = khẳng định (… đấy)."
+      },
+      {
+       "id": "hsk1p7-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我还有事呢吗？",
+        "我还有事呢。",
+        "呢我还有事。"
+       ],
+       "answer": 1,
+       "explain_vi": "呢 cuối câu, không thêm 吗."
+      },
+      {
+       "id": "hsk1p7-4-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "休息",
+        "在家",
+        "有事",
+        "没事"
+       ],
+       "answer": 2,
+       "prompt_zh": "李文晚上还有事呢。李文晚上怎么样？",
+       "explain_vi": "还有事呢 = còn có việc đấy."
+      },
+      {
+       "id": "hsk1p7-4-4",
+       "kind": "judge",
+       "statement_zh": "妹妹会做两个菜呢。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p7-4-5",
+       "kind": "judge",
+       "statement_zh": "我还有事呢吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 吗."
+      },
+      {
+       "id": "hsk1p7-4-6",
+       "kind": "fill",
+       "sentence": "我在家里___。",
+       "bank": [
+        "呢",
+        "吗",
+        "是",
+        "很"
+       ],
+       "answer": "呢",
+       "explain_vi": "在……呢."
+      },
+      {
+       "id": "hsk1p7-4-7",
+       "kind": "fill",
+       "sentence": "他还在学校___。",
+       "bank": [
+        "呢",
+        "吗",
+        "是",
+        "很"
+       ],
+       "answer": "呢",
+       "explain_vi": "呢 cuối câu."
+      },
+      {
+       "id": "hsk1p7-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "明天下午",
+        "还上课",
+        "呢"
+       ],
+       "answers": [
+        "我明天下午还上课呢"
+       ],
+       "vi": "Chiều mai tôi còn có tiết đấy.",
+       "explain_vi": "呢 cuối câu."
+      },
+      {
+       "id": "hsk1p7-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "李文",
+        "晚上",
+        "还有事",
+        "呢"
+       ],
+       "answers": [
+        "李文晚上还有事呢"
+       ],
+       "vi": "Tối nay Lý Văn còn có việc đấy.",
+       "explain_vi": "呢 cuối câu."
+      },
+      {
+       "id": "hsk1p7-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你在哪儿呢",
+         "a": "我在家里呢"
+        },
+        {
+         "q": "妹妹会做菜吗",
+         "a": "她会做两个菜呢"
+        },
+        {
+         "q": "你下午去看电影吗",
+         "a": "不去，我还有事呢"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
@@ -694,7 +1271,67 @@
      "explain_vi": "我明天下午两点还上课呢。 (有事 là chiều HÔM NAY)"
     }
    ],
-   "pangdaTip": "还 = vẫn, còn. 还有事 = còn có việc (bận rồi). Đây là cách từ chối lời mời rất tự nhiên."
+   "pangdaTip": "还 = vẫn, còn. 还有事 = còn có việc (bận rồi). Đây là cách từ chối lời mời rất tự nhiên.",
+   "practice": [
+    {
+     "id": "hsk1r7-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "买东西",
+      "上课",
+      "吃饭",
+      "看电影"
+     ],
+     "answer": 3,
+     "prompt_zh": "李文下午想去做什么？",
+     "explain_vi": "下午我想去电影院看电影。"
+    },
+    {
+     "id": "hsk1r7-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不知道",
+      "去",
+      "不去，还有事",
+      "想去，没有钱"
+     ],
+     "answer": 2,
+     "prompt_zh": "家月下午去不去？",
+     "explain_vi": "我不想去，下午还有事。"
+    },
+    {
+     "id": "hsk1r7-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "六点半",
+      "两点",
+      "十点",
+      "四点半"
+     ],
+     "answer": 3,
+     "prompt_zh": "家月明天下午几点下课？",
+     "explain_vi": "四点半下课。"
+    },
+    {
+     "id": "hsk1r7-2-4",
+     "kind": "judge",
+     "statement_zh": "家月明天下午两点上课。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我明天下午两点还上课呢。"
+    },
+    {
+     "id": "hsk1r7-2-5",
+     "kind": "judge",
+     "statement_zh": "家月今天下午想去看电影。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她说：我不想去。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -706,8 +1343,7 @@
     {
      "speaker": "wangyixue",
      "zh": "喂，你在哪儿呢？",
-     "vi": "Alô, anh đang ở đâu đấy?",
-     "t": 0.49
+     "vi": "Alô, anh đang ở đâu đấy?"
     },
     {
      "speaker": "liuming",
@@ -716,26 +1352,22 @@
      "highlight": [
       "在家里"
      ],
-     "tipRef": 0,
-     "t": 2.83
+     "tipRef": 0
     },
     {
      "speaker": "wangyixue",
      "zh": "我晚上六点半下班。",
-     "vi": "Tối nay 6 rưỡi em tan làm.",
-     "t": 4.92
+     "vi": "Tối nay 6 rưỡi em tan làm."
     },
     {
      "speaker": "liuming",
      "zh": "我八点去医院上班。",
-     "vi": "8 giờ anh đến bệnh viện làm.",
-     "t": 7.82
+     "vi": "8 giờ anh đến bệnh viện làm."
     },
     {
      "speaker": "wangyixue",
      "zh": "好的，你去店里买些菜吧。",
-     "vi": "Vâng, anh ra cửa hàng mua ít rau nhé.",
-     "t": 10.95
+     "vi": "Vâng, anh ra cửa hàng mua ít rau nhé."
     },
     {
      "speaker": "liuming",
@@ -743,8 +1375,7 @@
      "vi": "Được, mười phút nữa anh đi.",
      "highlight": [
       "十分钟后"
-     ],
-     "t": 14.49
+     ]
     }
    ],
    "vocab": [
@@ -879,7 +1510,73 @@
      "vi": "里 đứng sau danh từ (家里, 超市里) thường đọc nhẹ: li. Trong 里边 thì đọc thanh 3: lǐ."
     }
    ],
-   "pangdaTip": "分 là điểm giờ (十点十分 – 10 giờ 10 phút); 分钟 là khoảng thời gian (十分钟 – mười phút). 十分钟后 = mười phút nữa."
+   "pangdaTip": "分 là điểm giờ (十点十分 – 10 giờ 10 phút); 分钟 là khoảng thời gian (十分钟 – mười phút). 十分钟后 = mười phút nữa.",
+   "practice": [
+    {
+     "id": "hsk1r7-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "学校",
+      "饭店",
+      "医院",
+      "家里"
+     ],
+     "answer": 3,
+     "prompt_zh": "刘明在哪儿？",
+     "explain_vi": "我在家里呢。"
+    },
+    {
+     "id": "hsk1r7-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "晚上六点半",
+      "晚上八点",
+      "早上八点",
+      "下午两点"
+     ],
+     "answer": 0,
+     "prompt_zh": "一雪几点下班？",
+     "explain_vi": "我晚上六点半下班。"
+    },
+    {
+     "id": "hsk1r7-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "六点半",
+      "八点",
+      "十点",
+      "两点"
+     ],
+     "answer": 1,
+     "prompt_zh": "刘明几点去医院上班？",
+     "explain_vi": "我八点去医院上班。"
+    },
+    {
+     "id": "hsk1r7-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去医院",
+      "去店里买些菜",
+      "休息",
+      "做饭"
+     ],
+     "answer": 1,
+     "prompt_zh": "一雪要刘明去做什么？",
+     "explain_vi": "你去店里买些菜吧。"
+    },
+    {
+     "id": "hsk1r7-3-5",
+     "kind": "judge",
+     "statement_zh": "刘明十分钟后去买菜。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "好，我十分钟后去。"
+    }
+   ]
   }
  ],
  "exercises": [

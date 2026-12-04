@@ -104,27 +104,23 @@
       "手机",
       "多少"
      ],
-     "tipRef": 0,
-     "t": 0.52
+     "tipRef": 0
     },
     {
      "speaker": "baijiayue",
      "zh": "我的手机号是+33 601493190。",
      "vi": "Số của mình là +33 601493190.",
-     "tipRef": 1,
-     "t": 4.5
+     "tipRef": 1
     },
     {
      "speaker": "liwen",
      "zh": "我的手机号是+86 13552721160。",
-     "vi": "Số của mình là +86 13552721160.",
-     "t": 12.23
+     "vi": "Số của mình là +86 13552721160."
     },
     {
      "speaker": "baijiayue",
      "zh": "好的。",
-     "vi": "Được rồi.",
-     "t": 19.82
+     "vi": "Được rồi."
     }
    ],
    "tips": [
@@ -167,7 +163,67 @@
      }
     }
    ],
-   "pangdaTip": "+33 là mã nước Pháp, +86 là mã Trung Quốc. Việt Nam là +84 – đọc là bā sì. Số di động Trung Quốc có 11 chữ số, thường đọc theo nhóm 3 – 4 – 4: 135 / 5272 / 1160."
+   "pangdaTip": "+33 là mã nước Pháp, +86 là mã Trung Quốc. Việt Nam là +84 – đọc là bā sì. Số di động Trung Quốc có 11 chữ số, thường đọc theo nhóm 3 – 4 – 4: 135 / 5272 / 1160.",
+   "practice": [
+    {
+     "id": "hsk1r6-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "你几岁",
+      "你的手机号是多少",
+      "你去哪儿",
+      "你叫什么名字"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文问家月什么？",
+     "explain_vi": "家月，你的手机号是多少？"
+    },
+    {
+     "id": "hsk1r6-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "+86 13552721160",
+      "+86 601493190",
+      "+33 13552721160",
+      "+33 601493190"
+     ],
+     "answer": 3,
+     "prompt_zh": "家月的手机号是多少？",
+     "explain_vi": "我的手机号是+33 601493190。"
+    },
+    {
+     "id": "hsk1r6-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "白家月",
+      "陈天中",
+      "李文",
+      "安妮"
+     ],
+     "answer": 2,
+     "prompt_zh": "谁的手机号是+86 13552721160？",
+     "explain_vi": "李文：我的手机号是+86 13552721160。"
+    },
+    {
+     "id": "hsk1r6-1-4",
+     "kind": "judge",
+     "statement_zh": "家月和李文都说了手机号。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "两个人都说了手机号。"
+    },
+    {
+     "id": "hsk1r6-1-5",
+     "kind": "judge",
+     "statement_zh": "家月的手机号是+86 13552721160。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "那是李文的手机号。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -206,8 +262,7 @@
      "vi": "Gia Nguyệt, mai cậu đi đâu?",
      "highlight": [
       "哪儿"
-     ],
-     "t": 0.38
+     ]
     },
     {
      "speaker": "baijiayue",
@@ -216,14 +271,12 @@
      "highlight": [
       "想",
       "去超市买东西"
-     ],
-     "t": 3.96
+     ]
     },
     {
      "speaker": "chentianzhong",
      "zh": "你去超市买什么？",
-     "vi": "Cậu đi siêu thị mua gì?",
-     "t": 7.36
+     "vi": "Cậu đi siêu thị mua gì?"
     },
     {
      "speaker": "baijiayue",
@@ -231,8 +284,7 @@
      "vi": "Mình muốn mua ít sữa.",
      "highlight": [
       "想"
-     ],
-     "t": 10.6
+     ]
     }
    ],
    "vocab": [
@@ -425,10 +477,200 @@
        "prompt_zh": "我很想妈妈。",
        "explain_vi": "Sau 想 là người (妈妈) → nghĩa là “nhớ”."
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p6-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "想",
+        "有",
+        "是",
+        "叫"
+       ],
+       "answer": 0,
+       "prompt_zh": "我___去超市。",
+       "explain_vi": "想 + động từ = muốn làm gì."
+      },
+      {
+       "id": "hsk1p6-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我没想去。",
+        "我不想去。",
+        "我去不想。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định: 不想."
+      },
+      {
+       "id": "hsk1p6-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我想超市。",
+        "我想去超市。",
+        "我超市想。"
+       ],
+       "answer": 1,
+       "explain_vi": "想 + động từ (去), không thiếu động từ."
+      },
+      {
+       "id": "hsk1p6-1-4",
+       "kind": "judge",
+       "statement_zh": "我哥哥不想休息。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p6-1-5",
+       "kind": "judge",
+       "statement_zh": "我没想去。（Muốn nói: tôi không muốn đi）",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我不想去。"
+      },
+      {
+       "id": "hsk1p6-1-6",
+       "kind": "fill",
+       "sentence": "你___买什么？",
+       "bank": [
+        "想",
+        "有",
+        "是",
+        "叫"
+       ],
+       "answer": "想",
+       "explain_vi": "想 + động từ."
+      },
+      {
+       "id": "hsk1p6-1-7",
+       "kind": "fill",
+       "sentence": "我___想吃包子。",
+       "bank": [
+        "不",
+        "没",
+        "很",
+        "吗"
+       ],
+       "answer": "不",
+       "explain_vi": "不想."
+      },
+      {
+       "id": "hsk1p6-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "想",
+        "去超市"
+       ],
+       "answers": [
+        "我想去超市"
+       ],
+       "vi": "Tôi muốn đi siêu thị.",
+       "explain_vi": "想 + động từ."
+      },
+      {
+       "id": "hsk1p6-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "想",
+        "买",
+        "什么"
+       ],
+       "answers": [
+        "你想买什么"
+       ],
+       "vi": "Bạn muốn mua gì?",
+       "explain_vi": "想 + động từ + 什么."
+      },
+      {
+       "id": "hsk1p6-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你想买什么",
+         "a": "我想买牛奶"
+        },
+        {
+         "q": "你想去哪儿",
+         "a": "我想去超市"
+        },
+        {
+         "q": "你想吃什么",
+         "a": "我想吃米饭"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
-   "pangdaTip": "些 đi sau động từ là “một ít”: 买些牛奶 = mua ít sữa. Bài 5 có 一些菜 – 一些 và 些 cùng một nghĩa."
+   "pangdaTip": "些 đi sau động từ là “một ít”: 买些牛奶 = mua ít sữa. Bài 5 có 一些菜 – 一些 và 些 cùng một nghĩa.",
+   "practice": [
+    {
+     "id": "hsk1r6-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "你叫什么名字",
+      "你会做饭吗",
+      "你几岁",
+      "明天你去哪儿"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中问家月什么？",
+     "explain_vi": "家月，明天你去哪儿？"
+    },
+    {
+     "id": "hsk1r6-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "饭店",
+      "超市",
+      "学校",
+      "医院"
+     ],
+     "answer": 1,
+     "prompt_zh": "家月明天想去哪儿？",
+     "explain_vi": "我想去超市买东西。"
+    },
+    {
+     "id": "hsk1r6-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "苹果",
+      "杯子",
+      "牛奶",
+      "衣服"
+     ],
+     "answer": 2,
+     "prompt_zh": "家月想买什么？",
+     "explain_vi": "我想买些牛奶。"
+    },
+    {
+     "id": "hsk1r6-2-4",
+     "kind": "judge",
+     "statement_zh": "家月想去超市买东西。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我想去超市买东西。"
+    },
+    {
+     "id": "hsk1r6-2-5",
+     "kind": "judge",
+     "statement_zh": "家月想买米饭。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她想买牛奶。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -467,14 +709,12 @@
      "vi": "Chủ nhật nhà mình đi đâu ăn tối nhỉ?",
      "highlight": [
       "去哪儿吃晚饭"
-     ],
-     "t": 0.54
+     ]
     },
     {
      "speaker": "liuming",
      "zh": "我还想去西安饭店。",
-     "vi": "Anh vẫn muốn đi nhà hàng Tây An.",
-     "t": 3.54
+     "vi": "Anh vẫn muốn đi nhà hàng Tây An."
     },
     {
      "speaker": "liuxiaoxue",
@@ -482,8 +722,7 @@
      "vi": "Bánh bao ở đó ngon cực, con muốn ăn bánh bao.",
      "highlight": [
       "非常好吃"
-     ],
-     "t": 6.42
+     ]
     },
     {
      "speaker": "liuxiaoming",
@@ -491,8 +730,7 @@
      "vi": "Mẹ ơi, con muốn ăn cơm, không muốn ăn bánh bao.",
      "highlight": [
       "不想"
-     ],
-     "t": 9.16
+     ]
     },
     {
      "speaker": "wangyixue",
@@ -500,8 +738,7 @@
      "vi": "Được rồi. Nhà mình đi bằng gì?",
      "highlight": [
       "怎么"
-     ],
-     "t": 15.57
+     ]
     },
     {
      "speaker": "liuming",
@@ -509,8 +746,7 @@
      "vi": "Đi taxi.",
      "highlight": [
       "坐出租车去"
-     ],
-     "t": 18.24
+     ]
     }
    ],
    "vocab": [
@@ -721,6 +957,137 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p6-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "想",
+        "在",
+        "买",
+        "坐"
+       ],
+       "answer": 2,
+       "prompt_zh": "我想去超市___东西。",
+       "explain_vi": "Đi đâu + làm gì."
+      },
+      {
+       "id": "hsk1p6-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我买东西去超市。",
+        "我去超市买东西。",
+        "我去买超市东西。"
+       ],
+       "answer": 1,
+       "explain_vi": "Đi đâu trước, làm gì sau."
+      },
+      {
+       "id": "hsk1p6-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我们去西安饭店坐出租车。",
+        "我们坐出租车去西安饭店。",
+        "我们西安饭店坐出租车去。"
+       ],
+       "answer": 1,
+       "explain_vi": "Đi bằng gì trước, đi đâu sau."
+      },
+      {
+       "id": "hsk1p6-2-4",
+       "kind": "judge",
+       "statement_zh": "她坐出租车去超市。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p6-2-5",
+       "kind": "judge",
+       "statement_zh": "我去西安饭店坐出租车。（Muốn nói: đi taxi đến khách sạn Tây An）",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我坐出租车去西安饭店。"
+      },
+      {
+       "id": "hsk1p6-2-6",
+       "kind": "fill",
+       "sentence": "我们___出租车去饭店。",
+       "bank": [
+        "坐",
+        "去",
+        "在",
+        "有"
+       ],
+       "answer": "坐",
+       "explain_vi": "坐 + phương tiện."
+      },
+      {
+       "id": "hsk1p6-2-7",
+       "kind": "fill",
+       "sentence": "我们去西安饭店___晚饭。",
+       "bank": [
+        "吃",
+        "坐",
+        "在",
+        "想"
+       ],
+       "answer": "吃",
+       "explain_vi": "Đi đâu + làm gì."
+      },
+      {
+       "id": "hsk1p6-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "去超市",
+        "买",
+        "东西"
+       ],
+       "answers": [
+        "我去超市买东西"
+       ],
+       "vi": "Tôi đi siêu thị mua đồ.",
+       "explain_vi": "Đi đâu + làm gì."
+      },
+      {
+       "id": "hsk1p6-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "坐出租车",
+        "去",
+        "西安饭店"
+       ],
+       "answers": [
+        "我们坐出租车去西安饭店"
+       ],
+       "vi": "Chúng ta đi taxi đến khách sạn Tây An.",
+       "explain_vi": "Phương tiện + đi đâu."
+      },
+      {
+       "id": "hsk1p6-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我去超市",
+         "a": "买东西"
+        },
+        {
+         "q": "我们去饭店",
+         "a": "吃晚饭"
+        },
+        {
+         "q": "我们坐出租车",
+         "a": "去饭店"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     },
     {
@@ -815,10 +1182,206 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p6-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "谁",
+        "什么",
+        "哪儿",
+        "怎么"
+       ],
+       "answer": 3,
+       "prompt_zh": "我们___去？",
+       "explain_vi": "怎么 + động từ = bằng cách nào."
+      },
+      {
+       "id": "hsk1p6-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我们去怎么？",
+        "我们怎么去？",
+        "我们怎么去吗？"
+       ],
+       "answer": 1,
+       "explain_vi": "怎么 trước động từ, không thêm 吗."
+      },
+      {
+       "id": "hsk1p6-3-3",
+       "kind": "choice",
+       "prompt_vi": "Muốn hỏi “Sủi cảo làm thế nào?”, chọn câu đúng:",
+       "options": [
+        "饺子怎么做？",
+        "怎么饺子做？",
+        "饺子做怎么？"
+       ],
+       "answer": 0,
+       "explain_vi": "怎么 + động từ."
+      },
+      {
+       "id": "hsk1p6-3-4",
+       "kind": "judge",
+       "statement_zh": "她怎么去超市？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p6-3-5",
+       "kind": "judge",
+       "statement_zh": "你怎么去超市吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 吗."
+      },
+      {
+       "id": "hsk1p6-3-6",
+       "kind": "fill",
+       "sentence": "你___去学校？——坐出租车去。",
+       "bank": [
+        "怎么",
+        "什么",
+        "哪儿",
+        "几"
+       ],
+       "answer": "怎么",
+       "explain_vi": "Hỏi cách đi."
+      },
+      {
+       "id": "hsk1p6-3-7",
+       "kind": "fill",
+       "sentence": "包子怎么___？",
+       "bank": [
+        "做",
+        "是",
+        "有",
+        "想"
+       ],
+       "answer": "做",
+       "explain_vi": "怎么做."
+      },
+      {
+       "id": "hsk1p6-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "怎么",
+        "去"
+       ],
+       "answers": [
+        "我们怎么去"
+       ],
+       "vi": "Chúng ta đi bằng gì?",
+       "explain_vi": "怎么 + động từ."
+      },
+      {
+       "id": "hsk1p6-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "怎么",
+        "去",
+        "超市"
+       ],
+       "answers": [
+        "她怎么去超市"
+       ],
+       "vi": "Cô ấy đi siêu thị bằng gì?",
+       "explain_vi": "怎么 + động từ."
+      },
+      {
+       "id": "hsk1p6-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我们怎么去",
+         "a": "坐出租车去"
+        },
+        {
+         "q": "你去哪儿",
+         "a": "我去超市"
+        },
+        {
+         "q": "你买什么",
+         "a": "我买牛奶"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
-   "pangdaTip": "那边的包子 = bánh bao ở đó. Lại là 的 của bài 3: phần bổ nghĩa (那边) đứng TRƯỚC 的, ngược với tiếng Việt."
+   "pangdaTip": "那边的包子 = bánh bao ở đó. Lại là 的 của bài 3: phần bổ nghĩa (那边) đứng TRƯỚC 的, ngược với tiếng Việt.",
+   "practice": [
+    {
+     "id": "hsk1r6-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "家里",
+      "学校",
+      "西安饭店",
+      "超市"
+     ],
+     "answer": 2,
+     "prompt_zh": "他们星期天想去哪儿吃晚饭？",
+     "explain_vi": "我还想去西安饭店。"
+    },
+    {
+     "id": "hsk1r6-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "面条儿",
+      "米饭",
+      "包子",
+      "饺子"
+     ],
+     "answer": 2,
+     "prompt_zh": "小雪想吃什么？",
+     "explain_vi": "我想吃包子。"
+    },
+    {
+     "id": "hsk1r6-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "米饭",
+      "饺子",
+      "面条儿",
+      "包子"
+     ],
+     "answer": 0,
+     "prompt_zh": "小明想吃什么？",
+     "explain_vi": "我想吃米饭，不想吃包子。"
+    },
+    {
+     "id": "hsk1r6-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "坐飞机",
+      "开车",
+      "坐出租车",
+      "走路"
+     ],
+     "answer": 2,
+     "prompt_zh": "他们怎么去？",
+     "explain_vi": "坐出租车去。"
+    },
+    {
+     "id": "hsk1r6-3-5",
+     "kind": "judge",
+     "statement_zh": "小明不想吃包子。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我想吃米饭，不想吃包子。"
+    }
+   ]
   }
  ],
  "exercises": [

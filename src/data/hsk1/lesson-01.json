@@ -265,15 +265,13 @@
    "lines": [
     {
      "speaker": "wangyifei",
-     "zh": "AI小语，你好！",
-     "vi": "Chào AI Tiểu Ngữ!",
-     "t": 0.32
+     "zh": "你好，小语！",
+     "vi": "Chào Tiểu Ngữ!"
     },
     {
      "speaker": "xiaoyu",
      "zh": "王老师，你好！",
-     "vi": "Chào cô Vương!",
-     "t": 3.85
+     "vi": "Em chào cô Vương ạ!"
     }
    ],
    "vocab": [
@@ -299,7 +297,67 @@
      }
     }
    ],
-   "pangdaTip": "Ở Trung Quốc, học sinh gọi giáo viên bằng Họ + 老师: 王老师, 李老师… Gọi bằng tên riêng như “cô Phi” sẽ nghe rất lạ đấy!"
+   "pangdaTip": "Ở Trung Quốc, học sinh gọi giáo viên bằng Họ + 老师: 王老师, 李老师… Gọi bằng tên riêng như “cô Phi” sẽ nghe rất lạ đấy!",
+   "practice": [
+    {
+     "id": "hsk1r1-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "安妮",
+      "王老师",
+      "白家月",
+      "小语"
+     ],
+     "answer": 1,
+     "prompt_zh": "谁说“你好，小语！”？",
+     "explain_vi": "王老师：你好，小语！"
+    },
+    {
+     "id": "hsk1r1-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "小语",
+      "陈天中",
+      "安妮",
+      "李文"
+     ],
+     "answer": 0,
+     "prompt_zh": "王老师和谁说“你好”？",
+     "explain_vi": "你好，小语！"
+    },
+    {
+     "id": "hsk1r1-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "谢谢",
+      "王老师，再见",
+      "王老师，你好",
+      "不客气"
+     ],
+     "answer": 2,
+     "prompt_zh": "小语说什么？",
+     "explain_vi": "王老师，你好！"
+    },
+    {
+     "id": "hsk1r1-1-4",
+     "kind": "judge",
+     "statement_zh": "小语和王老师说“你好”。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "王老师，你好！"
+    },
+    {
+     "id": "hsk1r1-1-5",
+     "kind": "judge",
+     "statement_zh": "小语说“王老师，再见！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "小语说：王老师，你好！"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -311,30 +369,26 @@
     {
      "speaker": "wangyifei",
      "zh": "大家好！",
-     "vi": "Chào cả lớp!",
-     "t": 0
+     "vi": "Chào cả lớp!"
     },
     {
      "speaker": "students",
-     "zh": "老师，您好！",
-     "vi": "Chúng em chào cô ạ!",
+     "zh": "您好，王老师！",
+     "vi": "Chúng em chào cô Vương ạ!",
      "highlight": [
       "您"
      ],
-     "tipRef": 0,
-     "t": 2.08
+     "tipRef": 0
     },
     {
      "speaker": "xiaoyu",
      "zh": "你们好！",
-     "vi": "Chào các bạn!",
-     "t": 5.29
+     "vi": "Chào các bạn!"
     },
     {
      "speaker": "students",
-     "zh": "你好，小语！",
-     "vi": "Chào Tiểu Ngữ!",
-     "t": 7.21
+     "zh": "小语，你好！",
+     "vi": "Chào Tiểu Ngữ!"
     }
    ],
    "tips": [
@@ -503,6 +557,135 @@
        "answer": 0,
        "explain_vi": "大家 = mọi người. 好 đứng sau."
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p1-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "好您",
+        "您好",
+        "您们好",
+        "好吗"
+       ],
+       "answer": 1,
+       "prompt_zh": "___，王老师！",
+       "explain_vi": "Người + 好."
+      },
+      {
+       "id": "hsk1p1-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "好老师！",
+        "老师好！",
+        "好吗老师！"
+       ],
+       "answer": 1,
+       "explain_vi": "Lời chào: người + 好."
+      },
+      {
+       "id": "hsk1p1-1-3",
+       "kind": "choice",
+       "prompt_vi": "Câu “大家好！” nghĩa là gì?",
+       "options": [
+        "说再见",
+        "说对不起",
+        "说谢谢",
+        "和很多人说你好"
+       ],
+       "answer": 3,
+       "explain_vi": "大家 = mọi người."
+      },
+      {
+       "id": "hsk1p1-1-4",
+       "kind": "judge",
+       "statement_zh": "您好，王老师！",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p1-1-5",
+       "kind": "judge",
+       "statement_zh": "好老师！（Muốn chào cô giáo）",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 老师好！"
+      },
+      {
+       "id": "hsk1p1-1-6",
+       "kind": "fill",
+       "sentence": "大家___！",
+       "bank": [
+        "好",
+        "们",
+        "吗",
+        "的"
+       ],
+       "answer": "好",
+       "explain_vi": "大家好."
+      },
+      {
+       "id": "hsk1p1-1-7",
+       "kind": "fill",
+       "sentence": "你___，小语！",
+       "bank": [
+        "好",
+        "们",
+        "吗",
+        "呢"
+       ],
+       "answer": "好",
+       "explain_vi": "你好."
+      },
+      {
+       "id": "hsk1p1-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "老师",
+        "好"
+       ],
+       "answers": [
+        "老师好"
+       ],
+       "vi": "Chào thầy/cô.",
+       "explain_vi": "Người + 好."
+      },
+      {
+       "id": "hsk1p1-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "王老师",
+        "你好"
+       ],
+       "answers": [
+        "王老师你好",
+        "你好王老师"
+       ],
+       "vi": "Chào cô Vương.",
+       "explain_vi": "Đặt tên trước hay sau đều được."
+      },
+      {
+       "id": "hsk1p1-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "老师",
+         "a": "老师好"
+        },
+        {
+         "q": "大家",
+         "a": "大家好"
+        },
+        {
+         "q": "王老师",
+         "a": "您好，王老师"
+        }
+       ],
+       "explain_vi": "Ghép người với lời chào."
+      }
      ]
     },
     {
@@ -556,10 +739,200 @@
        "answer": 0,
        "explain_vi": "们 đứng sau: 你们 = các bạn."
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p1-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "吗",
+        "们",
+        "好",
+        "的"
+       ],
+       "answer": 1,
+       "prompt_zh": "同学___，再见！",
+       "explain_vi": "同学们 = các bạn học."
+      },
+      {
+       "id": "hsk1p1-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "您们好！",
+        "你们好！",
+        "们你好！"
+       ],
+       "answer": 1,
+       "explain_vi": "您 không thêm 们."
+      },
+      {
+       "id": "hsk1p1-2-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "一个学生",
+        "没有老师",
+        "很多个老师",
+        "一个老师"
+       ],
+       "answer": 2,
+       "prompt_zh": "“老师们好！”是和几个老师说？",
+       "explain_vi": "们 = số nhiều."
+      },
+      {
+       "id": "hsk1p1-2-4",
+       "kind": "judge",
+       "statement_zh": "你们好！",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p1-2-5",
+       "kind": "judge",
+       "statement_zh": "您们好！",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "您 không thêm 们: 您好 / 你们好."
+      },
+      {
+       "id": "hsk1p1-2-6",
+       "kind": "fill",
+       "sentence": "同学___好！",
+       "bank": [
+        "们",
+        "的",
+        "吗",
+        "呢"
+       ],
+       "answer": "们",
+       "explain_vi": "同学们."
+      },
+      {
+       "id": "hsk1p1-2-7",
+       "kind": "fill",
+       "sentence": "老师___，再见！",
+       "bank": [
+        "们",
+        "的",
+        "吗",
+        "呢"
+       ],
+       "answer": "们",
+       "explain_vi": "老师们."
+      },
+      {
+       "id": "hsk1p1-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "同学们",
+        "再见"
+       ],
+       "answers": [
+        "同学们再见",
+        "再见同学们"
+       ],
+       "vi": "Tạm biệt các bạn.",
+       "explain_vi": "们 sau danh từ chỉ người."
+      },
+      {
+       "id": "hsk1p1-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "老师们",
+        "好"
+       ],
+       "answers": [
+        "老师们好"
+       ],
+       "vi": "Chào các thầy cô.",
+       "explain_vi": "们 sau danh từ chỉ người."
+      },
+      {
+       "id": "hsk1p1-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你",
+         "a": "你们"
+        },
+        {
+         "q": "同学",
+         "a": "同学们"
+        },
+        {
+         "q": "老师",
+         "a": "老师们"
+        }
+       ],
+       "explain_vi": "Số ít ↔ số nhiều."
+      }
      ]
     }
    ],
-   "pangdaTip": "Nói 您 với người lớn thì cực kỳ được lòng. Nhưng đừng nói 您 với bạn bè cùng tuổi nhé – nghe xa cách lắm!"
+   "pangdaTip": "Nói 您 với người lớn thì cực kỳ được lòng. Nhưng đừng nói 您 với bạn bè cùng tuổi nhé – nghe xa cách lắm!",
+   "practice": [
+    {
+     "id": "hsk1r1-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "谢谢",
+      "再见",
+      "不客气",
+      "大家好"
+     ],
+     "answer": 3,
+     "prompt_zh": "王老师和同学们说什么？",
+     "explain_vi": "大家好！"
+    },
+    {
+     "id": "hsk1r1-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "谢谢",
+      "您好，王老师",
+      "再见",
+      "不客气"
+     ],
+     "answer": 1,
+     "prompt_zh": "同学们和王老师说什么？",
+     "explain_vi": "您好，王老师！"
+    },
+    {
+     "id": "hsk1r1-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "您好",
+      "你们好",
+      "再见",
+      "谢谢"
+     ],
+     "answer": 1,
+     "prompt_zh": "小语和同学们说什么？",
+     "explain_vi": "你们好！"
+    },
+    {
+     "id": "hsk1r1-2-4",
+     "kind": "judge",
+     "statement_zh": "同学们说“小语，你好！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "小语，你好！"
+    },
+    {
+     "id": "hsk1r1-2-5",
+     "kind": "judge",
+     "statement_zh": "王老师说“你们好！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "王老师说：大家好！"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -570,27 +943,23 @@
    "lines": [
     {
      "speaker": "students",
-     "zh": "谢谢！",
-     "vi": "Cảm ơn!",
-     "t": 0
+     "zh": "谢谢小语！",
+     "vi": "Cảm ơn Tiểu Ngữ!"
     },
     {
      "speaker": "xiaoyu",
      "zh": "不客气！",
-     "vi": "Không có gì!",
-     "t": 2.02
+     "vi": "Không có gì đâu!"
     },
     {
      "speaker": "wangyifei",
      "zh": "同学们，再见！",
-     "vi": "Chào các em nhé!",
-     "t": 4.13
+     "vi": "Tạm biệt các em!"
     },
     {
      "speaker": "students",
-     "zh": "老师，再见！",
-     "vi": "Chúng em chào cô ạ!",
-     "t": 5.19
+     "zh": "王老师，再见！",
+     "vi": "Chúng em chào cô ạ!"
     }
    ],
    "vocab": [
@@ -703,10 +1072,200 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p1-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "再见",
+        "不客气",
+        "谢谢",
+        "你好"
+       ],
+       "answer": 1,
+       "prompt_zh": "谢谢小语！——___！",
+       "explain_vi": "Đáp lại 谢谢 → 不客气."
+      },
+      {
+       "id": "hsk1p1-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "再见你！",
+        "王老师，再见！",
+        "再见王老师你！"
+       ],
+       "answer": 1,
+       "explain_vi": "再见 không mang tân ngữ."
+      },
+      {
+       "id": "hsk1p1-3-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "谢谢",
+        "对不起",
+        "你好",
+        "不客气"
+       ],
+       "answer": 3,
+       "prompt_zh": "同学说“谢谢你！”，你说什么？",
+       "explain_vi": "不客气 = không có gì."
+      },
+      {
+       "id": "hsk1p1-3-4",
+       "kind": "judge",
+       "statement_zh": "谢谢你！——不客气！",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p1-3-5",
+       "kind": "judge",
+       "statement_zh": "再见你！",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 再见！/王老师，再见！"
+      },
+      {
+       "id": "hsk1p1-3-6",
+       "kind": "fill",
+       "sentence": "谢谢你！——不___！",
+       "bank": [
+        "客气",
+        "好",
+        "谢谢",
+        "再见"
+       ],
+       "answer": "客气",
+       "explain_vi": "不客气."
+      },
+      {
+       "id": "hsk1p1-3-7",
+       "kind": "fill",
+       "sentence": "王老师，再___！",
+       "bank": [
+        "见",
+        "好",
+        "吗",
+        "们"
+       ],
+       "answer": "见",
+       "explain_vi": "再见."
+      },
+      {
+       "id": "hsk1p1-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "王老师",
+        "再见"
+       ],
+       "answers": [
+        "王老师再见",
+        "再见王老师"
+       ],
+       "vi": "Tạm biệt cô Vương.",
+       "explain_vi": "再见."
+      },
+      {
+       "id": "hsk1p1-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "谢谢",
+        "你"
+       ],
+       "answers": [
+        "谢谢你"
+       ],
+       "vi": "Cảm ơn bạn.",
+       "explain_vi": "谢谢 + người."
+      },
+      {
+       "id": "hsk1p1-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你好",
+         "a": "你好"
+        },
+        {
+         "q": "谢谢",
+         "a": "不客气"
+        },
+        {
+         "q": "再见",
+         "a": "再见"
+        }
+       ],
+       "explain_vi": "Ghép lời nói với lời đáp."
+      }
      ]
     }
    ],
-   "pangdaTip": "谢谢 đọc là xièxie: chữ thứ hai là thanh nhẹ, nói ngắn và nhẹ. Đừng nhấn cả hai chữ như nhau nhé!"
+   "pangdaTip": "谢谢 đọc là xièxie: chữ thứ hai là thanh nhẹ, nói ngắn và nhẹ. Đừng nhấn cả hai chữ như nhau nhé!",
+   "practice": [
+    {
+     "id": "hsk1r1-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "小语",
+      "王老师",
+      "安妮",
+      "李文"
+     ],
+     "answer": 0,
+     "prompt_zh": "同学们谢谢谁？",
+     "explain_vi": "谢谢小语！"
+    },
+    {
+     "id": "hsk1r1-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "你好",
+      "谢谢",
+      "不客气",
+      "对不起"
+     ],
+     "answer": 2,
+     "prompt_zh": "小语说什么？",
+     "explain_vi": "不客气！"
+    },
+    {
+     "id": "hsk1r1-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "大家好",
+      "谢谢小语",
+      "不客气",
+      "同学们，再见"
+     ],
+     "answer": 3,
+     "prompt_zh": "王老师和同学们说什么？",
+     "explain_vi": "同学们，再见！"
+    },
+    {
+     "id": "hsk1r1-3-4",
+     "kind": "judge",
+     "statement_zh": "同学们说“王老师，再见！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "王老师，再见！"
+    },
+    {
+     "id": "hsk1r1-3-5",
+     "kind": "judge",
+     "statement_zh": "小语说“谢谢！”",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "小语说：不客气！"
+    }
+   ]
   }
  ],
  "exercises": [
@@ -872,9 +1431,8 @@
   ]
  },
  "tongueTwister": {
-  "zh": "妈种麻，我放马。马吃麻，妈骂马。",
-  "vi": "Mẹ trồng gai, tôi chăn ngựa. Ngựa ăn gai, mẹ mắng ngựa. (Luyện 4 thanh với âm “ma”)",
-  "audio": "audio/hsk1/1-7.mp3"
+  "zh": "妈妈骑马，马慢，妈妈骂马。",
+  "vi": "Mẹ cưỡi ngựa, ngựa đi chậm, mẹ mắng ngựa. (Luyện đủ 4 thanh với âm “ma”)"
  },
  "culture": {
   "title_vi": "Chào hỏi kiểu Trung Quốc",

@@ -96,8 +96,7 @@
      "highlight": [
       "房间外",
       "一只"
-     ],
-     "t": 0.35
+     ]
     },
     {
      "speaker": "chentianzhong",
@@ -105,8 +104,7 @@
      "vi": "Mình không thấy, nó ở đâu thế?",
      "highlight": [
       "没看见"
-     ],
-     "t": 3.37
+     ]
     },
     {
      "speaker": "baijiayue",
@@ -114,8 +112,7 @@
      "vi": "Nó ở dưới gầm bàn kìa.",
      "highlight": [
       "桌子下"
-     ],
-     "t": 6.66
+     ]
     },
     {
      "speaker": "chentianzhong",
@@ -124,8 +121,7 @@
      "highlight": [
       "这只"
      ],
-     "tipRef": 0,
-     "t": 8.28
+     "tipRef": 0
     }
    ],
    "vocab": [
@@ -334,6 +330,137 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p8-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "在",
+        "很",
+        "里",
+        "是"
+       ],
+       "answer": 2,
+       "prompt_zh": "房间___有一只小猫。",
+       "explain_vi": "Danh từ + 里."
+      },
+      {
+       "id": "hsk1p8-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "小猫在下桌子。",
+        "小猫在桌子下。",
+        "小猫桌子在下。"
+       ],
+       "answer": 1,
+       "explain_vi": "Từ phương vị đứng SAU danh từ."
+      },
+      {
+       "id": "hsk1p8-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "有一只小猫房间外。",
+        "房间外有一只小猫。",
+        "房间有外一只小猫。"
+       ],
+       "answer": 1,
+       "explain_vi": "Nơi chốn + 有 + vật."
+      },
+      {
+       "id": "hsk1p8-1-4",
+       "kind": "judge",
+       "statement_zh": "我们去书店外吧。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p8-1-5",
+       "kind": "judge",
+       "statement_zh": "小猫在下桌子。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 小猫在桌子下。"
+      },
+      {
+       "id": "hsk1p8-1-6",
+       "kind": "fill",
+       "sentence": "手机在桌子___。",
+       "bank": [
+        "上",
+        "有",
+        "是",
+        "在"
+       ],
+       "answer": "上",
+       "explain_vi": "桌子上."
+      },
+      {
+       "id": "hsk1p8-1-7",
+       "kind": "fill",
+       "sentence": "我们在学校书店___见吧。",
+       "bank": [
+        "前",
+        "在",
+        "有",
+        "是"
+       ],
+       "answer": "前",
+       "explain_vi": "书店前."
+      },
+      {
+       "id": "hsk1p8-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "小猫",
+        "在",
+        "桌子",
+        "下"
+       ],
+       "answers": [
+        "小猫在桌子下"
+       ],
+       "vi": "Con mèo ở dưới bàn.",
+       "explain_vi": "Danh từ + phương vị."
+      },
+      {
+       "id": "hsk1p8-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "房间",
+        "里",
+        "有",
+        "一只小猫"
+       ],
+       "answers": [
+        "房间里有一只小猫"
+       ],
+       "vi": "Trong phòng có một con mèo.",
+       "explain_vi": "Nơi chốn + 有."
+      },
+      {
+       "id": "hsk1p8-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "小猫在",
+         "a": "桌子下"
+        },
+        {
+         "q": "手机在",
+         "a": "桌子上"
+        },
+        {
+         "q": "我们在书店",
+         "a": "前见"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -342,7 +469,67 @@
      "vi": "Lượng từ có thể đi thẳng với 这 / 那: 这只小猫 (con mèo này), 那个人 (người kia)."
     }
    ],
-   "pangdaTip": "我没看见 – “không thấy” (việc đã xảy ra) dùng 没, không dùng 不. 没 còn gặp trong 没有 ở bài 4."
+   "pangdaTip": "我没看见 – “không thấy” (việc đã xảy ra) dùng 没, không dùng 不. 没 còn gặp trong 没有 ở bài 4.",
+   "practice": [
+    {
+     "id": "hsk1r8-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "椅子上",
+      "桌子下",
+      "书店前",
+      "桌子上"
+     ],
+     "answer": 1,
+     "prompt_zh": "小猫在哪儿？",
+     "explain_vi": "它在桌子下呢。"
+    },
+    {
+     "id": "hsk1r8-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "看见了",
+      "不知道",
+      "没看见",
+      "不想看"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中看见小猫了吗？",
+     "explain_vi": "我没看见，它在哪儿呢？"
+    },
+    {
+     "id": "hsk1r8-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很大",
+      "不好看",
+      "很小",
+      "真漂亮"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中说小猫怎么样？",
+     "explain_vi": "这只小猫真漂亮！"
+    },
+    {
+     "id": "hsk1r8-1-4",
+     "kind": "judge",
+     "statement_zh": "房间外有一只小猫。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "房间外有一只小猫。"
+    },
+    {
+     "id": "hsk1r8-1-5",
+     "kind": "judge",
+     "statement_zh": "小猫在桌子上。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "它在桌子下。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -357,8 +544,7 @@
      "vi": "Mình gặp nhau ở đâu nhỉ?",
      "highlight": [
       "在哪儿"
-     ],
-     "t": 0.7
+     ]
     },
     {
      "speaker": "liwen",
@@ -366,8 +552,7 @@
      "vi": "Gặp ở trước hiệu sách của trường nhé.",
      "highlight": [
       "在学校书店前"
-     ],
-     "t": 3.21
+     ]
     },
     {
      "speaker": "baijiayue",
@@ -375,8 +560,7 @@
      "vi": "Được. 2 giờ chiều cậu đến được không?",
      "highlight": [
       "能"
-     ],
-     "t": 6.34
+     ]
     },
     {
      "speaker": "liwen",
@@ -384,8 +568,7 @@
      "vi": "Mình đến được. Mình ăn trưa ở trường mà.",
      "highlight": [
       "在学校吃午饭"
-     ],
-     "t": 10.18
+     ]
     }
    ],
    "vocab": [
@@ -516,6 +699,138 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p8-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "是",
+        "想",
+        "在",
+        "有"
+       ],
+       "answer": 2,
+       "prompt_zh": "我___学校吃午饭。",
+       "explain_vi": "在 + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p8-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我吃午饭在学校。",
+        "我在学校吃午饭。",
+        "在学校我吃午饭在。"
+       ],
+       "answer": 1,
+       "explain_vi": "在 + nơi chốn đứng TRƯỚC động từ."
+      },
+      {
+       "id": "hsk1p8-2-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "医院在工作",
+        "在工作医院",
+        "工作在医院",
+        "在医院工作"
+       ],
+       "answer": 3,
+       "prompt_zh": "他爸爸在哪儿工作？",
+       "explain_vi": "在 + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p8-2-4",
+       "kind": "judge",
+       "statement_zh": "你在哪儿买菜？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p8-2-5",
+       "kind": "judge",
+       "statement_zh": "我吃午饭在学校。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我在学校吃午饭。"
+      },
+      {
+       "id": "hsk1p8-2-6",
+       "kind": "fill",
+       "sentence": "他爸爸___医院工作。",
+       "bank": [
+        "在",
+        "是",
+        "有",
+        "很"
+       ],
+       "answer": "在",
+       "explain_vi": "在 + nơi chốn."
+      },
+      {
+       "id": "hsk1p8-2-7",
+       "kind": "fill",
+       "sentence": "你在___买菜？",
+       "bank": [
+        "哪儿",
+        "什么",
+        "谁",
+        "几"
+       ],
+       "answer": "哪儿",
+       "explain_vi": "在哪儿."
+      },
+      {
+       "id": "hsk1p8-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "在学校",
+        "吃",
+        "午饭"
+       ],
+       "answers": [
+        "我在学校吃午饭"
+       ],
+       "vi": "Tôi ăn trưa ở trường.",
+       "explain_vi": "在 + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p8-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "他爸爸",
+        "在医院",
+        "工作"
+       ],
+       "answers": [
+        "他爸爸在医院工作"
+       ],
+       "vi": "Bố anh ấy làm việc ở bệnh viện.",
+       "explain_vi": "在 + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p8-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我在学校",
+         "a": "吃午饭"
+        },
+        {
+         "q": "他在医院",
+         "a": "工作"
+        },
+        {
+         "q": "你在哪儿",
+         "a": "买菜"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     },
     {
@@ -599,6 +914,138 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p8-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "在",
+        "有",
+        "能",
+        "是"
+       ],
+       "answer": 2,
+       "prompt_zh": "下午两点你___到吗？",
+       "explain_vi": "能 = có thể."
+      },
+      {
+       "id": "hsk1p8-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我没能去。",
+        "我不能去。",
+        "我去不能。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định: 不能."
+      },
+      {
+       "id": "hsk1p8-3-3",
+       "kind": "choice",
+       "prompt_vi": "Muốn nói “Tôi chưa học nấu ăn nên không biết nấu”, chọn câu đúng:",
+       "options": [
+        "我不会做饭。",
+        "我不能做饭。",
+        "我没能做饭。"
+       ],
+       "answer": 0,
+       "explain_vi": "Biết làm nhờ học → 会."
+      },
+      {
+       "id": "hsk1p8-3-4",
+       "kind": "judge",
+       "statement_zh": "爸爸能去。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p8-3-5",
+       "kind": "judge",
+       "statement_zh": "我不能做饭。（Muốn nói: tôi chưa học nấu ăn）",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我不会做饭。"
+      },
+      {
+       "id": "hsk1p8-3-6",
+       "kind": "fill",
+       "sentence": "明天你___来吗？",
+       "bank": [
+        "能",
+        "是",
+        "有",
+        "在"
+       ],
+       "answer": "能",
+       "explain_vi": "能 + động từ."
+      },
+      {
+       "id": "hsk1p8-3-7",
+       "kind": "fill",
+       "sentence": "我不___去学校吃午饭。",
+       "bank": [
+        "能",
+        "是",
+        "有",
+        "在"
+       ],
+       "answer": "能",
+       "explain_vi": "不能."
+      },
+      {
+       "id": "hsk1p8-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "下午两点",
+        "你",
+        "能到",
+        "吗"
+       ],
+       "answers": [
+        "下午两点你能到吗",
+        "你下午两点能到吗"
+       ],
+       "vi": "2 giờ chiều bạn đến được không?",
+       "explain_vi": "能 + động từ."
+      },
+      {
+       "id": "hsk1p8-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "不能",
+        "去",
+        "学校"
+       ],
+       "answers": [
+        "我不能去学校"
+       ],
+       "vi": "Tôi không thể đến trường.",
+       "explain_vi": "不能."
+      },
+      {
+       "id": "hsk1p8-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你能来吗",
+         "a": "我能来"
+        },
+        {
+         "q": "你会做饭吗",
+         "a": "我会做"
+        },
+        {
+         "q": "你想去吗",
+         "a": "我不想去"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
@@ -626,7 +1073,67 @@
      "explain_vi": "下午两点你能到吗？——我能到。"
     }
    ],
-   "pangdaTip": "Hỏi “ở đâu” luôn là 在哪儿, và 在哪儿 cũng đứng trước động từ: 我们在哪儿见？ (không nói 我们见在哪儿)."
+   "pangdaTip": "Hỏi “ở đâu” luôn là 在哪儿, và 在哪儿 cũng đứng trước động từ: 我们在哪儿见？ (không nói 我们见在哪儿).",
+   "practice": [
+    {
+     "id": "hsk1r8-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "电影院",
+      "书店里",
+      "学校外",
+      "学校书店前"
+     ],
+     "answer": 3,
+     "prompt_zh": "他们在哪儿见？",
+     "explain_vi": "在学校书店前见吧。"
+    },
+    {
+     "id": "hsk1r8-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "四点",
+      "三点",
+      "两点",
+      "一点"
+     ],
+     "answer": 2,
+     "prompt_zh": "家月问李文下午几点能到？",
+     "explain_vi": "下午两点你能到吗？"
+    },
+    {
+     "id": "hsk1r8-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "家里",
+      "学校",
+      "饭店",
+      "书店"
+     ],
+     "answer": 1,
+     "prompt_zh": "李文在哪儿吃午饭？",
+     "explain_vi": "我在学校吃午饭。"
+    },
+    {
+     "id": "hsk1r8-2-4",
+     "kind": "judge",
+     "statement_zh": "李文下午两点能到。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我能到。"
+    },
+    {
+     "id": "hsk1r8-2-5",
+     "kind": "judge",
+     "statement_zh": "李文在家里吃午饭。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他在学校吃午饭。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -639,14 +1146,12 @@
      "speaker": "liuming",
      "zh": "小胡，还没吃饭呢？",
      "vi": "Tiểu Hồ, vẫn chưa ăn cơm à?",
-     "tipRef": 0,
-     "t": 0.59
+     "tipRef": 0
     },
     {
      "speaker": "huyisheng",
      "zh": "没吃呢。",
-     "vi": "Em chưa ăn ạ.",
-     "t": 4.14
+     "vi": "Em chưa ăn ạ."
     },
     {
      "speaker": "liuming",
@@ -654,8 +1159,7 @@
      "vi": "Bệnh viện lớn đông bệnh nhân, bác sĩ bận lắm.",
      "highlight": [
       "病人多"
-     ],
-     "t": 5.97
+     ]
     },
     {
      "speaker": "huyisheng",
@@ -663,20 +1167,17 @@
      "vi": "Vâng. Bố em cũng làm ở bệnh viện, bố cũng bận lắm.",
      "highlight": [
       "在医院工作"
-     ],
-     "t": 10.26
+     ]
     },
     {
      "speaker": "liuming",
      "zh": "你家有两个医生？",
-     "vi": "Nhà cậu có hai bác sĩ à?",
-     "t": 16.3
+     "vi": "Nhà cậu có hai bác sĩ à?"
     },
     {
      "speaker": "huyisheng",
      "zh": "对。",
-     "vi": "Vâng.",
-     "t": 19.11
+     "vi": "Vâng."
     }
    ],
    "vocab": [
@@ -781,7 +1282,67 @@
      "vi": "小 + họ (小胡, 小王) là cách gọi thân mật người ít tuổi hơn mình."
     }
    ],
-   "pangdaTip": "还没……呢 = vẫn chưa…: 还没吃饭呢. Việc chưa xảy ra thì phủ định bằng 没, không dùng 不."
+   "pangdaTip": "还没……呢 = vẫn chưa…: 还没吃饭呢. Việc chưa xảy ra thì phủ định bằng 没, không dùng 不.",
+   "practice": [
+    {
+     "id": "hsk1r8-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "吃了",
+      "不知道",
+      "没吃",
+      "不想吃"
+     ],
+     "answer": 2,
+     "prompt_zh": "小胡吃饭了吗？",
+     "explain_vi": "没吃呢。"
+    },
+    {
+     "id": "hsk1r8-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很小",
+      "医生不忙",
+      "病人不多",
+      "病人多，医生非常忙"
+     ],
+     "answer": 3,
+     "prompt_zh": "大医院怎么样？",
+     "explain_vi": "大医院病人多，医生非常忙。"
+    },
+    {
+     "id": "hsk1r8-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "饭店",
+      "商店",
+      "医院",
+      "学校"
+     ],
+     "answer": 2,
+     "prompt_zh": "小胡的爸爸在哪儿工作？",
+     "explain_vi": "我爸爸也在医院工作。"
+    },
+    {
+     "id": "hsk1r8-3-4",
+     "kind": "judge",
+     "statement_zh": "小胡家有两个医生。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "你家有两个医生？——对。"
+    },
+    {
+     "id": "hsk1r8-3-5",
+     "kind": "judge",
+     "statement_zh": "小胡的爸爸不太忙。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他也非常忙。"
+    }
+   ]
   }
  ],
  "exercises": [

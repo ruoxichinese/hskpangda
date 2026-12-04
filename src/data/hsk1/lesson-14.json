@@ -102,8 +102,7 @@
      "vi": "Lên tàu rồi các cậu có thấy cô Vương không?",
      "highlight": [
       "上火车"
-     ],
-     "t": 0.26
+     ]
     },
     {
      "speaker": "chentianzhong",
@@ -113,14 +112,12 @@
       "没看见",
       "有些人"
      ],
-     "tipRef": 0,
-     "t": 4.3
+     "tipRef": 0
     },
     {
      "speaker": "baijiayue",
      "zh": "你呢？",
-     "vi": "Còn cậu?",
-     "t": 11.72
+     "vi": "Còn cậu?"
     },
     {
      "speaker": "chentianzhong",
@@ -128,8 +125,7 @@
      "vi": "Mình xem một bộ phim.",
      "highlight": [
       "看了"
-     ],
-     "t": 12.87
+     ]
     }
    ],
    "vocab": [
@@ -305,6 +301,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p14-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "呢",
+        "的",
+        "吗",
+        "了"
+       ],
+       "answer": 3,
+       "prompt_zh": "我看___一个电影。",
+       "explain_vi": "Động từ + 了 = đã làm."
+      },
+      {
+       "id": "hsk1p14-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我没看了电影。",
+        "我没看电影。",
+        "我了看电影。"
+       ],
+       "answer": 1,
+       "explain_vi": "Có 没 thì bỏ 了."
+      },
+      {
+       "id": "hsk1p14-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我了买一个新电脑。",
+        "我买了一个新电脑。",
+        "我买一个了新电脑。"
+       ],
+       "answer": 1,
+       "explain_vi": "了 ngay sau động từ."
+      },
+      {
+       "id": "hsk1p14-1-4",
+       "kind": "judge",
+       "statement_zh": "我昨天没去商店买东西。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p14-1-5",
+       "kind": "judge",
+       "statement_zh": "我没看了电影。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我没看电影。"
+      },
+      {
+       "id": "hsk1p14-1-6",
+       "kind": "fill",
+       "sentence": "我买___一个杯子。",
+       "bank": [
+        "了",
+        "的",
+        "吗",
+        "呢"
+       ],
+       "answer": "了",
+       "explain_vi": "Động từ + 了."
+      },
+      {
+       "id": "hsk1p14-1-7",
+       "kind": "fill",
+       "sentence": "我昨天___去商店。",
+       "bank": [
+        "没",
+        "不",
+        "了",
+        "很"
+       ],
+       "answer": "没",
+       "explain_vi": "Việc đã qua: 没."
+      },
+      {
+       "id": "hsk1p14-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "看了",
+        "一个",
+        "电影"
+       ],
+       "answers": [
+        "我看了一个电影"
+       ],
+       "vi": "Tôi đã xem một bộ phim.",
+       "explain_vi": "Động từ + 了."
+      },
+      {
+       "id": "hsk1p14-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "买了",
+        "一个",
+        "新电脑"
+       ],
+       "answers": [
+        "我买了一个新电脑"
+       ],
+       "vi": "Tôi đã mua một máy tính mới.",
+       "explain_vi": "Động từ + 了."
+      },
+      {
+       "id": "hsk1p14-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我看了",
+         "a": "一个电影"
+        },
+        {
+         "q": "我买了",
+         "a": "一个新电脑"
+        },
+        {
+         "q": "我昨天没",
+         "a": "去商店"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     },
     {
@@ -397,6 +524,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p14-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "了",
+        "很",
+        "是",
+        "一"
+       ],
+       "answer": 3,
+       "prompt_zh": "我睡了___觉。",
+       "explain_vi": "睡了一觉."
+      },
+      {
+       "id": "hsk1p14-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我们上课中文。",
+        "我们上中文课。",
+        "我们中文上课。"
+       ],
+       "answer": 1,
+       "explain_vi": "Từ ly hợp: 上 + 中文 + 课."
+      },
+      {
+       "id": "hsk1p14-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "他生病了大。",
+        "他生了大病。",
+        "他大生病了。"
+       ],
+       "answer": 1,
+       "explain_vi": "生 + 了 + 大 + 病."
+      },
+      {
+       "id": "hsk1p14-2-4",
+       "kind": "judge",
+       "statement_zh": "他们说了很多话。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p14-2-5",
+       "kind": "judge",
+       "statement_zh": "我们上课中文。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我们上中文课。"
+      },
+      {
+       "id": "hsk1p14-2-6",
+       "kind": "fill",
+       "sentence": "我们下___班去吃饭。",
+       "bank": [
+        "了",
+        "的",
+        "吗",
+        "很"
+       ],
+       "answer": "了",
+       "explain_vi": "下了班."
+      },
+      {
+       "id": "hsk1p14-2-7",
+       "kind": "fill",
+       "sentence": "他们说了很多___。",
+       "bank": [
+        "话",
+        "说",
+        "课",
+        "病"
+       ],
+       "answer": "话",
+       "explain_vi": "说了很多话."
+      },
+      {
+       "id": "hsk1p14-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "睡了",
+        "一",
+        "觉"
+       ],
+       "answers": [
+        "我睡了一觉"
+       ],
+       "vi": "Tôi đã ngủ một giấc.",
+       "explain_vi": "睡 + 了 + 一 + 觉."
+      },
+      {
+       "id": "hsk1p14-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "上",
+        "中文",
+        "课"
+       ],
+       "answers": [
+        "我们上中文课"
+       ],
+       "vi": "Chúng tôi học tiết tiếng Trung.",
+       "explain_vi": "上 + 中文 + 课."
+      },
+      {
+       "id": "hsk1p14-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "睡了",
+         "a": "一觉"
+        },
+        {
+         "q": "上",
+         "a": "中文课"
+        },
+        {
+         "q": "说了",
+         "a": "很多话"
+        }
+       ],
+       "explain_vi": "Ghép hai phần của từ ly hợp."
+      }
      ]
     }
    ],
@@ -429,7 +687,67 @@
      "vi": "有些 cũng có thể nói là 有的: 有的人在看书，有的人睡觉了."
     }
    ],
-   "pangdaTip": "上 bây giờ còn là động từ “lên”: 上火车 (lên tàu), 上飞机 (lên máy bay). Xuống thì dùng 下: 下火车."
+   "pangdaTip": "上 bây giờ còn là động từ “lên”: 上火车 (lên tàu), 上飞机 (lên máy bay). Xuống thì dùng 下: 下火车.",
+   "practice": [
+    {
+     "id": "hsk1r14-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没上火车",
+      "看见了",
+      "不知道",
+      "没看见"
+     ],
+     "answer": 3,
+     "prompt_zh": "上火车后，天中看见王老师了吗？",
+     "explain_vi": "没看见。"
+    },
+    {
+     "id": "hsk1r14-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "吃饭",
+      "看书、睡觉",
+      "唱歌",
+      "打电话"
+     ],
+     "answer": 1,
+     "prompt_zh": "车开后，有些人在做什么？",
+     "explain_vi": "有些人在看书，有些人睡觉了。"
+    },
+    {
+     "id": "hsk1r14-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "看书",
+      "吃饭",
+      "睡觉",
+      "看了一个电影"
+     ],
+     "answer": 3,
+     "prompt_zh": "天中在火车上做了什么？",
+     "explain_vi": "我看了一个电影。"
+    },
+    {
+     "id": "hsk1r14-1-4",
+     "kind": "judge",
+     "statement_zh": "车是中午开的。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "中午车开后……"
+    },
+    {
+     "id": "hsk1r14-1-5",
+     "kind": "judge",
+     "statement_zh": "天中在火车上睡觉了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "他看了一个电影。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -441,8 +759,7 @@
     {
      "speaker": "wangyifei",
      "zh": "你们会说汉语了，也会写汉字了吗？",
-     "vi": "Các em nói được tiếng Trung rồi, vậy viết được chữ Hán chưa?",
-     "t": 3.51
+     "vi": "Các em nói được tiếng Trung rồi, vậy viết được chữ Hán chưa?"
     },
     {
      "speaker": "baijiayue",
@@ -450,14 +767,12 @@
      "vi": "Chúng em đều viết được rồi ạ.",
      "highlight": [
       "都"
-     ],
-     "t": 7.66
+     ]
     },
     {
      "speaker": "chentianzhong",
      "zh": "老师，我听不见。",
-     "vi": "Cô ơi, em không nghe thấy.",
-     "t": 9.98
+     "vi": "Cô ơi, em không nghe thấy."
     },
     {
      "speaker": "wangyifei",
@@ -466,14 +781,12 @@
      "highlight": [
       "不要说话",
       "哪些"
-     ],
-     "t": 12.2
+     ]
     },
     {
      "speaker": "chentianzhong",
      "zh": "我会写这些字了，您看！",
-     "vi": "Em viết được những chữ này rồi, cô xem này!",
-     "t": 22.49
+     "vi": "Em viết được những chữ này rồi, cô xem này!"
     }
    ],
    "vocab": [
@@ -672,6 +985,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p14-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "也很",
+        "是",
+        "都",
+        "在"
+       ],
+       "answer": 2,
+       "prompt_zh": "我们___会写了。",
+       "explain_vi": "都 = đều."
+      },
+      {
+       "id": "hsk1p14-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "都我们去。",
+        "我们都去。",
+        "我们去都。"
+       ],
+       "answer": 1,
+       "explain_vi": "都 đứng sau chủ ngữ, trước động từ."
+      },
+      {
+       "id": "hsk1p14-3-3",
+       "kind": "choice",
+       "prompt_vi": "Muốn nói “không ai trong chúng tôi biết”, chọn câu đúng:",
+       "options": [
+        "我们都不知道。",
+        "我们不都知道。",
+        "都我们不知道。"
+       ],
+       "answer": 0,
+       "explain_vi": "都不 = đều không."
+      },
+      {
+       "id": "hsk1p14-3-4",
+       "kind": "judge",
+       "statement_zh": "同学们都没听见。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p14-3-5",
+       "kind": "judge",
+       "statement_zh": "都我们去。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我们都去。"
+      },
+      {
+       "id": "hsk1p14-3-6",
+       "kind": "fill",
+       "sentence": "我和我的朋友们___去。",
+       "bank": [
+        "都",
+        "是",
+        "在",
+        "有"
+       ],
+       "answer": "都",
+       "explain_vi": "都 + động từ."
+      },
+      {
+       "id": "hsk1p14-3-7",
+       "kind": "fill",
+       "sentence": "这些菜___好吃。",
+       "bank": [
+        "都",
+        "是",
+        "有",
+        "在"
+       ],
+       "answer": "都",
+       "explain_vi": "都 + tính từ."
+      },
+      {
+       "id": "hsk1p14-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "都",
+        "会写",
+        "了"
+       ],
+       "answers": [
+        "我们都会写了"
+       ],
+       "vi": "Chúng em đều biết viết rồi.",
+       "explain_vi": "都 + động từ."
+      },
+      {
+       "id": "hsk1p14-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "同学们",
+        "都",
+        "没",
+        "听见"
+       ],
+       "answers": [
+        "同学们都没听见"
+       ],
+       "vi": "Các bạn đều không nghe thấy.",
+       "explain_vi": "都没."
+      },
+      {
+       "id": "hsk1p14-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我们都",
+         "a": "会写了"
+        },
+        {
+         "q": "同学们都",
+         "a": "没听见"
+        },
+        {
+         "q": "这些菜都",
+         "a": "很好吃"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -699,7 +1143,73 @@
      "explain_vi": "老师，我听不见。"
     }
    ],
-   "pangdaTip": "不要 + động từ = đừng…: 不要说话! Đây là cách nói ngăn cản, nhắc nhở rất hay gặp trên lớp."
+   "pangdaTip": "不要 + động từ = đừng…: 不要说话! Đây là cách nói ngăn cản, nhắc nhở rất hay gặp trên lớp.",
+   "practice": [
+    {
+     "id": "hsk1r14-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "去哪儿",
+      "会不会说汉语",
+      "几岁",
+      "会不会写汉字"
+     ],
+     "answer": 3,
+     "prompt_zh": "王老师问大家什么？",
+     "explain_vi": "你们会说汉语了，也会写汉字了吗？"
+    },
+    {
+     "id": "hsk1r14-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "有的会写",
+      "都不会写",
+      "不知道",
+      "都会写了"
+     ],
+     "answer": 3,
+     "prompt_zh": "家月说他们怎么样？",
+     "explain_vi": "我们都会写了。"
+    },
+    {
+     "id": "hsk1r14-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "看不见",
+      "听不见",
+      "很忙",
+      "不会写"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中说什么？",
+     "explain_vi": "老师，我听不见。"
+    },
+    {
+     "id": "hsk1r14-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "看书",
+      "写字",
+      "听",
+      "说话"
+     ],
+     "answer": 3,
+     "prompt_zh": "王老师请大家不要做什么？",
+     "explain_vi": "请大家不要说话！"
+    },
+    {
+     "id": "hsk1r14-2-5",
+     "kind": "judge",
+     "statement_zh": "天中会写一些汉字了。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我会写这些字了，您看！"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -711,26 +1221,22 @@
     {
      "speaker": "liuming",
      "zh": "明年女儿上中学。",
-     "vi": "Sang năm con gái vào cấp hai.",
-     "t": 0.7
+     "vi": "Sang năm con gái vào cấp hai."
     },
     {
      "speaker": "wangyixue",
      "zh": "对。儿子也上小学了。",
-     "vi": "Ừ. Con trai cũng vào tiểu học rồi.",
-     "t": 3.53
+     "vi": "Ừ. Con trai cũng vào tiểu học rồi."
     },
     {
      "speaker": "liuming",
      "zh": "我们家有了一个中学生。",
-     "vi": "Nhà mình có một học sinh cấp hai rồi.",
-     "t": 6.86
+     "vi": "Nhà mình có một học sinh cấp hai rồi."
     },
     {
      "speaker": "wangyixue",
      "zh": "还有了一个小学生。",
-     "vi": "Lại có thêm một học sinh tiểu học nữa.",
-     "t": 9.69
+     "vi": "Lại có thêm một học sinh tiểu học nữa."
     },
     {
      "speaker": "liuming",
@@ -739,14 +1245,12 @@
      "highlight": [
       "他们都忙了"
      ],
-     "tipRef": 0,
-     "t": 12.54
+     "tipRef": 0
     },
     {
      "speaker": "wangyixue",
      "zh": "是的。太晚了，睡觉吧。",
-     "vi": "Đúng vậy. Muộn quá rồi, đi ngủ thôi.",
-     "t": 15.58
+     "vi": "Đúng vậy. Muộn quá rồi, đi ngủ thôi."
     }
    ],
    "vocab": [
@@ -890,7 +1394,67 @@
      "vi": "他们 (họ – nam, hoặc có cả nam và nữ), 她们 (họ – toàn nữ), 它们 (chúng nó – đồ vật, con vật). Ba từ đọc giống nhau: tāmen."
     }
    ],
-   "pangdaTip": "有了一个中学生: 了 sau 有 = đã có (trước đây chưa có). Một cách dùng nữa của 了 (2) trong bài này!"
+   "pangdaTip": "有了一个中学生: 了 sau 有 = đã có (trước đây chưa có). Một cách dùng nữa của 了 (2) trong bài này!",
+   "practice": [
+    {
+     "id": "hsk1r14-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不上学",
+      "大学",
+      "小学",
+      "中学"
+     ],
+     "answer": 3,
+     "prompt_zh": "女儿明年上什么学？",
+     "explain_vi": "明年女儿上中学。"
+    },
+    {
+     "id": "hsk1r14-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "上大学了",
+      "上小学了",
+      "还没上学",
+      "上中学了"
+     ],
+     "answer": 1,
+     "prompt_zh": "儿子怎么样了？",
+     "explain_vi": "儿子也上小学了。"
+    },
+    {
+     "id": "hsk1r14-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "都睡觉",
+      "都很高兴",
+      "都不忙",
+      "都忙了"
+     ],
+     "answer": 3,
+     "prompt_zh": "上学后，孩子们怎么样？",
+     "explain_vi": "上学后，他们都忙了。"
+    },
+    {
+     "id": "hsk1r14-3-4",
+     "kind": "judge",
+     "statement_zh": "他们家有了一个小学生。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "还有了一个小学生。"
+    },
+    {
+     "id": "hsk1r14-3-5",
+     "kind": "judge",
+     "statement_zh": "现在不晚，他们还不睡觉。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "太晚了，睡觉吧。"
+    }
+   ]
   }
  ],
  "exercises": [

@@ -103,8 +103,7 @@
      "highlight": [
       "前边有"
      ],
-     "tipRef": 0,
-     "t": 0.62
+     "tipRef": 0
     },
     {
      "speaker": "baijiayue",
@@ -113,8 +112,7 @@
      "highlight": [
       "那个"
      ],
-     "tipRef": 1,
-     "t": 3.75
+     "tipRef": 1
     },
     {
      "speaker": "liwen",
@@ -122,14 +120,12 @@
      "vi": "Được! 7 giờ mình gặp nhau ở ngoài rạp nhé?",
      "highlight": [
       "七点在电影院外边见"
-     ],
-     "t": 8.73
+     ]
     },
     {
      "speaker": "baijiayue",
      "zh": "好的，晚上七点见！",
-     "vi": "Ok, 7 giờ tối gặp nhé!",
-     "t": 13.43
+     "vi": "Ok, 7 giờ tối gặp nhé!"
     }
    ],
    "vocab": [
@@ -290,6 +286,136 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p9-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "有在",
+        "有",
+        "在有",
+        "在"
+       ],
+       "answer": 1,
+       "prompt_zh": "学校前边___一家电影院。",
+       "explain_vi": "Nơi chốn + 有 + vật."
+      },
+      {
+       "id": "hsk1p9-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "有一家电影院学校前边。",
+        "学校前边有一家电影院。",
+        "学校前边在一家电影院。"
+       ],
+       "answer": 1,
+       "explain_vi": "Nơi chốn đứng đầu câu."
+      },
+      {
+       "id": "hsk1p9-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "桌子上没有一只小猫。",
+        "桌子上没有小猫。",
+        "桌子上不有小猫。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định 没有, sau đó không dùng 一只."
+      },
+      {
+       "id": "hsk1p9-1-4",
+       "kind": "judge",
+       "statement_zh": "电影院前边是一家超市。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Nơi chốn + 是 + vật."
+      },
+      {
+       "id": "hsk1p9-1-5",
+       "kind": "judge",
+       "statement_zh": "有一家电影院学校前边。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 学校前边有一家电影院。"
+      },
+      {
+       "id": "hsk1p9-1-6",
+       "kind": "fill",
+       "sentence": "椅子上___一本中文书。",
+       "bank": [
+        "有",
+        "在",
+        "没",
+        "很"
+       ],
+       "answer": "有",
+       "explain_vi": "Nơi chốn + 有."
+      },
+      {
+       "id": "hsk1p9-1-7",
+       "kind": "fill",
+       "sentence": "电影院前边不___超市。",
+       "bank": [
+        "是",
+        "有",
+        "在",
+        "很"
+       ],
+       "answer": "是",
+       "explain_vi": "不是."
+      },
+      {
+       "id": "hsk1p9-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "学校前边",
+        "有",
+        "一家",
+        "电影院"
+       ],
+       "answers": [
+        "学校前边有一家电影院"
+       ],
+       "vi": "Trước trường có một rạp chiếu phim.",
+       "explain_vi": "Nơi chốn + 有 + vật."
+      },
+      {
+       "id": "hsk1p9-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "桌子上",
+        "没有",
+        "小猫"
+       ],
+       "answers": [
+        "桌子上没有小猫"
+       ],
+       "vi": "Trên bàn không có con mèo nào.",
+       "explain_vi": "Nơi chốn + 没有."
+      },
+      {
+       "id": "hsk1p9-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "学校前边",
+         "a": "有一家电影院"
+        },
+        {
+         "q": "电影院前边",
+         "a": "是一家超市"
+        },
+        {
+         "q": "椅子上",
+         "a": "有一本中文书"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     },
     {
@@ -357,6 +483,139 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p9-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "是",
+        "在",
+        "有",
+        "很"
+       ],
+       "answer": 1,
+       "prompt_zh": "我们七点___电影院外边见。",
+       "explain_vi": "Thời gian + 在 + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p9-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我们在电影院外边七点见。",
+        "我们七点在电影院外边见。",
+        "我们七点见在电影院外边。"
+       ],
+       "answer": 1,
+       "explain_vi": "Thời gian trước, nơi chốn sau."
+      },
+      {
+       "id": "hsk1p9-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我明天学习在学校。",
+        "我明天在学校学习。",
+        "学习我明天在学校。"
+       ],
+       "answer": 1,
+       "explain_vi": "Thời gian + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p9-2-4",
+       "kind": "judge",
+       "statement_zh": "安妮下午在家里学中文。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p9-2-5",
+       "kind": "judge",
+       "statement_zh": "我们在电影院外边七点见。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我们七点在电影院外边见。"
+      },
+      {
+       "id": "hsk1p9-2-6",
+       "kind": "fill",
+       "sentence": "天中明天中午___学校吃午饭。",
+       "bank": [
+        "在",
+        "有",
+        "是",
+        "很"
+       ],
+       "answer": "在",
+       "explain_vi": "在 + nơi chốn."
+      },
+      {
+       "id": "hsk1p9-2-7",
+       "kind": "fill",
+       "sentence": "我们___在电影院外边见。",
+       "bank": [
+        "七点",
+        "在",
+        "有",
+        "是"
+       ],
+       "answer": "七点",
+       "explain_vi": "Thời gian trước nơi chốn."
+      },
+      {
+       "id": "hsk1p9-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我们",
+        "七点",
+        "在电影院外边",
+        "见"
+       ],
+       "answers": [
+        "我们七点在电影院外边见",
+        "七点我们在电影院外边见"
+       ],
+       "vi": "7 giờ chúng ta gặp ở ngoài rạp chiếu phim.",
+       "explain_vi": "Thời gian + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p9-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "安妮",
+        "下午",
+        "在家里",
+        "学中文"
+       ],
+       "answers": [
+        "安妮下午在家里学中文",
+        "下午安妮在家里学中文"
+       ],
+       "vi": "Buổi chiều Annie học tiếng Trung ở nhà.",
+       "explain_vi": "Thời gian + nơi chốn + động từ."
+      },
+      {
+       "id": "hsk1p9-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我们七点",
+         "a": "在电影院外边见"
+        },
+        {
+         "q": "安妮下午",
+         "a": "在家里学中文"
+        },
+        {
+         "q": "天中明天上午",
+         "a": "在学校学习"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
@@ -368,7 +627,73 @@
      "vi": "那个 trong khẩu ngữ hay đọc là nèige."
     }
    ],
-   "pangdaTip": "一家电影院: 家 ở đây là lượng từ cho cửa hàng, công ty (一家超市, 一家饭店) – không phải “nhà”."
+   "pangdaTip": "一家电影院: 家 ở đây là lượng từ cho cửa hàng, công ty (一家超市, 一家饭店) – không phải “nhà”.",
+   "practice": [
+    {
+     "id": "hsk1r9-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一家医院",
+      "一家电影院",
+      "一家超市",
+      "一家饭店"
+     ],
+     "answer": 1,
+     "prompt_zh": "学校前边有什么？",
+     "explain_vi": "学校前边有一家电影院。"
+    },
+    {
+     "id": "hsk1r9-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "学习",
+      "看电影",
+      "买东西",
+      "吃饭"
+     ],
+     "answer": 1,
+     "prompt_zh": "他们晚上去做什么？",
+     "explain_vi": "我们晚上去那个电影院看电影吧。"
+    },
+    {
+     "id": "hsk1r9-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "下午七点",
+      "早上七点",
+      "晚上八点",
+      "晚上七点"
+     ],
+     "answer": 3,
+     "prompt_zh": "他们几点见？",
+     "explain_vi": "晚上七点见！"
+    },
+    {
+     "id": "hsk1r9-1-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "超市前边",
+      "学校里",
+      "电影院里",
+      "电影院外边"
+     ],
+     "answer": 3,
+     "prompt_zh": "他们在哪儿见？",
+     "explain_vi": "我们七点在电影院外边见。"
+    },
+    {
+     "id": "hsk1r9-1-5",
+     "kind": "judge",
+     "statement_zh": "家月和李文晚上一起去看电影。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我们晚上去那个电影院看电影吧。——好！"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -384,8 +709,7 @@
      "highlight": [
       "椅子上有"
      ],
-     "tipRef": 0,
-     "t": 0.58
+     "tipRef": 0
     },
     {
      "speaker": "chentianzhong",
@@ -393,14 +717,12 @@
      "vi": "Sách của mình, cảm ơn cậu. Đây là quyển sách tiếng Trung thứ hai của mình.",
      "highlight": [
       "第二本"
-     ],
-     "t": 6.73
+     ]
     },
     {
      "speaker": "baijiayue",
      "zh": "不客气。你明天上午在哪儿？",
-     "vi": "Không có gì. Sáng mai cậu ở đâu?",
-     "t": 13.78
+     "vi": "Không có gì. Sáng mai cậu ở đâu?"
     },
     {
      "speaker": "chentianzhong",
@@ -408,8 +730,7 @@
      "vi": "Sáng mai mình học ở trường.",
      "highlight": [
       "明天上午在学校"
-     ],
-     "t": 18.93
+     ]
     }
    ],
    "vocab": [
@@ -551,6 +872,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p9-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "第二个",
+        "二第",
+        "第二",
+        "第两"
+       ],
+       "answer": 2,
+       "prompt_zh": "这是我的___本中文书。",
+       "explain_vi": "第 + số = thứ …."
+      },
+      {
+       "id": "hsk1p9-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn cách nói đúng:",
+       "options": [
+        "第二书",
+        "第二本书",
+        "第两本书"
+       ],
+       "answer": 1,
+       "explain_vi": "第二 + lượng từ + danh từ."
+      },
+      {
+       "id": "hsk1p9-3-3",
+       "kind": "choice",
+       "prompt_vi": "Cụm “第一个学生” nghĩa là:",
+       "options": [
+        "học sinh thứ nhất",
+        "một học sinh",
+        "các học sinh"
+       ],
+       "answer": 0,
+       "explain_vi": "第一 = thứ nhất."
+      },
+      {
+       "id": "hsk1p9-3-4",
+       "kind": "judge",
+       "statement_zh": "这是我的第二本中文书。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p9-3-5",
+       "kind": "judge",
+       "statement_zh": "这是我的第两本书。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 第二本书."
+      },
+      {
+       "id": "hsk1p9-3-6",
+       "kind": "fill",
+       "sentence": "这是我___二本中文书。",
+       "bank": [
+        "第",
+        "两",
+        "个",
+        "本"
+       ],
+       "answer": "第",
+       "explain_vi": "第二."
+      },
+      {
+       "id": "hsk1p9-3-7",
+       "kind": "fill",
+       "sentence": "他是第一___学生。",
+       "bank": [
+        "个",
+        "本",
+        "口",
+        "号"
+       ],
+       "answer": "个",
+       "explain_vi": "第一个."
+      },
+      {
+       "id": "hsk1p9-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "这是",
+        "我的",
+        "第二本",
+        "中文书"
+       ],
+       "answers": [
+        "这是我的第二本中文书"
+       ],
+       "vi": "Đây là cuốn sách tiếng Trung thứ hai của tôi.",
+       "explain_vi": "第 + số + lượng từ."
+      },
+      {
+       "id": "hsk1p9-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "是",
+        "第一个",
+        "学生"
+       ],
+       "answers": [
+        "她是第一个学生"
+       ],
+       "vi": "Cô ấy là học sinh thứ nhất.",
+       "explain_vi": "第一个."
+      },
+      {
+       "id": "hsk1p9-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "1",
+         "a": "第一"
+        },
+        {
+         "q": "2",
+         "a": "第二"
+        },
+        {
+         "q": "3",
+         "a": "第三"
+        }
+       ],
+       "explain_vi": "Ghép số với số thứ tự."
+      }
      ]
     }
    ],
@@ -583,7 +1035,73 @@
      "vi": "上 đứng sau danh từ (椅子上, 书上) đọc nhẹ: shang. Khi chỉ vị trí ở trên hoặc thứ tự trước (上边, 上午) thì đọc shàng."
     }
    ],
-   "pangdaTip": "那是谁的书？ – 谁的 = của ai. Trả lời: 是我的（书）."
+   "pangdaTip": "那是谁的书？ – 谁的 = của ai. Trả lời: 是我的（书）.",
+   "practice": [
+    {
+     "id": "hsk1r9-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "手机",
+      "一个杯子",
+      "一本中文书",
+      "一只小猫"
+     ],
+     "answer": 2,
+     "prompt_zh": "椅子上有什么？",
+     "explain_vi": "椅子上有一本中文书。"
+    },
+    {
+     "id": "hsk1r9-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "王老师的",
+      "李文的",
+      "家月的",
+      "天中的"
+     ],
+     "answer": 3,
+     "prompt_zh": "那是谁的书？",
+     "explain_vi": "是我的书，谢谢。"
+    },
+    {
+     "id": "hsk1r9-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "第一本",
+      "第二本",
+      "第十本",
+      "第三本"
+     ],
+     "answer": 1,
+     "prompt_zh": "这是天中的第几本中文书？",
+     "explain_vi": "这是我的第二本中文书。"
+    },
+    {
+     "id": "hsk1r9-2-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在电影院",
+      "在超市",
+      "在学校学习",
+      "在家"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中明天上午在哪儿？",
+     "explain_vi": "我明天上午在学校学习。"
+    },
+    {
+     "id": "hsk1r9-2-5",
+     "kind": "judge",
+     "statement_zh": "家月说“不客气”。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "不客气。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -595,8 +1113,7 @@
     {
      "speaker": "wangyixue",
      "zh": "明天星期六，你做什么？",
-     "vi": "Mai thứ Bảy, cậu làm gì?",
-     "t": 0.32
+     "vi": "Mai thứ Bảy, cậu làm gì?"
     },
     {
      "speaker": "yangtongle",
@@ -605,33 +1122,28 @@
      "highlight": [
       "白天在家里",
       "和朋友们"
-     ],
-     "t": 4.97
+     ]
     },
     {
      "speaker": "wangyixue",
      "zh": "你唱歌很好听。",
-     "vi": "Cậu hát hay lắm.",
-     "t": 11.52
+     "vi": "Cậu hát hay lắm."
     },
     {
      "speaker": "yangtongle",
      "zh": "谢谢！您星期六做什么？",
-     "vi": "Cảm ơn chị! Thứ Bảy chị làm gì?",
-     "t": 13.94
+     "vi": "Cảm ơn chị! Thứ Bảy chị làm gì?"
     },
     {
      "speaker": "wangyixue",
      "zh": "我在家里做饭、看电视，和孩子们、小狗玩。",
      "vi": "Chị ở nhà nấu cơm, xem ti vi, chơi với bọn trẻ và con chó nhỏ.",
-     "tipRef": 0,
-     "t": 18.56
+     "tipRef": 0
     },
     {
      "speaker": "yangtongle",
      "zh": "我也有一只小狗。",
-     "vi": "Em cũng có một con chó nhỏ.",
-     "t": 25.34
+     "vi": "Em cũng có một con chó nhỏ."
     }
    ],
    "vocab": [
@@ -776,7 +1288,73 @@
      "vi": "玩 trong khẩu ngữ thường nói là 玩儿 (wánr)."
     }
    ],
-   "pangdaTip": "和 ở bài 4 là “và” nối hai danh từ (爸爸和妈妈). Ở bài này 和 + người + động từ = làm gì CÙNG ai: 和朋友们去唱歌."
+   "pangdaTip": "和 ở bài 4 là “và” nối hai danh từ (爸爸和妈妈). Ở bài này 和 + người + động từ = làm gì CÙNG ai: 和朋友们去唱歌.",
+   "practice": [
+    {
+     "id": "hsk1r9-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "星期五",
+      "星期日",
+      "星期六",
+      "星期一"
+     ],
+     "answer": 2,
+     "prompt_zh": "明天星期几？",
+     "explain_vi": "明天星期六。"
+    },
+    {
+     "id": "hsk1r9-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在家里读书",
+      "看电视",
+      "做饭",
+      "和朋友们去外边唱歌"
+     ],
+     "answer": 3,
+     "prompt_zh": "同乐星期六晚上做什么？",
+     "explain_vi": "晚上和朋友们去外边唱歌。"
+    },
+    {
+     "id": "hsk1r9-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "在家里做饭、看电视",
+      "去学校",
+      "去外边唱歌",
+      "去医院"
+     ],
+     "answer": 0,
+     "prompt_zh": "一雪星期六做什么？",
+     "explain_vi": "我在家里做饭、看电视……"
+    },
+    {
+     "id": "hsk1r9-3-4",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "很多",
+      "不知道",
+      "不好听",
+      "很好听"
+     ],
+     "answer": 3,
+     "prompt_zh": "一雪说同乐唱歌怎么样？",
+     "explain_vi": "你唱歌很好听。"
+    },
+    {
+     "id": "hsk1r9-3-5",
+     "kind": "judge",
+     "statement_zh": "同乐也有一只小狗。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我也有一只小狗。"
+    }
+   ]
   }
  ],
  "exercises": [

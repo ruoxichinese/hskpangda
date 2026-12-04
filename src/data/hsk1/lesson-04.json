@@ -101,14 +101,12 @@
     {
      "speaker": "liuming",
      "zh": "一飞忙吗？",
-     "vi": "Nhất Phi có bận không?",
-     "t": 0.63
+     "vi": "Nhất Phi có bận không?"
     },
     {
      "speaker": "wangyixue",
      "zh": "她很忙。",
-     "vi": "Em ấy bận lắm.",
-     "t": 2.87
+     "vi": "Em ấy bận lắm."
     },
     {
      "speaker": "liuming",
@@ -118,8 +116,7 @@
       "有",
       "多少",
       "个"
-     ],
-     "t": 5.08
+     ]
     },
     {
      "speaker": "wangyixue",
@@ -128,8 +125,7 @@
      "highlight": [
       "有",
       "二十个"
-     ],
-     "t": 7.59
+     ]
     }
    ],
    "vocab": [
@@ -267,6 +263,137 @@
        "answer": 1,
        "explain_vi": "Phủ định của 有 là 没有."
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p4-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "不是有",
+        "不有",
+        "没有",
+        "有没"
+       ],
+       "answer": 2,
+       "prompt_zh": "我___姐姐。",
+       "explain_vi": "Phủ định của 有 là 没有."
+      },
+      {
+       "id": "hsk1p4-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我不有哥哥。",
+        "我没有哥哥。",
+        "我有不哥哥。"
+       ],
+       "answer": 1,
+       "explain_vi": "没有, không dùng 不有."
+      },
+      {
+       "id": "hsk1p4-1-3",
+       "kind": "choice",
+       "prompt_vi": "Câu “她有二十个学生。” nghĩa là gì?",
+       "options": [
+        "她的学生是二十个",
+        "她有两个学生",
+        "她二十岁",
+        "她是学生"
+       ],
+       "answer": 0,
+       "explain_vi": "有 = có."
+      },
+      {
+       "id": "hsk1p4-1-4",
+       "kind": "judge",
+       "statement_zh": "她有一个姐姐。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p4-1-5",
+       "kind": "judge",
+       "statement_zh": "我不有哥哥。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我没有哥哥。"
+      },
+      {
+       "id": "hsk1p4-1-6",
+       "kind": "fill",
+       "sentence": "你___哥哥吗？",
+       "bank": [
+        "有",
+        "是",
+        "叫",
+        "会"
+       ],
+       "answer": "有",
+       "explain_vi": "有 = có."
+      },
+      {
+       "id": "hsk1p4-1-7",
+       "kind": "fill",
+       "sentence": "我没___妹妹。",
+       "bank": [
+        "有",
+        "是",
+        "叫",
+        "很"
+       ],
+       "answer": "有",
+       "explain_vi": "没有."
+      },
+      {
+       "id": "hsk1p4-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "有",
+        "二十个",
+        "学生"
+       ],
+       "answers": [
+        "她有二十个学生"
+       ],
+       "vi": "Cô ấy có hai mươi học sinh.",
+       "explain_vi": "有 + số + lượng từ + danh từ."
+      },
+      {
+       "id": "hsk1p4-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "没有",
+        "哥哥"
+       ],
+       "answers": [
+        "我没有哥哥"
+       ],
+       "vi": "Tôi không có anh trai.",
+       "explain_vi": "没有."
+      },
+      {
+       "id": "hsk1p4-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我有",
+         "a": "两个哥哥"
+        },
+        {
+         "q": "她有",
+         "a": "二十个学生"
+        },
+        {
+         "q": "我家有",
+         "a": "四口人"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     },
     {
@@ -391,10 +518,202 @@
        "answer": 1,
        "explain_vi": "一百八 thường được hiểu là 180."
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p4-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "第二",
+        "两十",
+        "二",
+        "两"
+       ],
+       "answer": 3,
+       "prompt_zh": "我有___个哥哥。",
+       "explain_vi": "Trước lượng từ dùng 两."
+      },
+      {
+       "id": "hsk1p4-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn cách nói đúng:",
+       "options": [
+        "两十本书",
+        "两本书",
+        "二本书"
+       ],
+       "answer": 1,
+       "explain_vi": "两 + lượng từ."
+      },
+      {
+       "id": "hsk1p4-2-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "二十八",
+        "二百零八",
+        "两十八",
+        "二百八"
+       ],
+       "answer": 1,
+       "prompt_zh": "“208”怎么说？",
+       "explain_vi": "Có số 0 ở giữa thì đọc 零."
+      },
+      {
+       "id": "hsk1p4-2-4",
+       "kind": "judge",
+       "statement_zh": "“9999”是九千九百九十九。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p4-2-5",
+       "kind": "judge",
+       "statement_zh": "我有二个哥哥。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我有两个哥哥。"
+      },
+      {
+       "id": "hsk1p4-2-6",
+       "kind": "fill",
+       "sentence": "他有___个孩子。",
+       "bank": [
+        "两",
+        "二",
+        "第二",
+        "零"
+       ],
+       "answer": "两",
+       "explain_vi": "两个."
+      },
+      {
+       "id": "hsk1p4-2-7",
+       "kind": "fill",
+       "sentence": "“122”是一百二十___。",
+       "bank": [
+        "二",
+        "两",
+        "十",
+        "零"
+       ],
+       "answer": "二",
+       "explain_vi": "Hàng đơn vị dùng 二."
+      },
+      {
+       "id": "hsk1p4-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "二百",
+        "零",
+        "八"
+       ],
+       "answers": [
+        "二百零八"
+       ],
+       "vi": "208",
+       "explain_vi": "Số 0 ở giữa đọc 零."
+      },
+      {
+       "id": "hsk1p4-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "有",
+        "两个",
+        "哥哥"
+       ],
+       "answers": [
+        "我有两个哥哥"
+       ],
+       "vi": "Tôi có hai anh trai.",
+       "explain_vi": "两 + 个."
+      },
+      {
+       "id": "hsk1p4-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "12",
+         "a": "十二"
+        },
+        {
+         "q": "20",
+         "a": "二十"
+        },
+        {
+         "q": "208",
+         "a": "二百零八"
+        }
+       ],
+       "explain_vi": "Ghép số với cách đọc."
+      }
      ]
     }
    ],
-   "pangdaTip": "Hỏi số lượng có hai từ: 几 (đoán là số nhỏ, dưới 10) và 多少 (số lớn hoặc không đoán được). Nhất Phi dạy cả lớp đông nên Lưu Minh hỏi 多少."
+   "pangdaTip": "Hỏi số lượng có hai từ: 几 (đoán là số nhỏ, dưới 10) và 多少 (số lớn hoặc không đoán được). Nhất Phi dạy cả lớp đông nên Lưu Minh hỏi 多少.",
+   "practice": [
+    {
+     "id": "hsk1r4-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "一飞是哪国人",
+      "一飞几岁",
+      "一飞忙吗",
+      "一飞叫什么名字"
+     ],
+     "answer": 2,
+     "prompt_zh": "刘明问一雪什么？",
+     "explain_vi": "一飞忙吗？"
+    },
+    {
+     "id": "hsk1r4-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不忙",
+      "很忙",
+      "不知道",
+      "不太忙"
+     ],
+     "answer": 1,
+     "prompt_zh": "一飞忙吗？",
+     "explain_vi": "她很忙。"
+    },
+    {
+     "id": "hsk1r4-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "两个",
+      "二十个",
+      "十二个",
+      "十个"
+     ],
+     "answer": 1,
+     "prompt_zh": "一飞有多少个学生？",
+     "explain_vi": "她有二十个学生。"
+    },
+    {
+     "id": "hsk1r4-1-4",
+     "kind": "judge",
+     "statement_zh": "一飞有二十个学生。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "她有二十个学生。"
+    },
+    {
+     "id": "hsk1r4-1-5",
+     "kind": "judge",
+     "statement_zh": "一飞不忙。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她很忙。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -434,8 +753,7 @@
      "highlight": [
       "两个",
       "呢"
-     ],
-     "t": 0.56
+     ]
     },
     {
      "speaker": "yangtongle",
@@ -443,8 +761,7 @@
      "vi": "Mình không có anh trai.",
      "highlight": [
       "没有"
-     ],
-     "t": 3.52
+     ]
     },
     {
      "speaker": "wangyixue",
@@ -452,8 +769,7 @@
      "vi": "Nhà cậu có mấy người?",
      "highlight": [
       "几口人"
-     ],
-     "t": 5.68
+     ]
     },
     {
      "speaker": "yangtongle",
@@ -462,8 +778,7 @@
      "highlight": [
       "四口人",
       "和"
-     ],
-     "t": 8.24
+     ]
     }
    ],
    "vocab": [
@@ -639,6 +954,137 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p4-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "的",
+        "了",
+        "吗",
+        "呢"
+       ],
+       "answer": 3,
+       "prompt_zh": "我叫白家月，你___？",
+       "explain_vi": "A……，B呢？"
+      },
+      {
+       "id": "hsk1p4-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我是学生，你呢吗？",
+        "我是学生，你呢？",
+        "我是学生，呢你？"
+       ],
+       "answer": 1,
+       "explain_vi": "呢 đứng sau người được hỏi, không thêm 吗."
+      },
+      {
+       "id": "hsk1p4-3-3",
+       "kind": "choice",
+       "prompt_vi": "Hoàn thành câu:",
+       "options": [
+        "你有几个哥哥",
+        "你叫什么名字",
+        "你好吗",
+        "你是哪国人"
+       ],
+       "answer": 0,
+       "prompt_zh": "“我有两个哥哥，你呢？”是问什么？",
+       "explain_vi": "呢 hỏi lại cùng ý."
+      },
+      {
+       "id": "hsk1p4-3-4",
+       "kind": "judge",
+       "statement_zh": "我是中国人，你呢？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p4-3-5",
+       "kind": "judge",
+       "statement_zh": "我是学生，你呢吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Bỏ 吗."
+      },
+      {
+       "id": "hsk1p4-3-6",
+       "kind": "fill",
+       "sentence": "我很忙，你___？",
+       "bank": [
+        "呢",
+        "吗",
+        "的",
+        "也"
+       ],
+       "answer": "呢",
+       "explain_vi": "你呢?"
+      },
+      {
+       "id": "hsk1p4-3-7",
+       "kind": "fill",
+       "sentence": "我是法国人，你呢？——我___是法国人。",
+       "bank": [
+        "也",
+        "很",
+        "呢",
+        "吗"
+       ],
+       "answer": "也",
+       "explain_vi": "也 = cũng."
+      },
+      {
+       "id": "hsk1p4-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "我叫白家月",
+        "你",
+        "呢"
+       ],
+       "answers": [
+        "我叫白家月你呢"
+       ],
+       "vi": "Mình tên Bạch Gia Nguyệt, còn bạn?",
+       "explain_vi": "B呢?"
+      },
+      {
+       "id": "hsk1p4-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "我有两个哥哥",
+        "你",
+        "呢"
+       ],
+       "answers": [
+        "我有两个哥哥你呢"
+       ],
+       "vi": "Tôi có hai anh trai, còn anh?",
+       "explain_vi": "B呢?"
+      },
+      {
+       "id": "hsk1p4-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "我是中国人，你呢",
+         "a": "我是法国人"
+        },
+        {
+         "q": "我很忙，你呢",
+         "a": "我不太忙"
+        },
+        {
+         "q": "我叫李文，你呢",
+         "a": "我叫白家月"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     },
     {
@@ -736,10 +1182,202 @@
        ],
        "answer": 1
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p4-4-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "号",
+        "口",
+        "本",
+        "岁"
+       ],
+       "answer": 1,
+       "prompt_zh": "你家有几___人？",
+       "explain_vi": "Hỏi số người trong gia đình: 几口人."
+      },
+      {
+       "id": "hsk1p4-4-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我有两哥哥。",
+        "我有两个哥哥。",
+        "我有两口哥哥。"
+       ],
+       "answer": 1,
+       "explain_vi": "Số + 个 + người."
+      },
+      {
+       "id": "hsk1p4-4-3",
+       "kind": "choice",
+       "prompt_vi": "Trả lời câu “你家有几口人？” thế nào?",
+       "options": [
+        "我有四个哥哥",
+        "我家有四口人",
+        "我四岁",
+        "我叫四口"
+       ],
+       "answer": 1,
+       "explain_vi": "几口人 = mấy người."
+      },
+      {
+       "id": "hsk1p4-4-4",
+       "kind": "judge",
+       "statement_zh": "她有多少个学生？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p4-4-5",
+       "kind": "judge",
+       "statement_zh": "我有四口朋友。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "口 chỉ dùng cho người trong nhà: 我有四个朋友。"
+      },
+      {
+       "id": "hsk1p4-4-6",
+       "kind": "fill",
+       "sentence": "我有两___学生。",
+       "bank": [
+        "个",
+        "口",
+        "本",
+        "岁"
+       ],
+       "answer": "个",
+       "explain_vi": "两个学生."
+      },
+      {
+       "id": "hsk1p4-4-7",
+       "kind": "fill",
+       "sentence": "我家有三___人。",
+       "bank": [
+        "口",
+        "本",
+        "岁",
+        "号"
+       ],
+       "answer": "口",
+       "explain_vi": "三口人."
+      },
+      {
+       "id": "hsk1p4-4-8",
+       "kind": "reorder",
+       "tiles": [
+        "我家",
+        "有",
+        "四口",
+        "人"
+       ],
+       "answers": [
+        "我家有四口人"
+       ],
+       "vi": "Nhà tôi có bốn người.",
+       "explain_vi": "Số + 口 + 人."
+      },
+      {
+       "id": "hsk1p4-4-9",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "有",
+        "多少个",
+        "学生"
+       ],
+       "answers": [
+        "她有多少个学生"
+       ],
+       "vi": "Cô ấy có bao nhiêu học sinh?",
+       "explain_vi": "多少 + 个 + danh từ."
+      },
+      {
+       "id": "hsk1p4-4-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "四口",
+         "a": "人"
+        },
+        {
+         "q": "两个",
+         "a": "学生"
+        },
+        {
+         "q": "两本",
+         "a": "书"
+        }
+       ],
+       "explain_vi": "Ghép lượng từ với danh từ."
+      }
      ]
     }
    ],
-   "pangdaTip": "Tiếng Trung tách rõ 哥哥 (anh trai), 姐姐 (chị gái), 妹妹 (em gái). Còn em trai là 弟弟 dìdi."
+   "pangdaTip": "Tiếng Trung tách rõ 哥哥 (anh trai), 姐姐 (chị gái), 妹妹 (em gái). Còn em trai là 弟弟 dìdi.",
+   "practice": [
+    {
+     "id": "hsk1r4-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "没有",
+      "一个",
+      "两个",
+      "三个"
+     ],
+     "answer": 2,
+     "prompt_zh": "一雪有几个哥哥？",
+     "explain_vi": "我有两个哥哥。"
+    },
+    {
+     "id": "hsk1r4-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "有一个",
+      "没有",
+      "有两个",
+      "不知道"
+     ],
+     "answer": 1,
+     "prompt_zh": "同乐有哥哥吗？",
+     "explain_vi": "我没有哥哥。"
+    },
+    {
+     "id": "hsk1r4-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "三口",
+      "四口",
+      "两口",
+      "五口"
+     ],
+     "answer": 1,
+     "prompt_zh": "同乐家有几口人？",
+     "explain_vi": "我家有四口人。"
+    },
+    {
+     "id": "hsk1r4-2-4",
+     "kind": "judge",
+     "statement_zh": "同乐家有爸爸、妈妈、妹妹和他。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "爸爸、妈妈、妹妹和我。"
+    },
+    {
+     "id": "hsk1r4-2-5",
+     "kind": "judge",
+     "statement_zh": "同乐有两个哥哥。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "是一雪有两个哥哥，同乐没有哥哥。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -775,8 +1413,7 @@
     {
      "speaker": "yangtongle",
      "zh": "这是您儿子吗？",
-     "vi": "Đây là con trai chị ạ?",
-     "t": 0.58
+     "vi": "Đây là con trai chị ạ?"
     },
     {
      "speaker": "wangyixue",
@@ -784,8 +1421,7 @@
      "vi": "Đúng rồi. Chị có hai đứa con, một trai một gái.",
      "highlight": [
       "两个孩子"
-     ],
-     "t": 2.78
+     ]
     },
     {
      "speaker": "yangtongle",
@@ -794,14 +1430,12 @@
      "highlight": [
       "几岁"
      ],
-     "tipRef": 0,
-     "t": 9.08
+     "tipRef": 0
     },
     {
      "speaker": "wangyixue",
      "zh": "他今年五岁。",
-     "vi": "Cháu năm nay năm tuổi.",
-     "t": 11.17
+     "vi": "Cháu năm nay năm tuổi."
     },
     {
      "speaker": "yangtongle",
@@ -810,14 +1444,12 @@
      "highlight": [
       "多大"
      ],
-     "tipRef": 1,
-     "t": 13.03
+     "tipRef": 1
     },
     {
      "speaker": "wangyixue",
      "zh": "她今年十二。",
-     "vi": "Cháu năm nay mười hai.",
-     "t": 14.87
+     "vi": "Cháu năm nay mười hai."
     }
    ],
    "tips": [
@@ -910,7 +1542,67 @@
      }
     }
    ],
-   "pangdaTip": "Câu 她今年十二 không có 是 mà vẫn đúng – khi nói tuổi, ngày tháng thì vị ngữ có thể chỉ là danh từ. Bài 5 sẽ học kỹ!"
+   "pangdaTip": "Câu 她今年十二 không có 是 mà vẫn đúng – khi nói tuổi, ngày tháng thì vị ngữ có thể chỉ là danh từ. Bài 5 sẽ học kỹ!",
+   "practice": [
+    {
+     "id": "hsk1r4-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "四个",
+      "两个",
+      "三个",
+      "一个"
+     ],
+     "answer": 1,
+     "prompt_zh": "一雪有几个孩子？",
+     "explain_vi": "我有两个孩子。"
+    },
+    {
+     "id": "hsk1r4-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "十二岁",
+      "两岁",
+      "十岁",
+      "五岁"
+     ],
+     "answer": 3,
+     "prompt_zh": "一雪的儿子几岁？",
+     "explain_vi": "他今年五岁。"
+    },
+    {
+     "id": "hsk1r4-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "十二岁",
+      "两岁",
+      "二十岁",
+      "五岁"
+     ],
+     "answer": 0,
+     "prompt_zh": "一雪的女儿多大？",
+     "explain_vi": "她今年十二。"
+    },
+    {
+     "id": "hsk1r4-3-4",
+     "kind": "judge",
+     "statement_zh": "一雪有一个儿子，一个女儿。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "一个儿子，一个女儿。"
+    },
+    {
+     "id": "hsk1r4-3-5",
+     "kind": "judge",
+     "statement_zh": "一雪的儿子今年十二岁。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "儿子五岁，女儿十二岁。"
+    }
+   ]
   }
  ],
  "exercises": [

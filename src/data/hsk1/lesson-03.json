@@ -53,18 +53,16 @@
    "lines": [
     {
      "speaker": "liwen",
-     "zh": "我是中国人。",
-     "vi": "Mình là người Trung Quốc.",
-     "t": 0.66
+     "zh": "白家月，我是中国人。",
+     "vi": "Gia Nguyệt này, mình là người Trung Quốc."
     },
     {
      "speaker": "baijiayue",
-     "zh": "我是法国人。我的中文老师也是中国人。",
-     "vi": "Mình là người Pháp. Cô giáo tiếng Trung của mình cũng là người Trung Quốc.",
+     "zh": "我是法国人。我的中文老师是王老师，王老师也是中国人。",
+     "vi": "Mình là người Pháp. Cô giáo tiếng Trung của mình là cô Vương, cô Vương cũng là người Trung Quốc.",
      "highlight": [
       "的"
-     ],
-     "t": 2.59
+     ]
     }
    ],
    "vocab": [
@@ -219,6 +217,135 @@
        "answer": 1,
        "explain_vi": "高兴 là tính từ, không cần 是."
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p3-1-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "是",
+        "吗",
+        "很",
+        "的"
+       ],
+       "answer": 0,
+       "prompt_zh": "我___法国人。",
+       "explain_vi": "是 + danh từ."
+      },
+      {
+       "id": "hsk1p3-1-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我是很忙。",
+        "我很忙。",
+        "我是忙。"
+       ],
+       "answer": 1,
+       "explain_vi": "Trước tính từ không dùng 是."
+      },
+      {
+       "id": "hsk1p3-1-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "我是不中国人。",
+        "我不是中国人。",
+        "我不中国人。"
+       ],
+       "answer": 1,
+       "explain_vi": "Phủ định: 不是."
+      },
+      {
+       "id": "hsk1p3-1-4",
+       "kind": "judge",
+       "statement_zh": "王老师是中文老师。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p3-1-5",
+       "kind": "judge",
+       "statement_zh": "我是很忙。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 我很忙。"
+      },
+      {
+       "id": "hsk1p3-1-6",
+       "kind": "fill",
+       "sentence": "王老师___中国人。",
+       "bank": [
+        "是",
+        "很",
+        "吗",
+        "呢"
+       ],
+       "answer": "是",
+       "explain_vi": "是 + danh từ."
+      },
+      {
+       "id": "hsk1p3-1-7",
+       "kind": "fill",
+       "sentence": "我___是泰国人。",
+       "bank": [
+        "不",
+        "没",
+        "很",
+        "吗"
+       ],
+       "answer": "不",
+       "explain_vi": "不是."
+      },
+      {
+       "id": "hsk1p3-1-8",
+       "kind": "reorder",
+       "tiles": [
+        "王老师",
+        "是",
+        "中文老师"
+       ],
+       "answers": [
+        "王老师是中文老师"
+       ],
+       "vi": "Cô Vương là giáo viên tiếng Trung.",
+       "explain_vi": "A 是 B."
+      },
+      {
+       "id": "hsk1p3-1-9",
+       "kind": "reorder",
+       "tiles": [
+        "我",
+        "不是",
+        "泰国人"
+       ],
+       "answers": [
+        "我不是泰国人"
+       ],
+       "vi": "Tôi không phải người Thái.",
+       "explain_vi": "不是."
+      },
+      {
+       "id": "hsk1p3-1-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "李文",
+         "a": "是中国人"
+        },
+        {
+         "q": "白家月",
+         "a": "是法国人"
+        },
+        {
+         "q": "陈天中",
+         "a": "是泰国人"
+        }
+       ],
+       "explain_vi": "Ghép theo bài."
+      }
      ]
     },
     {
@@ -307,10 +434,200 @@
        ],
        "answer": 0
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p3-2-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "很",
+        "的",
+        "吗",
+        "是"
+       ],
+       "answer": 1,
+       "prompt_zh": "白家月___中文老师是王老师。",
+       "explain_vi": "A 的 B."
+      },
+      {
+       "id": "hsk1p3-2-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn cụm đúng:",
+       "options": [
+        "你的名字",
+        "名字的你",
+        "你名字的"
+       ],
+       "answer": 0,
+       "explain_vi": "Người sở hữu + 的 + vật."
+      },
+      {
+       "id": "hsk1p3-2-3",
+       "kind": "choice",
+       "prompt_vi": "Chọn cụm đúng:",
+       "options": [
+        "我姐姐",
+        "姐姐我",
+        "姐姐的我"
+       ],
+       "answer": 0,
+       "explain_vi": "Người thân có thể bỏ 的: 我姐姐."
+      },
+      {
+       "id": "hsk1p3-2-4",
+       "kind": "judge",
+       "statement_zh": "我的中文老师是王老师。",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p3-2-5",
+       "kind": "judge",
+       "statement_zh": "名字的你是什么？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "Sửa: 你的名字是什么？"
+      },
+      {
+       "id": "hsk1p3-2-6",
+       "kind": "fill",
+       "sentence": "这是我___电脑。",
+       "bank": [
+        "的",
+        "是",
+        "吗",
+        "很"
+       ],
+       "answer": "的",
+       "explain_vi": "我的电脑."
+      },
+      {
+       "id": "hsk1p3-2-7",
+       "kind": "fill",
+       "sentence": "你___名字是什么？",
+       "bank": [
+        "的",
+        "是",
+        "吗",
+        "很"
+       ],
+       "answer": "的",
+       "explain_vi": "你的名字."
+      },
+      {
+       "id": "hsk1p3-2-8",
+       "kind": "reorder",
+       "tiles": [
+        "我的",
+        "中文老师",
+        "是",
+        "王老师"
+       ],
+       "answers": [
+        "我的中文老师是王老师"
+       ],
+       "vi": "Giáo viên tiếng Trung của tôi là cô Vương.",
+       "explain_vi": "我的 + danh từ."
+      },
+      {
+       "id": "hsk1p3-2-9",
+       "kind": "reorder",
+       "tiles": [
+        "这是",
+        "天中的",
+        "女朋友"
+       ],
+       "answers": [
+        "这是天中的女朋友"
+       ],
+       "vi": "Đây là bạn gái của Thiên Trung.",
+       "explain_vi": "Người + 的 + danh từ."
+      },
+      {
+       "id": "hsk1p3-2-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "这是我的",
+         "a": "名字"
+        },
+        {
+         "q": "这是天中的",
+         "a": "女朋友"
+        },
+        {
+         "q": "王老师是家月的",
+         "a": "中文老师"
+        }
+       ],
+       "explain_vi": "Ghép theo nghĩa."
+      }
      ]
     }
    ],
-   "pangdaTip": "Muốn nói quốc tịch: Tên nước + 人. Vậy “người Việt Nam” là 越南人 Yuènán rén – nhớ kỹ nhé, bài tập về nhà sẽ hỏi đấy!"
+   "pangdaTip": "Muốn nói quốc tịch: Tên nước + 人. Vậy “người Việt Nam” là 越南人 Yuènán rén – nhớ kỹ nhé, bài tập về nhà sẽ hỏi đấy!",
+   "practice": [
+    {
+     "id": "hsk1r3-1-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "泰国人",
+      "法国人",
+      "中国人",
+      "不知道"
+     ],
+     "answer": 2,
+     "prompt_zh": "李文是哪国人？",
+     "explain_vi": "我是中国人。"
+    },
+    {
+     "id": "hsk1r3-1-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不知道",
+      "法国人",
+      "中国人",
+      "泰国人"
+     ],
+     "answer": 1,
+     "prompt_zh": "白家月是哪国人？",
+     "explain_vi": "我是法国人。"
+    },
+    {
+     "id": "hsk1r3-1-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "李文",
+      "陈天中",
+      "小语",
+      "王老师"
+     ],
+     "answer": 3,
+     "prompt_zh": "家月的中文老师是谁？",
+     "explain_vi": "我的中文老师是王老师。"
+    },
+    {
+     "id": "hsk1r3-1-4",
+     "kind": "judge",
+     "statement_zh": "王老师也是中国人。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "王老师也是中国人。"
+    },
+    {
+     "id": "hsk1r3-1-5",
+     "kind": "judge",
+     "statement_zh": "白家月是中国人。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她是法国人。"
+    }
+   ]
   },
   {
    "id": "text-2",
@@ -321,31 +638,27 @@
    "lines": [
     {
      "speaker": "anni",
-     "zh": "这是谁？",
-     "vi": "Đây là ai thế?",
+     "zh": "陈天中，这是谁？",
+     "vi": "Thiên Trung, đây là ai thế?",
      "highlight": [
       "谁"
      ],
-     "tipRef": 0,
-     "t": 0.46
+     "tipRef": 0
     },
     {
      "speaker": "chentianzhong",
      "zh": "这是我女朋友。",
-     "vi": "Đây là bạn gái mình.",
-     "t": 1.98
+     "vi": "Đây là bạn gái mình."
     },
     {
      "speaker": "anni",
-     "zh": "你女朋友是哪国人？",
-     "vi": "Bạn gái cậu là người nước nào?",
-     "t": 4.39
+     "zh": "她是哪国人？",
+     "vi": "Cô ấy là người nước nào?"
     },
     {
      "speaker": "chentianzhong",
-     "zh": "她也是泰国人。",
-     "vi": "Cô ấy cũng là người Thái Lan.",
-     "t": 7.74
+     "zh": "她是泰国人，我也是泰国人。",
+     "vi": "Cô ấy là người Thái Lan, mình cũng là người Thái Lan."
     }
    ],
    "tips": [
@@ -427,7 +740,67 @@
      }
     }
    ],
-   "pangdaTip": "Hỏi quốc tịch: 你是哪国人？ Trả lời thì thay 哪国 bằng tên nước. Từ để hỏi “nằm im” đúng chỗ của câu trả lời – y như bài 2!"
+   "pangdaTip": "Hỏi quốc tịch: 你是哪国人？ Trả lời thì thay 哪国 bằng tên nước. Từ để hỏi “nằm im” đúng chỗ của câu trả lời – y như bài 2!",
+   "practice": [
+    {
+     "id": "hsk1r3-2-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "这是谁",
+      "你好吗",
+      "你叫什么名字",
+      "你忙吗"
+     ],
+     "answer": 0,
+     "prompt_zh": "安妮问天中什么？",
+     "explain_vi": "陈天中，这是谁？"
+    },
+    {
+     "id": "hsk1r3-2-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "中国人",
+      "法国人",
+      "泰国人",
+      "不知道"
+     ],
+     "answer": 2,
+     "prompt_zh": "天中的女朋友是哪国人？",
+     "explain_vi": "她是泰国人。"
+    },
+    {
+     "id": "hsk1r3-2-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "法国人",
+      "泰国人",
+      "中国人",
+      "不知道"
+     ],
+     "answer": 1,
+     "prompt_zh": "天中是哪国人？",
+     "explain_vi": "我也是泰国人。"
+    },
+    {
+     "id": "hsk1r3-2-4",
+     "kind": "judge",
+     "statement_zh": "这是天中的女朋友。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "这是我女朋友。"
+    },
+    {
+     "id": "hsk1r3-2-5",
+     "kind": "judge",
+     "statement_zh": "天中的女朋友是中国人。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "她是泰国人。"
+    }
+   ]
   },
   {
    "id": "text-3",
@@ -439,41 +812,35 @@
     {
      "speaker": "wangyixue",
      "zh": "喂，一飞！",
-     "vi": "Alô, Nhất Phi!",
-     "t": 0.46
+     "vi": "Alô, Nhất Phi à!"
     },
     {
      "speaker": "wangyifei",
      "zh": "姐姐！",
-     "vi": "Chị ơi!",
-     "t": 3.12
+     "vi": "Chị ơi!"
     },
     {
      "speaker": "wangyixue",
-     "zh": "你工作还忙吗？",
-     "vi": "Công việc của em vẫn bận à?",
+     "zh": "你的工作还很忙吗？",
+     "vi": "Công việc của em vẫn bận lắm à?",
      "highlight": [
       "吗"
-     ],
-     "t": 5.01
+     ]
     },
     {
      "speaker": "wangyifei",
-     "zh": "对，还很忙。你也很忙吗？",
-     "vi": "Vâng, vẫn bận lắm. Chị cũng bận lắm à?",
-     "t": 7.57
+     "zh": "对，还很忙。姐姐，你忙吗？",
+     "vi": "Vâng, vẫn bận lắm ạ. Chị có bận không?"
     },
     {
      "speaker": "wangyixue",
-     "zh": "我不太忙。我们很想你。",
-     "vi": "Chị không bận lắm. Cả nhà nhớ em lắm.",
-     "t": 11.75
+     "zh": "我不太忙。我们很想你！",
+     "vi": "Chị không bận lắm. Cả nhà rất nhớ em!"
     },
     {
      "speaker": "wangyifei",
-     "zh": "我也想你们。",
-     "vi": "Em cũng nhớ mọi người.",
-     "t": 15.46
+     "zh": "我也很想你们！",
+     "vi": "Em cũng rất nhớ mọi người!"
     }
    ],
    "vocab": [
@@ -686,10 +1053,202 @@
        "answer": 1,
        "explain_vi": "Đã có 谁 thì không thêm 吗."
       }
+     ],
+     "practice": [
+      {
+       "id": "hsk1p3-3-1",
+       "kind": "choice",
+       "prompt_vi": "Chọn từ / cụm từ điền vào chỗ trống:",
+       "options": [
+        "的",
+        "呢",
+        "吗",
+        "了"
+       ],
+       "answer": 2,
+       "prompt_zh": "你是王老师___？",
+       "explain_vi": "Câu hỏi có/không + 吗."
+      },
+      {
+       "id": "hsk1p3-3-2",
+       "kind": "choice",
+       "prompt_vi": "Chọn câu đúng:",
+       "options": [
+        "你是哪国人吗？",
+        "你是哪国人？",
+        "吗你是哪国人？"
+       ],
+       "answer": 1,
+       "explain_vi": "Câu có 哪, 什么, 谁… không thêm 吗."
+      },
+      {
+       "id": "hsk1p3-3-3",
+       "kind": "choice",
+       "prompt_vi": "Trả lời câu “你忙吗？” thế nào?",
+       "options": [
+        "我是中国人",
+        "我叫李文",
+        "再见",
+        "我很忙"
+       ],
+       "answer": 3,
+       "explain_vi": "Trả lời có/không."
+      },
+      {
+       "id": "hsk1p3-3-4",
+       "kind": "judge",
+       "statement_zh": "她是你女朋友吗？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": true,
+       "explain_vi": "Đúng."
+      },
+      {
+       "id": "hsk1p3-3-5",
+       "kind": "judge",
+       "statement_zh": "吗你是中国人？",
+       "statement_vi": "Câu này dùng đúng ngữ pháp không?",
+       "answer": false,
+       "explain_vi": "吗 đặt cuối câu."
+      },
+      {
+       "id": "hsk1p3-3-6",
+       "kind": "fill",
+       "sentence": "你也很忙___？",
+       "bank": [
+        "吗",
+        "呢",
+        "的",
+        "了"
+       ],
+       "answer": "吗",
+       "explain_vi": "Câu hỏi có/không."
+      },
+      {
+       "id": "hsk1p3-3-7",
+       "kind": "fill",
+       "sentence": "你是中国人___？",
+       "bank": [
+        "吗",
+        "什么",
+        "哪",
+        "谁"
+       ],
+       "answer": "吗",
+       "explain_vi": "吗 cuối câu."
+      },
+      {
+       "id": "hsk1p3-3-8",
+       "kind": "reorder",
+       "tiles": [
+        "你",
+        "是",
+        "王老师",
+        "吗"
+       ],
+       "answers": [
+        "你是王老师吗"
+       ],
+       "vi": "Cô là cô Vương phải không?",
+       "explain_vi": "吗 cuối câu."
+      },
+      {
+       "id": "hsk1p3-3-9",
+       "kind": "reorder",
+       "tiles": [
+        "她",
+        "是",
+        "你女朋友",
+        "吗"
+       ],
+       "answers": [
+        "她是你女朋友吗"
+       ],
+       "vi": "Cô ấy là bạn gái của bạn à?",
+       "explain_vi": "吗 cuối câu."
+      },
+      {
+       "id": "hsk1p3-3-10",
+       "kind": "matchQA",
+       "pairs": [
+        {
+         "q": "你是中国人吗",
+         "a": "是，我是中国人"
+        },
+        {
+         "q": "你忙吗",
+         "a": "我不太忙"
+        },
+        {
+         "q": "这是谁",
+         "a": "这是我女朋友"
+        }
+       ],
+       "explain_vi": "Ghép câu hỏi với câu trả lời."
+      }
      ]
     }
    ],
-   "pangdaTip": "Nhất Tuyết là chị họ nhưng Nhất Phi vẫn gọi 姐姐. Người Trung Quốc hay gọi anh chị họ như anh chị ruột – giống người Việt mình!"
+   "pangdaTip": "Nhất Tuyết là chị họ nhưng Nhất Phi vẫn gọi 姐姐. Người Trung Quốc hay gọi anh chị họ như anh chị ruột – giống người Việt mình!",
+   "practice": [
+    {
+     "id": "hsk1r3-3-1",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "妈妈",
+      "姐姐",
+      "老师",
+      "妹妹"
+     ],
+     "answer": 1,
+     "prompt_zh": "一雪是一飞的谁？",
+     "explain_vi": "一飞叫她：姐姐！"
+    },
+    {
+     "id": "hsk1r3-3-2",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不太忙",
+      "还很忙",
+      "不知道",
+      "不忙"
+     ],
+     "answer": 1,
+     "prompt_zh": "一飞的工作怎么样？",
+     "explain_vi": "对，还很忙。"
+    },
+    {
+     "id": "hsk1r3-3-3",
+     "kind": "choice",
+     "prompt_vi": "Theo bài khoá:",
+     "options": [
+      "不太忙",
+      "很忙",
+      "不知道",
+      "还很忙"
+     ],
+     "answer": 0,
+     "prompt_zh": "一雪忙吗？",
+     "explain_vi": "我不太忙。"
+    },
+    {
+     "id": "hsk1r3-3-4",
+     "kind": "judge",
+     "statement_zh": "一飞也很想她们。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": true,
+     "explain_vi": "我也很想你们！"
+    },
+    {
+     "id": "hsk1r3-3-5",
+     "kind": "judge",
+     "statement_zh": "一雪很忙。",
+     "statement_vi": "Theo bài khoá, câu này đúng hay sai?",
+     "answer": false,
+     "explain_vi": "一雪说：我不太忙。"
+    }
+   ]
   }
  ],
  "exercises": [
@@ -888,8 +1447,7 @@
  },
  "tongueTwister": {
   "zh": "四是四，十是十，十四是十四，四十是四十。",
-  "vi": "Bốn là bốn, mười là mười, mười bốn là mười bốn, bốn mươi là bốn mươi. (Luyện phân biệt s / sh)",
-  "audio": "audio/hsk1/3-7.mp3"
+  "vi": "Bốn là bốn, mười là mười, mười bốn là mười bốn, bốn mươi là bốn mươi. (Luyện phân biệt s / sh)"
  },
  "culture": {
   "title_vi": "Tên các nước – mẹo Hán Việt",
