@@ -3,6 +3,8 @@ import type { Snapshot } from '../lib/sync';
 import { getLevel, levels } from '../lib/data';
 import { daysBetween, readJSON, todayStr, writeJSON } from '../lib/util';
 import type { PinyinMode, TranslationMode } from '../types';
+import type { RoomState } from '../room/bamboo';
+import { STREAK_MILESTONES } from '../room/rewards';
 
 // ===== Kiểu dữ liệu lưu trong localStorage =====
 export interface LessonProg { sections: string[]; exScore?: number; completed?: boolean; gamesPlayed?: string[] }
@@ -25,8 +27,8 @@ export interface LevelProg {
   /** bài viết đã nộp (bài mới nhất của mỗi bài học) */
   writings?: Record<number, { qid: string; prompt: string; text: string; chars: number; at: number }>;
 }
-export interface GlobalProg { xp: number; badges: string[]; streak: { count: number; last: string | null }; lastLevel: string; lastVisit: string | null }
-export interface Settings { pinyin: 'level' | PinyinMode; translation: 'level' | TranslationMode; speed: number | null; scene: 'auto' | string }
+export interface GlobalProg { xp: number; badges: string[]; streak: { count: number; last: string | null }; lastLevel: string; lastVisit: string | null; room?: RoomState }
+export interface Settings { pinyin: 'level' | PinyinMode; translation: 'level' | TranslationMode; speed: number | null; scene: 'auto' | string; /** Pàngdá mặc đồ trong Phòng trên toàn website */ wearOutfit?: boolean }
 
 const emptyLevel = (): LevelProg => ({ lessons: {}, homework: {}, known: [], wrong: {}, games: {}, review: {}, exams: {} });
 const emptyGlobal = (): GlobalProg => ({ xp: 0, badges: [], streak: { count: 0, last: null }, lastLevel: 'hsk1', lastVisit: null });
@@ -39,14 +41,23 @@ export const BADGES: Record<string, { emoji: string; name: string; desc: string 
   'words-100': { emoji: '📚', name: 'Thuộc 100 từ', desc: 'Đánh dấu thuộc 100 từ vựng' },
   'hw-streak-5': { emoji: '🏅', name: 'Chăm làm bài tập', desc: '5 bài tập liên tiếp đạt ≥ 90%' },
   'perfect-hw': { emoji: '💯', name: 'Điểm tuyệt đối', desc: 'Một bài tập về nhà đạt 100%' },
+  'streak-3': { emoji: '✨', name: 'Ba ngày chăm chỉ', desc: 'Học 3 ngày liên tiếp' },
   'streak-7': { emoji: '🔥', name: 'Một tuần không nghỉ', desc: 'Học 7 ngày liên tiếp' },
+  'streak-14': { emoji: '🌟', name: 'Hai tuần bền bỉ', desc: 'Học 14 ngày liên tiếp' },
+  'streak-30': { emoji: '🏆', name: 'Một tháng kiên trì', desc: 'Học 30 ngày liên tiếp' },
 };
 
 const lkey = (level: string) => `progress.${level}`;
 
+/** thời điểm vừa nhận dữ liệu đồng bộ – hiệu ứng "+măng" bỏ qua thay đổi do đồng bộ */
+export let lastSyncApplyAt = 0;
+
 interface Store {
   global: GlobalProg;
   settings: Settings;
+  /** tiến độ mọi khoá */
+  all: Record<string, LevelProg>;
+  updateRoom(fn: (r: RoomState | undefined) => RoomState): void;
   level(levelId: string): LevelProg;
   updateLevel(levelId: string, fn: (p: LevelProg) => LevelProg | void): void;
   markSection(levelId: string, lessonId: number, key: string): void;
@@ -105,10 +116,14 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         s.count = s.last && daysBetween(s.last, today) === 1 ? s.count + 1 : 1;
         s.last = today;
       }
-      const badges = s.count >= 7 && !g.badges.includes('streak-7') ? [...g.badges, 'streak-7'] : g.badges;
+      // mốc chuỗi ngày (3/7/14/30) lưu vào badges → thưởng măng đúng một lần
+      const reached = STREAK_MILESTONES.filter((m) => s.count >= m).map((m) => `streak-${m}`).filter((b) => !g.badges.includes(b));
+      const badges = reached.length ? [...g.badges, ...reached] : g.badges;
       return { ...g, streak: s, badges, lastVisit: today, lastLevel: levelId ?? g.lastLevel };
     });
   }, [saveGlobal]);
+
+  const updateRoom = useCallback((fn: (r: RoomState | undefined) => RoomState) => saveGlobal((g) => ({ ...g, room: fn(g.room) })), [saveGlobal]);
 
   const addXP = useCallback((n: number) => saveGlobal((g) => ({ ...g, xp: g.xp + n })), [saveGlobal]);
 
@@ -194,6 +209,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
 
   const getSnapshot = useCallback((): Snapshot => ({ version: 1, global: latest.current.global, levels: latest.current.levelsState }), []);
   const applySnapshot = useCallback((s: Snapshot) => {
+    lastSyncApplyAt = Date.now();
     const g = { ...emptyGlobal(), ...s.global };
     writeJSON('pangda.global', g);
     setGlobal(g);
@@ -206,12 +222,15 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const value = useMemo<Store>(() => ({
-    global, settings, level, updateLevel, markSection, addXP, award, touch, setSettings, toggleKnown, recordGame,
+    global, settings, all: levelsState, updateRoom, level, updateLevel, markSection, addXP, award, touch, setSettings, toggleKnown, recordGame,
     lastBadge, clearLastBadge: () => setLastBadge(null), exportAll, importAll, resetAll, version, getSnapshot, applySnapshot,
-  }), [global, settings, level, updateLevel, markSection, addXP, award, touch, setSettings, toggleKnown, recordGame, lastBadge, exportAll, importAll, resetAll, version, getSnapshot, applySnapshot]);
+  }), [global, settings, levelsState, updateRoom, level, updateLevel, markSection, addXP, award, touch, setSettings, toggleKnown, recordGame, lastBadge, exportAll, importAll, resetAll, version, getSnapshot, applySnapshot]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
+
+/** như useProgress nhưng không báo lỗi khi nằm ngoài ProgressProvider */
+export const useProgressOptional = () => useContext(Ctx);
 
 export function useProgress() {
   const c = useContext(Ctx);
