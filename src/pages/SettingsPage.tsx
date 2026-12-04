@@ -48,6 +48,10 @@ export default function SettingsPage() {
           <PandaMascot mood="wave" size={90} />
           <p className="text-muted">Khăn quàng của Pàngdá đổi màu theo theme bạn chọn.</p>
         </div>
+        <label className="flex cursor-pointer items-center gap-3">
+          <input type="checkbox" className="h-5 w-5 accent-[rgb(var(--c-primary))]" checked={!!settings.wearOutfit} onChange={(e) => setSettings({ wearOutfit: e.target.checked })} />
+          <span className="font-semibold">Pàngdá Mặc Đồ Của Tôi Trên Toàn Website <span className="block text-sm font-normal text-muted">Phụ kiện mua trong <Link to="/phong" className="underline">Phòng Của Pàngdá</Link> sẽ hiện ở mọi trang.</span></span>
+        </label>
         <fieldset>
           <legend className="mb-2 font-bold">Theme màu</legend>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">

@@ -1,3 +1,4 @@
+import { BambooIcon, useBamboo } from '../room/wallet';
 import { useHomeLevel } from '../lib/courseAccess';
 import { Link } from 'react-router-dom';
 import { PandaMascot } from '../components/panda/PandaMascot';
@@ -63,6 +64,8 @@ export default function HomePage() {
         </section>
       )}
 
+      <RoomEntry />
+
       <section className="grid gap-4 sm:grid-cols-3">
         <div className="card text-center">
           <p className="text-4xl" aria-hidden>🔥</p>
@@ -119,5 +122,20 @@ export default function HomePage() {
         <Link to="/ngu-phap" className="btn-ghost">🧩 Kho ngữ pháp</Link>
       </div>
     </div>
+  );
+}
+
+function RoomEntry() {
+  const { balance, hasNew } = useBamboo();
+  return (
+    <Link to="/phong" className="card card-lift relative flex items-center gap-4 !py-3">
+      <span className="text-4xl" aria-hidden>🏡</span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-display text-lg font-bold">Phòng Của Pàngdá</span>
+        <span className="block text-sm text-muted">Dùng măng tre để trang trí phòng, mua phụ kiện cho Pàngdá và ôn từ vựng.</span>
+      </span>
+      <span className="chip !cursor-pointer"><BambooIcon size={18} /> {Math.max(0, balance)}</span>
+      {hasNew && <span className="absolute right-3 top-3 h-3 w-3 rounded-full bg-bad" aria-label="Có đồ mới" />}
+    </Link>
   );
 }
