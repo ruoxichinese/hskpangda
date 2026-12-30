@@ -1,41 +1,594 @@
 {
  "lessonId": 18,
  "level": "hsk3",
- "status": "draft",
+ "status": "ready",
+ "pinyin": false,
+ "audio": "audio/hsk3/wb/18.mp3",
+ "source_vi": "Bài tập trong sách bài tập 新HSK教程3 学练手册",
  "sections": [
   {
-   "type": "reading",
-   "part": "A1–A2",
-   "title_vi": "Đọc hiểu",
-   "passage": {
-    "zh": "",
-    "vi": ""
-   },
-   "questions": []
+   "type": "vocab",
+   "part": "一",
+   "title_vi": "Chữ Hán dễ nhầm & chữ đa âm",
+   "instructions_vi": "Chọn chữ hoặc cách đọc đúng.",
+   "questions": [
+    {
+     "id": "h1",
+     "kind": "mcq",
+     "options": [
+      "日",
+      "目"
+     ],
+     "answer": 0,
+     "explain_vi": "节日: chữ 日 chỉ có một nét ngang ở giữa.",
+     "fixed": true,
+     "prompt_zh": "春节是中国最重要的节（　）。",
+     "num": "Chữ Hán 1"
+    },
+    {
+     "id": "h2",
+     "kind": "mcq",
+     "options": [
+      "日",
+      "目"
+     ],
+     "answer": 1,
+     "explain_vi": "节目: chữ 目 có hai nét ngang ở giữa.",
+     "fixed": true,
+     "prompt_zh": "你要表演什么节（　）？",
+     "num": "Chữ Hán 2"
+    },
+    {
+     "id": "h3",
+     "kind": "mcq",
+     "options": [
+      "dé",
+      "děi"
+     ],
+     "answer": 0,
+     "explain_vi": "得到 dédào = đạt được.",
+     "fixed": true,
+     "prompt_zh": "“得到”中的“得”读：",
+     "num": "Chữ Hán 3"
+    },
+    {
+     "id": "h4",
+     "kind": "mcq",
+     "options": [
+      "dé",
+      "de"
+     ],
+     "answer": 1,
+     "explain_vi": "懂得 dǒngde: 得 đọc nhẹ de.",
+     "fixed": true,
+     "prompt_zh": "“懂得”中的“得”读：",
+     "num": "Chữ Hán 4"
+    },
+    {
+     "id": "h5",
+     "kind": "mcq",
+     "options": [
+      "dé",
+      "děi"
+     ],
+     "answer": 1,
+     "explain_vi": "得去 děi qù = phải đi.",
+     "fixed": true,
+     "prompt_zh": "“得去”中的“得”读：",
+     "num": "Chữ Hán 5"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "part": "二",
+   "title_vi": "Từ ngữ theo chủ đề",
+   "instructions_vi": "Đọc bảng từ, rồi chọn từ thích hợp điền vào chỗ trống.",
+   "questions": [
+    {
+     "id": "v1",
+     "kind": "cloze",
+     "text": "（1）谢谢您的礼物，那我就{{1}}下了。\n（2）{{2}}的时候，北方人都要吃饺子。\n（3）六岁{{3}}的孩子和六十岁以上的老人都不用买票。\n（4）就要过春节了，你们打算怎样{{4}}？\n（5）去年我去朋友家做客，那是我第一次跟他的家人{{5}}。",
+     "bank": [
+      "收",
+      "春节",
+      "以下",
+      "过节",
+      "见面",
+      "以上",
+      "请客"
+     ],
+     "answers": [
+      "收",
+      "春节",
+      "以下",
+      "过节",
+      "见面"
+     ],
+     "explain_vi": "收下 · 春节 · 六岁以下 · 怎样过节 · 跟家人见面.",
+     "num": "Từ vựng"
+    }
+   ],
+   "wordTable": [
+    {
+     "head": "Đón lễ Tết",
+     "words": [
+      "春节",
+      "新年",
+      "过节",
+      "节日",
+      "收",
+      "总",
+      "见面",
+      "家人",
+      "饺子",
+      "饭馆",
+      "请客",
+      "做客",
+      "聊天儿",
+      "花",
+      "假期",
+      "晚会",
+      "节目"
+     ]
+    },
+    {
+     "head": "Thời gian, số lượng",
+     "words": [
+      "前年",
+      "去年",
+      "今年",
+      "明年",
+      "后年",
+      "前天",
+      "昨天",
+      "今天",
+      "明天",
+      "后天",
+      "以上",
+      "以下"
+     ]
+    },
+    {
+     "head": "Kết hợp thường gặp",
+     "words": [
+      "过春节",
+      "过新年",
+      "新年晚会",
+      "送花",
+      "收下",
+      "收到礼物",
+      "跟家人见面",
+      "和朋友聊天儿",
+      "包饺子",
+      "表演节目",
+      "看节目",
+      "一年以上"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第一部分",
+   "title_vi": "Nghe – chọn tranh (câu 1–3)",
+   "instructions_vi": "Mỗi đoạn hội thoại đọc hai lần. Chọn tranh phù hợp nhất.",
+   "questions": [
+    {
+     "id": "1",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 这是你小时候的照片吗？——对，照相的时候我才出生一个月。 → em bé sơ sinh.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 81.0,
+      "end": 102.5
+     },
+     "num": "1"
+    },
+    {
+     "id": "2",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 你们家怎样过春节？——我们一家人会一起包饺子，然后边吃边聊。 → gia đình gói sủi cảo.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 103.0,
+      "end": 128.5
+     },
+     "num": "2"
+    },
+    {
+     "id": "3",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 我太渴了，去买瓶矿泉水。 → nước khoáng.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 129.0,
+      "end": 155.5
+     },
+     "num": "3"
+    }
+   ],
+   "images": [
+    {
+     "key": "A",
+     "img": "hw-18/l1-a.jpg"
+    },
+    {
+     "key": "B",
+     "img": "hw-18/l1-b.jpg"
+    },
+    {
+     "key": "C",
+     "img": "hw-18/l1-c.jpg"
+    },
+    {
+     "key": "D",
+     "img": "hw-18/l1-d.jpg"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第二部分",
+   "title_vi": "Nghe – hội thoại (câu 4–6)",
+   "instructions_vi": "Mỗi đoạn hội thoại và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "4",
+     "kind": "mcq",
+     "options": [
+      "很聪明",
+      "常看书",
+      "爱旅游"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 不是因为我聪明，是因为我看的书多，只要有时间我就看书。",
+     "fixed": true,
+     "audio": {
+      "start": 211.5,
+      "end": 262.5
+     },
+     "num": "4"
+    },
+    {
+     "id": "5",
+     "kind": "mcq",
+     "options": [
+      "飞机上",
+      "出租车上",
+      "国家图书馆"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 请问还要多长时间才能到国家图书馆？——大概还得二三十分钟……快到时我会叫您。 → đang trên taxi.",
+     "fixed": true,
+     "audio": {
+      "start": 263.0,
+      "end": 308.5
+     },
+     "num": "5"
+    },
+    {
+     "id": "6",
+     "kind": "mcq",
+     "options": [
+      "经常跑步",
+      "昨天跑步了",
+      "昨天去爬山了"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 你是从昨天起才开始跑步的吧？ (Mới bắt đầu chạy hôm qua, không phải chạy thường xuyên.)",
+     "fixed": true,
+     "audio": {
+      "start": 310.5,
+      "end": 368.5
+     },
+     "num": "6"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第三部分",
+   "title_vi": "Nghe – đoạn văn (câu 7–10)",
+   "instructions_vi": "Mỗi đoạn nói và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "7",
+     "kind": "mcq",
+     "options": [
+      "去睡觉",
+      "看电视",
+      "去爬山"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 爸，您别看电视了，早点儿睡吧。",
+     "fixed": true,
+     "audio": {
+      "start": 427.0,
+      "end": 468.5
+     },
+     "num": "7"
+    },
+    {
+     "id": "8",
+     "kind": "mcq",
+     "options": [
+      "银行经理",
+      "爱人的弟弟",
+      "自己的男朋友"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 小月，我给你介绍个男朋友吧，是我爱人的弟弟。",
+     "fixed": true,
+     "audio": {
+      "start": 469.5,
+      "end": 515.5
+     },
+     "num": "8"
+    },
+    {
+     "id": "9",
+     "kind": "mcq",
+     "options": [
+      "看电影",
+      "出去旅游",
+      "在家里吃饭"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 过去春节那天老人和孩子们都在家里吃饭。",
+     "fixed": true,
+     "audio": {
+      "start": 518.5,
+      "end": 640.0
+     },
+     "num": "9"
+    },
+    {
+     "id": "10",
+     "kind": "mcq",
+     "options": [
+      "看电视",
+      "玩电脑游戏",
+      "去饭馆吃饭"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 现在……很多人更愿意去饭馆吃饭。",
+     "fixed": true,
+     "audio": {
+      "start": 518.5,
+      "end": 640.0
+     },
+     "num": "10"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A3",
-   "title_vi": "Nối câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Đọc – nối câu (câu 11–15)",
+   "instructions_vi": "Chọn câu trả lời phù hợp cho mỗi câu.",
+   "questions": [
+    {
+     "id": "11-15",
+     "kind": "match",
+     "pairs": [
+      {
+       "q": "从明天起，我要每天出去跑步。",
+       "a": "希望你这次能坚持下去。"
+      },
+      {
+       "q": "你看起来很难过，发生什么事了？",
+       "a": "我的笔记本电脑坏了，里面有很重要的东西。"
+      },
+      {
+       "q": "新年快乐，这是我给你准备的礼物。",
+       "a": "谢谢你想着我，那我就收下了。"
+      },
+      {
+       "q": "女儿上学后，老师和同学对她的影响很大。",
+       "a": "是的，她变得比以前更懂得关心别人了。"
+      },
+      {
+       "q": "我刚来留学不久，对这里的环境还不太了解。",
+       "a": "这个星期我都有时间，可以带你到处看看。"
+      }
+     ],
+     "explain_vi": "Bắt đầu chạy bộ → 坚持下去; buồn vì sao → 电脑坏了; tặng quà → 收下了; con gái thay đổi → 懂得关心别人; mới đến → 带你到处看看.",
+     "num": "11–15"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A4",
-   "title_vi": "Chọn từ điền vào chỗ trống",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Đọc – chọn từ điền (câu 16–20)",
+   "instructions_vi": "Chọn từ thích hợp điền vào chỗ trống. Có một từ thừa.",
+   "questions": [
+    {
+     "id": "16-20",
+     "kind": "cloze",
+     "text": "16. 黄叔叔和李{{1}}已经结婚15年了。\n17. 经理说我们这个月的工作{{2}}得特别好。\n18. 今天是这个{{3}}的最后一天，明天就放假了。\n19. A：你汉语说得真好，学了多长时间了？ B：{{4}}有三年了吧。\n20. A：老师，{{5}}快乐！这是我们班同学送您的礼物。 B：谢谢大家，我非常喜欢这个礼物。",
+     "bank": [
+      "学期",
+      "阿姨",
+      "完成",
+      "节日",
+      "鞋",
+      "大概"
+     ],
+     "answers": [
+      "阿姨",
+      "完成",
+      "学期",
+      "大概",
+      "节日"
+     ],
+     "explain_vi": "李阿姨 · 完成得好 · 这个学期 · 大概三年 · 节日快乐.",
+     "num": "16–20"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "part": "第三部分",
+   "title_vi": "Đọc hiểu (câu 21–24)",
+   "instructions_vi": "Đọc đoạn văn rồi chọn đáp án đúng cho câu có dấu ★.",
+   "questions": [
+    {
+     "id": "21",
+     "kind": "mcq",
+     "options": [
+      "十块钱",
+      "一两块钱",
+      "十几块钱"
+     ],
+     "answer": 1,
+     "explain_vi": "一斤才一两块钱.",
+     "fixed": true,
+     "prompt_zh": "问：一斤西瓜多少钱？",
+     "context_zh": "西瓜是夏天最常见的水果，这个季节的西瓜又大又甜，而且很便宜，一斤才一两块钱。",
+     "num": "21"
+    },
+    {
+     "id": "22",
+     "kind": "mcq",
+     "options": [
+      "已经一岁了",
+      "今天过生日",
+      "是12月出生的"
+     ],
+     "answer": 2,
+     "explain_vi": "去年冬天出生，到今年12月9日就一岁了 → sinh ngày 9/12; bây giờ chưa tròn một tuổi.",
+     "fixed": true,
+     "prompt_zh": "★ 关于他女儿，可以知道什么？",
+     "context_zh": "我女儿是去年冬天出生的，到今年12月9日就一岁了。到时候，我会请孩子的爷爷奶奶来家里吃饭，给她过第一个生日。",
+     "num": "22"
+    },
+    {
+     "id": "23",
+     "kind": "mcq",
+     "options": [
+      "不想去",
+      "要开会",
+      "想喝饮料"
+     ],
+     "answer": 1,
+     "explain_vi": "公司要开一个重要的会议，我们都得参加.",
+     "fixed": true,
+     "prompt_zh": "★ 他为什么现在不跟张叔叔见面？",
+     "context_zh": "张叔叔，我刚才给您打电话，您没接，是不是已经出发了？真不好意思，经理刚刚告诉我，公司要开一个重要的会议，我们都得参加，所以我会晚到一会儿。您到了的话，就先点杯饮料，等我一会儿。我一开完会就去找您。",
+     "num": "23"
+    },
+    {
+     "id": "24",
+     "kind": "mcq",
+     "options": [
+      "回家",
+      "等等他",
+      "参加会议"
+     ],
+     "answer": 1,
+     "explain_vi": "就先点杯饮料，等我一会儿.",
+     "fixed": true,
+     "prompt_zh": "★ 他让张叔叔做什么？",
+     "context_zh": "张叔叔，我刚才给您打电话，您没接，是不是已经出发了？真不好意思，经理刚刚告诉我，公司要开一个重要的会议，我们都得参加，所以我会晚到一会儿。您到了的话，就先点杯饮料，等我一会儿。我一开完会就去找您。",
+     "num": "24"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B1",
-   "title_vi": "Sắp xếp từ thành câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Viết chữ Hán theo pinyin (câu 25–27)",
+   "instructions_vi": "Viết chữ Hán đúng với pinyin.",
+   "questions": [
+    {
+     "id": "25",
+     "kind": "charFill",
+     "text": "这家公司___展得很快，越来越有名了。",
+     "pinyin": "fā",
+     "answer": "发",
+     "explain_vi": "发展 = phát triển.",
+     "num": "25"
+    },
+    {
+     "id": "26",
+     "kind": "charFill",
+     "text": "小李___毕业就得到了一个出国工作的机会。",
+     "pinyin": "gāng",
+     "answer": "刚",
+     "explain_vi": "刚毕业 = vừa tốt nghiệp.",
+     "num": "26"
+    },
+    {
+     "id": "27",
+     "kind": "charFill",
+     "text": "妈妈___为我结婚的事情着急，可对我来说，现在工作更重要。",
+     "pinyin": "zǒng",
+     "answer": "总",
+     "explain_vi": "总 = luôn luôn.",
+     "num": "27"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B2",
-   "title_vi": "Dịch sang tiếng Trung",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Nhìn tranh, dùng từ đặt câu (câu 28–30)",
+   "instructions_vi": "Nhìn tranh, dùng từ cho sẵn đặt một câu hoàn chỉnh.",
+   "questions": [
+    {
+     "id": "28",
+     "kind": "sentence",
+     "img": "hw-18/w28.jpg",
+     "word": "出发",
+     "sample": "他拿着行李箱从机场出发了。",
+     "explain_vi": "出发 = xuất phát.",
+     "num": "28"
+    },
+    {
+     "id": "29",
+     "kind": "sentence",
+     "img": "hw-18/w29.jpg",
+     "word": "坚持",
+     "sample": "他每天都坚持练习打网球。",
+     "explain_vi": "坚持 = kiên trì.",
+     "num": "29"
+    },
+    {
+     "id": "30",
+     "kind": "sentence",
+     "img": "hw-18/w30.jpg",
+     "word": "完成",
+     "sample": "他终于完成了工作，高兴极了。",
+     "explain_vi": "完成 = hoàn thành.",
+     "num": "30"
+    }
+   ]
   }
  ]
 }

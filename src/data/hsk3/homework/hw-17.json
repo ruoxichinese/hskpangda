@@ -1,41 +1,587 @@
 {
  "lessonId": 17,
  "level": "hsk3",
- "status": "draft",
+ "status": "ready",
+ "pinyin": false,
+ "audio": "audio/hsk3/wb/17.mp3",
+ "source_vi": "Bài tập trong sách bài tập 新HSK教程3 学练手册",
  "sections": [
   {
-   "type": "reading",
-   "part": "A1–A2",
-   "title_vi": "Đọc hiểu",
-   "passage": {
-    "zh": "",
-    "vi": ""
-   },
-   "questions": []
+   "type": "vocab",
+   "part": "一",
+   "title_vi": "Chữ Hán dễ nhầm & chữ đa âm",
+   "instructions_vi": "Chọn chữ hoặc cách đọc đúng.",
+   "questions": [
+    {
+     "id": "h1",
+     "kind": "mcq",
+     "options": [
+      "外",
+      "处"
+     ],
+     "answer": 0,
+     "explain_vi": "外卖: chữ 外 bên trái là 夕.",
+     "fixed": true,
+     "prompt_zh": "我只有忙的时候才点（　）卖。",
+     "num": "Chữ Hán 1"
+    },
+    {
+     "id": "h2",
+     "kind": "mcq",
+     "options": [
+      "外",
+      "处"
+     ],
+     "answer": 1,
+     "explain_vi": "到处: chữ 处 có nét 夂 bao quanh 卜.",
+     "fixed": true,
+     "prompt_zh": "同学们正到（　）找工作呢。",
+     "num": "Chữ Hán 2"
+    },
+    {
+     "id": "h3",
+     "kind": "mcq",
+     "options": [
+      "wèi",
+      "wéi"
+     ],
+     "answer": 0,
+     "explain_vi": "为了 wèile = để, vì.",
+     "fixed": true,
+     "prompt_zh": "“为了”中的“为”读：",
+     "num": "Chữ Hán 3"
+    },
+    {
+     "id": "h4",
+     "kind": "mcq",
+     "options": [
+      "wèi",
+      "wéi"
+     ],
+     "answer": 1,
+     "explain_vi": "认为 rènwéi = cho rằng.",
+     "fixed": true,
+     "prompt_zh": "“认为”中的“为”读：",
+     "num": "Chữ Hán 4"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "part": "二",
+   "title_vi": "Từ ngữ theo chủ đề",
+   "instructions_vi": "Đọc bảng từ, rồi chọn từ thích hợp điền vào chỗ trống.",
+   "questions": [
+    {
+     "id": "v1",
+     "kind": "cloze",
+     "text": "（1）因为姐姐{{1}}狗，所以我们家没有养狗。\n（2）她打了妹妹几下，妹妹就{{2}}起来了。\n（3）我遇到了一个{{3}}，你能帮我解决一下吗？\n（4）这些题不难，但是{{4}}做错，大家最好认真一些。\n（5）他把我的词典拿走了，也没有告诉我一声，真让人{{5}}。",
+     "bank": [
+      "害怕",
+      "哭",
+      "难题",
+      "容易",
+      "生气",
+      "聪明",
+      "放心"
+     ],
+     "answers": [
+      "害怕",
+      "哭",
+      "难题",
+      "容易",
+      "生气"
+     ],
+     "explain_vi": "害怕狗 · 哭起来 · 一个难题 · 容易做错 · 让人生气.",
+     "num": "Từ vựng"
+    }
+   ],
+   "wordTable": [
+    {
+     "head": "Cảm xúc, hành vi",
+     "words": [
+      "害怕",
+      "生气",
+      "难过",
+      "高兴",
+      "快乐",
+      "开心",
+      "不好意思",
+      "着急",
+      "急",
+      "担心",
+      "满意",
+      "紧张",
+      "放心",
+      "哭",
+      "笑"
+     ]
+    },
+    {
+     "head": "Vấn đề, gợi ý",
+     "words": [
+      "难题",
+      "有关",
+      "认为",
+      "以为",
+      "同意",
+      "比如",
+      "查",
+      "回答",
+      "方向",
+      "方法",
+      "办法",
+      "怎么办",
+      "解决",
+      "常见",
+      "聪明",
+      "有用",
+      "容易",
+      "简单",
+      "难",
+      "最好"
+     ]
+    },
+    {
+     "head": "Kết hợp thường gặp",
+     "words": [
+      "感到害怕",
+      "觉得生气",
+      "高兴地笑了",
+      "哭起来了",
+      "遇到难题",
+      "解决难题",
+      "回答问题",
+      "两种方法",
+      "跟历史有关",
+      "不同意",
+      "容易解决",
+      "非常有用"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第一部分",
+   "title_vi": "Nghe – chọn tranh (câu 1–3)",
+   "instructions_vi": "Mỗi đoạn hội thoại đọc hai lần. Chọn tranh phù hợp nhất.",
+   "questions": [
+    {
+     "id": "1",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 你的手机怎么关机了？——手机没电了。 → điện thoại hết pin.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 81.5,
+      "end": 103.5
+     },
+     "num": "1"
+    },
+    {
+     "id": "2",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 你已经住到新家里了吗？——我还没搬呢，屋子里还没打扫好。 → căn phòng trống.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 104.5,
+      "end": 127.5
+     },
+     "num": "2"
+    },
+    {
+     "id": "3",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 我很害怕，不想看这个电影了。——那我们换个电影看吧。 → hai người sợ hãi xem phim.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 128.5,
+      "end": 150.5
+     },
+     "num": "3"
+    }
+   ],
+   "images": [
+    {
+     "key": "A",
+     "img": "hw-17/l1-a.jpg"
+    },
+    {
+     "key": "B",
+     "img": "hw-17/l1-b.jpg"
+    },
+    {
+     "key": "C",
+     "img": "hw-17/l1-c.jpg"
+    },
+    {
+     "key": "D",
+     "img": "hw-17/l1-d.jpg"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第二部分",
+   "title_vi": "Nghe – hội thoại (câu 4–6)",
+   "instructions_vi": "Mỗi đoạn hội thoại và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "4",
+     "kind": "mcq",
+     "options": [
+      "是最好的",
+      "能解决问题",
+      "客人不会满意"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 我认为这样做客人是不会满意的。",
+     "fixed": true,
+     "audio": {
+      "start": 209.5,
+      "end": 252.5
+     },
+     "num": "4"
+    },
+    {
+     "id": "5",
+     "kind": "mcq",
+     "options": [
+      "非常重要",
+      "让女的很生气",
+      "经理都同意了"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 我们的那些要求经理都同意了。",
+     "fixed": true,
+     "audio": {
+      "start": 253.8,
+      "end": 300.5
+     },
+     "num": "5"
+    },
+    {
+     "id": "6",
+     "kind": "mcq",
+     "options": [
+      "牙疼",
+      "生气了",
+      "对工作不满意"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 刘经理是不是生气了？——没有，他就是牙有点儿疼。",
+     "fixed": true,
+     "audio": {
+      "start": 302.5,
+      "end": 357.5
+     },
+     "num": "6"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第三部分",
+   "title_vi": "Nghe – đoạn văn (câu 7–10)",
+   "instructions_vi": "Mỗi đoạn nói và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "7",
+     "kind": "mcq",
+     "options": [
+      "别害怕",
+      "记得带笔",
+      "快点儿回答"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 小明，这次考试很简单，你别害怕……回答的时候慢慢说就可以了。",
+     "fixed": true,
+     "audio": {
+      "start": 416.0,
+      "end": 462.5
+     },
+     "num": "7"
+    },
+    {
+     "id": "8",
+     "kind": "mcq",
+     "options": [
+      "早上上班时",
+      "想锻炼身体时",
+      "拿很多东西时"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 爸爸只有拿很多东西时才会坐电梯，因为他认为走楼梯可以锻炼身体。",
+     "fixed": true,
+     "audio": {
+      "start": 463.0,
+      "end": 508.5
+     },
+     "num": "8"
+    },
+    {
+     "id": "9",
+     "kind": "mcq",
+     "options": [
+      "床",
+      "面包",
+      "饺子"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 他们会准备一些面包和饮料，还有冰激凌。",
+     "fixed": true,
+     "audio": {
+      "start": 511.5,
+      "end": 640.0
+     },
+     "num": "9"
+    },
+    {
+     "id": "10",
+     "kind": "mcq",
+     "options": [
+      "每天都有比赛",
+      "打累了可以吃冰激凌",
+      "只有朋友才能一起玩"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 我打球打累了，喝杯饮料，再吃个冰激凌…… (Chỉ “thường xuyên” có thi đấu, không phải hằng ngày.)",
+     "fixed": true,
+     "audio": {
+      "start": 511.5,
+      "end": 640.0
+     },
+     "num": "10"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A3",
-   "title_vi": "Nối câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Đọc – nối câu (câu 11–15)",
+   "instructions_vi": "Chọn câu trả lời phù hợp cho mỗi câu.",
+   "questions": [
+    {
+     "id": "11-15",
+     "kind": "match",
+     "pairs": [
+      {
+       "q": "你今天怎么这么高兴？",
+       "a": "公司遇到的难题终于被我解决了。"
+      },
+      {
+       "q": "张先生做事很认真，我认为我们要向他学习。",
+       "a": "我同意。只有这样，才能把事情做好。"
+      },
+      {
+       "q": "那个小女孩儿真是又聪明又可爱！",
+       "a": "是的，大家都很喜欢她。"
+      },
+      {
+       "q": "你不是查词典了吗？怎么还写错了？",
+       "a": "不好意思，我查对了，可写错了。"
+      },
+      {
+       "q": "您好，请问去动物园是往这个方向走吗？",
+       "a": "对，前面过马路，马路西边就是。"
+      }
+     ],
+     "explain_vi": "Sao vui thế → 难题被我解决了; học hỏi anh Trương → 只有这样才能做好; khen bé gái → 大家都很喜欢她; tra từ điển mà vẫn sai → 查对了可写错了; hỏi đường → 马路西边就是.",
+     "num": "11–15"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A4",
-   "title_vi": "Chọn từ điền vào chỗ trống",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Đọc – chọn từ điền (câu 16–20)",
+   "instructions_vi": "Chọn từ thích hợp điền vào chỗ trống. Có một từ thừa.",
+   "questions": [
+    {
+     "id": "16-20",
+     "kind": "cloze",
+     "text": "16. 这件衬衫大小合适，{{1}}颜色我不喜欢。\n17. 虽然这些花很{{2}}，但是我不知道它们的名字。\n18. 现在很多人不常做饭了，这可能和人们工作越来越忙{{3}}。\n19. A：你是来自哪个{{4}}的留学生？ B：我是法国人，很高兴能来中国留学。\n20. A：不好意思，{{5}}借了你的伞，昨天忘记还给你了。 B：没关系，你把伞放在我桌子上就行了。",
+     "bank": [
+      "前天",
+      "有关",
+      "常见",
+      "国家",
+      "鞋",
+      "可"
+     ],
+     "answers": [
+      "可",
+      "常见",
+      "有关",
+      "国家",
+      "前天"
+     ],
+     "explain_vi": "可颜色我不喜欢 · 很常见 · 和……有关 · 哪个国家 · 前天借了.",
+     "num": "16–20"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "part": "第三部分",
+   "title_vi": "Đọc hiểu (câu 21–24)",
+   "instructions_vi": "Đọc đoạn văn rồi chọn đáp án đúng cho câu có dấu ★.",
+   "questions": [
+    {
+     "id": "21",
+     "kind": "mcq",
+     "options": [
+      "聪明",
+      "认真",
+      "相信自己"
+     ],
+     "answer": 2,
+     "explain_vi": "只有相信自己，才能真正把事情做好.",
+     "fixed": true,
+     "prompt_zh": "★ 他认为要想把事情做好，什么最重要？",
+     "context_zh": "我认为，一个人做事的时候，虽然聪明和认真都很重要，但是只有相信自己，才能真正把事情做好。",
+     "num": "21"
+    },
+    {
+     "id": "22",
+     "kind": "mcq",
+     "options": [
+      "去中国旅游",
+      "读中文报纸",
+      "多写课本上的句子"
+     ],
+     "answer": 1,
+     "explain_vi": "就是读中文报纸.",
+     "fixed": true,
+     "prompt_zh": "★ 王老师介绍的方法是什么？",
+     "context_zh": "王老师告诉我一个学习汉语、了解中国的好办法，就是读中文报纸，这样能学到有用的句子，更能知道很多中国的新闻。",
+     "num": "22"
+    },
+    {
+     "id": "23",
+     "kind": "mcq",
+     "options": [
+      "我",
+      "妈妈",
+      "弟弟"
+     ],
+     "answer": 2,
+     "explain_vi": "弟弟一个星期就能自己游了.",
+     "fixed": true,
+     "prompt_zh": "★ 谁学会游泳了？",
+     "context_zh": "妈妈让我和弟弟学游泳。弟弟一个星期就能自己游了，可我一个月还没学会。我觉得很奇怪，妈妈告诉我：弟弟总是在水里玩，所以学得快；我因为害怕，只在旁边听别人讲、看别人游，那是学不会的。只有到水里多练习，才能真正学会游泳。",
+     "num": "23"
+    },
+    {
+     "id": "24",
+     "kind": "mcq",
+     "options": [
+      "多练习",
+      "认真听别人讲",
+      "多看别人怎么游"
+     ],
+     "answer": 0,
+     "explain_vi": "只有到水里多练习，才能真正学会游泳.",
+     "fixed": true,
+     "prompt_zh": "★ 妈妈认为学游泳什么最重要？",
+     "context_zh": "妈妈让我和弟弟学游泳。弟弟一个星期就能自己游了，可我一个月还没学会。我觉得很奇怪，妈妈告诉我：弟弟总是在水里玩，所以学得快；我因为害怕，只在旁边听别人讲、看别人游，那是学不会的。只有到水里多练习，才能真正学会游泳。",
+     "num": "24"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B1",
-   "title_vi": "Sắp xếp từ thành câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Viết chữ Hán theo pinyin (câu 25–27)",
+   "instructions_vi": "Viết chữ Hán đúng với pinyin.",
+   "questions": [
+    {
+     "id": "25",
+     "kind": "charFill",
+     "text": "你先慢慢___前走，我买好票就去找你。",
+     "pinyin": "xiàng",
+     "answer": "向",
+     "explain_vi": "向前走 = đi về phía trước.",
+     "num": "25"
+    },
+    {
+     "id": "26",
+     "kind": "charFill",
+     "text": "年轻的时候，我一有机会就到___旅游。",
+     "pinyin": "chù",
+     "answer": "处",
+     "explain_vi": "到处 = khắp nơi.",
+     "num": "26"
+    },
+    {
+     "id": "27",
+     "kind": "charFill",
+     "text": "这句话是什么意思？哪位同学来回___一下？",
+     "pinyin": "dá",
+     "answer": "答",
+     "explain_vi": "回答 = trả lời.",
+     "num": "27"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B2",
-   "title_vi": "Dịch sang tiếng Trung",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Nhìn tranh, dùng từ đặt câu (câu 28–30)",
+   "instructions_vi": "Nhìn tranh, dùng từ cho sẵn đặt một câu hoàn chỉnh.",
+   "questions": [
+    {
+     "id": "28",
+     "kind": "sentence",
+     "img": "hw-17/w28.jpg",
+     "word": "生气",
+     "sample": "他一直玩手机，女朋友生气了。",
+     "explain_vi": "生气 = tức giận.",
+     "num": "28"
+    },
+    {
+     "id": "29",
+     "kind": "sentence",
+     "img": "hw-17/w29.jpg",
+     "word": "容易",
+     "sample": "这次考试很容易，她考得非常好。",
+     "explain_vi": "容易 = dễ.",
+     "num": "29"
+    },
+    {
+     "id": "30",
+     "kind": "sentence",
+     "img": "hw-17/w30.jpg",
+     "word": "留学",
+     "sample": "他们都是来中国留学的学生。",
+     "explain_vi": "留学 = du học.",
+     "num": "30"
+    }
+   ]
   }
  ]
 }

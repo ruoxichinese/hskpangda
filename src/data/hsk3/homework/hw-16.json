@@ -1,41 +1,582 @@
 {
  "lessonId": 16,
  "level": "hsk3",
- "status": "draft",
+ "status": "ready",
+ "pinyin": false,
+ "audio": "audio/hsk3/wb/16.mp3",
+ "source_vi": "Bài tập trong sách bài tập 新HSK教程3 学练手册",
  "sections": [
   {
-   "type": "reading",
-   "part": "A1–A2",
-   "title_vi": "Đọc hiểu",
-   "passage": {
-    "zh": "",
-    "vi": ""
-   },
-   "questions": []
+   "type": "vocab",
+   "part": "一",
+   "title_vi": "Chữ Hán dễ nhầm & chữ đa âm",
+   "instructions_vi": "Chọn chữ hoặc cách đọc đúng.",
+   "questions": [
+    {
+     "id": "h1",
+     "kind": "mcq",
+     "options": [
+      "能",
+      "熊"
+     ],
+     "answer": 0,
+     "explain_vi": "只能: chữ 能 không có bốn chấm ở dưới.",
+     "fixed": true,
+     "prompt_zh": "今天关门了，只（　）明天再去。",
+     "num": "Chữ Hán 1"
+    },
+    {
+     "id": "h2",
+     "kind": "mcq",
+     "options": [
+      "能",
+      "熊"
+     ],
+     "answer": 1,
+     "explain_vi": "熊猫: chữ 熊 có bốn chấm (灬) ở dưới.",
+     "fixed": true,
+     "prompt_zh": "大（　）猫可爱极了。",
+     "num": "Chữ Hán 2"
+    },
+    {
+     "id": "h3",
+     "kind": "mcq",
+     "options": [
+      "zhǎng",
+      "cháng"
+     ],
+     "answer": 0,
+     "explain_vi": "校长 xiàozhǎng = hiệu trưởng.",
+     "fixed": true,
+     "prompt_zh": "“校长”中的“长”读：",
+     "num": "Chữ Hán 3"
+    },
+    {
+     "id": "h4",
+     "kind": "mcq",
+     "options": [
+      "zhǎng",
+      "cháng"
+     ],
+     "answer": 1,
+     "explain_vi": "长 cháng = dài.",
+     "fixed": true,
+     "prompt_zh": "“很长”中的“长”读：",
+     "num": "Chữ Hán 4"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "part": "二",
+   "title_vi": "Từ ngữ theo chủ đề",
+   "instructions_vi": "Đọc bảng từ, rồi chọn từ thích hợp điền vào chỗ trống.",
+   "questions": [
+    {
+     "id": "v1",
+     "kind": "cloze",
+     "text": "（1）你看，那些{{1}}在草地上吃草呢。\n（2）动物园里有很多可爱的{{2}}。\n（3）听见我们的话，他的{{3}}马上变红了。\n（4）虽然{{4}}小猫有点儿难，但是我还是想试试。\n（5）外面下雨了，地上挺脏的，你给小狗洗洗{{5}}吧。",
+     "bank": [
+      "羊",
+      "动物",
+      "脸",
+      "照顾",
+      "脚",
+      "鸟",
+      "国宝"
+     ],
+     "answers": [
+      "羊",
+      "动物",
+      "脸",
+      "照顾",
+      "脚"
+     ],
+     "explain_vi": "羊吃草 · 可爱的动物 · 脸红了 · 照顾小猫 · 洗脚.",
+     "num": "Từ vựng"
+    }
+   ],
+   "wordTable": [
+    {
+     "head": "Động vật",
+     "words": [
+      "大熊猫",
+      "牛",
+      "羊",
+      "鸡",
+      "狗",
+      "猫",
+      "鸟",
+      "动物",
+      "动物园",
+      "国宝",
+      "头"
+     ]
+    },
+    {
+     "head": "Trạng thái, đặc điểm",
+     "words": [
+      "可爱",
+      "脏",
+      "饱",
+      "野生",
+      "奇怪"
+     ]
+    },
+    {
+     "head": "Cơ thể, hành động",
+     "words": [
+      "嘴",
+      "脸",
+      "脚",
+      "眼睛",
+      "养",
+      "张",
+      "照顾",
+      "喜爱",
+      "认得"
+     ]
+    },
+    {
+     "head": "Kết hợp thường gặp",
+     "words": [
+      "国宝大熊猫",
+      "喜爱小动物",
+      "野生动物",
+      "养猫",
+      "一只猫",
+      "一头牛",
+      "一只/条狗",
+      "一只大熊猫",
+      "张嘴",
+      "脸上很脏",
+      "黄牛",
+      "可爱的小鸡"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第一部分",
+   "title_vi": "Nghe – chọn tranh (câu 1–3)",
+   "instructions_vi": "Mỗi đoạn hội thoại đọc hai lần. Chọn tranh phù hợp nhất.",
+   "questions": [
+    {
+     "id": "1",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 这只大熊猫一会儿爬上去，一会儿跳下来，真可爱。 → gấu trúc trèo cây.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 81.0,
+      "end": 108.5
+     },
+     "num": "1"
+    },
+    {
+     "id": "2",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 你想养一只小狗吗？——非常想，但是妈妈说小狗比小猫难照顾，每天都要带它们出门。 → dắt chó đi dạo.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 110.5,
+      "end": 138.5
+     },
+     "num": "2"
+    },
+    {
+     "id": "3",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 你买到票了吗？——周末人太多……一会儿就到我了。 → xếp hàng mua vé.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 140.5,
+      "end": 165.5
+     },
+     "num": "3"
+    }
+   ],
+   "images": [
+    {
+     "key": "A",
+     "img": "hw-16/l1-a.jpg"
+    },
+    {
+     "key": "B",
+     "img": "hw-16/l1-b.jpg"
+    },
+    {
+     "key": "C",
+     "img": "hw-16/l1-c.jpg"
+    },
+    {
+     "key": "D",
+     "img": "hw-16/l1-d.jpg"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第二部分",
+   "title_vi": "Nghe – hội thoại (câu 4–6)",
+   "instructions_vi": "Mỗi đoạn hội thoại và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "4",
+     "kind": "mcq",
+     "options": [
+      "初中",
+      "高中",
+      "大学"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 你就要上高中了，没时间照顾它，上大学再养吧。",
+     "fixed": true,
+     "audio": {
+      "start": 226.0,
+      "end": 270.5
+     },
+     "num": "4"
+    },
+    {
+     "id": "5",
+     "kind": "mcq",
+     "options": [
+      "不喜欢猫",
+      "没时间照顾它们",
+      "她在小猫咖啡馆工作"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 我特别想养猫，可是我工作太忙了，没时间照顾它们。",
+     "fixed": true,
+     "audio": {
+      "start": 278.0,
+      "end": 325.5
+     },
+     "num": "5"
+    },
+    {
+     "id": "6",
+     "kind": "mcq",
+     "options": [
+      "不安全",
+      "天气不好",
+      "动物太少"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 其实我有点儿担心那些动物会不会突然跑过来。 → lo không an toàn.",
+     "fixed": true,
+     "audio": {
+      "start": 333.0,
+      "end": 390.5
+     },
+     "num": "6"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第三部分",
+   "title_vi": "Nghe – đoạn văn (câu 7–10)",
+   "instructions_vi": "Mỗi đoạn nói và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "7",
+     "kind": "mcq",
+     "options": [
+      "不喜欢小动物",
+      "对动物很了解",
+      "在动物园工作"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 丽丽很喜欢动物……关于动物的问题你都可以问她。",
+     "fixed": true,
+     "audio": {
+      "start": 465.5,
+      "end": 505.5
+     },
+     "num": "7"
+    },
+    {
+     "id": "8",
+     "kind": "mcq",
+     "options": [
+      "非常可爱",
+      "吃得很少",
+      "不喜欢爬树"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 它们一会儿睡觉，一会儿爬树，可爱极了。 (Ăn hơn mười tiếng mỗi ngày, không phải ăn ít.)",
+     "fixed": true,
+     "audio": {
+      "start": 507.0,
+      "end": 555.5
+     },
+     "num": "8"
+    },
+    {
+     "id": "9",
+     "kind": "mcq",
+     "options": [
+      "只能住在中国",
+      "去过很多地方",
+      "喜欢它的人不多"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 中国的大熊猫出过国，去过很多地方。",
+     "fixed": true,
+     "audio": {
+      "start": 560.0,
+      "end": 660.0
+     },
+     "num": "9"
+    },
+    {
+     "id": "10",
+     "kind": "mcq",
+     "options": [
+      "一年多",
+      "十多年",
+      "二十年"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 它们一般会在国外生活十多年，然后就会被送回中国来。",
+     "fixed": true,
+     "audio": {
+      "start": 560.0,
+      "end": 660.0
+     },
+     "num": "10"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A3",
-   "title_vi": "Nối câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Đọc – nối câu (câu 11–15)",
+   "instructions_vi": "Chọn câu trả lời phù hợp cho mỗi câu.",
+   "questions": [
+    {
+     "id": "11-15",
+     "kind": "match",
+     "pairs": [
+      {
+       "q": "这张照片是在北京动物园照的吗？",
+       "a": "不是，这是我去中国西南看大熊猫的时候照的。"
+      },
+      {
+       "q": "你怎么知道它还想吃东西？",
+       "a": "一般来说，它吃饱了的话就睡觉了。"
+      },
+      {
+       "q": "它看上去有点儿奇怪，半天没动了。",
+       "a": "医院就在前面那条街上，带它去看看吧。"
+      },
+      {
+       "q": "这个周末你想去哪儿玩？",
+       "a": "公园和动物园我都想去。"
+      },
+      {
+       "q": "这只小狗真可爱，它的耳朵为什么一直动？",
+       "a": "它一边动一边听，它能听见我们听不见的声音。"
+      }
+     ],
+     "explain_vi": "Ảnh chụp ở đâu → 中国西南; sao biết nó còn đói → 吃饱了就睡觉; nằm im mãi → 带它去医院; cuối tuần đi đâu → 公园和动物园; tai cứ động → 能听见声音.",
+     "num": "11–15"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A4",
-   "title_vi": "Chọn từ điền vào chỗ trống",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Đọc – chọn từ điền (câu 16–20)",
+   "instructions_vi": "Chọn từ thích hợp điền vào chỗ trống. Có một từ thừa.",
+   "questions": [
+    {
+     "id": "16-20",
+     "kind": "cloze",
+     "text": "16. 大家都以为他的工作不累，{{1}}他每天早上五点多就起床，去照顾这些小动物。\n17. 我看了一个{{2}}大熊猫的节目，现在非常想去动物园看大熊猫。\n18. 虽然我不能每天在它{{3}}，但是一有时间我就回家看它。\n19. A：前面那只猫{{4}}你家的猫。 B：不是，那是我邻居的猫。\n20. A：你家的狗看见你以后为什么一直叫？ B：我离开家时间太久了，它已经不{{5}}我了。",
+     "bank": [
+      "其实",
+      "好像",
+      "关于",
+      "认得",
+      "鞋",
+      "身边"
+     ],
+     "answers": [
+      "其实",
+      "关于",
+      "身边",
+      "好像",
+      "认得"
+     ],
+     "explain_vi": "其实 · 关于大熊猫 · 在它身边 · 好像 · 不认得我.",
+     "num": "16–20"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "part": "第三部分",
+   "title_vi": "Đọc hiểu (câu 21–24)",
+   "instructions_vi": "Đọc đoạn văn rồi chọn đáp án đúng cho câu có dấu ★.",
+   "questions": [
+    {
+     "id": "21",
+     "kind": "mcq",
+     "options": [
+      "会自己找吃的",
+      "能看清楚东西",
+      "只会等着吃东西"
+     ],
+     "answer": 2,
+     "explain_vi": "只会张着嘴等吃的.",
+     "fixed": true,
+     "prompt_zh": "★ 小鸟现在怎么样？",
+     "context_zh": "这几只小鸟现在什么都不会做，只会张着嘴等吃的，差不多一个星期以后才能用眼睛看这个世界。",
+     "num": "21"
+    },
+    {
+     "id": "22",
+     "kind": "mcq",
+     "options": [
+      "喜欢做游戏",
+      "游得一直很快",
+      "看起来很奇怪"
+     ],
+     "answer": 2,
+     "explain_vi": "这种鱼很奇怪，嘴像鸟一样; bơi lúc nhanh lúc chậm, chỉ “như” đang chơi.",
+     "fixed": true,
+     "prompt_zh": "★ 这种鱼：",
+     "context_zh": "这种鱼很奇怪，嘴像鸟一样，长长的，还有两只大大的眼睛，它在水里游的时候，一会儿快一会儿慢，好像在做游戏。",
+     "num": "22"
+    },
+    {
+     "id": "23",
+     "kind": "mcq",
+     "options": [
+      "医生很忙",
+      "小猫病好了",
+      "医院关门了"
+     ],
+     "answer": 2,
+     "explain_vi": "医院冬天比夏天早关门一个小时，现在医生都下班了.",
+     "fixed": true,
+     "prompt_zh": "★ 丽丽带小猫去医院时，发现：",
+     "context_zh": "丽丽发现她的小猫好像生病了，它一直在沙发上，不吃东西也不愿意动。丽丽很担心，决定带它去家附近的动物医院看看。到了医院门口，她才知道医院冬天比夏天早关门一个小时，现在医生都下班了。丽丽只能先把小猫带回家照顾，明天早上再带它去看医生。",
+     "num": "23"
+    },
+    {
+     "id": "24",
+     "kind": "mcq",
+     "options": [
+      "今天晚上",
+      "明天早上",
+      "明天中午"
+     ],
+     "answer": 1,
+     "explain_vi": "明天早上再带它去看医生.",
+     "fixed": true,
+     "prompt_zh": "★ 丽丽什么时候再带小猫去医院？",
+     "context_zh": "丽丽发现她的小猫好像生病了，它一直在沙发上，不吃东西也不愿意动。丽丽很担心，决定带它去家附近的动物医院看看。到了医院门口，她才知道医院冬天比夏天早关门一个小时，现在医生都下班了。丽丽只能先把小猫带回家照顾，明天早上再带它去看医生。",
+     "num": "24"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B1",
-   "title_vi": "Sắp xếp từ thành câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Viết chữ Hán theo pinyin (câu 25–27)",
+   "instructions_vi": "Viết chữ Hán đúng với pinyin.",
+   "questions": [
+    {
+     "id": "25",
+     "kind": "charFill",
+     "text": "它已经吃___了，现在在我脚边睡觉呢。",
+     "pinyin": "bǎo",
+     "answer": "饱",
+     "explain_vi": "吃饱 = ăn no.",
+     "num": "25"
+    },
+    {
+     "id": "26",
+     "kind": "charFill",
+     "text": "我妹妹从小就喜欢小动___，她一直想养一条小狗。",
+     "pinyin": "wù",
+     "answer": "物",
+     "explain_vi": "动物 = động vật.",
+     "num": "26"
+    },
+    {
+     "id": "27",
+     "kind": "charFill",
+     "text": "这只小鸟一直___着嘴，等着吃东西。",
+     "pinyin": "zhāng",
+     "answer": "张",
+     "explain_vi": "张嘴 = há miệng.",
+     "num": "27"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B2",
-   "title_vi": "Dịch sang tiếng Trung",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Nhìn tranh, dùng từ đặt câu (câu 28–30)",
+   "instructions_vi": "Nhìn tranh, dùng từ cho sẵn đặt một câu hoàn chỉnh.",
+   "questions": [
+    {
+     "id": "28",
+     "kind": "sentence",
+     "img": "hw-16/w28.jpg",
+     "word": "脏",
+     "sample": "孩子和小狗都玩得很脏。",
+     "explain_vi": "脏 = bẩn.",
+     "num": "28"
+    },
+    {
+     "id": "29",
+     "kind": "sentence",
+     "img": "hw-16/w29.jpg",
+     "word": "脸",
+     "sample": "她每天早上起床后先洗脸。",
+     "explain_vi": "脸 = mặt.",
+     "num": "29"
+    },
+    {
+     "id": "30",
+     "kind": "sentence",
+     "img": "hw-16/w30.jpg",
+     "word": "照顾",
+     "sample": "她每天都要照顾这些小狗。",
+     "explain_vi": "照顾 = chăm sóc.",
+     "num": "30"
+    }
+   ]
   }
  ]
 }

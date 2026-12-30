@@ -1,41 +1,575 @@
 {
  "lessonId": 14,
  "level": "hsk3",
- "status": "draft",
+ "status": "ready",
+ "pinyin": false,
+ "audio": "audio/hsk3/wb/14.mp3",
+ "source_vi": "Bài tập trong sách bài tập 新HSK教程3 学练手册",
  "sections": [
   {
-   "type": "reading",
-   "part": "A1–A2",
-   "title_vi": "Đọc hiểu",
-   "passage": {
-    "zh": "",
-    "vi": ""
-   },
-   "questions": []
+   "type": "vocab",
+   "part": "一",
+   "title_vi": "Chữ Hán dễ nhầm & chữ đa âm",
+   "instructions_vi": "Chọn chữ hoặc cách đọc đúng.",
+   "questions": [
+    {
+     "id": "h1",
+     "kind": "mcq",
+     "options": [
+      "听",
+      "诉"
+     ],
+     "answer": 0,
+     "explain_vi": "听说: chữ 听 có bộ 口.",
+     "fixed": true,
+     "prompt_zh": "（　）说你们要表演一个节目。",
+     "num": "Chữ Hán 1"
+    },
+    {
+     "id": "h2",
+     "kind": "mcq",
+     "options": [
+      "听",
+      "诉"
+     ],
+     "answer": 1,
+     "explain_vi": "告诉: chữ 诉 có bộ 讠 (lời nói).",
+     "fixed": true,
+     "prompt_zh": "老师告（　）我们明天不上课。",
+     "num": "Chữ Hán 2"
+    },
+    {
+     "id": "h3",
+     "kind": "mcq",
+     "options": [
+      "xiāng",
+      "xiàng"
+     ],
+     "answer": 0,
+     "explain_vi": "相信 xiāngxìn = tin tưởng.",
+     "fixed": true,
+     "prompt_zh": "“相信”中的“相”读：",
+     "num": "Chữ Hán 3"
+    },
+    {
+     "id": "h4",
+     "kind": "mcq",
+     "options": [
+      "xiāng",
+      "xiàng"
+     ],
+     "answer": 1,
+     "explain_vi": "照相 zhàoxiàng = chụp ảnh.",
+     "fixed": true,
+     "prompt_zh": "“照相”中的“相”读：",
+     "num": "Chữ Hán 4"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "part": "二",
+   "title_vi": "Từ ngữ theo chủ đề",
+   "instructions_vi": "Đọc bảng từ, rồi chọn từ thích hợp điền vào chỗ trống.",
+   "questions": [
+    {
+     "id": "v1",
+     "kind": "cloze",
+     "text": "（1）爷爷喜欢每天一边吃早饭，一边读{{1}}。\n（2）李老师上课的时候讲了一个有意思的{{2}}，我们听得很开心。\n（3）我没看视频，我在看昨天从图书馆网站上借的一本{{3}}。\n（4）今天我只上了一{{4}}课就回家了。\n（5）这个节目介绍了一位中国的{{5}}，几乎每个中国人都认识他。",
+     "bank": [
+      "报纸",
+      "故事",
+      "电子书",
+      "节",
+      "名人",
+      "词典",
+      "视频"
+     ],
+     "answers": [
+      "报纸",
+      "故事",
+      "电子书",
+      "节",
+      "名人"
+     ],
+     "explain_vi": "读报纸 · 讲故事 · 一本电子书 · 一节课 · 一位名人.",
+     "num": "Từ vựng"
+    }
+   ],
+   "wordTable": [
+    {
+     "head": "Đời sống học đường",
+     "words": [
+      "留学生",
+      "女生",
+      "男生",
+      "校长",
+      "名人",
+      "班级",
+      "节",
+      "网站",
+      "视频",
+      "报纸",
+      "电子书",
+      "词典",
+      "字典",
+      "图书馆",
+      "语言"
+     ]
+    },
+    {
+     "head": "Văn nghệ",
+     "words": [
+      "故事",
+      "表演",
+      "节目",
+      "新年",
+      "难听",
+      "难看",
+      "好听",
+      "好看"
+     ]
+    },
+    {
+     "head": "Kết hợp thường gặp",
+     "words": [
+      "讲故事",
+      "读报纸",
+      "借词典",
+      "看视频",
+      "视频网站",
+      "表演节目",
+      "新年晚会",
+      "大学校长",
+      "一节课",
+      "一本电子书",
+      "一位名人",
+      "一种语言"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第一部分",
+   "title_vi": "Nghe – chọn tranh (câu 1–3)",
+   "instructions_vi": "Mỗi đoạn hội thoại đọc hai lần. Chọn tranh phù hợp nhất.",
+   "questions": [
+    {
+     "id": "1",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 这本词典是你的吗？——不是，是我在图书馆借的。 → từ điển.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 81.0,
+      "end": 104.0
+     },
+     "num": "1"
+    },
+    {
+     "id": "2",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 你想在晚会上表演什么节目？——我想唱中文歌。 → cô gái hát.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 104.5,
+      "end": 124.5
+     },
+     "num": "2"
+    },
+    {
+     "id": "3",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 听说你们班的节目最后得了第一名。 → cả lớp biểu diễn trên sân khấu.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 125.5,
+      "end": 151.5
+     },
+     "num": "3"
+    }
+   ],
+   "images": [
+    {
+     "key": "A",
+     "img": "hw-14/l1-a.jpg"
+    },
+    {
+     "key": "B",
+     "img": "hw-14/l1-b.jpg"
+    },
+    {
+     "key": "C",
+     "img": "hw-14/l1-c.jpg"
+    },
+    {
+     "key": "D",
+     "img": "hw-14/l1-d.jpg"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第二部分",
+   "title_vi": "Nghe – hội thoại (câu 4–6)",
+   "instructions_vi": "Mỗi đoạn hội thoại và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "4",
+     "kind": "mcq",
+     "options": [
+      "跳舞",
+      "唱外语歌",
+      "历史故事"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 我们表演的是不同地方的历史故事，特别受欢迎。",
+     "fixed": true,
+     "audio": {
+      "start": 218.5,
+      "end": 262.5
+     },
+     "num": "4"
+    },
+    {
+     "id": "5",
+     "kind": "mcq",
+     "options": [
+      "用手机听书",
+      "去书店买书",
+      "去图书馆借书"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 我很久没去过书店了，我现在都是用手机听书或者看电子书。",
+     "fixed": true,
+     "audio": {
+      "start": 268.8,
+      "end": 313.5
+     },
+     "num": "5"
+    },
+    {
+     "id": "6",
+     "kind": "mcq",
+     "options": [
+      "用字典",
+      "选字典",
+      "参加考试"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 我还是不知道怎么用这本字典。——难什么呀，我教你。",
+     "fixed": true,
+     "audio": {
+      "start": 321.5,
+      "end": 385.5
+     },
+     "num": "6"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第三部分",
+   "title_vi": "Nghe – đoạn văn (câu 7–10)",
+   "instructions_vi": "Mỗi đoạn nói và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "7",
+     "kind": "mcq",
+     "options": [
+      "看书",
+      "听外语故事",
+      "找人帮助她"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 我虽然不常看外语书，但是我喜欢听外语故事。",
+     "fixed": true,
+     "audio": {
+      "start": 445.0,
+      "end": 490.5
+     },
+     "num": "7"
+    },
+    {
+     "id": "8",
+     "kind": "mcq",
+     "options": [
+      "在老师那儿",
+      "在图书馆里",
+      "被别人借走了"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 发现这几本书都被别的班级的留学生借走了。",
+     "fixed": true,
+     "audio": {
+      "start": 491.0,
+      "end": 537.5
+     },
+     "num": "8"
+    },
+    {
+     "id": "9",
+     "kind": "mcq",
+     "options": [
+      "边走边学",
+      "在网上学习",
+      "在教室里学习"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 他们更喜欢在网上学习。",
+     "fixed": true,
+     "audio": {
+      "start": 540.5,
+      "end": 660.0
+     },
+     "num": "9"
+    },
+    {
+     "id": "10",
+     "kind": "mcq",
+     "options": [
+      "很方便",
+      "没意思",
+      "让人不开心"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 他们觉得这样学习不但特别方便，而且也更有意思。",
+     "fixed": true,
+     "audio": {
+      "start": 540.5,
+      "end": 660.0
+     },
+     "num": "10"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A3",
-   "title_vi": "Nối câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Đọc – nối câu (câu 11–15)",
+   "instructions_vi": "Chọn câu trả lời phù hợp cho mỗi câu.",
+   "questions": [
+    {
+     "id": "11-15",
+     "kind": "match",
+     "pairs": [
+      {
+       "q": "你在看什么呢？",
+       "a": "一本介绍中国历史和文化的电子书。"
+      },
+      {
+       "q": "这本词典太旧了，我想买个电子词典。",
+       "a": "我有一个，不常用，我借给你吧。"
+      },
+      {
+       "q": "昨天的新年晚会是几点结束的？",
+       "a": "我也不知道，我有事很早就离开了。"
+      },
+      {
+       "q": "老师说先看视频，再开始写作业。",
+       "a": "我的电脑打不开那个视频，怎么办？"
+      },
+      {
+       "q": "你不用去书店，图书馆有这些书。",
+       "a": "我昨天去找了，这几本书都被别人借走了。"
+      }
+     ],
+     "explain_vi": "Đang đọc gì → 电子书; muốn mua từ điển → 我借给你; mấy giờ kết thúc → 很早就离开了; xem video trước → 打不开视频; thư viện có sách → 被别人借走了.",
+     "num": "11–15"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A4",
-   "title_vi": "Chọn từ điền vào chỗ trống",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Đọc – chọn từ điền (câu 16–20)",
+   "instructions_vi": "Chọn từ thích hợp điền vào chỗ trống. Có một từ thừa.",
+   "questions": [
+    {
+     "id": "16-20",
+     "kind": "cloze",
+     "text": "16. 昨天的作业我{{1}}写了，老师会不会不高兴？\n17. 来看我们表演节目的人太多了，我们都{{2}}紧张。\n18. 昨天的晚会上，我第一次在同学们{{3}}跳了一个舞。\n19. A：我借的那本书不见了，{{4}}？ B：我刚才还看见了，我跟你一块儿去教室里找找。\n20. A：我想学好中文，你有什么好办法？ B：你{{5}}每天读一会儿中文书，或者看一些中文视频。",
+     "bank": [
+      "最好",
+      "忘记",
+      "怎么办",
+      "面前",
+      "鞋",
+      "有些"
+     ],
+     "answers": [
+      "忘记",
+      "有些",
+      "面前",
+      "怎么办",
+      "最好"
+     ],
+     "explain_vi": "忘记写了 · 有些紧张 · 同学们面前 · 怎么办 · 你最好.",
+     "num": "16–20"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "part": "第三部分",
+   "title_vi": "Đọc hiểu (câu 21–24)",
+   "instructions_vi": "Đọc đoạn văn rồi chọn đáp án đúng cho câu có dấu ★.",
+   "questions": [
+    {
+     "id": "21",
+     "kind": "mcq",
+     "options": [
+      "节目不多",
+      "老师唱歌了",
+      "晚会有意思"
+     ],
+     "answer": 2,
+     "explain_vi": "我们班的新年晚会很有意思; thầy cô nhảy chứ không hát.",
+     "fixed": true,
+     "prompt_zh": "★ 关于新年晚会，可以知道什么？",
+     "context_zh": "我们班的新年晚会很有意思，有很多节目。除了同学们表演了节目，老师们也一起跳了一个舞。",
+     "num": "21"
+    },
+    {
+     "id": "22",
+     "kind": "mcq",
+     "options": [
+      "他不想写作业",
+      "老师不让用词典",
+      "词典被弟弟拿走了"
+     ],
+     "answer": 2,
+     "explain_vi": "我的汉语词典被弟弟拿走了.",
+     "fixed": true,
+     "prompt_zh": "★ 他遇到什么问题了？",
+     "context_zh": "我的汉语词典被弟弟拿走了，老师让我们用词典学汉字，我现在不知道怎么办。",
+     "num": "22"
+    },
+    {
+     "id": "23",
+     "kind": "mcq",
+     "options": [
+      "比较小",
+      "有不少中文书",
+      "书都可以借回家"
+     ],
+     "answer": 1,
+     "explain_vi": "中文书是最多的; thư viện rất to; có sách chỉ đọc tại chỗ.",
+     "fixed": true,
+     "prompt_zh": "★ 关于图书馆，可以知道：",
+     "context_zh": "我们学校的图书馆很大，有很多种语言的书，中文书是最多的。有的书我们可以借回家看，有的书只能在图书馆里看。现在越来越多的学生喜欢看电子书，所以图书馆的网站上也准备了很多电子书。学生不用来图书馆，在家里打开电脑或者手机就可以借到自己想看的书。",
+     "num": "23"
+    },
+    {
+     "id": "24",
+     "kind": "mcq",
+     "options": [
+      "去书店借",
+      "去图书馆借",
+      "自己在网站上借"
+     ],
+     "answer": 2,
+     "explain_vi": "在家里打开电脑或者手机就可以借到.",
+     "fixed": true,
+     "prompt_zh": "★ 学生可以怎么借电子书？",
+     "context_zh": "我们学校的图书馆很大，有很多种语言的书，中文书是最多的。有的书我们可以借回家看，有的书只能在图书馆里看。现在越来越多的学生喜欢看电子书，所以图书馆的网站上也准备了很多电子书。学生不用来图书馆，在家里打开电脑或者手机就可以借到自己想看的书。",
+     "num": "24"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B1",
-   "title_vi": "Sắp xếp từ thành câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Viết chữ Hán theo pinyin (câu 25–27)",
+   "instructions_vi": "Viết chữ Hán đúng với pinyin.",
+   "questions": [
+    {
+     "id": "25",
+     "kind": "charFill",
+     "text": "老师一直相___我们能学好中文。",
+     "pinyin": "xìn",
+     "answer": "信",
+     "explain_vi": "相信 = tin tưởng.",
+     "num": "25"
+    },
+    {
+     "id": "26",
+     "kind": "charFill",
+     "text": "我很喜欢听妈妈讲我小时候的___事。",
+     "pinyin": "gù",
+     "answer": "故",
+     "explain_vi": "故事 = câu chuyện.",
+     "num": "26"
+    },
+    {
+     "id": "27",
+     "kind": "charFill",
+     "text": "那个女生在电影里表演得特别好，所以她___大家记住了。",
+     "pinyin": "bèi",
+     "answer": "被",
+     "explain_vi": "被 = được, bị (bị động).",
+     "num": "27"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B2",
-   "title_vi": "Dịch sang tiếng Trung",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Nhìn tranh, dùng từ đặt câu (câu 28–30)",
+   "instructions_vi": "Nhìn tranh, dùng từ cho sẵn đặt một câu hoàn chỉnh.",
+   "questions": [
+    {
+     "id": "28",
+     "kind": "sentence",
+     "img": "hw-14/w28.jpg",
+     "word": "一块儿",
+     "sample": "同学们一块儿在图书馆学习。",
+     "explain_vi": "一块儿 = cùng nhau.",
+     "num": "28"
+    },
+    {
+     "id": "29",
+     "kind": "sentence",
+     "img": "hw-14/w29.jpg",
+     "word": "最后",
+     "sample": "晚会最后，大家一起上台表演。",
+     "explain_vi": "最后 = cuối cùng.",
+     "num": "29"
+    },
+    {
+     "id": "30",
+     "kind": "sentence",
+     "img": "hw-14/w30.jpg",
+     "word": "忘记",
+     "sample": "她忘记带词典了，正在包里找。",
+     "explain_vi": "忘记 = quên.",
+     "num": "30"
+    }
+   ]
   }
  ]
 }

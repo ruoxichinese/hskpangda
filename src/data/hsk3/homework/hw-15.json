@@ -1,41 +1,578 @@
 {
  "lessonId": 15,
  "level": "hsk3",
- "status": "draft",
+ "status": "ready",
+ "pinyin": false,
+ "audio": "audio/hsk3/wb/15.mp3",
+ "source_vi": "Bài tập trong sách bài tập 新HSK教程3 学练手册",
  "sections": [
   {
-   "type": "reading",
-   "part": "A1–A2",
-   "title_vi": "Đọc hiểu",
-   "passage": {
-    "zh": "",
-    "vi": ""
-   },
-   "questions": []
+   "type": "vocab",
+   "part": "一",
+   "title_vi": "Chữ Hán dễ nhầm & chữ đa âm",
+   "instructions_vi": "Chọn chữ hoặc cách đọc đúng.",
+   "questions": [
+    {
+     "id": "h1",
+     "kind": "mcq",
+     "options": [
+      "怕",
+      "拍"
+     ],
+     "answer": 0,
+     "explain_vi": "怕 (sợ): bộ 忄 (tâm).",
+     "fixed": true,
+     "prompt_zh": "我还有很多时间，不（　）干不完。",
+     "num": "Chữ Hán 1"
+    },
+    {
+     "id": "h2",
+     "kind": "mcq",
+     "options": [
+      "怕",
+      "拍"
+     ],
+     "answer": 1,
+     "explain_vi": "拍照: bộ 扌 (tay).",
+     "fixed": true,
+     "prompt_zh": "你能帮我们（　）张照吗？",
+     "num": "Chữ Hán 2"
+    },
+    {
+     "id": "h3",
+     "kind": "mcq",
+     "options": [
+      "le",
+      "liǎo"
+     ],
+     "answer": 0,
+     "explain_vi": "为了 wèile: 了 đọc nhẹ le.",
+     "fixed": true,
+     "prompt_zh": "“为了”中的“了”读：",
+     "num": "Chữ Hán 3"
+    },
+    {
+     "id": "h4",
+     "kind": "mcq",
+     "options": [
+      "le",
+      "liǎo"
+     ],
+     "answer": 1,
+     "explain_vi": "了解 liǎojiě = hiểu rõ.",
+     "fixed": true,
+     "prompt_zh": "“了解”中的“了”读：",
+     "num": "Chữ Hán 4"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "part": "二",
+   "title_vi": "Từ ngữ theo chủ đề",
+   "instructions_vi": "Đọc bảng từ, rồi chọn từ thích hợp điền vào chỗ trống.",
+   "questions": [
+    {
+     "id": "v1",
+     "kind": "cloze",
+     "text": "（1）黄河是中国一条{{1}}的大河。\n（2）你过{{2}}后再走200米就到了。\n（3）听说你去南京了？你去了哪些{{3}}？\n（4）你看，前面是绿绿的{{4}}，我们过去坐一会儿吧。\n（5）我住的小区{{5}}有好几家超市，买东西方便极了。",
+     "bank": [
+      "有名",
+      "马路",
+      "景点",
+      "草地",
+      "附近",
+      "游客",
+      "经过"
+     ],
+     "answers": [
+      "有名",
+      "马路",
+      "景点",
+      "草地",
+      "附近"
+     ],
+     "explain_vi": "有名的大河 · 过马路 · 哪些景点 · 绿绿的草地 · 小区附近.",
+     "num": "Từ vựng"
+    }
+   ],
+   "wordTable": [
+    {
+     "head": "Khu dân cư, phương hướng",
+     "words": [
+      "小区",
+      "附近",
+      "马路",
+      "经过",
+      "花园",
+      "公园",
+      "路边",
+      "东",
+      "南",
+      "西",
+      "北",
+      "西北",
+      "西南",
+      "东北",
+      "东南"
+     ]
+    },
+    {
+     "head": "Du lịch, cảnh quan",
+     "words": [
+      "旅游",
+      "游客",
+      "景点",
+      "外地",
+      "山",
+      "河",
+      "海",
+      "黄河",
+      "南京",
+      "有名",
+      "草地"
+     ]
+    },
+    {
+     "head": "Kết hợp thường gặp",
+     "words": [
+      "小区附近",
+      "过马路",
+      "经过超市",
+      "东北人",
+      "西北风",
+      "外地人",
+      "外地游客",
+      "旅游景点",
+      "有名的景点",
+      "高山",
+      "一条大河",
+      "蓝蓝的海"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第一部分",
+   "title_vi": "Nghe – chọn tranh (câu 1–3)",
+   "instructions_vi": "Mỗi đoạn hội thoại đọc hai lần. Chọn tranh phù hợp nhất.",
+   "questions": [
+    {
+     "id": "1",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 孩子们呢？叫他们过来吃饭。——他们在房间里做游戏呢。 → trẻ con chơi trong nhà.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 81.0,
+      "end": 104.5
+     },
+     "num": "1"
+    },
+    {
+     "id": "2",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 这个景点很有名，很多外地游客都会来这儿。——真的很漂亮，我照几张照片。 → du khách chụp ảnh.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 105.5,
+      "end": 131.5
+     },
+     "num": "2"
+    },
+    {
+     "id": "3",
+     "kind": "mcq",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 我在草地上教孩子们画画，我们玩了一个下午。 → hai bố con vẽ trên bãi cỏ.",
+     "fixed": true,
+     "prompt_vi": "Nghe đoạn hội thoại, chọn tranh phù hợp.",
+     "audio": {
+      "start": 133.5,
+      "end": 158.5
+     },
+     "num": "3"
+    }
+   ],
+   "images": [
+    {
+     "key": "A",
+     "img": "hw-15/l1-a.jpg"
+    },
+    {
+     "key": "B",
+     "img": "hw-15/l1-b.jpg"
+    },
+    {
+     "key": "C",
+     "img": "hw-15/l1-c.jpg"
+    },
+    {
+     "key": "D",
+     "img": "hw-15/l1-d.jpg"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第二部分",
+   "title_vi": "Nghe – hội thoại (câu 4–6)",
+   "instructions_vi": "Mỗi đoạn hội thoại và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "4",
+     "kind": "mcq",
+     "options": [
+      "鱼",
+      "鸡肉",
+      "鸡蛋面"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 这家饭馆的鸡蛋面很有名。",
+     "fixed": true,
+     "audio": {
+      "start": 224.0,
+      "end": 266.5
+     },
+     "num": "4"
+    },
+    {
+     "id": "5",
+     "kind": "mcq",
+     "options": [
+      "是南方人",
+      "来这儿很久了",
+      "在南方上的大学"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 您是西北人，为什么刚搬到这里一个星期就习惯了？——这跟我以前在南方上大学有关系。",
+     "fixed": true,
+     "audio": {
+      "start": 270.5,
+      "end": 315.5
+     },
+     "num": "5"
+    },
+    {
+     "id": "6",
+     "kind": "mcq",
+     "options": [
+      "生病了",
+      "有点儿累",
+      "睡觉睡多了"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 你怎么了？不舒服吗？——今天太忙了，现在觉得有点儿累。",
+     "fixed": true,
+     "audio": {
+      "start": 318.5,
+      "end": 368.5
+     },
+     "num": "6"
+    }
+   ]
+  },
+  {
+   "type": "listening",
+   "part": "第三部分",
+   "title_vi": "Nghe – đoạn văn (câu 7–10)",
+   "instructions_vi": "Mỗi đoạn nói và câu hỏi đọc hai lần. Chọn đáp án đúng.",
+   "questions": [
+    {
+     "id": "7",
+     "kind": "mcq",
+     "options": [
+      "花茶",
+      "绿茶",
+      "红茶"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 春天最好喝花茶，夏天最好喝绿茶，冬天最好喝红茶。",
+     "fixed": true,
+     "audio": {
+      "start": 426.5,
+      "end": 480.0
+     },
+     "num": "7"
+    },
+    {
+     "id": "8",
+     "kind": "mcq",
+     "options": [
+      "有高高的山",
+      "有蓝色的鱼",
+      "有很多游客"
+     ],
+     "answer": 2,
+     "explain_vi": "Nghe: 河里游着一种黄色的小鱼，很多游客会去那里旅游。 (Cá màu vàng; không nhắc đến núi.)",
+     "fixed": true,
+     "audio": {
+      "start": 482.0,
+      "end": 536.5
+     },
+     "num": "8"
+    },
+    {
+     "id": "9",
+     "kind": "mcq",
+     "options": [
+      "很快乐",
+      "对学习好",
+      "对身体好"
+     ],
+     "answer": 0,
+     "explain_vi": "Nghe: 虽然这会给他们带来很多快乐，可是时间太长……",
+     "fixed": true,
+     "audio": {
+      "start": 540.0,
+      "end": 660.0
+     },
+     "num": "9"
+    },
+    {
+     "id": "10",
+     "kind": "mcq",
+     "options": [
+      "看电视",
+      "在外面玩",
+      "玩电脑游戏"
+     ],
+     "answer": 1,
+     "explain_vi": "Nghe: 用这个时间看书、画画或者和其他孩子在外面玩游戏……这些都比长时间坐在电脑或者电视前好多了。",
+     "fixed": true,
+     "audio": {
+      "start": 540.0,
+      "end": 660.0
+     },
+     "num": "10"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A3",
-   "title_vi": "Nối câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Đọc – nối câu (câu 11–15)",
+   "instructions_vi": "Chọn câu trả lời phù hợp cho mỗi câu.",
+   "questions": [
+    {
+     "id": "11-15",
+     "kind": "match",
+     "pairs": [
+      {
+       "q": "你和小王的关系怎么样？",
+       "a": "我不太了解他，只跟他见过几次。"
+      },
+      {
+       "q": "你平时也是十点多才起床吗？",
+       "a": "不是的，昨晚看足球比赛，睡得太晚了。"
+      },
+      {
+       "q": "听说你对中国文化特别感兴趣？",
+       "a": "对，我去过中国十个以上的城市。"
+      },
+      {
+       "q": "我记得你养了一条狗，怎么不见了？",
+       "a": "我明天要去南京旅游，把它放到朋友家了。"
+      },
+      {
+       "q": "我想找个人给我讲讲那个城市的历史。",
+       "a": "我知道有一位老人很了解那里。"
+      }
+     ],
+     "explain_vi": "Hỏi quan hệ → 不太了解他; dậy muộn → 昨晚看比赛; thích văn hoá TQ → 去过十个以上的城市; con chó đâu → 放到朋友家; tìm người kể lịch sử → 老人很了解那里.",
+     "num": "11–15"
+    }
+   ]
   },
   {
    "type": "reading",
-   "part": "A4",
-   "title_vi": "Chọn từ điền vào chỗ trống",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Đọc – chọn từ điền (câu 16–20)",
+   "instructions_vi": "Chọn từ thích hợp điền vào chỗ trống. Có một từ thừa.",
+   "questions": [
+    {
+     "id": "16-20",
+     "kind": "cloze",
+     "text": "16. 大家可以{{1}}自己的需要选择要买的东西。\n17. 这些{{2}}不一会儿就把要送人的礼物买好了。\n18. 我家{{3}}有个公园，我经常去公园的草地上看书。\n19. A：你{{4}}黄河的历史吗？ B：当然，我们上课的时候学过。\n20. A：你今天怎么回来这么晚？ B：我在路上{{5}}了一个老朋友，跟他聊了好久。",
+     "bank": [
+      "了解",
+      "游客",
+      "根据",
+      "遇见",
+      "鞋",
+      "附近"
+     ],
+     "answers": [
+      "根据",
+      "游客",
+      "附近",
+      "了解",
+      "遇见"
+     ],
+     "explain_vi": "根据需要 · 这些游客 · 我家附近 · 了解历史 · 遇见老朋友.",
+     "num": "16–20"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "part": "第三部分",
+   "title_vi": "Đọc hiểu (câu 21–24)",
+   "instructions_vi": "Đọc đoạn văn rồi chọn đáp án đúng cho câu có dấu ★.",
+   "questions": [
+    {
+     "id": "21",
+     "kind": "mcq",
+     "options": [
+      "慢慢看",
+      "越看越快",
+      "边写边看"
+     ],
+     "answer": 0,
+     "explain_vi": "一段一段地看，一个词一个词地看 → đọc chậm, từng chút.",
+     "fixed": true,
+     "prompt_zh": "★ 看课文的时候应该怎么做？",
+     "context_zh": "你看课文的时候别着急，一段一段地看，一个词一个词地看，一定能看懂的。",
+     "num": "21"
+    },
+    {
+     "id": "22",
+     "kind": "mcq",
+     "options": [
+      "校长",
+      "医生",
+      "音乐老师"
+     ],
+     "answer": 1,
+     "explain_vi": "他想以后做个医生.",
+     "fixed": true,
+     "prompt_zh": "★ 他以后想做什么工作？",
+     "context_zh": "他爸爸是音乐学校的校长，妈妈是有名的音乐老师，可是他对音乐没什么兴趣。他想以后做个医生，帮助那些生病的人。",
+     "num": "22"
+    },
+    {
+     "id": "23",
+     "kind": "mcq",
+     "options": [
+      "不是每天刷牙",
+      "吃了太多甜的",
+      "刷牙时间太短了"
+     ],
+     "answer": 1,
+     "explain_vi": "可能是因为最近一段时间，我吃了太多甜的东西.",
+     "fixed": true,
+     "prompt_zh": "★ 他为什么会牙疼？",
+     "context_zh": "我每天都刷牙，而且每次都刷三分钟以上，可是没想到还是牙疼。可能是因为最近一段时间，我吃了太多甜的东西。以后我应该少吃点儿甜的，有时间还要再去医院检查一下。",
+     "num": "23"
+    },
+    {
+     "id": "24",
+     "kind": "mcq",
+     "options": [
+      "多刷牙",
+      "少吃东西",
+      "去医院检查"
+     ],
+     "answer": 2,
+     "explain_vi": "有时间还要再去医院检查一下; chỉ ăn ít đồ ngọt, không phải ăn ít nói chung.",
+     "fixed": true,
+     "prompt_zh": "★ 他要做什么？",
+     "context_zh": "我每天都刷牙，而且每次都刷三分钟以上，可是没想到还是牙疼。可能是因为最近一段时间，我吃了太多甜的东西。以后我应该少吃点儿甜的，有时间还要再去医院检查一下。",
+     "num": "24"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B1",
-   "title_vi": "Sắp xếp từ thành câu",
-   "questions": []
+   "part": "第一部分",
+   "title_vi": "Viết chữ Hán theo pinyin (câu 25–27)",
+   "instructions_vi": "Viết chữ Hán đúng với pinyin.",
+   "questions": [
+    {
+     "id": "25",
+     "kind": "charFill",
+     "text": "这___时间，我一直住在朋友家里。",
+     "pinyin": "duàn",
+     "answer": "段",
+     "explain_vi": "这段时间 = khoảng thời gian này.",
+     "num": "25"
+    },
+    {
+     "id": "26",
+     "kind": "charFill",
+     "text": "中国银行在___路的北边还是南边？",
+     "pinyin": "mǎ",
+     "answer": "马",
+     "explain_vi": "马路 = đường cái.",
+     "num": "26"
+    },
+    {
+     "id": "27",
+     "kind": "charFill",
+     "text": "我家门前有一条小___，我常去游泳。",
+     "pinyin": "hé",
+     "answer": "河",
+     "explain_vi": "河 = sông.",
+     "num": "27"
+    }
+   ]
   },
   {
    "type": "writing",
-   "part": "B2",
-   "title_vi": "Dịch sang tiếng Trung",
-   "questions": []
+   "part": "第二部分",
+   "title_vi": "Nhìn tranh, dùng từ đặt câu (câu 28–30)",
+   "instructions_vi": "Nhìn tranh, dùng từ cho sẵn đặt một câu hoàn chỉnh.",
+   "questions": [
+    {
+     "id": "28",
+     "kind": "sentence",
+     "img": "hw-15/w28.jpg",
+     "word": "聊",
+     "sample": "他们一边吃东西，一边聊天儿。",
+     "explain_vi": "聊 = nói chuyện.",
+     "num": "28"
+    },
+    {
+     "id": "29",
+     "kind": "sentence",
+     "img": "hw-15/w29.jpg",
+     "word": "经过",
+     "sample": "她们买完东西，经过一家咖啡店。",
+     "explain_vi": "经过 = đi qua.",
+     "num": "29"
+    },
+    {
+     "id": "30",
+     "kind": "sentence",
+     "img": "hw-15/w30.jpg",
+     "word": "放学",
+     "sample": "孩子放学了，爸爸妈妈来接他回家。",
+     "explain_vi": "放学 = tan học.",
+     "num": "30"
+    }
+   ]
   }
  ]
 }
